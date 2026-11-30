@@ -199,6 +199,12 @@ Candidato: rp-08, bloqueado.
   ático en Chamberí o por los negocios turísticos de la pareja de la señora Ayuso». Responde a una pregunta
   sobre la familia del presidente. **B:** no encontrado.
 
+### Álvaro Sánchez Cotrina (secretario general del PSOE de Extremadura)
+- **B (indicio)** · 2026 · pleno de la Asamblea de Extremadura · Guardiola le reprocha su baja de paternidad
+  «intermitente y selectiva»; él responde «Yo no le voy a hablar de sus ausencias en el ámbito personal…».
+  Solo prensa (elDiario.es); falta el Diario de Sesiones. Sin comentarios suyos sobre familias ajenas
+  encontrados (cot-, 30-11-2026).
+
 ### Otros ministros sin caso (no se registran, solo para no volver a buscar)
 Mónica García (Sanidad; Senado 05-03-2024, 04-06-2024 y 10-09-2024: «la mordida del hermano de la señora
 Ayuso», «con peluca, como el novio de la señora Ayuso»), Óscar López (Transformación Digital; Senado
