@@ -56,15 +56,6 @@ export const getHitos = ({ data }: Caso): Hito[] =>
     (a, b) => a.fecha.valor.valueOf() - b.fecha.valor.valueOf()
   );
 
-/**
- * Vídeo que mejor resume el caso: lo que dijo primero; si no hay, la
- * contradicción; si tampoco, el último vídeo de la cronología.
- */
-export const getVideoPrincipal = ({ data }: Caso) =>
-  data.antes.video ??
-  data.despues.video ??
-  data.cronologia.findLast(hito => hito.video)?.video;
-
 /** El destacado (`featured`); si no hay ninguno, el más reciente. */
 export const getFeatured = (casos: Caso[]): Caso | undefined =>
   casos.find(({ data }) => data.featured) ?? casos[0];
