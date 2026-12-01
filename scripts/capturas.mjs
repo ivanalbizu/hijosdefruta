@@ -307,20 +307,26 @@ async function procesarHito(slug, yamlDoc, nodo, etiqueta) {
 		.update(JSON.stringify(escaneado ? [doc.url, escaneado] : [doc.url, buscar, doc.incluir ?? []]))
 		.digest('hex')
 		.slice(0, 12);
-	const rutaPng = path.join(DIR_PRUEBAS, slug, `${clave}.png`);
-	await fs.mkdir(path.dirname(rutaPng), { recursive: true });
-	await fs.writeFile(rutaPng, png);
+	const ruta = path.join(DIR_PRUEBAS, slug, `${clave}.webp`);
+	await fs.mkdir(path.dirname(ruta), { recursive: true });
+	await fs.writeFile(ruta, await comprimir(png));
 
-	documento.set('imagen', path.relative(DIR_CASOS, rutaPng));
+	documento.set('imagen', path.relative(DIR_CASOS, ruta));
 	documento.set('pagina', zona.n);
 	documento.set('sha256', crypto.createHash('sha256').update(buf).digest('hex'));
 	const archivo = doc.archivo ?? (await copiaArchivada(doc.url));
 	if (archivo) documento.set('archivo', archivo);
 	else console.log(`  aviso: ${etiqueta} sin copia en Web Archive; guárdala en https://web.archive.org/save/${doc.url}`);
 	const origen = desde === doc.url ? '' : desde.startsWith('local:') ? ` (copia local ${desde.slice(6)})` : ` (desde Web Archive)`;
-	console.log(`✓ ${slug} / ${etiqueta}: página ${zona.n}${origen} → ${rutaPng}`);
+	console.log(`✓ ${slug} / ${etiqueta}: página ${zona.n}${origen} → ${ruta}`);
 	return true;
 }
+
+/**
+ * WebP sin pérdida: los mismos píxeles que el PNG de origen (son pruebas) en menos de la mitad de espacio.
+ * Nunca `nearLossless` ni WebP con pérdida: cambian píxeles y Astro vuelve a comprimir las variantes.
+ */
+const comprimir = img => sharp(img).webp({ lossless: true, effort: 6 }).toBuffer();
 
 const RE_TUIT = /^https:\/\/(?:www\.)?(?:x|twitter)\.com\/(\w+)\/status\/(\d+)/;
 
@@ -366,11 +372,11 @@ async function procesarTuit(slug, nodo, etiqueta) {
 		const { data, info } = await sharp(bruto).trim({ background: '#ffffff', threshold: 8 }).toBuffer({ resolveWithObject: true });
 		// Un tuit borrado o un fallo de carga deja una página casi vacía.
 		if (info.height < 300) throw new Error(`${etiqueta}: el visor de X no muestra el tuit ${id} (¿borrado?); usa la copia de Web Archive`);
-		const rutaPng = path.join(DIR_PRUEBAS, slug, `tuit-${id}.png`);
-		await fs.mkdir(path.dirname(rutaPng), { recursive: true });
-		await sharp(data).png({ compressionLevel: 9 }).toFile(rutaPng);
-		nodo.set('tuit', { imagen: path.relative(DIR_CASOS, rutaPng), capturado: new Date().toISOString().slice(0, 10) });
-		console.log(`✓ ${slug} / ${etiqueta}: tuit ${id} → ${rutaPng}`);
+		const ruta = path.join(DIR_PRUEBAS, slug, `tuit-${id}.webp`);
+		await fs.mkdir(path.dirname(ruta), { recursive: true });
+		await fs.writeFile(ruta, await comprimir(data));
+		nodo.set('tuit', { imagen: path.relative(DIR_CASOS, ruta), capturado: new Date().toISOString().slice(0, 10) });
+		console.log(`✓ ${slug} / ${etiqueta}: tuit ${id} → ${ruta}`);
 		return true;
 	} finally {
 		await fs.rm(tmp, { recursive: true, force: true });
@@ -411,7 +417,7 @@ async function limpiar(slug, frontmatter) {
 	const dir = path.join(DIR_PRUEBAS, slug);
 	const archivos = await fs.readdir(dir).catch(() => []);
 	for (const f of archivos) {
-		if (f.endsWith('.png') && !frontmatter.includes(`/${slug}/${f}`)) {
+		if (/\.(webp|png)$/.test(f) && !frontmatter.includes(`/${slug}/${f}`)) {
 			await fs.rm(path.join(dir, f));
 			console.log(`  borrado ${path.join(dir, f)} (ya no lo usa ningún hito)`);
 		}

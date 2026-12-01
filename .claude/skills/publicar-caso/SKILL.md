@@ -46,7 +46,7 @@ Para **añadir un hito** a un caso existente: mismas reglas, en su sitio de la c
   `tipo`, `wikidata`; `partido` solo si la afiliación es clara y estable) y `npm run perfiles -- <slug>`.
   Comprueba que la imagen y el crédito de Commons tienen sentido.
 - **Recorte:** si la prueba es un PDF oficial o un documento público de un partido, añade
-  `documento: { url, buscar?, incluir? }` al hito y ejecuta `npm run capturas -- <slug>`. **Mira el PNG
+  `documento: { url, buscar?, incluir? }` al hito y ejecuta `npm run capturas -- <slug>`. **Mira el WebP
   generado** (que se lea y que el resalte caiga en la cita) una sola vez; si lo regeneras, mira solo el
   nuevo. La imagen OG de `dist/` no hace falta mirarla. Si la web bloquea, la copia local en
   `investigacion/material/<caso>/` con el mismo nombre de archivo. Nunca recortes de prensa.
