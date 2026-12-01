@@ -16,8 +16,8 @@ cerró Sánchez.
   este registro son de ese vídeo (subtítulos automáticos para localizar y whisper en los tramos citados;
   **nada confirmado todavía por el usuario**). Para el caso conviene el vídeo de RTVE Noticias
   (`f8qUA829xVY`, especial de 6:14:11): RTVE = ABC + 8013 s, constante en todo el debate.
-- **Material (fuera de git):** `investigacion/material/transcripciones/debate-19n/`: `abc.mp3` (audio),
-  `abc.es-orig.vtt` (subtítulos automáticos), `abc.subs.txt` (texto con marcas cada ~30 s, hecho con
+- **Material (fuera de git):** `investigacion/material/transcripciones/debate-19n/`: `abc.mp3` (audio; borrado el
+  01-12-2026 con el debate agotado, se recupera con yt-dlp de `0ge5WDh_fho`), `abc.es-orig.vtt` (subtítulos automáticos), `abc.subs.txt` (texto con marcas cada ~30 s, hecho con
   `vtt2txt.py`) y `documentos/` (programa del PP de 2026 y nota del Consejo de Transparencia del
   23-12-2025, con la misma SHA-256 que la descarga). Whisper: el venv del scratchpad se borra al reiniciar;
   se reinstala como dice /transcribir.
