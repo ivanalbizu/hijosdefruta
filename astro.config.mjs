@@ -11,5 +11,7 @@ export default defineConfig({
 	// El CSS va dentro de cada página: es pequeño (unos 3,6 KB comprimido) y así no bloquea la
 	// primera visualización con una petición aparte. Casi todas las visitas entran por un enlace.
 	build: { inlineStylesheets: 'always' },
+	// API moderna de Sass: la antigua (la que Vite usa por defecto) se retira en Dart Sass 2.
+	vite: { css: { preprocessorOptions: { scss: { api: 'modern' } } } },
 	integrations: [mdx(), sitemap({ filter: page => !page.includes('/sistema-diseno') && !page.endsWith('/404/') })],
 });
