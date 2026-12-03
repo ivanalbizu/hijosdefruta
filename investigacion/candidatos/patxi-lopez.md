@@ -18,6 +18,8 @@ Congreso, XV). Como ya tiene casos publicados, los nuevos no tienen por qué ir 
 sucesión ([[sucesion-psoe]]), salvo que su enfoque dependa de su papel en la gestora (pat-02): eso lo decide el
 usuario.
 
+> Cerrados (descartados, publicados, duplicados…): [cerrados/patxi-lopez.md](cerrados/patxi-lopez.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
+
 ### pat-01 · El control del Gobierno en funciones: 2016 frente a 2023
 - **Estado:** en espera (decisión del usuario, 03-12-2026: se vigila en diciembre de 2026, por si habla del control o de la gestora)
 - **Origen:** criba (03-12-2026)
@@ -68,24 +70,8 @@ usuario.
 - **Búsquedas:** WebSearch (03-12-2026): solo opinión.
 - **Notas / veredicto:** solo con un «nunca» suyo y un acuerdo posterior que él defienda; si no, opinión.
 
-### pat-06 · Presupuestos «en tiempo y forma»: «esto no era normal en la época de Mariano Rajoy»
-- **Estado:** borrador (03-12-2026): `patxi-lopez-presupuestos-en-tiempo-y-forma-epoca-de-rajoy`, pendiente de la revisión del usuario. Tramos del 04-10-2022 (0:35–1:04) y del 19-03-2024 (4:46–5:06) confirmados por el usuario
-- **Origen:** subtítulos de sus ruedas de prensa (03-12-2026)
-- **Persona / tipo propuesto:** Patxi López (portavoz del Grupo Socialista) / falsedad
-- **Antes:** 04-10-2022 · rueda de prensa en el Congreso, canal de YouTube «PSOE Congreso», <https://www.youtube.com/watch?v=xc_Ra8VnCw0&t=35> (0:35–1:04, **confirmado por el usuario** el 03-12-2026, que corrige el «No había» de whisper): «Porque, primero, son una nueva muestra de la estabilidad de este Gobierno. Había mucho agorero que decía otras cosas, pero es un Gobierno que por tercera vez saca los presupuestos de su seno en tiempo y forma. Esto no era normal en la época de Mariano Rajoy. Este Gobierno, desde su estabilidad, negociando como tiene que hacer un Gobierno de coalición, por tercera vez consecutiva saca en tiempo y forma unos presupuestos.» (Ese día el Consejo de Ministros aprueba el proyecto de PGE 2023.)
-- **Después (los datos):** BOE, leyes de presupuestos. Con Rajoy, cuatro años seguidos aprobados antes del 1 de enero: Ley 17/2012, de 27 de diciembre (PGE 2013, BOE-A-2012-15651); Ley 22/2013, de 23 de diciembre (2014, BOE-A-2013-13616); Ley 36/2014, de 26 de diciembre (2015, BOE-A-2014-13612); Ley 48/2015, de 29 de octubre (2016, BOE-A-2015-11644). Fuera de plazo: 2012 (Ley 2/2012, de 29 de junio), 2017 (Ley 3/2017, de 27 de junio, BOE-A-2017-7387) y 2018 (Ley 6/2018, de 3 de julio, BOE-A-2018-9268). Con la coalición: Ley 11/2020, de 30 de diciembre (2021); Ley 22/2021, de 28 de diciembre (2022); Ley 31/2022, de 23 de diciembre (2023). Presentación en el Congreso (art. 134.3 CE, antes del 1 de octubre): los tres de la coalición entraron el 28-10-2020, el 13-10-2021 y el 06-10-2022 (BOCG, ya documentado en gem-33); los de Rajoy de 2013 a 2016, **pendiente** de comprobar en el BOCG de la X legislatura (según la prensa, 29-09-2012, 30-09-2013, 30-09-2014 y 04-08-2015).
-- **Cronología posible:** 19-03-2024, rueda de prensa (`fpbJXByWFSU`, 4:46–5:25; tramo 4:46–5:06 confirmado por el usuario el 03-12-2026), tras el adelanto electoral catalán: «estas elecciones tienen otra derivada que ya es conocida por todos, que es la prórroga presupuestaria. Y antes de que me pregunten por eso, pues diré que tiene cierta lógica esta prórroga […] los presupuestos ya están prorrogados desde el 1 de enero.» En la XV no hubo ningún proyecto de Presupuestos (sai-01, publicado).
-- **Justificación del político:** no consta. Posibles lecturas: que se refería a los últimos años de Rajoy (2017 y 2018, aprobados en junio y julio) o a 2012; pero la frase compara «por tercera vez consecutiva» con «la época de Mariano Rajoy», que tuvo cuatro seguidos.
-- **Búsquedas:** subtítulos automáticos de YouTube (yt-dlp) de 254 vídeos del canal «PSOE Congreso» (todos los directos y los vídeos con López, Patxi o rueda de prensa en el título; un fallo), filtrados a López desde 06-2022, con «presupuest», «prorrog» y verbos de compromiso: ninguna promesa suya con fecha de presentar presupuestos (el 03-09-2024 solo dice que los plenos se habilitan «en cuanto se traen los presupuestos»). Leyes en el BOE (curl, 03-12-2026).
-- **Notas / veredicto:** la frase aguanta las dos lecturas de «en tiempo y forma» que descartaron gem-33 (Belarra): si es aprobar antes del 1 de enero (art. 134.4), Rajoy lo hizo cuatro años seguidos (2013-2016), más que los tres que presume López; si es presentar antes del 1 de octubre (art. 134.3), los tres de la coalición se presentaron tarde. La promesa con fecha que se buscaba no aparece: el caso es una falsedad sobre Rajoy, no una promesa incumplida. Tramo confirmado. Fechas de entrada de 2013-2016 en el BOCG de la X: sin comprobar (congreso.es da 403 a curl y las copias de Web Archive de BOCG-10-A-20/21/62/63/65/66/112 llegan cortadas, 300 001 bytes, sin %%EOF). No hacen falta para el caso: basta la lectura del art. 134.4 con las leyes del BOE; si se quieren, que las descargue el usuario.
-
 ### pat-07 · Otras afirmaciones del debate a siete (13-07-2023)
 - **Estado:** por investigar (prioridad baja)
 - **Origen:** criba (ind-03 salió de ahí)
 - **Persona / tipo propuesto:** Patxi López / falsedad
 - **Notas / veredicto:** revisar las verificaciones del debate de RTVE (Newtral, Maldita, EFE Verifica) en busca de otras cifras suyas comparables con el dato oficial.
-
-### pat-08 · Currículo y familiares (Buloteca de Maldita)
-- **Estado:** descartado en la criba
-- **Origen:** Maldita, Buloteca (sin verificar)
-- **Notas / veredicto:** el currículo no es una contradicción entre dichos y hechos; lo de los familiares es vida familiar (regla que bloquea). Tampoco se investigan sus declaraciones sobre Ábalos, Koldo o Cerdán (causas abiertas).
