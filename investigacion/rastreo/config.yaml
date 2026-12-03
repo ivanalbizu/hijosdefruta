@@ -17,6 +17,7 @@ moncloa:
 # Pendientes, sin canal oficial activo localizado (19-11-2026): Podemos y Frente Amplio.
 youtube:
   - { nombre: PSOE, canal: UCB75fTm3weGTmtnitiZcdBw }
+  - { nombre: PSOE Congreso, canal: UCzdB_V-xLZqUIwFU8Y4TswA } # ruedas de prensa del portavoz (Patxi López), desde el 03-12-2026
   - { nombre: PSC, canal: UCTv0iLn3S2Pg7iLKWaVpXWg }
   - { nombre: Sumar, canal: UCEg-oyYjgbOL0NG5qjtuRFA }       # sin vídeos desde el 17-10-2026
   - { nombre: ERC, canal: UCjVuuV1sd8GnZj_7tq1R0bA }         # último vídeo: 20-05-2026
