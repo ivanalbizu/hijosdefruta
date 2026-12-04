@@ -50,6 +50,10 @@ mismo criterio y cita el precedente en el veredicto. Si una decisión nueva fija
 - **El error es de otro:** de La Moncloa y no del político, que lo había corregido (gem-08); una frase que
   dijo una diputada (gem-25) o el entrevistador (gem-14: «Digamos que la convicción era otra…» no es de
   Bolaños).
+- **Doble rasero entre situaciones que no se pueden comparar:** pedir la dimisión de un presidente en ejercicio
+  tras una sentencia no choca con pedir «humanidad» para quien ya se va y no está imputado (usr-11, Barbón y
+  Rajoy: descartado por el usuario; lo posterior a la salida de Rajoy eran retuits, sin fecha propia y con
+  acusaciones de otros).
 - **Nadie se contradice a sí mismo:** un ministro contra otro no es un caso (gem-20, Robles frente a
   Interior).
 - **El «después» solo está en prensa** o en un borrador filtrado (gem-21, gem-51): débil o descartado.
@@ -74,7 +78,7 @@ mismo criterio y cita el precedente en el veredicto. Si una decisión nueva fija
 
 - **Causas judiciales abiertas:** no se informa sobre ellas. Un caso puede valorar solo las palabras del
   político sin mencionar la investigación (gem-31, Redondo y las pulseras). Lo que depende de la causa queda
-  `bloqueado` o `en espera` (sup-01, 22 y 44, caso Koldo).
+  `bloqueado` o `en espera` (sup-01, 22 y 44, caso Koldo; usr-12, Barbón y los informes de la UCO).
 - **Datos de terceros:** periodistas u otras personas con nombre en un documento → `en espera` (gem-23, el
   dosier de Interior). Se reabre si una fuente oficial confirma lo esencial.
 - **Vida familiar:** `en espera` (arch-16, Mínguez).

@@ -205,6 +205,15 @@ Candidato: rp-08, bloqueado.
   Solo prensa (elDiario.es); falta el Diario de Sesiones. Sin comentarios suyos sobre familias ajenas
   encontrados (cot-, 30-11-2026).
 
+### Adrián Barbón (presidente del Principado de Asturias)
+Candidatos: usr-12, en espera ([usuario.md](candidatos/usuario.md)), y usr-11, descartado
+([cerrados/usuario.md](candidatos/cerrados/usuario.md)); ninguno es de vida personal.
+- **B** · 05-07-2024 · X, [status/1809234097245479015](https://x.com/AdrianBarbon/status/1809234097245479015) · sin
+  nombrarla, el día de la citación de Begoña Gómez (de memoria, sin comprobar): el artículo 24.2 de la
+  Constitución, «el informe de la UCO ya determinó que no veía ilícito penal así como la propia Fiscalía» y
+  «hoy se permitió el acceso a unos pseudo-periodistas de extrema derecha». Tuit propio. Hay causa abierta.
+- **A:** sin buscar.
+
 ### Otros ministros sin caso (no se registran, solo para no volver a buscar)
 Mónica García (Sanidad; Senado 05-03-2024, 04-06-2024 y 10-09-2024: «la mordida del hermano de la señora
 Ayuso», «con peluca, como el novio de la señora Ayuso»), Óscar López (Transformación Digital; Senado

@@ -82,3 +82,18 @@ propia que rechazara mediadores y el hecho o la frase de después.
 
 Pista: un afectado del accidente de Urda dice que Sánchez miente sobre la cuantía de las ayudas del decreto:
 según su abogada, el dinero es el mismo y lo único que se hace es adelantar lo que pagarían las aseguradoras.
+
+## Origen: idea del usuario, Barbón pide «humanidad» con Sánchez (04-12-2026)
+
+### usr-12 · Barbón y los informes de la UCO: Begoña Gómez (2024) y Cerdán (2025) frente a Sánchez (2026)
+- **Estado:** en espera (decisión del usuario, 04-12-2026): causas judiciales abiertas
+- **Origen:** sale de usr-11 (04-12-2026)
+- **Persona / tipo propuesto:** Adrián Barbón (presidente del Principado de Asturias y secretario general de la FSA-PSOE) / doble rasero
+- **Antes:**
+  1. 05-07-2024 · X, x.com/AdrianBarbon/status/1809234097245479015 · sin nombrarla, el día de la citación de Begoña Gómez (de memoria, sin comprobar): «el informe de la UCO ya determinó que no veía ilícito penal así como la propia Fiscalía». Tuit propio.
+  2. 25-06-2025 · pleno de la Junta General, Diario de Sesiones DS074 (XII Legislatura), sobre el informe de la UCO del caso Cerdán: «usted habrá leído informe como yo» y «la devolución de todo lo robado y la inhabilitación profesional y también social». Fuente primaria; falta anotar la página.
+  3. 13-06-2025 · «La corrupción me da asco. Pedí a mi partido tolerancia cero, que se actuara con transparencia y medidas claras y contundentes. No podemos tapar la corrupción», según se cita él mismo en el pleno del 24-06-2026 (DS115, XII). Falta la fuente original del 13-06-2025.
+- **Después:** 03-12-2026 · Foro España 360, según EFE en eldiario.es: «no, la verdad que no» (si ha leído el informe de la UCO que pide investigar a Sánchez), referencias «muy cogidas con pinzas», «no hay sustancia penal ninguna» y «un poco de humanidad». Solo prensa.
+- **Justificación del político:** la de usr-11 (Sánchez ya se va) y que Sánchez no está imputado (según la prensa, la Fiscalía rechaza imputarlo «por ahora»).
+- **Búsquedas (04-12-2026):** las de usr-11: X, from:AdrianBarbon UCO (5 resultados: este tuit y cuatro retuits); Diarios de la Junta General con «Kitchen», «Gürtel», «Bárcenas» o «UCO» (Pleno, XI y XII Legislatura: 23 diarios, revisados 20).
+- **Notas / veredicto:** en espera por causas abiertas (Begoña Gómez, Cerdán, Leire Díez), como sup-01, 22 y 44. Además no es limpio: el 25-06-2025 Cerdán ya estaba imputado por el Supremo (retuit de Europa Press del 20-06-2025 en su cuenta) y Sánchez no lo está. Para reabrirlo: que se cierren las causas (archivo o sentencia firme); fuente primaria del 03-12-2026 (vídeo del foro o de la FSA) y del 13-06-2025; página de DS074. Aun así, la diferencia entre imputado y no imputado puede dejarlo en débil.
