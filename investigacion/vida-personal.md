@@ -176,6 +176,19 @@ Candidato: rp-07, débil (solo prensa).
   los escraches (`iglesias-escraches-jarabe-democratico-querella`).
 - **A** · 2023 · Canal Red (que dirige, ya fuera de la política) manda un cámara a casa del hermano de Ayuso y
   él difunde la lona de Podemos (Vozpópuli, prensa crítica). Fuera de cargo: valorar si entra en alcance.
+- **B** · 27-05-2020 · Congreso, sesión de control (DSCD-14-PL-24, p. 46; copia de Web Archive
+  `20200629233512`) · tras el «usted es el hijo de un terrorista» de Álvarez de Toledo (p. 46, retirado del
+  Diario por la presidenta, p. 47): «si piensa usted que llamando terrorista a mi padre me va a provocar […]
+  Usted acaba de cometer un delito aquí […] invitaré a mi señor padre a que ejerza las acciones oportunas».
+- **No es A** · mismo pleno (pp. 43-44 y 46) · la llama «señora marquesa» varias veces y dice que «solo alguien
+  con títulos nobiliarios es capaz de creerse con la impunidad»; responde a un tuit de ella («de marquesa a
+  marqués, te pasaste», que él cita en la p. 43) y habla de su título y su clase, no de sus familiares.
+
+### Cayetana Álvarez de Toledo (PP, fuera de alcance): quién habló de su familia
+Pista del usuario (05-12-2026): «muchos políticos hacían referencia a la familia» de Álvarez de Toledo. Buscado en
+la web (marquesa, padre, Casa Fuerte, Argentina; Iglesias, Rufián, Echenique) y en el DSCD-14-PL-24: el único
+cruce documentado es el de Iglesias del 27-05-2020 (arriba), y en él quien mete a la familia del otro es ella. Lo
+demás son el título («marquesa») y columnas de opinión (Público), no cargos del alcance. Sin candidato.
 
 ### Diana Morant (ministra de Ciencia y secretaria general del PSPV)
 - **A** · 08-2024 · Xàtiva (prensa) · el PSOE hará «todo lo posible» para que se investiguen «los casos que
