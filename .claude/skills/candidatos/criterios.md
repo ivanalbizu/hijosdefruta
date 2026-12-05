@@ -21,6 +21,13 @@ mismo criterio y cita el precedente en el veredicto. Si una decisión nueva fija
 - **La referencia la fija el propio político:** «desde que he llegado al Gobierno […] el 13 de enero del
   año 20» hace limpia una cifra que sería correcta desde otra fecha (ras-02, Díaz y el SMI).
 - **Lo que dice un documento se comprueba en el documento:** atribuir a un programa una cifra que no contiene es una falsedad, aunque la postura del partido fuera del programa permita una lectura parecida; esa lectura va en el matiz con sus fuentes (d4-04, que reabre cac-13: Sánchez, «el señor Feijóo y el señor Abascal lo llevan en su programa electoral», el 5 % en defensa; ningún programa da cifra y Feijóo pide «mayor plazo para conseguir el 3,5»).
+- **Media verdad dicha como absoluto:** si la frase, tal como se dijo, es falsa, no se descarta como lapsus
+  ni como exageración aunque exista una versión cierta: los discursos se preparan y la media verdad confunde
+  (decisión del usuario, 05-12-2026). La versión cierta va en el matiz con sus datos (ras-08: Armengol,
+  «crece más del doble que cualquier otro país de la eurozona»; es cierto frente a la media, no frente a
+  Irlanda, Chipre, Malta o Croacia). Antes, comprueba que no lo precise en el mismo acto (ras-03). Que varios miembros del Gobierno o del
+  partido repitan el mismo argumento no lo rebaja a lapsus: es una estrategia de casi verdades y repetición
+  (el usuario, 05-12-2026, al reabrir nt-06). Un caso por persona, enlazados entre sí.
 - **Caso propio o hito:** si es otra persona, o la misma con otra afirmación, es un caso propio y se
   enlazan entre sí (ras-02 frente al caso de Urtasun). Si es la misma persona repitiendo lo mismo, es un
   hito del caso existente.

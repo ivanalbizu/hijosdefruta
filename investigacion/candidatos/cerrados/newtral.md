@@ -61,14 +61,6 @@ Candidatos cerrados de [newtral.md](../newtral.md), en el orden original. Se con
 - **Justificación del político:** el ministerio dice a Newtral que fue una reflexión «en un contexto más global», «no tanto como un dato explícito».
 - **Notas:** el contexto es una suspensión cautelar del Supremo sobre el voto de la «ley de nietos». No es una causa penal, pero el contexto del caso debe ser neutro. Cuesta trabajo (cuatro elecciones con dos fuentes cada una), pero es demostrable.
 
-### nt-06 · «La economía que más crece de toda la UE» (Sánchez, Puente, Arcadi España, Urtasun)
-- **Estado:** descartado (decisión del usuario, 18-11-2026): no es irrefutable. Sánchez (La Moncloa, 05-10-2026; la URL dice 20260905): en tasa, España 8.ª de la UE-27 del 2T 2023 al 2T 2026 (Eurostat namq_10_gdp), pero 1.ª en euros y probablemente en empleo creado. Arcadi España (DSCD-15-PL-207, 23-09-2026, pág. 16): «crece más que sus socios comunitarios, tanto el año pasado como este»; 2025: España 2,6 %, UE 1,4 % (9.ª), defendible como «más que la media»
-- **Origen:** newtral.es: crecimiento-economico-sanchez (20261006), crecimiento-economico-espana-puente (20260720), crecimiento-espana-ue-arcadi (20260923) y espana-zona-euro (20260918, Urtasun); todos engañosos
-- **Persona / tipo propuesto:** Pedro Sánchez y otros / falsedad (dato)
-- **Antes:** 05-10-2026 · declaración institucional del adelanto electoral (min. 2:11): «A lo largo de estos tres años, España se ha convertido en la economía que más crece y que más empleo crea de toda la Unión Europea». Primaria: La Moncloa, `20260905-sanchez-decl-inst-convocatoria-elecciones` (fecha por aclarar: la pista dice 05-10, el índice de La Moncloa 05-09). Puente, RNE: «sigue creciendo más que ningún otro país desarrollado del mundo». Arcadi España, sesión de control del 23-09-2026: «España crece más que sus socios comunitarios, tanto el año pasado como este».
-- **Después:** Eurostat (volúmenes encadenados, ajustados): del segundo trimestre de 2023 al de 2026, España +9,5 %, y Malta, Dinamarca, Polonia, Chipre, Irlanda y Bulgaria crecen más.
-- **Notas / veredicto:** es un argumento que repite todo el Gobierno, pero no es una contradicción limpia: es cierto entre las grandes economías y en el empleo en términos absolutos, y para Puente el FMI le da en parte la razón. Lo más defendible es solo la frase de Sánchez («de toda la Unión Europea»), y aun así parece buscado. Mejor no publicarlo salvo que aparezca una versión más categórica.
-
 ### nt-08 · PSOE: abstención ante la prohibición de comprar viviendas a fondos, y luego la mete en un decreto
 - **Estado:** descartado (decisión del usuario, 18-11-2026): en el debate (DSCD-15-PL-204, págs. 38–39, Jódar Pérez) el PSOE no se opone a la medida; solo «acorde a la ley y al ordenamiento jurídico existente»
 - **Origen:** newtral.es/propuesta-sumar-vivienda-urtasun-factcheck/20261008 (Urtasun, engañoso: el PSOE se abstuvo, no votó en contra)
