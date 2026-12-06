@@ -128,6 +128,7 @@ causas abiertas.
 - **Estado (25-11-2026):** débil por decisión del usuario: sin fuente original ni copia del tuit; además, es una queja fuera de campaña, no una denuncia ante la Junta Electoral. Se reabre si aparece el vídeo de la rueda de
   prensa o el tuit de la propia Lastra.
 - **Notas / veredicto:** la frase es de Lastra citada por la cuenta de Sánchez; como hito iría a nombre de Lastra.
+- **06-12-2026:** sustituido por una fuente primaria equivalente, añadida como hito a `psoe-junta-electoral-neutralidad-ruedas-de-prensa`: Soraya Rodríguez (portavoz del Grupo Socialista), pregunta 180/000909 a Sáenz de Santamaría, DSCD-10-PL-195 (29-04-2014), p. 61: «ofrecerle la rueda de prensa después del Consejo de Ministros para que lo utilice como plataforma electoral» (Arias Cañete, candidato a las europeas). Búsquedas: DSCD-10-PL-187 a 196 (abril de 2014) con pdftexto («Cañete», «rueda de prensa», «mitin», «propaganda»); solo el 195 lo trae. Pista de prensa: Libertad Digital y La Región (11/12-04-2014), el PSOE pidió además la comparecencia de la vicepresidenta en el Pleno (sin buscar en el BOCG). Queda sin buscar 2015-2018 (Méndez de Vigo, Santamaría fuera de campaña).
 
 ### tw-05 · «Un presidente del Gobierno no puede esconderse tras un plasma» y el Gobierno que más se niega a comparecer
 - **Estado:** débil (decisión del usuario, 25-11-2026, sin hacer el recuento)
