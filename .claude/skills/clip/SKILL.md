@@ -33,6 +33,10 @@ generado, desactualizado (guion más nuevo que el vídeo) o publicado, y los cas
   medios: pueden acabar en reclamaciones de derechos y en una cuenta pequeña hacen mucho daño. Si el
   antes o el después solo está en un medio, el caso no lleva clip (o se hace con otro hito de la
   cronología que sí sea institucional).
+- **Frase contra hecho**: si un lado es un hecho con recorte oficial (`documento.imagen`: votación
+  nominal, BOE, Diario de Sesiones), ese tramo puede ser el recorte en vez de un vídeo (ver el guion).
+  Así entran los casos «dijo / votó». Si el hecho es una cifra que necesita matices largos (Albares y
+  las licencias anteriores al 7 de octubre), mejor la imagen OG.
 - Que el contraste se entienda en dos frases cortas, una de cada lado. Si necesita explicación larga,
   mejor la imagen OG que un clip.
 - Con la vista en mayo de 2027 (autonómicas y municipales), tienen prioridad los casos de cargos que
@@ -73,6 +77,14 @@ scratchpad). Descarga un tramo **más amplio** que el del caso (10 s por cada la
 - **`nota`**: si una frase del clip no se entiende sola («este planteamiento»), acláralo con lo que dice
   el contexto del caso, sin valoraciones. Una línea.
 - Un hito de la cronología sale como «ANTES»; si va después del cambio, `etiqueta: despues`.
+- **La pregunta del periodista**, si hace falta para entender la respuesta, entra en el tramo con el
+  prefijo «Pregunta:» y el texto literal (en Lastra, la del contexto del caso).
+- **`congelar: 1.5`** cuando la frase clave acaba justo en el corte y no da tiempo a leerla: mantiene
+  el último fotograma en silencio con el subtítulo.
+- **Tramo de documento** (`documento: true`, `duracion: 8–9`): el recorte se desplaza de arriba abajo y
+  se para 2 s al final, donde suele estar el resaltado. Si el texto sale pequeño, `zona: [x0, x1]`
+  amplía solo la franja útil (en una votación nominal, la columna de nombres y el «SÍ»: `[0, 700]`).
+  Subtítulos: resumen fiel del `hecho`, sin añadir nada; la `nota`, de dónde sale el documento.
 
 ## 4. Generar y revisar
 

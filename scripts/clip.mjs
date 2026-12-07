@@ -24,10 +24,18 @@
  *       hasta: 3184.0
  *       lugar: Consell Nacional del PSC
  *       credito: Canal del PSC en YouTube (PSCtv)  # obligatorio: canal que publicó el vídeo
+ *       congelar: 1.5               # opcional: s de último fotograma en silencio, para leer la frase final
  *       nota: Subtítulos traducidos del catalán     # opcional, al pie
  *       subtitulos:                  # segundos desde el inicio del tramo; texto verificado,
  *         - { t: 0.2, texto: '…' }   # nunca la transcripción automática sin revisar
  *         - { t: 9.8, texto: '…', destacado: true }
+ *     - hito: despues               # tramo de documento, cuando el hito es un hecho con recorte oficial
+ *       documento: true             # usa documento.imagen del hito (npm run capturas); sin sonido
+ *       duracion: 8                 # s; si el recorte es alto, se desplaza hasta abajo
+ *       zona: [0, 700]              # opcional: franja horizontal del recorte (px) que se amplía al ancho
+ *       credito: Congreso de los Diputados, votación nominal
+ *       subtitulos: [ … ]           # resumen fiel del `hecho`, sin añadir nada
+ *
  *   publicaciones:                  # se anotan a mano al publicar
  *     - { fecha: 2026-12-08, cuenta: hijoputismo_com, url: https://x.com/… }
  *
@@ -128,7 +136,7 @@ const insignia = tipo =>
 const marca = div({ fontSize: 26, fontWeight: 700, color: C.secundario }, "hijoputismo.com");
 
 /** Fondo de un tramo: cabecera, hueco del vídeo, crédito y nota. */
-function fondoTramo({ caso, etiqueta, color, hito, lugar, credito, nota }) {
+function fondoTramo({ caso, etiqueta, color, hito, lugar, credito, prefijo, nota }) {
   return div({ width: W, height: H, flexDirection: "column", position: "relative", background: C.fondo, fontFamily: "Inter", padding: "40px 56px 0" }, [
     div({ width: W - 112, justifyContent: "space-between", alignItems: "center" }, [insignia(caso.tipo), marca]),
     div({ marginTop: 30, borderLeft: `10px solid ${color}`, paddingLeft: 24, flexDirection: "column" }, [
@@ -139,7 +147,7 @@ function fondoTramo({ caso, etiqueta, color, hito, lugar, credito, nota }) {
       div({ width: W - 146, fontSize: 28, color: C.secundario, marginTop: 6 }, `${sinCargo(hito.quien)}${lugar ? ` · ${lugar}` : ""}`),
     ]),
     // El vídeo se superpone en VIDEO_Y; aquí solo queda su hueco.
-    div({ position: "absolute", top: VIDEO_Y + VIDEO_H + 12, left: 56, fontSize: 22, color: C.secundario }, `Vídeo: ${credito}`),
+    div({ position: "absolute", top: VIDEO_Y + VIDEO_H + 12, left: 56, fontSize: 22, color: C.secundario }, `${prefijo}: ${credito}`),
     nota
       ? div({ position: "absolute", top: SUB_Y + SUB_H + 14, left: 56, width: W - 112, fontSize: 23, lineHeight: 1.3, color: C.secundario }, nota)
       : null,
@@ -203,22 +211,65 @@ async function tarjeta(imagen, segundos, salida) {
   return salida;
 }
 
-async function tramoVideo({ fondo, video, subs, salida }) {
-  const dur = await duracion(video);
-  const entradas = ["-loop", "1", "-framerate", String(FPS), "-i", fondo, "-i", video];
-  const filtros = [`[1:v]scale=${W}:${VIDEO_H},setsar=1,fps=${FPS}[v]`, `[0:v][v]overlay=0:${VIDEO_Y}:shortest=1[b0]`];
+/** Superpone los subtítulos sobre la cadena [b0] (entradas desde el índice `primera`). */
+function capasSubtitulos(subs, entradas, filtros, primera, total) {
   subs.forEach((s, i) => {
     entradas.push("-i", s.imagen);
-    const hasta = Math.min(s.hasta, dur);
-    filtros.push(`[b${i}][${i + 2}:v]overlay=0:${SUB_Y}:enable='between(t,${s.t},${hasta})'[b${i + 1}]`);
+    const hasta = Math.min(s.hasta, total);
+    filtros.push(`[b${i}][${i + primera}:v]overlay=0:${SUB_Y}:enable='between(t,${s.t},${hasta})'[b${i + 1}]`);
   });
+}
+
+/**
+ * Tramo de vídeo. `congelar` (s) mantiene el último fotograma en silencio con el último subtítulo, para
+ * que se pueda leer cuando la frase acaba justo al cortar.
+ */
+async function tramoVideo({ fondo, video, subs, salida, congelar = 0 }) {
+  const dur = await duracion(video);
+  const total = dur + congelar;
+  const entradas = ["-loop", "1", "-framerate", String(FPS), "-i", fondo, "-i", video];
+  const filtros = [
+    `[1:v]scale=${W}:${VIDEO_H},setsar=1,fps=${FPS}${congelar ? `,tpad=stop_mode=clone:stop_duration=${congelar}` : ""}[v]`,
+    `[0:v][v]overlay=0:${VIDEO_Y}:shortest=1[b0]`,
+  ];
+  capasSubtitulos(subs, entradas, filtros, 2, total);
   filtros.push(
     `[1:a]loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000,aformat=channel_layouts=stereo,` +
-      `afade=t=in:d=0.15,afade=t=out:st=${Math.max(0, dur - 0.3).toFixed(2)}:d=0.3[a]`
+      `afade=t=in:d=0.15,afade=t=out:st=${Math.max(0, dur - 0.3).toFixed(2)}:d=0.3` +
+      `${congelar ? `,apad=pad_dur=${congelar}` : ""}[a]`
   );
   await run("ffmpeg", [
     "-y", "-v", "error", ...entradas, "-filter_complex", filtros.join(";"),
-    "-map", `[b${subs.length}]`, "-map", "[a]", "-t", dur.toFixed(3), ...X264, ...AAC, salida,
+    "-map", `[b${subs.length}]`, "-map", "[a]", "-t", total.toFixed(3), ...X264, ...AAC, salida,
+  ], { maxBuffer: 1 << 26 });
+  return salida;
+}
+
+/**
+ * Tramo de documento: el recorte oficial del hito (documento.imagen) en el hueco del vídeo, en silencio.
+ * Si es más alto que el hueco, baja despacio de arriba abajo: 1 s quieto arriba, desplazamiento y 2 s
+ * quieto abajo (donde suele estar el fragmento resaltado).
+ */
+async function tramoDocumento({ fondo, imagen, subs, salida, segundos, tmp, zona }) {
+  const doc = path.join(tmp, `${path.basename(salida, ".mp4")}-doc.png`);
+  let base = sharp(imagen);
+  if (zona) {
+    const { height: alto } = await base.metadata();
+    base = sharp(await base.extract({ left: zona[0], top: 0, width: zona[1] - zona[0], height: alto }).toBuffer());
+  }
+  const { height } = await base.resize({ width: W }).flatten({ background: "#ffffff" }).png().toFile(doc);
+  const mover = Math.max(0, height - VIDEO_H);
+  const recorte = mover
+    ? `crop=${W}:${VIDEO_H}:0:'${mover}*clip((t-1)/${Math.max(0.1, segundos - 3)},0,1)'`
+    : `pad=${W}:${VIDEO_H}:0:(oh-ih)/2:white`;
+  const entradas = ["-loop", "1", "-framerate", String(FPS), "-t", String(segundos), "-i", fondo,
+    "-loop", "1", "-framerate", String(FPS), "-t", String(segundos), "-i", doc];
+  const filtros = [`[1:v]${recorte},setsar=1[d]`, `[0:v][d]overlay=0:${VIDEO_Y}[b0]`];
+  capasSubtitulos(subs, entradas, filtros, 2, segundos);
+  await run("ffmpeg", [
+    "-y", "-v", "error", ...entradas, "-f", "lavfi", "-t", String(segundos), "-i", "anullsrc=r=48000:cl=stereo",
+    "-filter_complex", filtros.join(";"), "-map", `[b${subs.length}]`, "-map", `${subs.length + 2}:a`,
+    "-t", String(segundos), ...X264, ...AAC, salida,
   ], { maxBuffer: 1 << 26 });
   return salida;
 }
@@ -285,16 +336,20 @@ async function main() {
   const partes = [];
   for (const [n, tramo] of guion.tramos.entries()) {
     const hito = hitoDe(caso, tramo.hito);
-    if (!hito.video?.id) throw new Error(`${tramo.hito} no tiene video.id`);
+    const esDocumento = Boolean(tramo.documento);
+    if (esDocumento ? !hito.documento?.imagen : !hito.video?.id)
+      throw new Error(`${tramo.hito} no tiene ${esDocumento ? "documento.imagen" : "video.id"}`);
+    if (esDocumento && !tramo.duracion) throw new Error(`falta «duracion» en el tramo de documento ${tramo.hito}`);
     const esDespues = (tramo.etiqueta ?? (tramo.hito === "despues" ? "despues" : "antes")) === "despues";
     const etiqueta = esDespues ? "DESPUÉS" : "ANTES";
     const color = esDespues ? C.despues : C.antes;
     if (!tramo.credito) throw new Error(`falta «credito» (canal del vídeo) en el tramo ${tramo.hito}`);
     const credito = tramo.credito;
 
-    const video = await descargar(hito.video.id, tramo.desde, tramo.hasta);
-    const dur = await duracion(video);
-    const fondo = await png(fondoTramo({ caso, etiqueta, color, hito, lugar: tramo.lugar, credito, nota: tramo.nota }), W, H, path.join(tmp, `fondo-${n}.png`));
+    const video = esDocumento ? null : await descargar(hito.video.id, tramo.desde, tramo.hasta);
+    const dur = esDocumento ? tramo.duracion : (await duracion(video)) + (tramo.congelar ?? 0);
+    const prefijo = esDocumento ? "Documento" : "Vídeo";
+    const fondo = await png(fondoTramo({ caso, etiqueta, color, hito, lugar: tramo.lugar, credito, prefijo, nota: tramo.nota }), W, H, path.join(tmp, `fondo-${n}.png`));
 
     const subs = [];
     for (const [i, s] of (tramo.subtitulos ?? []).entries()) {
@@ -308,7 +363,12 @@ async function main() {
       const img = await png(rotulo({ etiqueta, color, hito }), W, H, path.join(tmp, `rotulo-${n}.png`));
       partes.push(await tarjeta(img, PAUSA, path.join(tmp, `rotulo-${n}.mp4`)));
     }
-    partes.push(await tramoVideo({ fondo, video, subs, salida: path.join(tmp, `tramo-${n}.mp4`) }));
+    const salidaTramo = path.join(tmp, `tramo-${n}.mp4`);
+    partes.push(
+      esDocumento
+        ? await tramoDocumento({ fondo, imagen: path.resolve(CASOS, hito.documento.imagen), subs, salida: salidaTramo, segundos: tramo.duracion, tmp, zona: tramo.zona })
+        : await tramoVideo({ fondo, video, subs, salida: salidaTramo, congelar: tramo.congelar ?? 0 })
+    );
   }
   const img = await png(cierre({ caso, slug }), W, H, path.join(tmp, "cierre.png"));
   partes.push(await tarjeta(img, CIERRE, path.join(tmp, "cierre.mp4")));

@@ -1,0 +1,28 @@
+# Clip de X para /casos/lastra-una-amnistia-no-tiene-cabida-en-nuestra-constitucion/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper, 07-12-2026).
+tramos:
+  - hito: antes
+    desde: 1718.3
+    hasta: 1737.9
+    congelar: 1.8
+    lugar: Rueda de prensa en el Congreso
+    credito: Canal del PSOE en YouTube
+    subtitulos:
+      - { t: 0.2, texto: 'Pregunta: ¿Qué posición va a adoptar ante la ley de amnistía' }
+      - { t: 2.6, texto: 'registrada esta mañana por los grupos independentistas catalanes?' }
+      - { t: 6.3, texto: 'Bien, bueno, la posición del Partido Socialista' }
+      - { t: 10.7, texto: 'también es reiterada, la conocen todos ustedes.' }
+      - { t: 13.5, texto: 'Nosotros entendemos que una amnistía', destacado: true }
+      - { t: 16.5, texto: 'no tiene cabida en nuestra Constitución', destacado: true }
+      - { t: 18.4, texto: 'y, por lo tanto, votaremos en contra', destacado: true }
+  - hito: despues
+    documento: true
+    duracion: 9
+    zona: [0, 700]
+    lugar: Pleno del Congreso
+    credito: Congreso de los Diputados, votación nominal
+    nota: 'Votación nominal del Pleno del Congreso (sesión 30, votación 1). Lastra votó de forma telemática.'
+    subtitulos:
+      - { t: 0.3, texto: 'Vota sí a la ley de amnistía', destacado: true }
+      - { t: 4.0, texto: 'que sale adelante por 178 votos a favor y 172 en contra.' }
+publicaciones: []
