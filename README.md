@@ -18,6 +18,7 @@ El proyecto usa **npm**: el único lockfile es `package-lock.json`.
 | `npm run perfiles` | Descarga de Wikimedia Commons la foto o el logo de los perfiles que no la tienen |
 | `npm run capturas -- <slug>` | Genera los recortes resaltados de los documentos oficiales de un caso |
 | `npm run favicons` | Regenera `favicon.ico`, `apple-touch-icon.png` y los iconos del manifest desde `public/favicon.svg` |
+| `npm run clip -- <slug>` | Monta el clip de vídeo para X de un caso a partir de su guion (`--lista`: estado de todos) |
 | `npm run rastreo` | Recoge lo nuevo de verificadores, La Moncloa y los canales de los partidos en una bandeja de pistas |
 
 ## Añadir un caso
@@ -162,6 +163,15 @@ Al compilar se genera `/og/<slug>.png` (1200×630) para cada caso, con el antes 
 enfrentados ([`src/utils/og.ts`](src/utils/og.ts)). Muestra el campo `destacado` o, si no existe, la
 cita recortada. `destacado` solo admite trozos literales de la cita o del hecho unidos con `[...]`:
 si contiene algo que no está en el original, el build falla.
+
+## Clips de vídeo para X
+
+`npm run clip -- <slug>` monta un clip de 1080×1350 con el vídeo del antes y el del después de un caso,
+con rótulos «Antes»/«Después», subtítulos y la URL del caso al final ([`scripts/clip.mjs`](scripts/clip.mjs)).
+Cada clip tiene su guion en `investigacion/clips/<slug>.yaml` (cortes, subtítulos, crédito del canal,
+notas y publicaciones), que va en git; los vídeos (`videos/`) y los tramos originales descargados
+(`fuentes/`) se quedan fuera. Solo vídeo institucional o de los canales de los partidos. Necesita ffmpeg
+y yt-dlp (o el comando en `YTDLP`). El procedimiento, en la skill `clip`.
 
 ## Comprobar las fuentes
 

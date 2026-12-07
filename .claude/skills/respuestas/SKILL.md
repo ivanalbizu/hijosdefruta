@@ -64,6 +64,9 @@ automáticas van contra las normas de X y la cuenta se juega la suspensión. Sol
      añadas nada que el caso no pruebe.
    - Máximo 280 caracteres; el enlace cuenta como 23 y algunos signos (€, espacio fino U+202F) cuentan
      doble.
+   - Si el caso tiene clip (`investigacion/clips/videos/<slug>.mp4`, ver la skill
+     [clip](../clip/SKILL.md)), dilo en el borrador: la respuesta puede llevar el vídeo adjunto, que se
+     entiende sin abrir el enlace.
    - Una o dos variantes por tuit, como mucho. Si un caso ya se usó ese día en otra respuesta, cambia
      la redacción.
    - Ejemplos: a «Revalorizar y blindar las pensiones» (PSOE de Aragón): `En 2010, el Gobierno de

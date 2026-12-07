@@ -22,3 +22,7 @@ pnpm-debug.log*
 
 # material de trabajo temporal (transcripciones, PDF descargados…): no se publica
 investigacion/material/
+
+# clips de vídeo para X y sus tramos originales (los guiones sí van en git)
+investigacion/clips/videos/
+investigacion/clips/fuentes/

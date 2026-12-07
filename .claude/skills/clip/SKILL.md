@@ -1,0 +1,109 @@
+---
+name: clip
+description: Prepara un clip corto de vídeo (antes y después, 4:5, con subtítulos) de un caso publicado de hijosdefruta para difundirlo en X desde @hijoputismo_com - elige el caso, ajusta los cortes con whisper, escribe el guion en investigacion/clips/, lo genera con npm run clip y lo revisa. Úsala cuando el usuario diga «haz un clip», «clip de <caso>», «/clip», «prepara vídeos para X» o similar. Nunca publica nada.
+---
+
+# Clips de vídeo para X
+
+Un clip enfrenta en unos 40 segundos el vídeo del antes y el del después de un caso **ya publicado**. Es
+lo que mejor funciona en X: se entiende sin sonido y sin abrir el enlace. El montaje es mecánico
+(`npm run clip`, [scripts/clip.mjs](../../../scripts/clip.mjs)); esta skill recoge el criterio.
+
+Las reglas editoriales del caso siguen valiendo: el clip no puede decir nada que el caso no pruebe.
+
+## Organización
+
+```
+investigacion/clips/
+  <slug>.yaml               guion (en git): cortes, subtítulos, notas y publicaciones
+  <slug>--<variante>.yaml   otra versión del mismo caso (más corta, otro hito…)
+  videos/<nombre>.mp4       clip terminado (fuera de git)
+  fuentes/<id>-<desde>-<hasta>.mp4   tramos originales de YouTube (fuera de git; no se borran)
+```
+
+Con el guion se rehace el clip en cualquier momento. Los tramos de `fuentes/` son la copia si el canal
+retira el vídeo: no los borres. `npm run clip -- --lista` enseña qué casos tienen guion, si el clip está
+generado, desactualizado (guion más nuevo que el vídeo) o publicado, y los casos con vídeo sin guion.
+
+## 1. Elegir el caso
+
+- `npm run clip -- --lista`: la segunda parte son los candidatos, con el canal de cada vídeo.
+- **Solo vídeo institucional** (Canal Parlamento, Senado, La Moncloa, parlamentos autonómicos, plenos
+  municipales) **o de los canales de los propios partidos**. Nunca cortes de televisión, radio ni
+  medios: pueden acabar en reclamaciones de derechos y en una cuenta pequeña hacen mucho daño. Si el
+  antes o el después solo está en un medio, el caso no lleva clip (o se hace con otro hito de la
+  cronología que sí sea institucional).
+- Que el contraste se entienda en dos frases cortas, una de cada lado. Si necesita explicación larga,
+  mejor la imagen OG que un clip.
+- Con la vista en mayo de 2027 (autonómicas y municipales), tienen prioridad los casos de cargos que
+  vuelven a presentarse y los de actualidad.
+
+## 2. Ajustar los cortes
+
+Mismo entorno que [/transcribir](../transcribir/SKILL.md) (venv con yt-dlp y faster-whisper en el
+scratchpad). Descarga un tramo **más amplio** que el del caso (10 s por cada lado) con
+`--download-sections "*<desde>-<hasta>" --force-keyframes-at-cuts` y transcríbelo con `--palabras`
+(`--idioma ca|eu|gl` si toca).
+
+- **Empieza donde arranca la idea**, no en la frase destacada: en Illa, «Pues dicen literalmente…»
+  antes del «ni habrá amnistía», para que se entienda a qué responde.
+- **No cortes la frase final**: termina unas décimas después de la última palabra.
+- Cada tramo entre 10 y 20 s; el clip completo, de 30 a 45 s.
+- `desde` y `hasta` van en segundos del vídeo de YouTube, con un decimal. Con
+  `--force-keyframes-at-cuts` el tramo amplio empieza justo donde se pidió, así que el segundo en YouTube
+  es el inicio del tramo amplio más el tiempo de whisper. El `t` de cada subtítulo es ese segundo menos
+  `desde`.
+
+## 3. Guion
+
+`investigacion/clips/<slug>.yaml` (formato completo en la cabecera de `scripts/clip.mjs`; ejemplo:
+[illa-ni-habra-amnistia.yaml](../../../investigacion/clips/illa-ni-habra-amnistia.yaml)).
+
+- **Subtítulos**: el texto de la **cita verificada del caso**, nunca la transcripción automática. Si el
+  tramo incluye frases que no están en la cita, escúchalas y transcríbelas literalmente; si hay duda,
+  recorta el tramo. Trozos de 3 a 8 palabras, cortados por pausas o comas; `t` es el inicio de la
+  primera palabra según whisper (en segundos desde el inicio del tramo) y cada uno dura hasta el siguiente.
+- **Otra lengua** (catalán, euskera, gallego): la traducción que ya está en el contexto del caso, y
+  `nota: Subtítulos traducidos del <lengua>`.
+- **`destacado: true`** solo en la frase que hace el contraste (dos o tres trozos por tramo). Sale en el
+  color del tramo.
+- **`credito`** (obligatorio): el canal que publicó el vídeo, comprobado en YouTube, no el medio de la
+  fuente textual («Canal Parlamento», «Canal del PSOE en YouTube»).
+- **`lugar`**: el órgano o acto, corto («Pleno del Congreso», «Consell Nacional del PSC»).
+- **`nota`**: si una frase del clip no se entiende sola («este planteamiento»), acláralo con lo que dice
+  el contexto del caso, sin valoraciones. Una línea.
+- Un hito de la cronología sale como «ANTES»; si va después del cambio, `etiqueta: despues`.
+
+## 4. Generar y revisar
+
+```bash
+YTDLP="<scratchpad>/venv-whisper/bin/python -P -m yt_dlp" npm run clip -- <slug>
+```
+
+Tarda unos 40 s. Revisa con un mosaico de fotogramas (uno por subtítulo, el rótulo y el cierre), leído
+con Read:
+
+```bash
+for t in 1 8 15 22 30 37; do ffmpeg -v error -y -ss $t -i investigacion/clips/videos/<slug>.mp4 -frames:v 1 -vf scale=540:-1 <scratchpad>/f-$t.png; done
+ffmpeg -v error -y $(for t in 1 8 15 22 30 37; do echo -i <scratchpad>/f-$t.png; done) -filter_complex "[0][1][2]hstack=3[a];[3][4][5]hstack=3[b];[a][b]vstack" <scratchpad>/mosaico.png
+```
+
+- Ningún texto cortado ni pegado al borde; subtítulos centrados y de tres líneas como mucho.
+- El color destacado cae en la frase del contraste.
+- Luego pide al usuario que lo vea **con sonido** para confirmar que los subtítulos van a la par de la
+  voz. No lo des por bueno sin esa confirmación.
+
+## 5. Texto para publicar
+
+En la respuesta al usuario, junto a la ruta del vídeo:
+
+- **Tuit**: una línea neutra que sitúe sin repetir la frase del político ni calificar: «Salvador Illa
+  ante el Consell Nacional del PSC, en 2021 y en 2023.» Sin «mentira», sin ironía ni adjetivos.
+- **Respuesta propia** al tuit con el enlace al caso (`https://hijoputismo.com/casos/<slug>/`): X
+  penaliza los enlaces en el tuit principal.
+- Si el usuario lo publica, anótalo en `publicaciones` del guion
+  (`{ fecha, cuenta: hijoputismo_com, url }`) para no repetirlo y para medirlo después.
+
+## 6. Commit
+
+Si el usuario lo pide: solo el guion (`investigacion/clips/<slug>.yaml`); los vídeos están fuera de git.

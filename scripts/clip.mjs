@@ -1,0 +1,332 @@
+#!/usr/bin/env node
+/**
+ * Monta un clip corto (1080×1350, 4:5) con el antes y el después de un caso, para publicarlo en X.
+ *
+ *   npm run clip -- <slug>              → investigacion/clips/videos/<slug>.mp4
+ *   npm run clip -- <slug>--<variante>  → otra versión del mismo caso (guion <slug>--<variante>.yaml)
+ *   npm run clip -- --lista             → casos con vídeo: guion, clip generado y publicaciones
+ *
+ * Organización de investigacion/clips/:
+ *
+ *   <nombre>.yaml          guion (en git): con él se rehace el clip cuando haga falta
+ *   videos/<nombre>.mp4    clip terminado (fuera de git)
+ *   fuentes/<id>-<desde>-<hasta>.mp4
+ *                          tramos originales descargados de YouTube (fuera de git). No se borran: si el
+ *                          canal retira el vídeo, son la copia para rehacer el clip.
+ *
+ * El guion:
+ *
+ *   caso: <slug>                    # opcional; por defecto, el nombre del archivo hasta «--»
+ *   tramos:
+ *     - hito: antes                 # antes, despues o cronologia.N (índice desde 0)
+ *       etiqueta: despues           # opcional: un hito de la cronología sale como «ANTES» si no
+ *       desde: 3166.8               # segundos del vídeo de YouTube del hito (video.id)
+ *       hasta: 3184.0
+ *       lugar: Consell Nacional del PSC
+ *       credito: Canal del PSC en YouTube (PSCtv)  # obligatorio: canal que publicó el vídeo
+ *       nota: Subtítulos traducidos del catalán     # opcional, al pie
+ *       subtitulos:                  # segundos desde el inicio del tramo; texto verificado,
+ *         - { t: 0.2, texto: '…' }   # nunca la transcripción automática sin revisar
+ *         - { t: 9.8, texto: '…', destacado: true }
+ *   publicaciones:                  # se anotan a mano al publicar
+ *     - { fecha: 2026-12-08, cuenta: hijoputismo_com, url: https://x.com/… }
+ *
+ * Cada tramo lleva arriba «ANTES»/«DESPUÉS» con su color, la fecha, el nombre y el lugar; el vídeo en
+ * el centro, con el crédito del canal; y los subtítulos debajo, porque en X casi todo se ve sin sonido.
+ * Entre tramos, una pausa de rótulo; al final, el título del caso y su URL.
+ *
+ * Solo vídeo institucional (Congreso, Senado, La Moncloa) o de los canales de los propios partidos:
+ * los cortes de televisión pueden acabar en reclamaciones de derechos en X.
+ *
+ * Necesita ffmpeg (con libx264) y yt-dlp. Si yt-dlp no está en el PATH, pon el comando en YTDLP, por
+ * ejemplo YTDLP="<venv>/bin/python -P -m yt_dlp" (ver la skill transcribir). El procedimiento
+ * completo, en la skill clip (.claude/skills/clip/SKILL.md).
+ */
+import fs from "node:fs/promises";
+import path from "node:path";
+import { execFile } from "node:child_process";
+import { promisify } from "node:util";
+import YAML from "yaml";
+import satori from "satori";
+import sharp from "sharp";
+
+const run = promisify(execFile);
+const RAIZ = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+const CLIPS = path.join(RAIZ, "investigacion/clips");
+const SALIDA = path.join(CLIPS, "videos");
+const CACHE = path.join(CLIPS, "fuentes");
+const CASOS = path.join(RAIZ, "src/content/casos");
+
+const W = 1080;
+const H = 1350;
+const VIDEO_Y = 300;
+const VIDEO_H = 608; // 1080 × 9/16
+const SUB_Y = 980;
+const SUB_H = 250;
+const FPS = 30;
+const PAUSA = 1.4; // rótulo entre tramos (s)
+const CIERRE = 3.5; // tarjeta final (s)
+
+// Misma paleta que las imágenes OG (src/utils/og.ts), alineada con el tema oscuro.
+const C = {
+  fondo: "#0f1219",
+  texto: "#ffffff",
+  secundario: "#a3acc7",
+  antes: "#7c8cff",
+  despues: "#ff6b6b",
+};
+const COLOR_TIPO = {
+  "falsedad": "#8a1c1c",
+  "promesa-incumplida": "#8a4b00",
+  "cambio-de-postura": "#4a3a8a",
+  "doble-rasero": "#005f5f",
+};
+const NOMBRE_TIPO = {
+  "falsedad": "Falsedad",
+  "promesa-incumplida": "Promesa incumplida",
+  "cambio-de-postura": "Cambio de postura",
+  "doble-rasero": "Doble rasero",
+};
+const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+
+/** Fecha larga en español con la precisión del caso (día, mes o año). */
+function fechaLarga(valor) {
+  const s = valor instanceof Date ? valor.toISOString().slice(0, 10) : String(valor);
+  const [a, m, d] = s.split("-");
+  if (d) return `${Number(d)} de ${MESES[Number(m) - 1]} de ${a}`;
+  if (m) return `${MESES[Number(m) - 1]} de ${a}`;
+  return a;
+}
+const sinCargo = quien => quien.replace(/\s*\(.*\)\s*$/, "");
+
+// ---------- Dibujo (satori + sharp, como og.ts) ----------
+
+let fuentes;
+const cargarFuentes = () =>
+  (fuentes ??= Promise.all(
+    [400, 700].map(async weight => ({
+      name: "Inter",
+      weight,
+      style: "normal",
+      data: await fs.readFile(path.join(RAIZ, `node_modules/@fontsource/inter/files/inter-latin-${weight}-normal.woff`)),
+    }))
+  ));
+
+const div = (style, children) => ({ type: "div", props: { style: { display: "flex", ...style }, children } });
+
+async function png(arbol, ancho, alto, archivo) {
+  const svg = await satori(arbol, { width: ancho, height: alto, fonts: await cargarFuentes() });
+  await sharp(Buffer.from(svg)).png().toFile(archivo);
+  return archivo;
+}
+
+const insignia = tipo =>
+  div(
+    { background: COLOR_TIPO[tipo], color: C.texto, padding: "6px 14px", borderRadius: 4, fontSize: 22, fontWeight: 700, letterSpacing: 1 },
+    NOMBRE_TIPO[tipo].toUpperCase()
+  );
+const marca = div({ fontSize: 26, fontWeight: 700, color: C.secundario }, "hijoputismo.com");
+
+/** Fondo de un tramo: cabecera, hueco del vídeo, crédito y nota. */
+function fondoTramo({ caso, etiqueta, color, hito, lugar, credito, nota }) {
+  return div({ width: W, height: H, flexDirection: "column", position: "relative", background: C.fondo, fontFamily: "Inter", padding: "40px 56px 0" }, [
+    div({ width: W - 112, justifyContent: "space-between", alignItems: "center" }, [insignia(caso.tipo), marca]),
+    div({ marginTop: 30, borderLeft: `10px solid ${color}`, paddingLeft: 24, flexDirection: "column" }, [
+      div({ alignItems: "baseline" }, [
+        div({ fontSize: 60, fontWeight: 700, letterSpacing: 3, color }, etiqueta),
+        div({ fontSize: 34, fontWeight: 700, color: C.texto, marginLeft: 24 }, fechaLarga(hito.fecha)),
+      ]),
+      div({ width: W - 146, fontSize: 28, color: C.secundario, marginTop: 6 }, `${sinCargo(hito.quien)}${lugar ? ` · ${lugar}` : ""}`),
+    ]),
+    // El vídeo se superpone en VIDEO_Y; aquí solo queda su hueco.
+    div({ position: "absolute", top: VIDEO_Y + VIDEO_H + 12, left: 56, fontSize: 22, color: C.secundario }, `Vídeo: ${credito}`),
+    nota
+      ? div({ position: "absolute", top: SUB_Y + SUB_H + 14, left: 56, width: W - 112, fontSize: 23, lineHeight: 1.3, color: C.secundario }, nota)
+      : null,
+  ].filter(Boolean));
+}
+
+/** Subtítulo sobre fondo transparente; el destacado, en el color del tramo. */
+const subtitulo = (texto, color) =>
+  div({ width: W, height: SUB_H, alignItems: "center", justifyContent: "center", fontFamily: "Inter" }, [
+    div({ width: W - 128, justifyContent: "center", fontSize: 50, fontWeight: 700, lineHeight: 1.25, color, textAlign: "center" }, texto),
+  ]);
+
+const rotulo = ({ etiqueta, color, hito }) =>
+  div({ width: W, height: H, flexDirection: "column", alignItems: "center", justifyContent: "center", background: C.fondo, fontFamily: "Inter" }, [
+    div({ fontSize: 110, fontWeight: 700, letterSpacing: 6, color }, etiqueta),
+    div({ fontSize: 44, fontWeight: 700, color: C.texto, marginTop: 16 }, fechaLarga(hito.fecha)),
+  ]);
+
+const cierre = ({ caso, slug }) =>
+  div({ width: W, height: H, flexDirection: "column", justifyContent: "center", background: C.fondo, fontFamily: "Inter", padding: "0 72px" }, [
+    div({}, [insignia(caso.tipo)]),
+    div({ width: W - 144, fontSize: 50, fontWeight: 700, lineHeight: 1.25, color: C.texto, marginTop: 32 }, caso.title),
+    div({ display: "flex", height: 10, marginTop: 48, width: 240 }, [div({ flex: 1, background: C.antes }), div({ flex: 1, background: C.despues })]),
+    div({ fontSize: 30, color: C.secundario, marginTop: 40 }, "Cita literal, fecha y fuente de cada parte:"),
+    div({ fontSize: 36, fontWeight: 700, color: C.texto, marginTop: 12 }, `hijoputismo.com/casos/${slug}/`),
+  ]);
+
+// ---------- Vídeo ----------
+
+const X264 = ["-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-r", String(FPS)];
+const AAC = ["-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2"];
+
+async function descargar(id, desde, hasta) {
+  const archivo = path.join(CACHE, `${id}-${desde}-${hasta}.mp4`);
+  try {
+    await fs.access(archivo);
+    return archivo;
+  } catch {}
+  const [cmd, ...pre] = (process.env.YTDLP ?? "yt-dlp").split(" ");
+  await run(cmd, [
+    ...pre, "-q", "--no-warnings", "--js-runtimes", `node:${process.execPath}`,
+    "-f", "bv*[height<=720][ext=mp4]+ba[ext=m4a]/b[height<=720]", "--merge-output-format", "mp4",
+    "--download-sections", `*${desde}-${hasta}`, "--force-keyframes-at-cuts",
+    "-o", archivo, `https://www.youtube.com/watch?v=${id}`,
+  ], { maxBuffer: 1 << 26 });
+  return archivo;
+}
+
+async function duracion(archivo) {
+  const { stdout } = await run("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", archivo]);
+  return Number(stdout.trim());
+}
+
+/** Imagen fija con silencio, para el rótulo y el cierre. */
+async function tarjeta(imagen, segundos, salida) {
+  await run("ffmpeg", [
+    "-y", "-v", "error", "-loop", "1", "-framerate", String(FPS), "-t", String(segundos), "-i", imagen,
+    "-f", "lavfi", "-t", String(segundos), "-i", "anullsrc=r=48000:cl=stereo",
+    ...X264, ...AAC, "-shortest", salida,
+  ]);
+  return salida;
+}
+
+async function tramoVideo({ fondo, video, subs, salida }) {
+  const dur = await duracion(video);
+  const entradas = ["-loop", "1", "-framerate", String(FPS), "-i", fondo, "-i", video];
+  const filtros = [`[1:v]scale=${W}:${VIDEO_H},setsar=1,fps=${FPS}[v]`, `[0:v][v]overlay=0:${VIDEO_Y}:shortest=1[b0]`];
+  subs.forEach((s, i) => {
+    entradas.push("-i", s.imagen);
+    const hasta = Math.min(s.hasta, dur);
+    filtros.push(`[b${i}][${i + 2}:v]overlay=0:${SUB_Y}:enable='between(t,${s.t},${hasta})'[b${i + 1}]`);
+  });
+  filtros.push(
+    `[1:a]loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000,aformat=channel_layouts=stereo,` +
+      `afade=t=in:d=0.15,afade=t=out:st=${Math.max(0, dur - 0.3).toFixed(2)}:d=0.3[a]`
+  );
+  await run("ffmpeg", [
+    "-y", "-v", "error", ...entradas, "-filter_complex", filtros.join(";"),
+    "-map", `[b${subs.length}]`, "-map", "[a]", "-t", dur.toFixed(3), ...X264, ...AAC, salida,
+  ], { maxBuffer: 1 << 26 });
+  return salida;
+}
+
+// ---------- Principal ----------
+
+function hitoDe(caso, ref) {
+  if (ref === "antes" || ref === "despues") return caso[ref];
+  const m = /^cronologia\.(\d+)$/.exec(ref);
+  if (m && caso.cronologia?.[Number(m[1])]) return caso.cronologia[Number(m[1])];
+  throw new Error(`hito desconocido: ${ref}`);
+}
+
+const leerCaso = async slug =>
+  YAML.parse((await fs.readFile(path.join(CASOS, `${slug}.mdx`), "utf8")).split(/^---\s*$/m)[1]);
+/** Canal del vídeo para la lista: el paréntesis final de video.titulo, si no es una fecha. */
+const canal = hito => {
+  const m = /\(([^()]+)\)\s*$/.exec(hito.video?.titulo ?? "")?.[1];
+  return m && !/^\d/.test(m) ? m : hito.video?.titulo;
+};
+const existe = archivo => fs.stat(archivo).catch(() => null);
+
+/** Casos con vídeo en algún hito, con sus guiones, clips y publicaciones. */
+async function lista() {
+  const guiones = (await fs.readdir(CLIPS)).filter(f => f.endsWith(".yaml"));
+  const porCaso = new Map();
+  for (const f of guiones) {
+    const nombre = f.replace(/\.yaml$/, "");
+    const guion = YAML.parse(await fs.readFile(path.join(CLIPS, f), "utf8"));
+    const caso = guion.caso ?? nombre.split("--")[0];
+    const [g, v] = await Promise.all([existe(path.join(CLIPS, f)), existe(path.join(SALIDA, `${nombre}.mp4`))]);
+    const estado = !v ? "sin generar" : v.mtimeMs < g.mtimeMs ? "desactualizado" : "generado";
+    const pubs = (guion.publicaciones ?? []).map(p => `${String(p.fecha instanceof Date ? p.fecha.toISOString() : p.fecha).slice(0, 10)} @${p.cuenta}`);
+    porCaso.set(caso, [...(porCaso.get(caso) ?? []), `  ${nombre}: ${estado}${pubs.length ? ` · publicado ${pubs.join(", ")}` : " · sin publicar"}`]);
+  }
+  const sinGuion = [];
+  for (const f of (await fs.readdir(CASOS)).filter(f => f.endsWith(".mdx")).sort()) {
+    const slug = f.replace(/\.mdx$/, "");
+    const caso = await leerCaso(slug);
+    if (caso.draft) continue;
+    const hitos = [["antes", caso.antes], ["despues", caso.despues], ...(caso.cronologia ?? []).map((h, i) => [`cronologia.${i}`, h])];
+    const conVideo = hitos.filter(([, h]) => h?.video?.id).map(([k, h]) => `${k} (${canal(h)})`);
+    if (porCaso.has(slug)) console.log(`${slug}\n${porCaso.get(slug).join("\n")}`);
+    else if (conVideo.length) sinGuion.push(`  ${slug}: ${conVideo.join("; ")}`);
+  }
+  console.log(`\nCasos con vídeo y sin guion (${sinGuion.length}):\n${sinGuion.join("\n")}`);
+}
+
+async function main() {
+  const nombre = process.argv[2];
+  if (!nombre) {
+    console.error("Uso: npm run clip -- <slug>[--<variante>] | --lista");
+    process.exit(1);
+  }
+  if (nombre === "--lista") return lista();
+  const guion = YAML.parse(await fs.readFile(path.join(CLIPS, `${nombre}.yaml`), "utf8"));
+  const slug = guion.caso ?? nombre.split("--")[0];
+  const caso = await leerCaso(slug);
+
+  const tmp = path.join(SALIDA, `.${nombre}`);
+  await fs.mkdir(CACHE, { recursive: true });
+  await fs.mkdir(tmp, { recursive: true });
+
+  const partes = [];
+  for (const [n, tramo] of guion.tramos.entries()) {
+    const hito = hitoDe(caso, tramo.hito);
+    if (!hito.video?.id) throw new Error(`${tramo.hito} no tiene video.id`);
+    const esDespues = (tramo.etiqueta ?? (tramo.hito === "despues" ? "despues" : "antes")) === "despues";
+    const etiqueta = esDespues ? "DESPUÉS" : "ANTES";
+    const color = esDespues ? C.despues : C.antes;
+    if (!tramo.credito) throw new Error(`falta «credito» (canal del vídeo) en el tramo ${tramo.hito}`);
+    const credito = tramo.credito;
+
+    const video = await descargar(hito.video.id, tramo.desde, tramo.hasta);
+    const dur = await duracion(video);
+    const fondo = await png(fondoTramo({ caso, etiqueta, color, hito, lugar: tramo.lugar, credito, nota: tramo.nota }), W, H, path.join(tmp, `fondo-${n}.png`));
+
+    const subs = [];
+    for (const [i, s] of (tramo.subtitulos ?? []).entries()) {
+      if (s.t >= dur) throw new Error(`subtítulo «${s.texto}» empieza en ${s.t} s y el tramo dura ${dur.toFixed(1)} s`);
+      const siguiente = tramo.subtitulos[i + 1]?.t ?? dur;
+      const imagen = await png(subtitulo(s.texto, s.destacado ? color : C.texto), W, SUB_H, path.join(tmp, `sub-${n}-${i}.png`));
+      subs.push({ imagen, t: s.t, hasta: siguiente });
+    }
+
+    if (n > 0) {
+      const img = await png(rotulo({ etiqueta, color, hito }), W, H, path.join(tmp, `rotulo-${n}.png`));
+      partes.push(await tarjeta(img, PAUSA, path.join(tmp, `rotulo-${n}.mp4`)));
+    }
+    partes.push(await tramoVideo({ fondo, video, subs, salida: path.join(tmp, `tramo-${n}.mp4`) }));
+  }
+  const img = await png(cierre({ caso, slug }), W, H, path.join(tmp, "cierre.png"));
+  partes.push(await tarjeta(img, CIERRE, path.join(tmp, "cierre.mp4")));
+
+  const salida = path.join(SALIDA, `${nombre}.mp4`);
+  const entradas = partes.flatMap(p => ["-i", p]);
+  const concat = partes.map((_, i) => `[${i}:v][${i}:a]`).join("") + `concat=n=${partes.length}:v=1:a=1[v][a]`;
+  await run("ffmpeg", [
+    "-y", "-v", "error", ...entradas, "-filter_complex", concat, "-map", "[v]", "-map", "[a]",
+    ...X264, ...AAC, "-movflags", "+faststart", salida,
+  ], { maxBuffer: 1 << 26 });
+  await fs.rm(tmp, { recursive: true });
+
+  console.log(`${path.relative(RAIZ, salida)} (${(await duracion(salida)).toFixed(1)} s)`);
+  console.log(`Enlace para la respuesta propia: https://hijoputismo.com/casos/${slug}/`);
+}
+
+main().catch(e => {
+  console.error(e.stderr || e.message);
+  process.exit(1);
+});

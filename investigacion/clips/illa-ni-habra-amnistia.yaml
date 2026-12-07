@@ -1,0 +1,30 @@
+# Clip de X para /casos/illa-ni-habra-amnistia/ (npm run clip -- illa-ni-habra-amnistia)
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper, 07-12-2026).
+tramos:
+  - hito: antes
+    desde: 3166.8
+    hasta: 3184.0
+    lugar: Consell Nacional del PSC
+    credito: Canal del PSC en YouTube (PSCtv)
+    nota: Subtítulos traducidos del catalán
+    subtitulos:
+      - { t: 0.2, texto: 'Pues dicen literalmente:' }
+      - { t: 2.4, texto: 'culminar la independencia y conseguir la amnistía' }
+      - { t: 7.4, texto: 'y un referéndum de autodeterminación.' }
+      - { t: 9.8, texto: 'Ni Cataluña será independiente,', destacado: true }
+      - { t: 12.3, texto: 'ni habrá amnistía,', destacado: true }
+      - { t: 14.5, texto: 'ni habrá referéndum de autodeterminación.', destacado: true }
+  - hito: despues
+    desde: 2423.1
+    hasta: 2439.4
+    lugar: Consell Nacional del PSC
+    credito: Canal del PSOE en YouTube
+    nota: '«Este planteamiento»: la amnistía que Pedro Sánchez había defendido el día anterior ante el Comité Federal del PSOE'
+    subtitulos:
+      - { t: 0.2, texto: 'Y yo os quiero decir que apoyo sin fisuras,', destacado: true }
+      - { t: 4.1, texto: 'sin reservas, de forma explícita y clara', destacado: true }
+      - { t: 7.3, texto: 'este planteamiento.' }
+      - { t: 8.8, texto: 'Y os pido, además, que nuestro partido,' }
+      - { t: 11.2, texto: 'que el PSC haga lo mismo,' }
+      - { t: 13.3, texto: 'lo apoye sin fisuras y sin reservas.' }
+publicaciones: []
