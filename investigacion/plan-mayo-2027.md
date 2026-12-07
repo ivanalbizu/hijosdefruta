@@ -28,43 +28,53 @@ pagar; un poco cada día). Procedimiento de cada paso: skills `/candidatos`, `/f
 
 ## Paso 1: inventario de candidatos (diciembre)
 
-Las candidaturas cambian: la prensa de julio de 2026 es anterior al 29N y a la gestora del PSOE. Para cada
-fila, anotar nombre, fuente del anuncio (nota del partido, mejor que prensa) y fecha. La columna «ya hay» son
-los casos o perfiles que existen.
+Primera pasada el 07-12-2026, con prensa (enlace en cada fila). Lo «proclamado» lo es por el órgano del partido;
+las candidaturas oficiales salen en los boletines a finales de abril de 2027. Nada de lo encontrado indica cambios
+tras el 29N, pero la prensa más reciente es de octubre: volver a mirar en enero. «Ya hay» son casos o perfiles
+existentes.
 
 ### Autonómicas
 
-| Comunidad | PSOE | Socios y Sumar | Ya hay |
+| Comunidad | PSOE | Socios y partidos de Sumar | Ya hay |
 | --- | --- | --- | --- |
-| Madrid | Óscar López (prensa, 03-2026) | Más Madrid (Mónica García, ministra; candidato por confirmar) | — |
-| C. Valenciana | Diana Morant (prensa) | Compromís (por confirmar) | 5 casos de Morant |
-| Canarias | Ángel Víctor Torres (prensa) | Fernando Clavijo (CC, presidente), Drago | perfil de CC |
-| Castilla-La Mancha | García-Page (presidente) | — | — |
-| Asturias | Adrián Barbón (presidente) | IU (socio de gobierno) | usr-12 en espera (UCO) |
-| Navarra | María Chivite (presidenta) | EH Bildu, Geroa Bai, Contigo-Zurekin | perfil de EH Bildu |
-| Baleares | por confirmar (Armengol valoraba no repetir) | Més per Mallorca | 1 caso de Armengol |
-| Cantabria, Murcia, La Rioja | por confirmar | — | — |
+| Madrid | **Óscar López**, ministro: proclamado sin votación al no lograr avales su rival ([El Independiente, 11-07-2026](https://www.elindependiente.com/espana/2026/07/11/oscar-lopez-sera-el-candidato-del-psoe-a-la-comunidad-de-madrid-tras-no-lograr-avales-su-rival-en-las-primarias/)) | **Mónica García** (Más Madrid), ministra; Bergerot de número dos ([El Español, 20-05-2026](https://www.elespanol.com/madrid/comunidad/20260520/madrid-firma-paz-monica-garcia-candidata-comunidad-emilio-delgado-ira-congreso/1003744253083_0.html)) | — |
+| C. Valenciana | **Diana Morant**, ministra: candidata única, proclamada ([Libertad Digital, 04-07-2026](https://www.libertaddigital.com/valencia/2026-07-04/el-psoe-oficializa-a-diana-morant-como-candidata-unica-para-recuperar-valencia-7431114/)) | **Joan Baldoví** (Compromís), síndic en Les Corts; sin primarias aún ([El Español, 14-09-2026](https://www.elespanol.com/valencia/comunitat/20260914/baldovi-ve-evidente-candidato-compromis-generalitat-aleja-primarias-realidad-valenciana/1003744382886_0.html)) | 5 casos de Morant |
+| Canarias | **Ángel Víctor Torres**, ministro: precandidato en las primarias de septiembre; renunció a ir el 29N ([RTVC, 09-10-2026](https://rtvc.es/torres-renuncia-generales-para-centrarse-volver-presidir-canarias-9-octubre-2026/)); proclamación por confirmar | **Fernando Clavijo** (CC), presidente: proclamado por unanimidad ([RTVC, 03-10-2026](https://rtvc.es/cc-proclama-por-unanimidad-fernando-clavijo-candidato-presidencia-canarias-3-octubre-2026/)) | perfil de CC |
+| Castilla-La Mancha | **García-Page**, presidente: sin decidir; en octubre, «muy cerca» de despejarlo ([Moncloa.com, 11-10-2026](https://www.moncloa.com/2026/10/11/page-cuarto-mandato-castilla-mancha-3446477/)) | — | — |
+| Asturias | **Adrián Barbón**, presidente: confirmó que se presenta ([Diario de León/EFE, 12-09-2026](https://www.diariodeleon.es/nacional/260912/2097148/adrian-barbon-confirma-presentara-elecciones-autonomicas-2027.html)) | IU, socio de gobierno (candidato por confirmar) | usr-12 en espera (UCO) |
+| Navarra | **María Chivite**, presidenta: anunció que repite ([El Debate, 30-05-2026](https://www.eldebate.com/espana/20260530/chivite-anuncia-volvera-presentar-presidencia-navarrasigo-creyendo-psoe_423343.html)); tras el 29N pidió congreso del PSOE antes de mayo ([Artículo 14, 01-12-2026](https://www.articulo14.es/politica/chivite-gestora-psoe-primarias-20261201.html)) | **Laura Aznal** (EH Bildu), **Uxue Barkos** (Geroa Bai) ([elDiario.es](https://www.eldiario.es/1_cdb5a3)); Contigo-Zurekin por confirmar | perfil de EH Bildu |
+| Baleares | **Rosario Sánchez**, ex secretaria de Estado de Turismo: proclamada sin votación; Armengol renunció ([mallorcadiario](https://www.mallorcadiario.com/rosario-sanchez-grau-proclamada-candidata-del-psib-a-la-presidencia-del-govern)) | Més per Mallorca (por confirmar) | 1 caso de Armengol |
+| Cantabria | **Pedro Casares**, diputado: proceso cerrado ([informe del PSOE de 07-2026, vía El Independiente](https://www.elindependiente.com/wp-content/uploads/2026/07/Primarias_PSOE_procesosresueltos_pendientes_julio2026.pdf)) | — | — |
+| Murcia | **Francisco Lucas**, diputado: proceso cerrado (mismo informe) | — | — |
+| La Rioja | **Javier García**, secretario general: precandidato desde septiembre ([Demócrata](https://www.democrata.es/politica/javier-garcia-registra-su-precandidatura-del-psoe-a-la-presidencia-del-gobierno-de-la-rioja/)) | — | — |
 
 ### Municipales (grandes ciudades y capitales)
 
 | Ciudad | Personas | Ya hay |
 | --- | --- | --- |
-| Madrid | Reyes Maroto (PSOE, primarias 07-2026); Más Madrid | — |
-| Barcelona | Jaume Collboni (PSC, alcalde); ERC, Junts y Comuns por confirmar | 3 casos de Colau |
-| Valencia | Pilar Bernabé (PSPV, delegada del Gobierno durante la dana); Compromís | — |
-| Sevilla | Antonio Muñoz (PSOE) | — |
-| Pamplona | Joseba Asirón (EH Bildu, alcalde por la moción de censura de 2023) | `saiz-ni-alcalde-a-joseba-asiron` |
-| Las Palmas de Gran Canaria | Carolina Darias (PSOE, alcaldesa) | perfil y 1 caso |
-| Vigo, A Coruña | Abel Caballero, Inés Rey (PSOE, alcaldes) | — |
-| Bilbao, Vitoria, San Sebastián | PNV y PSE (por confirmar) | — |
-| Santiago, Pontevedra | BNG (alcaldes) | — |
+| Madrid | **Reyes Maroto** (PSOE), exministra: ganó las primarias a Enma López ([Moncloa.com, 21-07-2026](https://www.moncloa.com/2026/07/21/precampana-psoe-2027-madrid-barcelona-3403459/)); **Rita Maestre** (Más Madrid) ([Libertad Digital, 07-07-2026](https://www.libertaddigital.com/madrid/2026-07-07/monica-garcia-y-rita-maestre-seran-las-candidatas-de-mas-madrid-en-las-elecciones-de-2027-7432421/)) | — |
+| Barcelona | **Jaume Collboni** (PSC), alcalde; **Gerardo Pisarello** (Comuns), exdiputado; **Jordi Martí Galbis** (Junts); **Elisenda Alamany** (ERC) ([elDiario.es](https://www.eldiario.es/catalunya/collboni-marti-pisarello-alamany-alcaldables-barcelona-decididos-preparan-ano-campana_1_13321905.html)) | 3 casos de Colau |
+| Valencia | **Pilar Bernabé** (PSPV), delegada del Gobierno durante la dana ([Ara](https://es.ara.cat/politica/pilar-bernabe-candidata-oficial-alcaldia-valencia-pspv-psoe_1_5843000.html)); **Mónica Oltra** (Compromís) ([esdiario](https://www.esdiario.com/comunidad-valenciana/260704/192385/monica-oltra-baldovi-compromis-candidata-valencia.html)). Oltra: cautela con lo judicial (reglas de CLAUDE.md) | — |
+| Sevilla | **Antonio Muñoz** (PSOE), exalcalde, sin primarias ([elDiario.es](https://www.eldiario.es/1_cddcb5)) | — |
+| Pamplona | **Joseba Asirón** (EH Bildu), alcalde: propuesto el 07-09-2026, pendiente de la militancia ([Orain](https://orain.eus/es/politica/2026/09/07/eh-bildu-propone-joseba-asiron-vuelva-ser-candidato-la-alcaldia-pamplona/)) | `saiz-ni-alcalde-a-joseba-asiron` |
+| Las Palmas de Gran Canaria | **Carolina Darias** (PSOE), alcaldesa: candidatura de 2027 sin confirmar | perfil y 1 caso |
+| Vigo, A Coruña | **Abel Caballero**, **Inés Rey** (PSOE), alcaldes: el PSdeG elige en el segundo semestre de 2026; sin confirmar | — |
+| Bilbao | **Mikel Hidalgo** (PNV), proclamado el 03-07-2026, sustituye a Aburto ([Deia](https://www.deia.eus/bilbao/2026/07/03/mikel-hidalgo-alcaldia-candidato-proclamacion-oficial-pnv-bilbao-ayuntamiento-eaj-11279068.html)); María del Río (EH Bildu) | — |
+| Vitoria | **Jon Urresti** (PNV), propuesto el 29-09-2026 ([Orain](https://orain.eus/es/politica/2026/09/29/el-pnv-propone-jon-urresti-candidato-la-alcaldia-vitoriagasteiz/)); **Rocío Vitero** (EH Bildu); PSE por confirmar | — |
+| San Sebastián | PNV por confirmar; **Nerea Kortajarena** (EH Bildu) ([Orain, 26-09-2026](https://orain.eus/es/politica/2026/09/26/la-militancia-eh-bildu-respalda-los-candidatos-propuestos-las-elecciones-municipales-forales/)) | — |
+| Santiago, Pontevedra | BNG (alcaldes; por confirmar) | — |
 | Lleida, Tarragona, Girona | PSC, ERC, Junts (por confirmar) | — |
 
 ## Paso 2: investigar (diciembre–marzo)
 
-Un archivo `investigacion/candidatos/<persona>.md` por persona, unas dos personas por semana. Orden: los tres
-exministros candidatos y los tres presidentes del PSOE; luego Maroto, Bernabé, Collboni, Asirón, Clavijo,
-Darias y Caballero; después el resto.
+Un archivo `investigacion/candidatos/<persona>.md` por persona, unas dos personas por semana. Orden, de más
+a menos material en fuentes que ya manejamos (Congreso, Senado, La Moncloa):
+
+1. Ministros y exministros candidatos: Óscar López, Mónica García, Torres, Maroto, Morant (ya tiene 5 casos:
+   repasar solo lo de la Comunidad Valenciana) y Darias.
+2. Presidentes que repiten: García-Page (cuando lo anuncie), Barbón, Chivite y Clavijo.
+3. Grandes ciudades: Collboni, Pisarello, Bernabé, Asirón, Baldoví, Rosario Sánchez.
+4. El resto de la tabla, si sale algo.
 
 Por dónde buscar, de más a menos rentable:
 
@@ -93,4 +103,4 @@ Por dónde buscar, de más a menos rentable:
 
 | Fecha | Qué |
 | --- | --- |
-| 07-12-2026 | Plan y decisiones del usuario |
+| 07-12-2026 | Plan y decisiones del usuario; alcance por lista fija; primera pasada del inventario |

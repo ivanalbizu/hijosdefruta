@@ -97,6 +97,18 @@ nombres:
   - Ovidio Zapico
   - Goretti Sanmartín
   - Elisenda Alamany
+  - Rosario Sánchez
+  - Pedro Casares
+  - Francisco Lucas
+  - Gerardo Pisarello
+  - Jordi Martí Galbis
+  - Mikel Hidalgo
+  - Jon Urresti
+  - Laura Aznal
+  - Manuela Bergerot
+  - Mónica Oltra
+  - Rocío Vitero
+  - Nerea Kortajarena
 
 # Apellidos poco comunes que bastan solos (nunca palabras corrientes como Puente, Campo o España).
 apellidos:
@@ -104,7 +116,7 @@ apellidos:
    Nogueras, Otegi, Aizpurua, Ortuzar, Pontón, Errejón, Ábalos, Cerdán, Calviño, Darias, Celaá, Iceta,
    Aagesen, Morant, Hereu, Maíllo, Garzón, Clavijo, Illa, Colau, Montero, Robles, Echenique, Escrivá,
    Armengol, Barbón, Pradales, Otxandiano, Turull, Aragonès, Tolón, Oramas, Collboni, Chivite, Asiron,
-   Baldoví, Barkos]
+   Baldoví, Barkos, Pisarello, Bergerot]
 
 # Coincidencia débil: se lista aparte, al final de los verificadores.
 genericos: [Gobierno, Moncloa, ministra, ministro, vicepresidenta, vicepresidente]
