@@ -51,7 +51,17 @@ scratchpad). Descarga un tramo **más amplio** que el del caso (10 s por cada la
 
 - **Empieza donde arranca la idea**, no en la frase destacada: en Illa, «Pues dicen literalmente…»
   antes del «ni habrá amnistía», para que se entienda a qué responde.
-- **No cortes la frase final**: termina unas décimas después de la última palabra.
+- **No cortes la frase final.** Whisper da el inicio de cada palabra, no su final, y a veces toma la
+  última sílaba por la palabra siguiente (en Rodalies, el «-ble» de «posible» salía como «y»). Mira la
+  energía del audio cada 50 ms en ese segundo y corta en el hueco de silencio antes de la palabra
+  siguiente, no en el tiempo de whisper:
+
+  ```bash
+  ffmpeg -v error -ss <s> -t 1.6 -i amplio.mp4 -ac 1 -ar 8000 -f s16le - | node -e "
+  const c=[];process.stdin.on('data',d=>c.push(d)).on('end',()=>{const b=Buffer.concat(c),w=400;
+  for(let i=0;i+w<=b.length/2;i+=w){let s=0;for(let j=i;j<i+w;j++){const v=b.readInt16LE(j*2);s+=v*v}
+  console.log((<s>+i/8000).toFixed(2),(10*Math.log10(s/w/2**30+1e-12)).toFixed(1))}})"
+  ```
 - Cada tramo entre 10 y 20 s; el clip completo, de 30 a 45 s.
 - `desde` y `hasta` van en segundos del vídeo de YouTube, con un decimal. Con
   `--force-keyframes-at-cuts` el tramo amplio empieza justo donde se pidió, así que el segundo en YouTube
@@ -85,6 +95,11 @@ scratchpad). Descarga un tramo **más amplio** que el del caso (10 s por cada la
   se para 2 s al final, donde suele estar el resaltado. Si el texto sale pequeño, `zona: [x0, x1]`
   amplía solo la franja útil (en una votación nominal, la columna de nombres y el «SÍ»: `[0, 700]`).
   Subtítulos: resumen fiel del `hecho`, sin añadir nada; la `nota`, de dónde sale el documento.
+  Un recorte bajo (una frase de una transcripción, un párrafo de un acuerdo) sale como tarjeta blanca
+  centrada; si el documento está en otra lengua, los subtítulos son la traducción del contexto del caso.
+- **`ampliar: 0.78`** en vídeos del Canal Parlamento que llevan subtítulos automáticos incrustados abajo:
+  se queda con la parte de arriba y los quita (si no, se solapan con los nuestros). Compruébalo siempre
+  en el mosaico.
 
 ## 4. Generar y revisar
 

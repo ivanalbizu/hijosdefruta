@@ -1,0 +1,27 @@
+# Clip de X para /casos/sanchez-mediacion-no-hace-falta-mirar-fuera-de-espana/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper, 07-12-2026).
+tramos:
+  - hito: antes
+    desde: 954.5
+    hasta: 974.7
+    congelar: 1.2
+    lugar: Sede del PSOE
+    credito: Canal del PSOE en YouTube
+    subtitulos:
+      - { t: 0.1, texto: 'Fíjese, cuando se habla por parte de Puigdemont,' }
+      - { t: 3.2, texto: 'del presidente de la Generalitat, de que quiere debatir y que quiere dialogar,' }
+      - { t: 6.5, texto: 'nosotros decimos que, por supuesto, encantados.' }
+      - { t: 9.3, texto: 'Que venga a la Comisión, que venga al Congreso.' }
+      - { t: 11.8, texto: 'Si busca alguna mediación, no hace falta mirar muy lejos,', destacado: true }
+      - { t: 14.6, texto: 'no hace falta mirar fuera de España.', destacado: true }
+      - { t: 16.1, texto: 'El Congreso de los Diputados es el perfecto mediador', destacado: true }
+  - hito: despues
+    documento: true
+    duracion: 8
+    lugar: Entrevista en TVE
+    credito: La Moncloa, transcripción oficial
+    nota: 'Tras el acuerdo PSOE–Junts de noviembre de 2023, que incluye un mecanismo internacional de verificación.'
+    subtitulos:
+      - { t: 0.3, texto: 'Creo que es bueno que si dos no se entienden' }
+      - { t: 3.0, texto: 'haya un tercero que nos acompañe, que verifique que los acuerdos se ponen en marcha', destacado: true }
+publicaciones: []

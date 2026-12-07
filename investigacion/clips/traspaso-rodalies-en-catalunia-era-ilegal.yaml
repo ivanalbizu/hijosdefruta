@@ -1,0 +1,27 @@
+# Clip de X para /casos/traspaso-rodalies-en-catalunia-era-ilegal/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper, 07-12-2026).
+tramos:
+  - hito: antes
+    desde: 7513.0
+    hasta: 7527.15
+    congelar: 1.5
+    ampliar: 0.78
+    lugar: Pleno del Congreso
+    credito: Canal Parlamento
+    nota: 'La ministra de Transportes responde a la portavoz de Junts, Míriam Nogueras.'
+    subtitulos:
+      - { t: 0.1, texto: 'Lo que pasa es que ustedes toman por tontos a los ciudadanos:' }
+      - { t: 3.4, texto: 'les mienten diciendo que el Gobierno no invierte en Cataluña,' }
+      - { t: 7.3, texto: 'les confunden insistiendo en un supuesto traspaso integral,', destacado: true }
+      - { t: 11.2, texto: 'que no tiene ningún encaje legal posible', destacado: true }
+  - hito: despues
+    documento: true
+    duracion: 8
+    lugar: Acuerdo de investidura
+    credito: Acuerdo PSOE–ERC, anexo 1 (publicado por ERC)
+    nota: 'Firmado por Félix Bolaños (PSOE) y Oriol Junqueras (ERC). Texto traducido del catalán.'
+    subtitulos:
+      - { t: 0.3, texto: 'Los dos partidos reconocen la necesidad' }
+      - { t: 2.8, texto: 'de culminar el traspaso integral del servicio de Rodalies', destacado: true }
+      - { t: 5.6, texto: 'a la Generalitat de Catalunya.' }
+publicaciones: []

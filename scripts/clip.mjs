@@ -25,6 +25,8 @@
  *       lugar: Consell Nacional del PSC
  *       credito: Canal del PSC en YouTube (PSCtv)  # obligatorio: canal que publicó el vídeo
  *       congelar: 1.5               # opcional: s de último fotograma en silencio, para leer la frase final
+ *       ampliar: 0.8                # opcional: se queda con esa fracción de arriba, centrada (quita
+ *                                   # los subtítulos incrustados del Canal Parlamento)
  *       nota: Subtítulos traducidos del catalán     # opcional, al pie
  *       subtitulos:                  # segundos desde el inicio del tramo; texto verificado,
  *         - { t: 0.2, texto: '…' }   # nunca la transcripción automática sin revisar
@@ -173,7 +175,7 @@ const cierre = ({ caso, slug }) =>
     div({ width: W - 144, fontSize: 50, fontWeight: 700, lineHeight: 1.25, color: C.texto, marginTop: 32 }, caso.title),
     div({ display: "flex", height: 10, marginTop: 48, width: 240 }, [div({ flex: 1, background: C.antes }), div({ flex: 1, background: C.despues })]),
     div({ fontSize: 30, color: C.secundario, marginTop: 40 }, "Cita literal, fecha y fuente de cada parte:"),
-    div({ fontSize: 36, fontWeight: 700, color: C.texto, marginTop: 12 }, `hijoputismo.com/casos/${slug}/`),
+    div({ width: W - 144, fontSize: slug.length > 40 ? 30 : 36, fontWeight: 700, color: C.texto, marginTop: 12 }, `hijoputismo.com/casos/${slug}/`),
   ]);
 
 // ---------- Vídeo ----------
@@ -225,12 +227,12 @@ function capasSubtitulos(subs, entradas, filtros, primera, total) {
  * Tramo de vídeo. `congelar` (s) mantiene el último fotograma en silencio con el último subtítulo, para
  * que se pueda leer cuando la frase acaba justo al cortar.
  */
-async function tramoVideo({ fondo, video, subs, salida, congelar = 0 }) {
+async function tramoVideo({ fondo, video, subs, salida, congelar = 0, ampliar }) {
   const dur = await duracion(video);
   const total = dur + congelar;
   const entradas = ["-loop", "1", "-framerate", String(FPS), "-i", fondo, "-i", video];
   const filtros = [
-    `[1:v]scale=${W}:${VIDEO_H},setsar=1,fps=${FPS}${congelar ? `,tpad=stop_mode=clone:stop_duration=${congelar}` : ""}[v]`,
+    `[1:v]${ampliar ? `crop=iw*${ampliar}:ih*${ampliar}:(iw-iw*${ampliar})/2:0,` : ""}scale=${W}:${VIDEO_H},setsar=1,fps=${FPS}${congelar ? `,tpad=stop_mode=clone:stop_duration=${congelar}` : ""}[v]`,
     `[0:v][v]overlay=0:${VIDEO_Y}:shortest=1[b0]`,
   ];
   capasSubtitulos(subs, entradas, filtros, 2, total);
@@ -258,11 +260,17 @@ async function tramoDocumento({ fondo, imagen, subs, salida, segundos, tmp, zona
     const { height: alto } = await base.metadata();
     base = sharp(await base.extract({ left: zona[0], top: 0, width: zona[1] - zona[0], height: alto }).toBuffer());
   }
-  const { height } = await base.resize({ width: W }).flatten({ background: "#ffffff" }).png().toFile(doc);
+  const { width: ancho0, height: alto0 } = await base.metadata();
+  // Alto: ocupa todo el ancho y se desplaza. Bajo: tarjeta blanca con margen, centrada sobre el fondo.
+  const alto = Math.round((alto0 * W) / ancho0) > VIDEO_H;
+  const ancho = alto ? W : W - 80;
+  let lienzo = sharp(await base.resize({ width: ancho }).flatten({ background: "#ffffff" }).png().toBuffer());
+  if (!alto) lienzo = lienzo.extend({ top: 24, bottom: 24, left: 0, right: 0, background: "#ffffff" });
+  const { height } = await lienzo.png().toFile(doc);
   const mover = Math.max(0, height - VIDEO_H);
   const recorte = mover
     ? `crop=${W}:${VIDEO_H}:0:'${mover}*clip((t-1)/${Math.max(0.1, segundos - 3)},0,1)'`
-    : `pad=${W}:${VIDEO_H}:0:(oh-ih)/2:white`;
+    : `pad=${W}:${VIDEO_H}:(ow-iw)/2:(oh-ih)/2:${C.fondo}`;
   const entradas = ["-loop", "1", "-framerate", String(FPS), "-t", String(segundos), "-i", fondo,
     "-loop", "1", "-framerate", String(FPS), "-t", String(segundos), "-i", doc];
   const filtros = [`[1:v]${recorte},setsar=1[d]`, `[0:v][d]overlay=0:${VIDEO_Y}[b0]`];
@@ -371,7 +379,7 @@ async function main() {
     partes.push(
       esDocumento
         ? await tramoDocumento({ fondo, imagen: path.resolve(CASOS, hito.documento.imagen), subs, salida: salidaTramo, segundos: tramo.duracion, tmp, zona: tramo.zona })
-        : await tramoVideo({ fondo, video, subs, salida: salidaTramo, congelar: tramo.congelar ?? 0 })
+        : await tramoVideo({ fondo, video, subs, salida: salidaTramo, congelar: tramo.congelar ?? 0, ampliar: tramo.ampliar })
     );
   }
   const img = await png(cierre({ caso, slug }), W, H, path.join(tmp, "cierre.png"));
