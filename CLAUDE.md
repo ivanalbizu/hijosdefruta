@@ -14,6 +14,9 @@ Un solo error o una cita sacada de contexto desacredita toda la web.
 - Toda cita literal sale de la **fuente primaria** (Diario de Sesiones, transcripciones de La
   Moncloa, BOE, vídeo institucional), nunca de un titular. Si no se puede verificar, se descarta o se
   deja en `draft: true`.
+- Alcance: los partidos que votaron la investidura de noviembre de 2023 y los que fueron en sus listas (PSOE,
+  Sumar y sus partidos, Podemos, ERC, Junts, EH Bildu, PNV, BNG, Coalición Canaria; en Navarra, Geroa Bai y
+  Contigo-Zurekin), estén en el Gobierno o en la oposición. Lista completa en la skill `/candidatos`.
 - Cada caso tiene un `tipo` (falsedad, promesa incumplida, cambio de postura, doble rasero): no todo
   es "mentira". En la interfaz se habla de **casos**.
 - No se atribuyen delitos ni se informa sobre procesos judiciales abiertos; las resoluciones se citan tal

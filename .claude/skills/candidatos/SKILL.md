@@ -13,9 +13,22 @@ Skills relacionadas: [/fuentes-primarias](../fuentes-primarias/SKILL.md) (dónde
 leer y archivar), [/transcribir](../transcribir/SKILL.md) (vídeos y audios), [/bandeja](../bandeja/SKILL.md)
 (rastreo diario) y [/publicar-caso](../publicar-caso/SKILL.md) (crear el caso).
 
-**Alcance:** el Gobierno actual y los partidos que lo sostienen o votaron la investidura (PSOE, Sumar,
-Podemos, ERC, Junts, EH Bildu, PNV, BNG, Coalición Canaria), con sus cargos actuales o anteriores. Lo que
-solo afecta a otros partidos se anota en una línea como `fuera de alcance`, sin investigar.
+**Alcance:** los partidos que votaron la investidura de Pedro Sánchez de noviembre de 2023 y los que se
+presentaron dentro de sus listas, estén en el Gobierno o en la oposición, con sus cargos actuales o anteriores
+(estatales, autonómicos y municipales):
+
+- **PSOE** y sus federaciones (PSC, PSE-EE, PSN, PSPV, PSIB, PSdeG…).
+- **Sumar** y los partidos que fueron en su candidatura de 2023: Movimiento Sumar, IU, Más Madrid, Compromís,
+  Comuns (Barcelona en Comú, En Comú Podem), Chunta Aragonesista, Més per Mallorca, Proyecto Drago, Verdes
+  Equo…; también Frente Amplio.
+- **Podemos** (y Unidas Podemos, en su época).
+- **ERC**, **Junts**, **EH Bildu**, **PNV** (y Geroa Bai, su coalición en Navarra), **BNG** y **Coalición Canaria**.
+- En Navarra, además, **Contigo-Zurekin** (Podemos, IU y Batzarre), socio del Gobierno de Chivite.
+
+PP, Vox, UPN y el resto quedan fuera. Lo que solo les afecta a ellos se anota en una línea como
+`fuera de alcance`, sin investigar. La etiqueta de partido de un caso es la de la fecha de los hechos. El plan
+para las autonómicas y municipales de mayo de 2027 está en
+[investigacion/plan-mayo-2027.md](../../../investigacion/plan-mayo-2027.md).
 
 ## Antes de empezar
 

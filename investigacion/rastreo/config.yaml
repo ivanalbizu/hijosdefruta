@@ -30,8 +30,12 @@ youtube:
 # Filtro de alcance. Además de estos, cuentan los nombres de src/content/perfil/*.yaml.
 # Se buscan como palabra entera, sin tener en cuenta las tildes y respetando mayúsculas
 # («Podemos» sí, «podemos» no).
+# Alcance (07-12-2026): partidos de la investidura de 2023 y los que fueron en sus listas; ver la skill /candidatos.
+# «Més» o «Contigo» solos no: son palabras corrientes (en catalán, «més» es «más»).
 partidos:
-  [PSOE, PSC, Sumar, Frente Amplio, Podemos, ERC, Esquerra, Junts, EH Bildu, Bildu, PNV, EAJ, BNG, Coalición Canaria]
+  [PSOE, PSC, PSE-EE, PSN, PSPV, PSIB, PSdeG, Sumar, Frente Amplio, Izquierda Unida, Más Madrid, Compromís,
+   Comuns, En Comú Podem, Chunta, Més per Mallorca, Més per Menorca, Proyecto Drago, Podemos, ERC, Esquerra,
+   Junts, EH Bildu, Bildu, PNV, EAJ, Geroa Bai, Contigo-Zurekin, BNG, Coalición Canaria]
 
 # Nombres completos de cargos actuales o anteriores de esos partidos.
 nombres:
@@ -79,13 +83,28 @@ nombres:
   - Fernando Clavijo
   - Cristina Valido
   - Ana Oramas
+  # Candidatos y cargos de mayo de 2027 (investigacion/plan-mayo-2027.md)
+  - Reyes Maroto
+  - Pilar Bernabé
+  - Jaume Collboni
+  - María Chivite
+  - Joseba Asiron
+  - Abel Caballero
+  - Inés Rey
+  - Rita Maestre
+  - Joan Baldoví
+  - Uxue Barkos
+  - Ovidio Zapico
+  - Goretti Sanmartín
+  - Elisenda Alamany
 
 # Apellidos poco comunes que bastan solos (nunca palabras corrientes como Puente, Campo o España).
 apellidos:
   [Sánchez, Marlaska, Bolaños, Albares, Urtasun, Bustinduy, Belarra, Rufián, Puigdemont, Junqueras,
    Nogueras, Otegi, Aizpurua, Ortuzar, Pontón, Errejón, Ábalos, Cerdán, Calviño, Darias, Celaá, Iceta,
    Aagesen, Morant, Hereu, Maíllo, Garzón, Clavijo, Illa, Colau, Montero, Robles, Echenique, Escrivá,
-   Armengol, Barbón, Pradales, Otxandiano, Turull, Aragonès, Tolón, Oramas]
+   Armengol, Barbón, Pradales, Otxandiano, Turull, Aragonès, Tolón, Oramas, Collboni, Chivite, Asiron,
+   Baldoví, Barkos]
 
 # Coincidencia débil: se lista aparte, al final de los verificadores.
 genericos: [Gobierno, Moncloa, ministra, ministro, vicepresidenta, vicepresidente]

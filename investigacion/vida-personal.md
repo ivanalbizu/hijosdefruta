@@ -1,6 +1,6 @@
 # Vida personal de otros políticos
 
-Anotaciones internas, no se publican. Recogen dos cosas de los políticos del alcance (Gobierno y socios):
+Anotaciones internas, no se publican. Recogen dos cosas de los políticos del alcance (partidos de la investidura de 2023 y los que fueron en sus listas; ver la skill /candidatos):
 
 - **A. Comentarios** sobre la vida personal o familiar de otros políticos: pareja, familiares, salud,
   maternidad, patrimonio familiar.
