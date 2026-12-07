@@ -1,5 +1,5 @@
 # Clip de X para /casos/sanchez-la-economia-que-mas-crece-de-toda-la-union-europea/
-# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper y energía del audio, 08-12-2026).
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper y energía del audio, 07-12-2026).
 # El texto del después es el del vídeo («que más crece y que más empleo crea»), que recoge el contexto del caso.
 tramos:
   - hito: antes

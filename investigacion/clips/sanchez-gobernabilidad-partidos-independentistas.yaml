@@ -1,0 +1,35 @@
+# Clip de X para /casos/sanchez-gobernabilidad-partidos-independentistas/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper y energía del audio, 07-12-2026).
+tramos:
+  - hito: cronologia.0
+    desde: 1361.6
+    hasta: 1374.2
+    congelar: 1.0
+    lugar: Acto con militantes en Córdoba
+    credito: Canal del PSOE en YouTube
+    subtitulos:
+      - { t: 0.2, texto: 'Y la segunda, dijimos que no íbamos a articular una mayoría' }
+      - { t: 4.3, texto: 'que basara la gobernabilidad de nuestro país', destacado: true }
+      - { t: 7.3, texto: 'en partidos independentistas.', destacado: true }
+      - { t: 9.8, texto: 'Es decir, Esquerra Republicana y Democracia y Libertad.' }
+  - hito: cronologia.2
+    documento: true
+    duracion: 8
+    franja: [0, 590]
+    lugar: Cuenta del PSOE en X
+    credito: Cuenta del PSOE en X
+    subtitulos:
+      - { t: 0.3, texto: 'Yo hoy podría ser presidente, ¿pero de qué Gobierno?' }
+      - { t: 3.0, texto: 'De un Gobierno que dependiese de independentistas catalanes', destacado: true }
+      - { t: 5.8, texto: 'Yo creo que ese no es el Gobierno que necesita España.' }
+  - hito: cronologia.3
+    etiqueta: despues
+    documento: true
+    duracion: 8
+    lugar: Investidura en el Congreso
+    credito: Diario de Sesiones del Congreso, núm. 8 (XV legislatura), pág. 50
+    nota: 'Votación pública por llamamiento: los diputados de ERC, Junts y EH Bildu figuran entre los que dijeron «sí» (págs. 43–50).'
+    subtitulos:
+      - { t: 0.3, texto: 'Sánchez es investido con 179 votos a favor,', destacado: true }
+      - { t: 3.5, texto: 'entre ellos los de ERC, Junts y EH Bildu.', destacado: true }
+publicaciones: []
