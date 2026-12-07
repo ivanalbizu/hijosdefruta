@@ -25,4 +25,5 @@ tramos:
     subtitulos:
       - { t: 0.3, texto: 'Vota sí a la ley de amnistía', destacado: true }
       - { t: 4.0, texto: 'que sale adelante por 178 votos a favor y 172 en contra.' }
-publicaciones: []
+publicaciones:
+  - { fecha: 2026-12-07, cuenta: hijoputismo_com, url: https://x.com/hijoputismo_com/status/2129906095262945774 }

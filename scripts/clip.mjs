@@ -9,7 +9,7 @@
  * Organización de investigacion/clips/:
  *
  *   <nombre>.yaml          guion (en git): con él se rehace el clip cuando haga falta
- *   videos/<nombre>.mp4    clip terminado (fuera de git)
+ *   videos/<nombre>.mp4    clip terminado (fuera de git), con <nombre>.huella: los tramos con que se hizo
  *   fuentes/<id>-<desde>-<hasta>.mp4
  *                          tramos originales descargados de YouTube (fuera de git). No se borran: si el
  *                          canal retira el vídeo, son la copia para rehacer el clip.
@@ -54,6 +54,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
+import { createHash } from "node:crypto";
 import YAML from "yaml";
 import satori from "satori";
 import sharp from "sharp";
@@ -290,6 +291,8 @@ const canal = hito => {
   const m = /\(([^()]+)\)\s*$/.exec(hito.video?.titulo ?? "")?.[1];
   return m && !/^\d/.test(m) ? m : hito.video?.titulo;
 };
+/** Huella de lo que cambia el vídeo (tramos), para que anotar publicaciones no lo dé por desactualizado. */
+const huella = guion => createHash("sha256").update(JSON.stringify(guion.tramos)).digest("hex").slice(0, 16);
 const existe = archivo => fs.stat(archivo).catch(() => null);
 
 /** Casos con vídeo en algún hito, con sus guiones, clips y publicaciones. */
@@ -300,8 +303,9 @@ async function lista() {
     const nombre = f.replace(/\.yaml$/, "");
     const guion = YAML.parse(await fs.readFile(path.join(CLIPS, f), "utf8"));
     const caso = guion.caso ?? nombre.split("--")[0];
-    const [g, v] = await Promise.all([existe(path.join(CLIPS, f)), existe(path.join(SALIDA, `${nombre}.mp4`))]);
-    const estado = !v ? "sin generar" : v.mtimeMs < g.mtimeMs ? "desactualizado" : "generado";
+    const v = await existe(path.join(SALIDA, `${nombre}.mp4`));
+    const generada = await fs.readFile(path.join(SALIDA, `${nombre}.huella`), "utf8").catch(() => "");
+    const estado = !v ? "sin generar" : generada.trim() !== huella(guion) ? "desactualizado" : "generado";
     const pubs = (guion.publicaciones ?? []).map(p => `${String(p.fecha instanceof Date ? p.fecha.toISOString() : p.fecha).slice(0, 10)} @${p.cuenta}`);
     porCaso.set(caso, [...(porCaso.get(caso) ?? []), `  ${nombre}: ${estado}${pubs.length ? ` · publicado ${pubs.join(", ")}` : " · sin publicar"}`]);
   }
@@ -381,6 +385,7 @@ async function main() {
     ...X264, ...AAC, "-movflags", "+faststart", salida,
   ], { maxBuffer: 1 << 26 });
   await fs.rm(tmp, { recursive: true });
+  await fs.writeFile(path.join(SALIDA, `${nombre}.huella`), huella(guion));
 
   console.log(`${path.relative(RAIZ, salida)} (${(await duracion(salida)).toFixed(1)} s)`);
   console.log(`Enlace para la respuesta propia: https://hijoputismo.com/casos/${slug}/`);

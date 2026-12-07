@@ -23,7 +23,7 @@ investigacion/clips/
 
 Con el guion se rehace el clip en cualquier momento. Los tramos de `fuentes/` son la copia si el canal
 retira el vídeo: no los borres. `npm run clip -- --lista` enseña qué casos tienen guion, si el clip está
-generado, desactualizado (guion más nuevo que el vídeo) o publicado, y los casos con vídeo sin guion.
+generado, desactualizado (tramos del guion cambiados desde que se generó) o publicado, y los casos con vídeo sin guion.
 
 ## 1. Elegir el caso
 
