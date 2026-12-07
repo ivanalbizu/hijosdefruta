@@ -1,0 +1,27 @@
+# Clip de X para /casos/sanchez-la-economia-que-mas-crece-de-toda-la-union-europea/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper y energía del audio, 08-12-2026).
+# El texto del después es el del vídeo («que más crece y que más empleo crea»), que recoge el contexto del caso.
+tramos:
+  - hito: antes
+    documento: true
+    duracion: 9
+    zona: [0, 720]
+    lugar: Previsiones de primavera
+    credito: Comisión Europea, «European Economic Forecast. Spring 2026»
+    nota: 'Tabla 1: PIB en volumen, variación anual (%).'
+    subtitulos:
+      - { t: 0.3, texto: 'Crecimiento del PIB, según la Comisión Europea' }
+      - { t: 2.8, texto: 'España: 2,5 % en 2023, 3,5 % en 2024 y 2,8 % en 2025' }
+      - { t: 5.8, texto: 'Malta, Chipre y Croacia crecieron más los tres años', destacado: true }
+  - hito: despues
+    desde: 137.85
+    hasta: 148.45
+    congelar: 1.2
+    lugar: Declaración institucional en La Moncloa
+    credito: Canal de La Moncloa en YouTube
+    nota: 'En cifras absolutas, España sí es el país de la UE que más empleo ha creado y más PIB ha sumado.'
+    subtitulos:
+      - { t: 0.25, texto: 'A lo largo de estos tres años' }
+      - { t: 2.45, texto: 'España se ha convertido en la economía que más crece', destacado: true }
+      - { t: 6.75, texto: 'y que más empleo crea de toda la Unión Europea', destacado: true }
+publicaciones: []

@@ -19,7 +19,8 @@
  *   caso: <slug>                    # opcional; por defecto, el nombre del archivo hasta «--»
  *   tramos:
  *     - hito: antes                 # antes, despues o cronologia.N (índice desde 0)
- *       etiqueta: despues           # opcional: un hito de la cronología sale como «ANTES» si no
+ *       etiqueta: despues           # opcional: antes, despues o justificacion (gris); la cronología
+ *                                   # sale como «ANTES» si no se indica
  *       desde: 3166.8               # segundos del vídeo de YouTube del hito (video.id)
  *       hasta: 3184.0
  *       lugar: Consell Nacional del PSC
@@ -34,7 +35,9 @@
  *     - hito: despues               # tramo de documento, cuando el hito es un hecho con recorte oficial
  *       documento: true             # usa documento.imagen del hito (npm run capturas); sin sonido
  *       duracion: 8                 # s; si el recorte es alto, se desplaza hasta abajo
- *       zona: [0, 700]              # opcional: franja horizontal del recorte (px) que se amplía al ancho
+ *       zona: [0, 700]              # opcional: columnas del recorte (px, x0–x1) que se amplían al ancho
+ *       franja: [0, 300]            # opcional: filas del recorte (px, y0–y1); p. ej. solo el texto
+ *                                   # de un tuit, sin la tarjeta del enlace (tuit.imagen vale igual)
  *       credito: Congreso de los Diputados, votación nominal
  *       subtitulos: [ … ]           # resumen fiel del `hecho`, sin añadir nada
  *
@@ -85,6 +88,7 @@ const C = {
   secundario: "#a3acc7",
   antes: "#7c8cff",
   despues: "#ff6b6b",
+  justificacion: "#c9cfe0", // gris claro: la respuesta del político, sin color de bando
 };
 const COLOR_TIPO = {
   "falsedad": "#8a1c1c",
@@ -238,7 +242,7 @@ async function tramoVideo({ fondo, video, subs, salida, congelar = 0, ampliar })
   capasSubtitulos(subs, entradas, filtros, 2, total);
   filtros.push(
     `[1:a]loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000,aformat=channel_layouts=stereo,` +
-      `afade=t=in:d=0.15,afade=t=out:st=${Math.max(0, dur - 0.3).toFixed(2)}:d=0.3` +
+      `afade=t=in:d=0.15,afade=t=out:st=${Math.max(0, dur - 0.06).toFixed(2)}:d=0.06` +
       `${congelar ? `,apad=pad_dur=${congelar}` : ""}[a]`
   );
   await run("ffmpeg", [
@@ -253,12 +257,14 @@ async function tramoVideo({ fondo, video, subs, salida, congelar = 0, ampliar })
  * Si es más alto que el hueco, baja despacio de arriba abajo: 1 s quieto arriba, desplazamiento y 2 s
  * quieto abajo (donde suele estar el fragmento resaltado).
  */
-async function tramoDocumento({ fondo, imagen, subs, salida, segundos, tmp, zona }) {
+async function tramoDocumento({ fondo, imagen, subs, salida, segundos, tmp, zona, franja }) {
   const doc = path.join(tmp, `${path.basename(salida, ".mp4")}-doc.png`);
   let base = sharp(imagen);
-  if (zona) {
-    const { height: alto } = await base.metadata();
-    base = sharp(await base.extract({ left: zona[0], top: 0, width: zona[1] - zona[0], height: alto }).toBuffer());
+  if (zona || franja) {
+    const { width: an, height: al } = await base.metadata();
+    const [x0, x1] = zona ?? [0, an];
+    const [y0, y1] = franja ?? [0, al];
+    base = sharp(await base.extract({ left: x0, top: y0, width: x1 - x0, height: y1 - y0 }).toBuffer());
   }
   const { width: ancho0, height: alto0 } = await base.metadata();
   // Alto: ocupa todo el ancho y se desplaza. Bajo: tarjeta blanca con margen, centrada sobre el fondo.
@@ -349,22 +355,26 @@ async function main() {
   for (const [n, tramo] of guion.tramos.entries()) {
     const hito = hitoDe(caso, tramo.hito);
     const esDocumento = Boolean(tramo.documento);
-    if (esDocumento ? !hito.documento?.imagen : !hito.video?.id)
-      throw new Error(`${tramo.hito} no tiene ${esDocumento ? "documento.imagen" : "video.id"}`);
+    const imagenDoc = hito.documento?.imagen ?? hito.tuit?.imagen;
+    if (esDocumento ? !imagenDoc : !hito.video?.id)
+      throw new Error(`${tramo.hito} no tiene ${esDocumento ? "documento.imagen ni tuit.imagen" : "video.id"}`);
     if (esDocumento && !tramo.duracion) throw new Error(`falta «duracion» en el tramo de documento ${tramo.hito}`);
-    const esDespues = (tramo.etiqueta ?? (tramo.hito === "despues" ? "despues" : "antes")) === "despues";
-    const etiqueta = esDespues ? "DESPUÉS" : "ANTES";
-    const color = esDespues ? C.despues : C.antes;
+    const clase = tramo.etiqueta ?? (tramo.hito === "despues" ? "despues" : "antes");
+    const etiqueta = { antes: "ANTES", despues: "DESPUÉS", justificacion: "JUSTIFICACIÓN" }[clase];
+    if (!etiqueta) throw new Error(`etiqueta desconocida: ${clase}`);
+    const color = { antes: C.antes, despues: C.despues, justificacion: C.justificacion }[clase];
     if (!tramo.credito) throw new Error(`falta «credito» (canal del vídeo) en el tramo ${tramo.hito}`);
     const credito = tramo.credito;
 
     const video = esDocumento ? null : await descargar(hito.video.id, tramo.desde, tramo.hasta);
     const dur = esDocumento ? tramo.duracion : (await duracion(video)) + (tramo.congelar ?? 0);
-    const prefijo = esDocumento ? "Documento" : "Vídeo";
+    const prefijo = !esDocumento ? "Vídeo" : hito.documento?.imagen ? "Documento" : "Tuit";
     const fondo = await png(fondoTramo({ caso, etiqueta, color, hito, lugar: tramo.lugar, credito, prefijo, nota: tramo.nota }), W, H, path.join(tmp, `fondo-${n}.png`));
 
     const subs = [];
     for (const [i, s] of (tramo.subtitulos ?? []).entries()) {
+      if (/\d \d{3}(?!\d)/.test(s.texto))
+        throw new Error(`subtítulo «${s.texto}»: los miles van con espacio fino (U+202F), no con espacio normal`);
       if (s.t >= dur) throw new Error(`subtítulo «${s.texto}» empieza en ${s.t} s y el tramo dura ${dur.toFixed(1)} s`);
       const siguiente = tramo.subtitulos[i + 1]?.t ?? dur;
       const imagen = await png(subtitulo(s.texto, s.destacado ? color : C.texto), W, SUB_H, path.join(tmp, `sub-${n}-${i}.png`));
@@ -378,7 +388,7 @@ async function main() {
     const salidaTramo = path.join(tmp, `tramo-${n}.mp4`);
     partes.push(
       esDocumento
-        ? await tramoDocumento({ fondo, imagen: path.resolve(CASOS, hito.documento.imagen), subs, salida: salidaTramo, segundos: tramo.duracion, tmp, zona: tramo.zona })
+        ? await tramoDocumento({ fondo, imagen: path.resolve(CASOS, imagenDoc), subs, salida: salidaTramo, segundos: tramo.duracion, tmp, zona: tramo.zona, franja: tramo.franja })
         : await tramoVideo({ fondo, video, subs, salida: salidaTramo, congelar: tramo.congelar ?? 0, ampliar: tramo.ampliar })
     );
   }

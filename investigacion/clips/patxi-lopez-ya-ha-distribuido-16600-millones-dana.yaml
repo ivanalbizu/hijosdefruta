@@ -1,0 +1,23 @@
+# Clip de X para /casos/patxi-lopez-ya-ha-distribuido-16600-millones-dana/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper y energía del audio, 08-12-2026).
+tramos:
+  - hito: antes
+    documento: true
+    duracion: 8
+    zona: [0, 720]
+    lugar: Informe diario de La Moncloa
+    credito: La Moncloa, «Gestión de la crisis de la DANA» (27-05-2025, 12:00)
+    subtitulos:
+      - { t: 0.3, texto: 'Recursos movilizados: 16 600 millones de euros' }
+      - { t: 3.8, texto: 'Importe total abonado: 5399,8 millones de euros', destacado: true }
+  - hito: despues
+    desde: 686.65
+    hasta: 694.3
+    congelar: 1.5
+    lugar: Rueda de prensa en el Congreso
+    credito: Canal PSOE Congreso en YouTube
+    subtitulos:
+      - { t: 0.05, texto: 'Un Gobierno de España que ya ha distribuido', destacado: true }
+      - { t: 1.95, texto: 'más de 16.600 millones de euros', destacado: true }
+      - { t: 4.75, texto: 'a los afectados por esta catástrofe' }
+publicaciones: []

@@ -49,6 +49,12 @@ scratchpad). Descarga un tramo **más amplio** que el del caso (10 s por cada la
 `--download-sections "*<desde>-<hasta>" --force-keyframes-at-cuts` y transcríbelo con `--palabras`
 (`--idioma ca|eu|gl` si toca).
 
+- **Inicio y final en un silencio**, medidos con la energía del audio (abajo), para no arrastrar el
+  final de la palabra anterior ni cortar la última. Si no hay silencio (el político enlaza con la frase
+  siguiente), recorta el audio en trozos de 0,3 s alrededor del final y transcribe cada uno por separado
+  (`ffmpeg -ss <a> -to <b> -i amplio.mp4 -vn -ac 1 trozo.wav`): así se ve en qué trozo está la última
+  palabra y dónde empieza la siguiente. Luego comprueba el clip generado transcribiendo sus últimos
+  2–3 s del tramo. En Iglesias, el «hoy» de Montero duraba 0,3 s pegado a «y no solamente…».
 - **Empieza donde arranca la idea**, no en la frase destacada: en Illa, «Pues dicen literalmente…»
   antes del «ni habrá amnistía», para que se entienda a qué responde.
 - **No cortes la frase final.** Whisper da el inicio de cada palabra, no su final, y a veces toma la
@@ -87,6 +93,14 @@ scratchpad). Descarga un tramo **más amplio** que el del caso (10 s por cada la
 - **`nota`**: si una frase del clip no se entiende sola («este planteamiento»), acláralo con lo que dice
   el contexto del caso, sin valoraciones. Una línea.
 - Un hito de la cronología sale como «ANTES»; si va después del cambio, `etiqueta: despues`.
+- **Justificación**: si el caso recoge la del político (o la de su partido) en vídeo institucional, va
+  como último tramo con `etiqueta: justificacion` (rótulo gris). Las reglas del proyecto piden incluirla;
+  en el clip de Iglesias, la respuesta de Irene Montero en el Congreso.
+- **Cifras**: en el texto propio de los subtítulos, los miles con espacio fino U+202F («540 000»),
+  como en el resto de la web; el generador falla si llevan espacio normal. En las citas, la forma de la
+  fuente («16.600»).
+- **Capturas de tuits**: un tramo de documento usa también `tuit.imagen`. Con `franja: [y0, y1]` se
+  deja solo el texto del tuit, sin la tarjeta del enlace (que suele llevar el logotipo de un medio).
 - **La pregunta del periodista**, si hace falta para entender la respuesta, entra en el tramo con el
   prefijo «Pregunta:» y el texto literal (en Lastra, la del contexto del caso).
 - **`congelar: 1.5`** cuando la frase clave acaba justo en el corte y no da tiempo a leerla: mantiene

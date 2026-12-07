@@ -1,0 +1,35 @@
+# Clip de X para /casos/iglesias-atico-de-guindos-chalet-galapagar/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper y energía del audio, 08-12-2026).
+tramos:
+  - hito: antes
+    documento: true
+    duracion: 7
+    franja: [0, 300]
+    lugar: Cuenta en X
+    credito: Cuenta de Pablo Iglesias en X
+    nota: 'Sobre la compra de un ático por el entonces ministro de Economía, Luis de Guindos.'
+    subtitulos:
+      - { t: 0.3, texto: '¿Entregarías la política económica del país' }
+      - { t: 3.0, texto: 'a quien se gasta 600.000€ en un ático de lujo?', destacado: true }
+  - hito: despues
+    documento: true
+    duracion: 8
+    lugar: Declaración de bienes en el Congreso
+    credito: Congreso de los Diputados, declaración de bienes y rentas
+    nota: 'Presentada el 11 de mayo de 2018. El préstamo figura en la página 4.'
+    subtitulos:
+      - { t: 0.3, texto: 'Compra al 50 % una vivienda familiar en Madrid' }
+      - { t: 3.8, texto: 'con un préstamo hipotecario de 540 000 euros', destacado: true }
+  - hito: cronologia.4
+    etiqueta: justificacion
+    desde: 519.25
+    hasta: 527.68
+    congelar: 1.2
+    lugar: Rueda de prensa en el Congreso
+    credito: Canal de Podemos Congreso en YouTube
+    nota: 'Irene Montero, portavoz de Podemos y pareja de Iglesias, preguntada por la compra y por las críticas a De Guindos.'
+    subtitulos:
+      - { t: 0.1, texto: 'Si pienso que un ministro o una ministra' }
+      - { t: 3.25, texto: 'debe comprar viviendas para vivir y no para especular,' }
+      - { t: 6.75, texto: 'lo pensaba ayer y lo pienso hoy', destacado: true }
+publicaciones: []
