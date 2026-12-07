@@ -1,6 +1,6 @@
 ---
 name: bandeja
-description: Revisa la bandeja diaria del rastreo de campaña de hijosdefruta (investigacion/rastreo/AAAA-MM-DD.md, que genera npm run rastreo con verificadores, La Moncloa y canales de YouTube de los partidos). Úsala cuando el usuario diga «revisa la bandeja», «mira el rastreo» o similar. Criba gastando poco, registra lo que pase como ras-NN y marca la pasada como revisada.
+description: Revisa la bandeja diaria del rastreo de hijosdefruta (investigacion/rastreo/AAAA-MM-DD.md, que genera npm run rastreo con verificadores, La Moncloa y canales de YouTube de los partidos). Úsala cuando el usuario diga «revisa la bandeja», «mira el rastreo» o similar. Criba gastando poco, registra lo que pase como ras-NN y marca la pasada como revisada.
 ---
 
 # Revisar la bandeja del rastreo
@@ -45,5 +45,5 @@ Y lee solo esos tramos; los minutos que interesen se transcriben luego con `--de
    no leas el registro entero.
 3. Al terminar, añade al final de la pasada revisada:
    `Revisada el DD-MM: ras-06 y ras-07 registrados (ras-06 prometedor; ras-07 débil); el resto, sin interés.`
-4. Actualiza la fila «Rastreo de campaña» del resumen de `investigacion/candidatos.md`.
+4. Actualiza la fila «Rastreo diario» del resumen de `investigacion/candidatos.md`.
 5. Informa al usuario por estados, como en /candidatos, y espera su visto bueno para /publicar-caso.
