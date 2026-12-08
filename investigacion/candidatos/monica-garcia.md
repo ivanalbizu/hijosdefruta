@@ -6,7 +6,7 @@ de Más Madrid y líder de la oposición en la Asamblea de Madrid (2019-2023) y 
 `monica-garcia` y `mas-madrid` creados el 08-12-2026. Etiqueta de partido en sus casos: Sumar (decisión del usuario, 08-12-2026); el perfil
 de la persona lleva `partido: mas-madrid`.
 
-**Estado a 08-12-2026:** mg-01 publicado; mg-02 y mg-03 investigando; mg-04 a mg-06 por investigar.
+**Estado a 08-12-2026:** mg-01 publicado (con mg-07 como hito); mg-02 y mg-06 investigando; mg-03 descartado por el usuario; mg-04 y mg-05 por investigar.
 Material de mg-01 borrado al publicar. Los plenos de noviembre de 2022 son los DS 338, 348, 358 y 366; los PDF de la Asamblea se descargan
 directamente por número.
 
@@ -81,16 +81,21 @@ prensa (Redacción Médica, El Debate, El Español, Vozpópuli, Noticias de Nava
   privado reseñado por la prensa. Haría falta la frase en fuente primaria (vídeo o Diario de Sesiones). Prioridad baja.
 
 ### mg-03 · El calendario del MIR: «no va a haber ningún retraso» (09-03-2026)
-- **Estado:** investigando
+- **Estado:** descartado por el usuario (08-12-2026): la frase solo está en prensa y los datos no la desmienten
 - **Origen:** Redacción Médica (09-03-2026, «García promete cumplir con el calendario MIR: no habrá retrasos»)
 - **Persona / tipo propuesto:** Mónica García / falsedad o promesa-incumplida
-- **Antes:** 09-03-2026 · pendiente: fuente primaria de la frase (¿rueda de prensa del Ministerio?)
-- **Después:** pendiente: si los pasos que nombró (listado definitivo de resultados, toma de posesión) se
-  retrasaron frente al calendario de la convocatoria (BOE) o a las notas del Ministerio. La adjudicación fue del 04 al
-  27-05-2026 y se interrumpió para los cupos de discapacidad (Redacción Médica, 13-05-2026).
-- **Búsquedas:** web «MIR 2026 retraso calendario no va a haber ningún retraso».
-- **Notas / veredicto:** sin fechas oficiales no hay caso. El retraso anterior (resultados provisionales, por casi
-  2000 alegaciones) es de antes de la frase y no cuenta.
+- **Antes:** 09-03-2026 · según Redacción Médica (no dice si fue rueda de prensa, entrevista o acto): «Hemos
+  mejorado las garantías jurídicas […]. Esto ha conllevado algunos retrasos porque hemos tenido que cambiar algunos
+  de los procedimientos» y «No va a haber ningún retraso en cuanto a todas las fechas que estaban marcadas». Sin
+  fuente primaria.
+- **Después:** resultados provisionales, 27-02-2026 (antes de la frase; el retraso que reconoce). Adjudicación de
+  plazas, del 04 al 27-05-2026 según la resolución del Ministerio del 15-04-2026 (Redacción Médica); el 13-05 Sanidad
+  interrumpe un día el turno ordinario para el cupo de discapacidad (sesión «previsiblemente» el 20-05, que ya
+  figuraba en el calendario) sin cambiar la fecha final. No consta ningún retraso posterior a la frase.
+- **Búsquedas (08-12-2026):** web «MIR 2026 retraso calendario»; Redacción Médica 26-02, 09-03, 15-04 y 13-05-2026
+  (agente web-fetch). No se ha leído la orden de convocatoria ni la resolución del 15-04.
+- **Notas / veredicto:** la frase solo está en prensa y los datos no la desmienten («Los datos oficiales respaldan
+  la frase o no la desmienten»). Propuesta: descartar.
 
 ### mg-04 · Ley de gestión pública e integridad del SNS (universalidad): plazos
 - **Estado:** por investigar
@@ -105,8 +110,35 @@ prensa (Redacción Médica, El Debate, El Español, Vozpópuli, Noticias de Nava
   candidato. Solo sigue si aparece.
 
 ### mg-06 · Su etapa en la Asamblea (2019-2023): promesas y críticas que choquen con su gestión
-- **Estado:** por investigar
+- **Estado:** investigando
 - **Persona / tipo propuesto:** Mónica García / cambio-de-postura o doble-rasero
-- **Notas / veredicto:** filón para mayo: listas de espera, contratos con la privada (Quirón: Maldita tiene abierta
-  una afirmación sobre un contrato del Ministerio de 62 252 €; cuidado con «datos que no se miden igual», lop-03),
-  guardias de 24 horas y MUFACE. Buscar en los DS de la Asamblea por tema y contrastar con lo que hizo como ministra.
+- **Búsquedas (08-12-2026):** los 13 plenos de la Asamblea de 22-09-2022 a 09-03-2023 (DS 298, 310, 320, 332,
+  338, 348, 358, 366, 382, 405, 416, 428 y 439; no salió ninguno de enero de 2023 entre los DS 296-445), texto de
+  sus intervenciones con «dimi», «cese», «lista(s) de espera», «privad», «Quirón», «guardia», «MIR», «MUFACE»,
+  «Estatuto Marco» y «transparen». Quirón, MIR, MUFACE y Estatuto Marco: nada. Salen:
+  - 17-11-2022 (DS 358, pág. 21144): la petición de cese del consejero → mg-07, hito de mg-01.
+  - 15-12-2022 (DS 382, págs. 91-94 y 106): defiende la ley de Más Madrid de garantías de listas de espera
+    (transparencia, trazabilidad, tiempos máximos) y critica a Mazón porque «los excedentes de demanda […] tienen que
+    irse a la privada». Como ministra va en la misma línea (proyecto de real decreto del SISLE, 26-10-2026: un
+    paciente derivado a la privada sigue en la lista hasta que se le atiende). Sin contradicción.
+  - 06-10-2022 (DS 310, pág. 26): pide a Ayuso que «cese a su vicepresidente» por unas declaraciones. Sin relación
+    con su gestión.
+- **Notas / veredicto:** de momento solo mg-07. Quedan la XI legislatura (2019-2021, pandemia), los plenos de
+  2021-2022 y las críticas a la privada (Quirón: Maldita tiene abierta una afirmación sobre un contrato del
+  Ministerio de 62 252 €; cuidado con «datos que no se miden igual», lop-03).
+
+### mg-07 · «Si usted no dimite a su consejero por la chapuza sanitaria, la chapuza sanitaria al final la va a hacer dimitir a usted» (2022) y su permanencia en 2026
+- **Estado:** ya existe: hito del 17-11-2022 en `monica-garcia-huelga-de-medicos-de-quien-es-la-culpa` (decisión del usuario, 08-12-2026)
+- **Origen:** mg-06 (Diarios de Sesiones de la Asamblea)
+- **Persona / tipo propuesto:** Mónica García / doble-rasero
+- **Antes:** 17-11-2022 · pleno de la Asamblea, DS 358, pág. 21144 (28 del PDF)
+  (<https://www.asambleamadrid.es/static/doc/publicaciones/XII-DS-358.pdf>; sin copia en Web Archive: la Asamblea
+  devuelve 403 al archivador): «Y, señora Ayuso, abandone la soberbia,
+  rectifique y, por favor, deje de mentir, porque, si usted no dimite a su consejero por la chapuza sanitaria, la
+  chapuza sanitaria al final la va a hacer dimitir a usted y, si no, pregúntele al señor Lasquetty.»
+- **Después:** 2026 · el comité de huelga pide su dimisión (23-04-2026, prensa) y el PP en el Congreso
+  (DSCD-15-PL-178, pág. 30: «ahora es cuando tiene que dimitir»); no dimite. En los plenos del Congreso del
+  26-02 al 10-06-2026 (DSCD-15-PL-170 a 190) no hay ninguna frase suya negándose a dimitir; en el 188 (27-05-2026,
+  pág. 100) recuerda que el PP decía que tenía que dimitir por el hantavirus.
+- **Notas / veredicto:** débil: no dimitir cuando lo pide la oposición no es un hecho que choque con una frase
+  concreta, y «chapuza sanitaria» es una valoración. Podría ir como hito de mg-01 si el usuario lo quiere.

@@ -107,3 +107,5 @@ Por dónde buscar, de más a menos rentable:
 | 07-12-2026 | Óscar López: registro `lop-` abierto ([candidatos/oscar-lopez.md](candidatos/oscar-lopez.md)); lop-01 RTVE prometedor |
 | 08-12-2026 | Óscar López: perfil creado; dos borradores (lop-01 RTVE, lop-02 la energía solar), publicados el mismo día |
 | 08-12-2026 | Mónica García: registro `mg-` abierto ([candidatos/monica-garcia.md](candidatos/monica-garcia.md)); mg-01 la huelga de médicos, publicado con la etiqueta Sumar; perfiles de Mónica García y Más Madrid |
+| 08-12-2026 | Mónica García: mg-07 como hito del caso de la huelga; mg-03 descartado; la Asamblea de 09-2022 a 03-2023 revisada sin más casos |
+| 08-12-2026 | Ángel Víctor Torres: registro `tor-` abierto ([candidatos/angel-victor-torres.md](candidatos/angel-victor-torres.md)); tor-05 el Estatuto de Gernika en dos años (acuerdo PSOE-PNV), prometedor pero del PSOE; tor-02 La Palma, débil (solo prensa) |
