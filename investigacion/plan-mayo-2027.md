@@ -104,3 +104,5 @@ Por dónde buscar, de más a menos rentable:
 | Fecha | Qué |
 | --- | --- |
 | 07-12-2026 | Plan y decisiones del usuario; alcance por lista fija; primera pasada del inventario |
+| 07-12-2026 | Óscar López: registro `lop-` abierto ([candidatos/oscar-lopez.md](candidatos/oscar-lopez.md)); lop-01 RTVE prometedor |
+| 08-12-2026 | Óscar López: perfil creado; dos borradores (lop-01 RTVE, lop-02 la energía solar), pendientes de revisión |
