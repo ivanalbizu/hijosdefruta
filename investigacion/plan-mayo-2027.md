@@ -109,3 +109,4 @@ Por dónde buscar, de más a menos rentable:
 | 08-12-2026 | Mónica García: registro `mg-` abierto ([candidatos/monica-garcia.md](candidatos/monica-garcia.md)); mg-01 la huelga de médicos, publicado con la etiqueta Sumar; perfiles de Mónica García y Más Madrid |
 | 08-12-2026 | Mónica García: mg-07 como hito del caso de la huelga; mg-03 descartado; la Asamblea de 09-2022 a 03-2023 revisada sin más casos |
 | 08-12-2026 | Ángel Víctor Torres: registro `tor-` abierto ([candidatos/angel-victor-torres.md](candidatos/angel-victor-torres.md)); tor-05 el Estatuto de Gernika en dos años (acuerdo PSOE-PNV), prometedor pero del PSOE; tor-02 La Palma, débil (solo prensa) |
+| 08-12-2026 | Reyes Maroto (`rm-`), Carolina Darias (`cd-`) y García-Page (`gp-`): registros abiertos; rm-01 débil, cd-01 investigando; gp-01 publicado con perfil de García-Page (Page y la limitación de mandatos, Diarios de Sesiones de las Cortes de CLM, que se añaden a `/fuentes-primarias`) |
