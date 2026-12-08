@@ -1,0 +1,42 @@
+# Clip de X para /casos/sanchez-politicos-fuera-de-las-instituciones-de-control/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper y energía del audio, 08-12-2026).
+tramos:
+  - hito: antes
+    desde: 1695.5
+    hasta: 1713.3
+    lugar: Debate de candidatos a la Secretaría General
+    credito: Canal del PSOE en YouTube
+    subtitulos:
+      - { t: 0.2, texto: 'Y desde luego reivindico también,' }
+      - { t: 1.7, texto: 'porque me parece importante,' }
+      - { t: 3.6, texto: 'el que pongamos fin a la presencia de políticos', destacado: true }
+      - { t: 6.9, texto: 'en las instituciones que son garantes', destacado: true }
+      - { t: 9.7, texto: 'de la higiene y la limpieza democrática.', destacado: true }
+      - { t: 11.5, texto: 'No entiendo que haya representantes' }
+      - { t: 13.0, texto: 'de partidos políticos, por ejemplo,' }
+      - { t: 14.6, texto: 'en el Tribunal de Cuentas.' }
+      - { t: 16.1, texto: 'Eso es lo que yo propongo.' }
+  - hito: cronologia.1
+    etiqueta: despues
+    documento: true
+    duracion: 8
+    zona: [150, 985]
+    lugar: Nombramiento de fiscal general
+    credito: BOE de 26 de febrero de 2020, Real Decreto 410/2020
+    nota: 'El real decreto lo refrenda Pedro Sánchez.'
+    subtitulos:
+      - { t: 0.3, texto: 'A propuesta del Gobierno, el Rey nombra' }
+      - { t: 2.6, texto: 'fiscal general del Estado a Dolores Delgado,', destacado: true }
+      - { t: 5.0, texto: 'ministra de Justicia de Sánchez hasta enero de 2020.', destacado: true }
+  - hito: despues
+    documento: true
+    duracion: 8
+    zona: [150, 985]
+    lugar: Nombramiento en el Constitucional
+    credito: BOE de 31 de diciembre de 2022, Real Decreto 1092/2022
+    nota: 'Los dos nombramientos son legales: con la Constitución vigente (art. 159), el Gobierno propone a dos magistrados del Constitucional.'
+    subtitulos:
+      - { t: 0.3, texto: 'A propuesta del Gobierno, el Rey nombra' }
+      - { t: 2.6, texto: 'magistrado del Constitucional a Juan Carlos Campo,', destacado: true }
+      - { t: 5.0, texto: 'ministro de Justicia de Sánchez hasta julio de 2021.', destacado: true }
+publicaciones: []

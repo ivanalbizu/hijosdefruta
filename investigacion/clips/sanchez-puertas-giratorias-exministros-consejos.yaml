@@ -1,0 +1,41 @@
+# Clip de X para /casos/sanchez-puertas-giratorias-exministros-consejos/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper y energía del audio, 08-12-2026).
+tramos:
+  - hito: antes
+    desde: 2824.5
+    hasta: 2840.2
+    congelar: 1.2
+    lugar: Debate de candidatos a la Secretaría General
+    credito: Canal del PSOE en YouTube
+    nota: 'Responde a un militante que pregunta por las puertas giratorias. «Dijimos»: la resolución de la Conferencia Política del PSOE.'
+    subtitulos:
+      - { t: 0.3, texto: 'Y dijimos precisamente' }
+      - { t: 1.1, texto: 'que ni los expresidentes del Gobierno' }
+      - { t: 2.8, texto: 'ni tampoco los exministros de cualquier gobierno', destacado: true }
+      - { t: 5.7, texto: 'podían formar parte de un consejo de administración', destacado: true }
+      - { t: 8.2, texto: 'de una empresa vinculada a un sector estratégico,' }
+      - { t: 11.1, texto: 'como pueda ser las telecomunicaciones' }
+      - { t: 12.4, texto: 'o como pueda ser la energía.' }
+      - { t: 14.6, texto: 'Y ese es mi compromiso.', destacado: true }
+  - hito: cronologia.2
+    etiqueta: despues
+    documento: true
+    duracion: 9
+    credito: CNMV, otra información relevante de Redeia (registro 35570)
+    nota: 'La SEPI, el accionista público de Redeia y de Enagás, depende del Ministerio de Hacienda.'
+    subtitulos:
+      - { t: 0.3, texto: 'Redeia, matriz de Red Eléctrica,' }
+      - { t: 2.2, texto: 'nombra consejera, en representación de la SEPI,' }
+      - { t: 4.4, texto: 'a María Aránzazu González Laya,', destacado: true }
+      - { t: 6.4, texto: 'ministra de Exteriores de Sánchez hasta julio de 2021.', destacado: true }
+  - hito: despues
+    documento: true
+    duracion: 9
+    credito: CNMV, otra información relevante de Enagás (registro 42189)
+    nota: 'Los dos nombramientos son legales: lo que Sánchez prometía en 2014 iba más allá de la ley.'
+    subtitulos:
+      - { t: 0.3, texto: 'Enagás, que gestiona la red de gasoductos,' }
+      - { t: 2.2, texto: 'nombra consejero, a propuesta de la SEPI,' }
+      - { t: 4.4, texto: 'a Francisco Caamaño,', destacado: true }
+      - { t: 6.4, texto: 'ministro de Justicia entre 2009 y 2011.', destacado: true }
+publicaciones: []

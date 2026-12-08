@@ -32,4 +32,5 @@ tramos:
     subtitulos:
       - { t: 0.3, texto: 'Sánchez es investido con 179 votos a favor,', destacado: true }
       - { t: 3.5, texto: 'entre ellos los de ERC, Junts y EH Bildu.', destacado: true }
-publicaciones: []
+publicaciones:
+  - { fecha: 2026-12-08, cuenta: hijoputismo_com, url: https://x.com/hijoputismo_com/status/2130287291163619681 }

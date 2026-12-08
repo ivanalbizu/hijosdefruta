@@ -1,0 +1,48 @@
+# Clip de X para /casos/sanchez-limitar-mandatos-dos-legislaturas/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper y energía del audio, 08-12-2026).
+tramos:
+  - hito: cronologia.0
+    desde: 1657.15
+    hasta: 1664.6
+    congelar: 1.5
+    lugar: Debate de candidatos a la Secretaría General
+    credito: Canal del PSOE en YouTube
+    subtitulos:
+      - { t: 0.1, texto: '¿Y eso qué significa?' }
+      - { t: 1.1, texto: 'Significa que haya una nueva ley de partidos políticos' }
+      - { t: 3.9, texto: 'que haga que haya dos solamente legislaturas', destacado: true }
+      - { t: 6.2, texto: 'a la presidencia del Gobierno.', destacado: true }
+  - hito: cronologia.1
+    documento: true
+    duracion: 7
+    lugar: Programa electoral de las generales de 2015
+    credito: PSOE, programa electoral de 2015, pág. 77
+    nota: 'El programa de 2016 lo repite (pág. 76).'
+    subtitulos:
+      - { t: 0.3, texto: 'Programa del PSOE de 2015, con Sánchez como candidato:' }
+      - { t: 2.8, texto: 'Establecer un límite de dos mandatos consecutivos', destacado: true }
+      - { t: 4.8, texto: 'para ejercer la Presidencia del Gobierno.', destacado: true }
+  - hito: cronologia.3
+    etiqueta: despues
+    documento: true
+    duracion: 7
+    zona: [170, 990]
+    lugar: Sesión de control en el Congreso
+    credito: Diario de Sesiones del Congreso, núm. 186, pág. 7
+    nota: 'Responde a Alberto Núñez Feijóo. Sánchez preside el Gobierno desde junio de 2018.'
+    subtitulos:
+      - { t: 0.3, texto: 'Habrá elecciones en 2027 y, si los españoles quieren,' }
+      - { t: 2.6, texto: 'aquí seguiremos ocho años o cuatro años más', destacado: true }
+      - { t: 4.9, texto: 'para seguir haciendo avanzar a España.' }
+  - hito: despues
+    documento: true
+    duracion: 8
+    zona: [190, 840]
+    lugar: Candidaturas a las generales
+    credito: BOE núm. 273, de 3 de noviembre de 2026
+    nota: 'Ninguna norma limita hoy los mandatos del presidente: la promesa era establecer ese límite.'
+    subtitulos:
+      - { t: 0.3, texto: 'La Junta Electoral de Madrid proclama la candidatura' }
+      - { t: 2.6, texto: 'del PSOE al Congreso para el 29 de noviembre,' }
+      - { t: 4.9, texto: 'encabezada por Pedro Sánchez.', destacado: true }
+publicaciones: []
