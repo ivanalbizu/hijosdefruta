@@ -4,7 +4,7 @@ Tercera persona del [plan de mayo de 2027](../plan-mayo-2027.md): precandidato d
 Canarias, ministro de Política Territorial y Memoria Democrática desde 11-2023 (en funciones tras el 29N),
 secretario general del PSOE canario; presidente de Canarias (2019-2023). Sin perfil ni caso propio.
 
-**Estado a 08-12-2026:** tor-05 prometedor (del PSOE); tor-01 a tor-04 débiles.
+**Estado a 08-12-2026:** tor-05 borrador (caso del PSOE); tor-02 propuesta de descarte; tor-01, tor-03 y tor-04 débiles.
 
 Ya cribados en `cerrados/gemini.md` (no se reabren): el «agujero» de 2019 y La Palma sin frase concreta (débiles);
 las mascarillas y Koldo y el caso Mediador (causas abiertas, descartados por el usuario el 17-11-2026). Tampoco se
@@ -37,7 +37,7 @@ noticias leídas enlaza a vídeo ni a fuente original.
   pidiendo lealtad o negociación discreta con el Estado que choque con lo que hacía en 2020.
 
 ### tor-02 · La Palma: «En solo un año entregaremos 600 viviendas a los afectados por el volcán» (11-07-2022)
-- **Estado:** débil
+- **Estado:** descartado (propuesta, 08-12-2026): el mismo día, el consejero Franquis desglosó las 600: «ya se han aportado 116 pisos. Habrá 186 casas modulares y de madera, y otras 325 se costean desde hace meses en la modalidad de alquiler» (RTVC); con los alquileres, la cifra cuadra. Balances oficiales del Gobierno de Canarias: 139 entregadas el 02-09-2022 y el 19-09-2022 (aniversario, Comisión Mixta), «otras 170 modulares o de madera» a corto plazo; 301 previstas antes de fin de 2022 (02-11-2022); 126 prefabricadas y 140 viviendas compradas a 22-12-2022. No hay balance de 2023 ni nota oficial del 11-07-2022, y el vídeo de RTVC no se ha localizado. «Los datos oficiales no la desmienten»
 - **Origen:** RTVC, 11-07-2022 (<https://rtvc.es/torres-en-solo-un-ano-entregaremos-600-viviendas-a-los-afectados/>)
 - **Persona / tipo propuesto:** Ángel Víctor Torres / promesa-incumplida o falsedad
 - **Antes:** 11-07-2022 · presidente de Canarias, ante los medios en la visita a las obras de las 121 viviendas
@@ -81,7 +81,7 @@ noticias leídas enlaza a vídeo ni a fuente original.
   cumplió. Débil.
 
 ### tor-05 · Completar el Estatuto de Gernika en un «plazo improrrogable de dos años» (acuerdo de investidura PSOE-PNV, 10-11-2023)
-- **Estado:** prometedor (falta la copia del acuerdo en la web de un partido)
+- **Estado:** borrador `psoe-pnv-estatuto-de-gernika-plazo-improrrogable-de-dos-anos` (08-12-2026; etiquetas PSOE y Pedro Sánchez; sin recorte del acuerdo: no hay copia en psoe.es ni en eaj-pnv.eus, solo la de El Independiente, archivada el 09-09-2024; recorte del DS 15-PL-8, pág. 20, Sánchez en la investidura: «Me reitero en el compromiso con el autogobierno vasco»)
 - **Origen:** búsqueda propia (prensa vasca y Maldita, 10-11-2023)
 - **Persona / tipo propuesto:** PSOE (firma Pedro Sánchez; Torres es el ministro de los traspasos) / promesa-incumplida
 - **Antes:** 10-11-2023 · «Acuerdo PSOE – EAJ-PNV» de investidura, pág. 2: «3. Por otra, culminar el autogobierno
