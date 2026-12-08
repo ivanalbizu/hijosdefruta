@@ -7,9 +7,8 @@ Organización del PSOE (2012-2014) y secretario general del PSCyL. Sin perfil ni
 (30-10-2024) en `psoe-rtve-mayoria-absoluta-por-decreto` y en [vida-personal.md](../vida-personal.md) (Senado,
 03-12-2024, familiares de Ayuso).
 
-**Estado a 08-12-2026:** lop-01 y lop-02 en borrador, pendientes de la revisión del usuario en `npm run dev`;
-lop-03 y lop-06 descartados, lop-04 en espera (decisiones del usuario). Audio, transcripciones y datos de REE en
-`investigacion/material/transcripciones/oscar-lopez/` (fuera de git). Siguiente persona del plan: Mónica García.
+**Estado a 08-12-2026:** lop-01 y lop-02 publicados; lop-03 y lop-06 descartados, lop-04 en espera (decisiones
+del usuario). Material borrado al publicar.
 
 Búsquedas generales (07-12-2026): web «Óscar López contradicción hemeroteca», «Óscar López Newtral Maldita
 falso», «MUFACE no subida prima», «ley de Función Pública esta legislatura», «bulo participación 28M»,
@@ -17,7 +16,7 @@ falso», «MUFACE no subida prima», «ley de Función Pública esta legislatura
 prensa crítica (El Debate, esdiario, Vozpópuli, Artículo 14); sirve de pista.
 
 ### lop-01 · RTVE: «por decreto y con la excusa de un bloqueo que no existe» (2012) y el decreto de 2024
-- **Estado:** borrador `oscar-lopez-rtve-excusa-de-un-bloqueo-que-no-existe` (08-12-2026). Al publicar: añadir «Caso relacionado» con enlace de vuelta en `psoe-rtve-mayoria-absoluta-por-decreto` (y `revisado`)
+- **Estado:** publicado `oscar-lopez-rtve-excusa-de-un-bloqueo-que-no-existe` (08-12-2026), enlazado con `psoe-rtve-mayoria-absoluta-por-decreto`
 - **Origen:** Artículo 14 (23-10-2024) y Maldita Hemeroteca (22-10-2024; la página no se deja leer, casi toda imagen)
 - **Persona / tipo propuesto:** Óscar López / cambio-de-postura
 - **Antes:** 20-04-2012 · secretario de Organización del PSOE, el día en que el Gobierno de Rajoy aprueba el
@@ -50,7 +49,7 @@ prensa crítica (El Debate, esdiario, Vozpópuli, Artículo 14); sirve de pista.
   de la pág. 3 del DS y del BOE del RDL 5/2024 en /publicar-caso.
 
 ### lop-02 · «España produjo el 60 % de su energía de forma solar» (18-03-2026)
-- **Estado:** borrador `oscar-lopez-60-por-ciento-de-su-energia-de-forma-solar` (08-12-2026)
+- **Estado:** publicado `oscar-lopez-60-por-ciento-de-su-energia-de-forma-solar` (08-12-2026)
 - **Origen:** Newtral, 20-03-2026 (la web da 403; el usuario dio el enlace al vídeo)
 - **Persona / tipo propuesto:** Óscar López / falsedad
 - **Antes:** 18-03-2026 · encuentro «Somos digitales y queremos derechos», con Yolanda Domínguez · canal
