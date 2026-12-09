@@ -115,3 +115,6 @@ Por dónde buscar, de más a menos rentable:
 | 09-12-2026 | Clavijo: registro `fc-` abierto ([candidatos/clavijo.md](candidatos/clavijo.md)); fc-01 el IGIC del 7 al 5 %, publicado (`clavijo-rebajar-el-igic-del-7-al-5`) (Diarios de Sesiones del Parlamento de Canarias, que se añaden a `/fuentes-primarias`) |
 | 09-12-2026 | Collboni (`col-`): registro abierto, col-01 y col-02 débiles. Pisarello y Baldoví: una búsqueda web general de cada uno, solo polémicas de prensa sin contradicción concreta; sin registro |
 | 09-12-2026 | Baldoví (`bal-`): registro abierto; bal-01 investigando (falta el «antes» en fuente propia) |
+| 09-12-2026 | Asirón (`asi-`): registro abierto; asi-01 los Caídos, propuesta de descarte (coherente) |
+| 09-12-2026 | Discursos de investidura municipales: el acta de la sesión constitutiva de Barcelona (17-06-2023, `ajuntament.barcelona.cat/sites/default/files/acta_cp_170623_Constitució_es.pdf`) solo resume, sin discursos; el de Collboni solo está en vídeo (betevé) y, según la prensa, sin compromisos concretos. Asi-01 descartado por el usuario |
+| 09-12-2026 | Pactos postelectorales de 2023 (paso 4), primera pasada: Collboni y los votos del PP en Barcelona, Etxebarria (PSE) y los del PP en Vitoria; en prensa no aparece ninguna frase de campaña que los rechazara (dos búsquedas). Falta una lista de pistas concretas |

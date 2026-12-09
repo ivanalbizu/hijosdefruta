@@ -64,6 +64,7 @@ vida personal o familiar de otros y a los que piden respeto para la suya, por si
 | Clavijo (plan de mayo de 2027, 09-12-2026) | **publicado: fc-01** `clavijo-rebajar-el-igic-del-7-al-5` «vamos a rebajar el IGIC en el tipo general del 7 al 5 %» (investidura de 2023, DS 11L/3) frente a «no hemos bajado el tipo general» (DS 11L/71, 25-03-2025); el 7 % sigue en la Ley 4/2012 |
 | Collboni (plan de mayo de 2027, 09-12-2026) | débiles: col-01 «no pactarem ni per activa ni per passiva amb ERC» (es de 06-2019, investidura de aquel mandato; los acuerdos con ERC son de 2024-2025), col-02 la reserva del 30 % (la tumban los votos del pleno) |
 | Baldoví (plan de mayo de 2027, 09-12-2026) | débil: bal-01 «dejaremos de apoyarles» si no cumple con la financiación (04-2022, solo prensa) frente a «contará con nuestro voto» en los presupuestos de 2023 (DSCD-14-PL-218) |
+| Asirón (plan de mayo de 2027, 09-12-2026) | descartado (decisión del usuario, 09-12-2026): asi-01 los Caídos (su línea fue siempre la resignificación, no el derribo) |
 
 Descartados: usr-02 (Airbnb «no paga impuestos», exageración de mitin), usr-04 (dentista municipal) y usr-11 (Barbón y Rajoy: situaciones no equiparables), por decisión del usuario; wild-03, porque la frase resultó cierta en la fuente primaria, y wild-12, wild-13 y wild-14, porque las cifras oficiales no los desmienten. Los débiles tienen anotado qué falta para que dejen de serlo.
 
@@ -116,5 +117,6 @@ cerrados (descartados, publicados, duplicados…) pasan a [candidatos/cerrados/]
 | [clavijo.md](candidatos/clavijo.md) | Fernando Clavijo, presidente de Canarias (CC) (plan de mayo de 2027, 09-12-2026) | fc- |
 | [collboni.md](candidatos/collboni.md) | Jaume Collboni, alcalde de Barcelona (plan de mayo de 2027, 09-12-2026) | col- |
 | [baldovi.md](candidatos/baldovi.md) | Joan Baldoví, síndic de Compromís (plan de mayo de 2027, 09-12-2026) | bal- |
+| [asiron.md](candidatos/asiron.md) | Joseba Asirón, alcalde de Pamplona (plan de mayo de 2027, 09-12-2026) | asi- |
 
 Un origen nuevo va en un archivo nuevo de esta carpeta y una fila en esta tabla y en el resumen.
