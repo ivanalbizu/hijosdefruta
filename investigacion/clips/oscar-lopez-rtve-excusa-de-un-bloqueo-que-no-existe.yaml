@@ -1,0 +1,47 @@
+# Clip de X para /casos/oscar-lopez-rtve-excusa-de-un-bloqueo-que-no-existe/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper y energía del audio, 09-12-2026).
+tramos:
+  - hito: antes
+    desde: 62.2
+    hasta: 84.45
+    congelar: 1.5
+    lugar: Declaración en vídeo del PSOE
+    credito: Canal del PSOE en YouTube
+    nota: 'Contra el Real Decreto-ley 15/2012 del Gobierno del PP: sin dos tercios, el Consejo de RTVE se elegiría por mayoría absoluta.'
+    subtitulos:
+      - { t: 0.3, texto: 'Y en el día de hoy,' }
+      - { t: 1.1, texto: 'el Gobierno de España, insisto,' }
+      - { t: 2.8, texto: 'por decreto y denunciando un bloqueo que no existía,', destacado: true }
+      - { t: 5.9, texto: 'porque sencillamente no estaba bloqueado esa negociación,' }
+      - { t: 9.7, texto: 'anuncia algo que es gravísimo' }
+      - { t: 11.1, texto: 'y que es, desde luego, un deterioro' }
+      - { t: 12.7, texto: 'de la calidad democrática de este país,' }
+      - { t: 14.3, texto: 'como que es, con un precedente además' }
+      - { t: 16.8, texto: 'muy negativo para otros órganos,' }
+      - { t: 19.1, texto: 'y es rebajar la mayoría en el Parlamento', destacado: true }
+      - { t: 20.9, texto: 'para no tener que contar con la oposición.', destacado: true }
+  - hito: cronologia.1
+    etiqueta: despues
+    documento: true
+    duracion: 7
+    zona: [215, 975]
+    lugar: Consejo de Ministros
+    credito: BOE núm. 256, de 23 de octubre de 2024, Real Decreto-ley 5/2024
+    nota: 'En 2012 y en 2024, el mismo mecanismo: dos tercios y, si no se alcanzan, mayoría absoluta.'
+    subtitulos:
+      - { t: 0.3, texto: 'Real Decreto-ley 5/2024, del ministro Óscar López:' }
+      - { t: 2.6, texto: 'si no hay dos tercios, en segunda vuelta', destacado: true }
+      - { t: 4.6, texto: 'basta la mayoría absoluta para elegir el Consejo de RTVE.', destacado: true }
+  - hito: despues
+    documento: true
+    duracion: 7
+    zona: [100, 1060]
+    lugar: Pleno del Congreso
+    credito: Diario de Sesiones del Congreso, núm. 76
+    nota: 'López sostiene que en 2024 el bloqueo era real: seis consejeros estaban por elegir.'
+    subtitulos:
+      - { t: 0.3, texto: 'El porqué: sencillamente,' }
+      - { t: 1.8, texto: 'para desbloquear el Consejo de Administración', destacado: true }
+      - { t: 3.7, texto: 'de Radiotelevisión Española,', destacado: true }
+      - { t: 5.0, texto: 'para que no estemos en televisión cinco años con bloqueo,' }
+publicaciones: []

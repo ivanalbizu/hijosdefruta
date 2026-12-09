@@ -1,0 +1,40 @@
+# Clip de X para /casos/rodriguez-hucha-pensiones-60000-millones-para-los-bancos/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper y energía del audio, 09-12-2026).
+tramos:
+  - hito: cronologia.1
+    documento: true
+    duracion: 9
+    lugar: Crisis financiera y bancaria, 2008-2014
+    credito: Banco de España, nota informativa
+    nota: 'Ni el FROB ni el Fondo de Garantía de Depósitos, que nutren las propias entidades, son la hucha de las pensiones.'
+    subtitulos:
+      - { t: 0.3, texto: 'El Banco de España cifra el apoyo neto' }
+      - { t: 2.4, texto: 'al sistema financiero en 60 613 millones:', destacado: true }
+      - { t: 4.8, texto: '39 542 del FROB y 21 071 del Fondo de Garantía de Depósitos.', destacado: true }
+  - hito: antes
+    documento: true
+    duracion: 9
+    zona: [20, 835]
+    lugar: Informe a las Cortes Generales
+    credito: Seguridad Social, informe del Fondo de Reserva de 2025
+    nota: 'Ley 28/2003, art. 4: el Fondo se destina «con carácter exclusivo» a las pensiones contributivas.'
+    subtitulos:
+      - { t: 0.3, texto: 'Fondo de Reserva, la hucha de las pensiones:' }
+      - { t: 2.6, texto: 'de 2012 a 2019 se sacaron 80 337 millones', destacado: true }
+      - { t: 5.2, texto: 'para pagar pensiones, el único destino que permite la ley.', destacado: true }
+  - hito: despues
+    desde: 2733.2
+    hasta: 2749.15
+    congelar: 1.0
+    lugar: Mitin del PSC en Girona
+    credito: Canal del PSC en YouTube
+    nota: 'Lo dice al comparar el impuesto a la banca que propone Sánchez para vivienda con lo que hizo el PP en la anterior crisis.'
+    subtitulos:
+      - { t: 0.2, texto: '¿Qué hizo el Partido Popular?' }
+      - { t: 3.4, texto: 'Esquilmó 60.000 millones', destacado: true }
+      - { t: 5.9, texto: 'de la hucha de las pensiones', destacado: true }
+      - { t: 7.2, texto: 'para dárselo a los bancos', destacado: true }
+      - { t: 8.7, texto: 'y desahuciar a la gente.' }
+      - { t: 11.2, texto: '60.000 millones para salvar a la banca' }
+      - { t: 14.2, texto: 'y desahuciar a la gente.' }
+publicaciones: []

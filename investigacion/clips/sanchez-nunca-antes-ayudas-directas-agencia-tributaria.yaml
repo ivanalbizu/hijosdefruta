@@ -1,0 +1,29 @@
+# Clip de X para /casos/sanchez-nunca-antes-ayudas-directas-agencia-tributaria/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper y energía del audio, 09-12-2026).
+tramos:
+  - hito: cronologia.0
+    documento: true
+    duracion: 10
+    zona: [160, 975]
+    lugar: Medidas por la subida de los carburantes
+    credito: BOE de 30 de marzo de 2022, Real Decreto-ley 6/2022, art. 25
+    nota: 'En mayo de 2022, Hacienda informó de que la Agencia Tributaria ya había abonado casi 250 millones.'
+    subtitulos:
+      - { t: 0.3, texto: 'Real Decreto-ley 6/2022:' }
+      - { t: 1.8, texto: 'línea de ayudas directas a empresas y profesionales', destacado: true }
+      - { t: 4.4, texto: 'por la subida de los carburantes: 450 millones.' }
+      - { t: 6.8, texto: 'Las tramita y las paga la Agencia Tributaria.', destacado: true }
+  - hito: despues
+    desde: 940.0
+    hasta: 952.5
+    congelar: 1.0
+    lugar: Rueda de prensa en Valencia
+    credito: Canal de La Moncloa en YouTube
+    nota: 'Sobre las ayudas de la dana. Las de 2022 respondían a la subida de los carburantes tras la invasión de Ucrania.'
+    subtitulos:
+      - { t: 0.2, texto: 'Pero nunca, nunca antes', destacado: true }
+      - { t: 2.1, texto: 'se habían dado ayudas directas', destacado: true }
+      - { t: 4.3, texto: 'por parte de la Agencia Tributaria.', destacado: true }
+      - { t: 6.7, texto: 'Bueno, pues se han dado ya 291 millones de euros' }
+      - { t: 10.3, texto: 'a empresas y autónomos.' }
+publicaciones: []
