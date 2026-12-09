@@ -62,6 +62,8 @@ vida personal o familiar de otros y a los que piden respeto para la suya, por si
 | Reyes Maroto, Carolina Darias y García-Page (plan de mayo de 2027, 08-12-2026) | débil: rm-01 la Ley de Industria «en breve» (sin cita literal con plazo); descartado: rm-02 Bildu (opinión); investigando: cd-01 «mil viviendas de alquiler social» (331 «impulsadas» en 03-2026; falta el programa de 2023); **publicado: gp-01** `garcia-page-limitacion-de-mandatos-por-principio-propio` García-Page y la limitación de mandatos («yo por principio propio además creo en ello», investidura de 2015, frente a su supresión con el PP en 2019 y el tercer mandato de 2023; todo en los Diarios de Sesiones de las Cortes de CLM) |
 | Barbón y Chivite (plan de mayo de 2027, 09-12-2026) | descartados (decisión del usuario, 09-12-2026): bar-01 la financiación singular (coherente: la rechazó en 2024 y Asturias votó en contra en 07-2026), chv-01 «no gobernar con Bildu» (lo cumplió; pactar presupuestos no lo contradice); descartado: chv-02 Tráfico (traspasado en 04-2023, en plazo); débil: bar-02 la ley LGTBI «en los próximos meses» (investidura de 2023; aprobada en 10-2026); por investigar en 04-2027: bar-03 leyes de Educación, Servicios Sociales y LOITA |
 | Clavijo (plan de mayo de 2027, 09-12-2026) | **publicado: fc-01** `clavijo-rebajar-el-igic-del-7-al-5` «vamos a rebajar el IGIC en el tipo general del 7 al 5 %» (investidura de 2023, DS 11L/3) frente a «no hemos bajado el tipo general» (DS 11L/71, 25-03-2025); el 7 % sigue en la Ley 4/2012 |
+| Collboni (plan de mayo de 2027, 09-12-2026) | débiles: col-01 «no pactarem ni per activa ni per passiva amb ERC» (es de 06-2019, investidura de aquel mandato; los acuerdos con ERC son de 2024-2025), col-02 la reserva del 30 % (la tumban los votos del pleno) |
+| Baldoví (plan de mayo de 2027, 09-12-2026) | débil: bal-01 «dejaremos de apoyarles» si no cumple con la financiación (04-2022, solo prensa) frente a «contará con nuestro voto» en los presupuestos de 2023 (DSCD-14-PL-218) |
 
 Descartados: usr-02 (Airbnb «no paga impuestos», exageración de mitin), usr-04 (dentista municipal) y usr-11 (Barbón y Rajoy: situaciones no equiparables), por decisión del usuario; wild-03, porque la frase resultó cierta en la fuente primaria, y wild-12, wild-13 y wild-14, porque las cifras oficiales no los desmienten. Los débiles tienen anotado qué falta para que dejen de serlo.
 
@@ -112,5 +114,7 @@ cerrados (descartados, publicados, duplicados…) pasan a [candidatos/cerrados/]
 | [barbon.md](candidatos/barbon.md) | Adrián Barbón, presidente de Asturias (plan de mayo de 2027, 09-12-2026) | bar- |
 | [chivite.md](candidatos/chivite.md) | María Chivite, presidenta de Navarra (plan de mayo de 2027, 09-12-2026) | chv- |
 | [clavijo.md](candidatos/clavijo.md) | Fernando Clavijo, presidente de Canarias (CC) (plan de mayo de 2027, 09-12-2026) | fc- |
+| [collboni.md](candidatos/collboni.md) | Jaume Collboni, alcalde de Barcelona (plan de mayo de 2027, 09-12-2026) | col- |
+| [baldovi.md](candidatos/baldovi.md) | Joan Baldoví, síndic de Compromís (plan de mayo de 2027, 09-12-2026) | bal- |
 
 Un origen nuevo va en un archivo nuevo de esta carpeta y una fila en esta tabla y en el resumen.
