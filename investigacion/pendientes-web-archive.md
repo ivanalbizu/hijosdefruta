@@ -42,3 +42,21 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
   - casos: sanchez-medalla-de-honor-al-gobierno-de-israel
   - fuente y recorte del hito del 30-04-2024 (3 052 376 bytes, SHA-256 05ead7dbe15f168b7c56d13150dc9f32a3e2b29d72f32efd126a566e463baeda); la copia `20261127103102` está truncada (2 795 892 bytes). Volver a guardar desde el navegador otro día: el 27-11-2026 el usuario lo intentó y Web Archive devolvió la misma captura truncada del día. Alternativa: archive.ph y, cuando esté completa, poner su fecha en `archivo` del caso.
   - guardar: https://web.archive.org/save/https://transparencia.madrid.es/UnidadesDescentralizadas/UDCPleno/Actividad/Pleno/2024/2024-04-30/AC_PO_30_04_24.pdf
+- [ ] https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno11/pdf/051.pdf
+  - casos: garcia-page-ley-de-tiempos-maximos-primer-semestre-del-2024 (después, fuente y recorte); publicado el 09-12-2026
+  - el guardado con curl da 520 y desde el navegador 429 (límite de peticiones, 09-12-2026): reintentar otro día. SHA-256 del PDF descargado el 09-12-2026: ea7ecac9b9e0e34d51ac147c29d2a999e1a48e91a434bdc5efcb570d928d6d44.
+- [ ] https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno11/pdf/067.pdf
+  - casos: garcia-page-ley-de-tiempos-maximos-primer-semestre-del-2024 (hito del 18-06-2026, fuente y recorte); publicado el 09-12-2026
+  - el guardado con curl da 520 y desde el navegador 429 (límite de peticiones, 09-12-2026): reintentar otro día. SHA-256 del PDF descargado el 09-12-2026: 172d042795fe6c3e32261a3af7661cddfd9695a9b143d427081710c868aad49b.
+- [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11002.pdf
+  - casos: chivite-proyecto-de-ley-foral-de-salud-antes-de-2025 (antes, fuente y recorte); publicado el 09-12-2026
+  - el guardado con curl da 520 y desde el navegador 429 (límite de peticiones, 09-12-2026): reintentar otro día. SHA-256 del PDF descargado el 09-12-2026: 5844d9560eb9bcbfb16dfc067f8e1ecd81c51dd8ad9ea2d449a6e18d8fdfc143.
+- [ ] https://parlamentodenavarra.es/sites/default/files/boletines/B2026106.pdf
+  - casos: chivite-proyecto-de-ley-foral-de-salud-antes-de-2025 (después, fuente y recorte); publicado el 09-12-2026
+  - el guardado con curl da 520 y desde el navegador 429 (límite de peticiones, 09-12-2026): reintentar otro día. SHA-256 del PDF descargado el 09-12-2026: a0d85b5f650a62c2d86bb32a4f871574b2da0a94484a390bb67d6eff75fd6d7c.
+- [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11040.pdf
+  - casos: chivite-proyecto-de-ley-foral-de-salud-antes-de-2025 (hito del 12-09-2024, fuente y recorte); publicado el 09-12-2026
+  - el guardado con curl da 520 y desde el navegador 429 (límite de peticiones, 09-12-2026): reintentar otro día. SHA-256 del PDF descargado el 09-12-2026: e6013260857f7b8efbf0a50ac092968660bfd4d642be308556b252b860dae36f.
+- [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11091.pdf
+  - casos: chivite-proyecto-de-ley-foral-de-salud-antes-de-2025 (hito del 29-01-2026, fuente y recorte); publicado el 09-12-2026
+  - el guardado con curl da 520 y desde el navegador 429 (límite de peticiones, 09-12-2026): reintentar otro día. SHA-256 del PDF descargado el 09-12-2026: a65bfffc300ec4ed53680b92bd57b8bcf72ebb27c90927714479a81f524935a9.

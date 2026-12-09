@@ -55,3 +55,87 @@ opte a la Secretaría General (decisión del usuario, 07-12-2026).
   el tercer mandato. No toca causas judiciales ni la sucesión del PSOE: se puede publicar ya (decisión del 07-12-2026).
   Falta: perfil de García-Page (imagen de Wikimedia Commons), recortes de las págs. 23 (2015), 94 (2018), 10 (2019) y
   64 (2023). Si en 2027 se presenta a un cuarto mandato, añadir el hito.
+
+## Investidura de 2023: compromisos con plazo (09-12-2026)
+
+Vía «programas e investiduras de 2023 de quien gobierna» del plan de mayo de 2027. Page gobierna con mayoría
+absoluta desde 2019: un compromiso con plazo que no se cumple no tiene la excusa de los socios. Discurso de investidura
+del 05-07-2023 (DS XI, núm. 2, págs. 2-24) leído entero buscando plazos («antes de», «primer semestre», «en 2024»,
+«esta legislatura»…). Con plazo, solo dos: la ley de tiempos máximos (gp-02) y la iniciativa de convergencia fiscal
+(gp-03). Sin plazo (gem-12: no hay caso; mirar en 04-2027, al cerrar la legislatura): nuevas leyes de industria, de
+universidades, de formación profesional, de cooperación internacional, de accesibilidad y de garantía de suministro
+eléctrico; 20 000 usuarios más de teleasistencia y 200 000 m² de techos solares en cuatro años; el plan de 10 000
+viviendas. Para el «después» se descargaron los 75 plenos de la XI legislatura (hasta el núm. 75, 12-11-2026; lista con
+POST a `cdiario.php`) y se buscaron con `pdftexto.mjs --todo`.
+
+### gp-02 · La ley de garantía de tiempos máximos «en el primer semestre del 2024, como muy tarde»
+- **Estado:** publicado `garcia-page-ley-de-tiempos-maximos-primer-semestre-del-2024` (09-12-2026). Buscador de iniciativas de las Cortes (Chrome, 09-12-2026, XI, texto «Proyecto de Ley», todas las páginas): 18 proyectos, 11/PL-00001 a 11/PL-00014 más presupuestos; ninguno de garantías ni de tiempos máximos («tiempos máximos» y «Garantías de Atención Especializada» sin resultados). Pendiente: copias de los DS 51 y 67 (pendientes-web-archive; Web Archive dio 429 también desde el navegador); el plan normativo de 2026, sin localizar (no hace falta para el caso)
+- **Origen:** lectura de la investidura de 2023 (09-12-2026)
+- **Persona / tipo propuesto:** Emiliano García-Page / promesa incumplida. Etiquetas: García-Page, PSOE.
+- **Antes:** 05-07-2023 · investidura, DS XI, núm. 2, **pág. 13** (https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno11/pdf/002.pdf;
+  copia https://web.archive.org/web/20230815150208/https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno11/pdf/002.pdf,
+  la misma de gp-01; SHA-256 d0e92bbcd59970e2…, idéntica): «Esto, créanme que el mejor homenaje que podemos hacer es
+  establecerlo, y para establecer, además, una garantía y un listón que nos vincula a nosotros mismos, plantear que lo
+  vamos a hacer en los primeros meses de la legislatura, la ley de garantía de tiempos máximos, en el primer semestre
+  del 2024, como muy tarde.»
+- **Después:**
+  - Planes anuales normativos de la Junta: el de 2024 (Consejo de Gobierno, 05-12-2023) y el de 2025 (17-12-2024)
+    incluyen, en la Consejería de Sanidad, el «Proyecto de ley de Garantías de Atención Especializada de Castilla-La
+    Mancha» (pág. 4 de los dos). Las URL originales dan 404 (09-12-2026); copias:
+    https://web.archive.org/web/20240527090640/https://www.castillalamancha.es/sites/default/files/documentos/pdf/20231205/plan_anual_normativo_jccm_2024.pdf
+    (SHA-256 6b6dcd7cb3f0253a…) y
+    https://web.archive.org/web/20250917034204/https://www.castillalamancha.es/sites/default/files/documentos/pdf/20241217/plan_anual_normativo_jccm_2025.pdf
+    (SHA-256 39deddf909a5b22e…). El de 2025 también está en el portal de transparencia
+    (`transparencia.castillalamancha.es/sites/default/files/2026-05/17_Plan Anual Normativo JCCM 2025.docx.pdf`). El
+    plan de 2026 (Acuerdo de 09-12-2025) no se ha localizado; según el PP (DS XI, núm. 67, pág. 5), no la incluye.
+  - 16-10-2025 · Debate sobre el estado de la región, DS XI, núm. 51, **pág. 25** (https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno11/pdf/051.pdf;
+    SHA-256 ea7ecac9b9e0e34d…; sin copia en Web Archive: `save` da 520), discurso de Page: «Y queremos también plantear
+    —probablemente sea en la última parte del 2026, cuando nos dé tiempo a tener la ley— la Ley de Tiempos, nunca mejor
+    dicho, de Tiempos Máximos. En realidad, con ley o sin ley, prácticamente los tiempos que queremos regular están
+    cumpliéndose, y en algunos casos incluso se superan. Pero queremos establecer esa garantía, y la tendremos en todo
+    caso dentro de la legislatura, como comprometimos.»
+  - Hecho: en los 75 plenos de la XI legislatura (hasta el 12-11-2026) no hay proyecto de ley de tiempos máximos ni de
+    garantías de atención especializada; solo reproches de la oposición (DS 10, 14, 21, 28, 29, 30, 51, 54, 56, 59, 62,
+    66 y 67). Del 068 al 075 (07 a 11-2026), ninguna mención.
+- **Justificación del político:** la suya del 16-10-2025 («con ley o sin ley, prácticamente los tiempos que queremos
+  regular están cumpliéndose»). El 18-06-2026, ante la acusación del PP de que el Gobierno había renunciado a la ley
+  (por unas declaraciones del consejero de Sanidad del 09-06-2026 que solo constan en prensa), el diputado socialista
+  Ángel Tomás Godoy (DS XI, núm. 67, pág. 8; SHA-256 172d042795fe6c3e…; sin copia en Web Archive): «el Gobierno de
+  Castilla-La Mancha no ha renunciado a traer la Ley de Garantías. Lo que ha hecho o lo que ha dicho es que va a intentar
+  que esa Ley de Garantías esté en consonancia con la que se está desarrollando en otras comunidades autónomas».
+- **Cronología:** 25-04-2023, un mes antes de las autonómicas, el Consejo de Gobierno «toma conocimiento» del
+  anteproyecto (nota de la Junta: https://www.castillalamancha.es/actualidad/notasdeprensa/el-consejo-de-gobierno-toma-conocimiento-del-anteproyecto-de-ley-de-garantias-de-tiempos-maximos-de;
+  180 días para operaciones, 60 para consultas, 30 para pruebas). La oposición dice que ya iba en los programas de 2015
+  y 2019 (DS 67, pág. 5): sin comprobar, no se usa.
+- **Búsquedas:** investidura y 75 plenos de la XI (arriba); planes normativos de 2024, 2025 y la modificación de 2026
+  (`transparencia…/2026-05/21_1ª Res DG Coordinación- Modificación Plan Anual Normativo 2026_0.pdf`: no la menciona);
+  web, dos búsquedas (la prensa de 06-2025 sitúa la ley «a finales de este año o principios de 2026»; la de 06-2026 recoge
+  la acusación del PP y la negativa del PSOE). Buscador de iniciativas de las Cortes (`/kiniciativas`): aplicación
+  JavaScript (`/kiniciativas/do/form` y `do/search` piden la sesión del navegador; con curl, «411 Invalid Request»); Chrome
+  no conectado el 09-12-2026: pendiente.
+- **Notas / veredicto:** promesa con plazo explícito, en su voz y en el Diario de Sesiones; el plazo venció hace dos
+  años y medio y él mismo lo aplazó a «la última parte del 2026». No se usa la «renuncia» (la niega el PSOE). Matiz: la
+  legislatura acaba en 05-2027 y «la tendremos en todo caso dentro de la legislatura» sigue abierto: si llega un proyecto
+  antes de la disolución, se añade como hito; el incumplimiento del plazo de 2024 no cambia. Antes de publicar: buscar
+  el plan normativo de 2026 y la lista de proyectos de ley de la XI en las Cortes (Chrome, `/kiniciativas`) para
+  afirmar que no ha entrado ninguno; recortes de las págs. 13 (2023) y 25 (2025); copias de los DS 51 y 67 en Web
+  Archive desde el navegador (pendientes-web-archive). Momento: ya (el plazo venció) o en 04-2027 con el cierre.
+
+### gp-03 · «Antes de un año vamos a plantear una iniciativa legislativa para la convergencia fiscal»
+- **Estado:** débil
+- **Origen:** lectura de la investidura de 2023 (09-12-2026)
+- **Persona / tipo propuesto:** Emiliano García-Page / promesa incumplida
+- **Antes:** 05-07-2023 · investidura, DS XI, núm. 2, **págs. 10-11**: «renuevo mi compromiso de plantear una… Además, lo
+  haremos en el primero o en el segundo período de sesiones […]. Pero antes de un año vamos a plantear una iniciativa
+  legislativa para la convergencia fiscal».
+- **Después:** 15-10-2024 · Debate sobre el estado de la región, DS XI, núm. 30, **pág. 16**: «vamos
+  a avanzar en el camino de la armonización fiscal […] vamos a plantear este documento en los próximos tres meses, lo
+  vamos a plantear además también en la Conferencia de presidentes y lo queremos hacer llegar al Gobierno como
+  documento». En 2025 y 2026 el Gobierno regional pide que el Estado apruebe una ley de armonización fiscal (DS 47,
+  68).
+- **Justificación del político:** —
+- **Búsquedas:** «convergencia fiscal» y «armonización fiscal» en los 75 plenos de la XI.
+- **Notas / veredicto:** débil: «plantear una iniciativa legislativa» admite un documento o una propuesta al Gobierno
+  central, y en 2024 habla de un «documento»; no consta que las Cortes tramitaran una proposición de ley ante el
+  Congreso (art. 87.2 de la Constitución). Faltaría: comprobar en el buscador de iniciativas que no hubo proposición de
+  ley y si el «documento» llegó a la Conferencia de Presidentes.
