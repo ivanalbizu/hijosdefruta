@@ -1,0 +1,39 @@
+# Clip de X para /casos/saiz-con-total-discrecion-frente-al-oscurantismo-de-pp-y-vox/
+# (npm run clip -- saiz-con-total-discrecion-frente-al-oscurantismo-de-pp-y-vox)
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper, 09-12-2026).
+# El directo del 09-12 no se deja descargar por tramos (salía vacío): el tramo de fuentes/ se cortó
+# del vídeo completo con ffmpeg.
+tramos:
+  - hito: antes
+    desde: 2212.4
+    hasta: 2229.5
+    lugar: Rueda de prensa del Consejo de Ministros
+    credito: Canal de La Moncloa en YouTube
+    nota: Responde a una pregunta por las reuniones entre Pedro Sánchez y Oriol Junqueras
+    subtitulos:
+      - { t: 0.3, texto: 'Y eso siempre lleva detrás' }
+      - { t: 1.6, texto: 'un trabajo ingente de diálogo,' }
+      - { t: 4.6, texto: 'de escucha, de aportaciones,' }
+      - { t: 6.4, texto: 'de negociación...' }
+      - { t: 7.5, texto: 'Muchísimas veces, como suelo decir,' }
+      - { t: 9.2, texto: 'con total discreción', destacado: true }
+      - { t: 10.2, texto: 'para que luego, con total transparencia también,' }
+      - { t: 13.5, texto: 'cuando se alcanzan los acuerdos,', destacado: true }
+      - { t: 15.3, texto: 'se cuentan a la ciudadanía.', destacado: true }
+  - hito: despues
+    desde: 421.0
+    hasta: 439.8
+    lugar: Rueda de prensa del Consejo de Ministros
+    credito: Canal de La Moncloa en YouTube
+    nota: Sobre la negociación entre PP y Vox para formar gobierno, tras las elecciones generales del 29 de noviembre
+    congelar: 1.5
+    subtitulos:
+      - { t: 0.3, texto: 'Estamos hablando de dos formaciones políticas' }
+      - { t: 2.9, texto: 'que, de una manera absolutamente poco transparente,' }
+      - { t: 7.4, texto: 'hablaban de luz y taquígrafos.' }
+      - { t: 9.6, texto: 'No conocemos ni qué derechos' }
+      - { t: 12.0, texto: 'están poniendo en venta' }
+      - { t: 13.6, texto: 'de los españoles y de las españolas,' }
+      - { t: 15.6, texto: 'ni qué están negociando,', destacado: true }
+      - { t: 17.1, texto: 'ni quién está negociando.', destacado: true }
+publicaciones: []
