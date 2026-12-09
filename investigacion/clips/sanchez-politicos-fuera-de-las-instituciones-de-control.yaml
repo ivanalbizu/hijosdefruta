@@ -39,4 +39,5 @@ tramos:
       - { t: 0.3, texto: 'A propuesta del Gobierno, el Rey nombra' }
       - { t: 2.6, texto: 'magistrado del Constitucional a Juan Carlos Campo,', destacado: true }
       - { t: 5.0, texto: 'ministro de Justicia de Sánchez hasta julio de 2021.', destacado: true }
-publicaciones: []
+publicaciones:
+  - { fecha: 2026-12-09, cuenta: hijoputismo_com, url: https://x.com/hijoputismo_com/status/2130577854102483247 }

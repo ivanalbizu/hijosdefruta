@@ -142,9 +142,14 @@ En la respuesta al usuario, junto a la ruta del vídeo:
   ante el Consell Nacional del PSC, en 2021 y en 2023.» Sin «mentira», sin ironía ni adjetivos.
 - **Respuesta propia** al tuit con el enlace al caso (`https://hijoputismo.com/casos/<slug>/`): X
   penaliza los enlaces en el tuit principal.
+- Añade el clip al final del calendario privado del usuario, `investigacion/material/clips/calendario.md`
+  (fuera de git: no lo saques de ahí ni lo incluyas en commits), con su día, el tuit y la respuesta,
+  alternando personas y temas. Cuando el usuario pregunte qué le toca publicar, la respuesta está ahí.
 - Si el usuario lo publica, anótalo en `publicaciones` del guion
-  (`{ fecha, cuenta: hijoputismo_com, url }`) para no repetirlo y para medirlo después.
+  (`{ fecha, cuenta: hijoputismo_com, url }`) para no repetirlo y para medirlo después, y márcalo como
+  publicado en el calendario, con el enlace al tuit.
 
 ## 6. Commit
 
-Si el usuario lo pide: solo el guion (`investigacion/clips/<slug>.yaml`); los vídeos están fuera de git.
+Si el usuario lo pide: solo el guion (`investigacion/clips/<slug>.yaml`); los vídeos y el calendario están
+fuera de git.
