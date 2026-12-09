@@ -110,3 +110,6 @@ Por dónde buscar, de más a menos rentable:
 | 08-12-2026 | Mónica García: mg-07 como hito del caso de la huelga; mg-03 descartado; la Asamblea de 09-2022 a 03-2023 revisada sin más casos |
 | 08-12-2026 | Ángel Víctor Torres: registro `tor-` abierto ([candidatos/angel-victor-torres.md](candidatos/angel-victor-torres.md)); tor-05 el Estatuto de Gernika en dos años (acuerdo PSOE-PNV), prometedor pero del PSOE; tor-02 La Palma, débil (solo prensa) |
 | 08-12-2026 | Reyes Maroto (`rm-`), Carolina Darias (`cd-`) y García-Page (`gp-`): registros abiertos; rm-01 débil, cd-01 investigando; gp-01 publicado con perfil de García-Page (Page y la limitación de mandatos, Diarios de Sesiones de las Cortes de CLM, que se añaden a `/fuentes-primarias`) |
+| 09-12-2026 | Barbón (`bar-`) y Chivite (`chv-`): registros abiertos; sin caso en la primera pasada (bar-01 y chv-01, propuestas de descarte; chv-02 descartado); bar-02 por investigar |
+| 09-12-2026 | Barbón: bar-01 y chv-01 descartados por el usuario; bar-02 (ley LGTBI) débil; bar-03 (Educación, Servicios Sociales, LOITA) a revisar en 04-2027 |
+| 09-12-2026 | Clavijo: registro `fc-` abierto ([candidatos/clavijo.md](candidatos/clavijo.md)); fc-01 el IGIC del 7 al 5 %, publicado (`clavijo-rebajar-el-igic-del-7-al-5`) (Diarios de Sesiones del Parlamento de Canarias, que se añaden a `/fuentes-primarias`) |
