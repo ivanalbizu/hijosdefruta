@@ -8,7 +8,7 @@ Organización del PSOE (2012-2014) y secretario general del PSCyL. Sin perfil ni
 03-12-2024, familiares de Ayuso).
 
 **Estado a 10-12-2026:** lop-01 y lop-02 publicados; lop-03 y lop-06 descartados, lop-04 en espera (decisiones
-del usuario). lop-11 (cita previa) y lop-08 (participación en Salamanca y Vallecas) en borrador; lop-05 débil; lop-07 y lop-10 descartados y lop-09 en espera (decisiones del usuario,
+del usuario). lop-11 (cita previa) y lop-08 (participación en Salamanca y Vallecas) publicados; lop-05 débil; lop-07 y lop-10 descartados y lop-09 en espera (decisiones del usuario,
 10-12-2026). Material borrado al publicar.
 
 Búsquedas generales (07-12-2026): web «Óscar López contradicción hemeroteca», «Óscar López Newtral Maldita
@@ -134,7 +134,7 @@ prensa crítica (El Debate, esdiario, Vozpópuli, Artículo 14); sirve de pista.
   transformación de la Administración y la cita previa (lop-11).
 
 ### lop-08 · «85 % de participación en el barrio de Salamanca y 48 % en Vallecas» (05-12-2024)
-- **Estado:** borrador (10-12-2026): `oscar-lopez-85-por-ciento-en-salamanca-48-en-vallecas`, con el directo de El Debate (decisión del usuario); transcripción y tramo confirmados por el usuario
+- **Estado:** publicado (10-12-2026): `oscar-lopez-85-por-ciento-en-salamanca-48-en-vallecas`, con el directo de El Debate (decisión del usuario); transcripción y tramo confirmados por el usuario
 - **Origen:** Vozpópuli («Actualizado: 15/12/2024»), que lo sitúa en Getafe: es Vallecas
 - **Persona / tipo propuesto:** Óscar López / falsedad
 - **Antes:** 05-12-2024 · rueda de prensa al presentar su candidatura a secretario general del PSOE-M, en
@@ -195,7 +195,7 @@ prensa crítica (El Debate, esdiario, Vozpópuli, Artículo 14); sirve de pista.
   (rueda de prensa del PSOE) y el Gobierno en funciones rechace comparecer.
 
 ### lop-11 · La cita previa obligatoria: «en la ley para la transformación de la Administración […] está la eliminación» (31-01-2025)
-- **Estado:** borrador (10-12-2026): `oscar-lopez-cita-previa-obligatoria-al-consejo-de-ministros-este-ano`, con seis recortes; copias de los DS del Senado guardadas por el usuario (284: `20261210150845`; 626: `20261210150919`), comprobadas (SHA-256 y %%EOF)
+- **Estado:** publicado (10-12-2026): `oscar-lopez-cita-previa-obligatoria-al-consejo-de-ministros-este-ano`, con seis recortes; copias de los DS del Senado guardadas por el usuario (284: `20261210150845`; 626: `20261210150919`), comprobadas (SHA-256 y %%EOF)
 - **Origen:** búsqueda propia, al revisar lop-07
 - **Persona / tipo propuesto:** Óscar López / promesa-incumplida
 - **Antes:** 18-12-2024 · DSCD-15-CO-247, pág. 4: «Presentando, por ejemplo, una ley para la transformación de la
