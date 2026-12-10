@@ -6,7 +6,7 @@ de Más Madrid y líder de la oposición en la Asamblea de Madrid (2019-2023) y 
 `monica-garcia` y `mas-madrid` creados el 08-12-2026. Etiqueta de partido en sus casos: Sumar (decisión del usuario, 08-12-2026); el perfil
 de la persona lleva `partido: mas-madrid`.
 
-**Estado a 10-12-2026:** mg-01 publicado (con mg-07 como hito); mg-06 investigando (queda la XI legislatura, en otra tanda); mg-02, mg-03 y mg-08 descartados por el usuario; mg-04 y mg-05 por investigar.
+**Estado a 10-12-2026:** mg-01 publicado (con mg-07 como hito); mg-09 (Estatuto Marco «en el presente año») y mg-10 (plazas PIR y de medicina de familia) prometedores; mg-05 (Illa «no puede ser ministro y candidato a la vez») y mg-06 investigando (la XI legislatura, en otra tanda; de ella ya están los plenos de 10-2020 a 03-2021); mg-02, mg-03, mg-04 y mg-08 descartados por el usuario.
 Material de mg-01 borrado al publicar. Los plenos de noviembre de 2022 son los DS 338, 348, 358 y 366; los PDF de la Asamblea se descargan
 directamente por número.
 
@@ -22,17 +22,87 @@ prensa (Redacción Médica, El Debate, El Español, Vozpópuli, Noticias de Nava
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/monica-garcia.md](cerrados/monica-garcia.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
-### mg-04 · Ley de gestión pública e integridad del SNS (universalidad): plazos
-- **Estado:** por investigar
-- **Persona / tipo propuesto:** Mónica García / promesa-incumplida
-- **Notas / veredicto:** aprobada en el Consejo de Ministros en 2024-2025 y parada en las Cortes; falta saber si dio
-  algún plazo propio.
-
-### mg-05 · Compaginar el ministerio con la candidatura (27-04-2026)
-- **Estado:** por investigar
+### mg-05 · «El señor Illa no puede ser ministro y candidato a la vez» (2021) y ella, ministra y candidata (2026)
+- **Estado:** investigando (10-12-2026): «antes» con fuente primaria; falta el «después» en fuente primaria
 - **Persona / tipo propuesto:** Mónica García / doble-rasero
-- **Notas / veredicto:** sin «antes»: no se ha encontrado ninguna crítica suya a Illa (2021) ni a otro ministro
-  candidato. Solo sigue si aparece.
+- **Antes:** 21-01-2021 · pleno de la Asamblea, comparecencia del consejero Ruiz Escudero sobre la vacunación (tercera
+  ola) · **DS 329 (XI legislatura), pág. 20702 (110 del PDF)**
+  (<https://www.asambleamadrid.es/static/doc/publicaciones/XI-DS-329.pdf>; sin copia: la Asamblea da 403 al
+  archivador): «Mire, voy a empezar por una cosa en la que estoy de acuerdo con usted: estoy de acuerdo en que el
+  señor Illa no puede ser ministro y candidato a la vez, porque no asume sus responsabilidades. Ahora bien, usted es
+  un referente de una persona que tiene el cien por cien de las responsabilidades y no las ejerce. ¡Ejérzalas!».
+  Responde a Ruiz Escudero (pág. 20696): «Yo entiendo que el señor Illa debe estar muy preocupado en si hace la lista
+  de Gerona, de Lérida o de donde sea, pero sigue siendo ministro de Sanidad y tiene una pandemia por delante».
+- **Después:** 25-04-2026 anuncia en la verbena de Más Madrid que se presenta a las primarias a la Comunidad de Madrid;
+  27-04-2026, a la salida de la jornada «Reset al Odio Digital»: «Sí lo voy a compaginar porque me queda casi un año
+  de ser ministra de Sanidad» (El Español, solo prensa); candidata tras las primarias (Libertad Digital, 07-07-2026:
+  «Mónica García y Rita Maestre serán las candidatas de Más Madrid»). Sigue siendo ministra (en funciones tras el
+  29N). Pendiente: la proclamación en la web de Más Madrid o un vídeo del partido; el BOE para la fecha de
+  su nombramiento y que no hay cese.
+- **Justificación del político:** «me queda casi un año de ser ministra» y «desde que llegué, no he hecho más que
+  abrir cajones» (27-04-2026, prensa). En los plenos del Congreso no responde a lo de la candidatura: el PP se lo
+  reprocha en DSCD-15-PL-179 (pág. 34, «utilizar el ministerio como trampolín para ser candidata»), 181 (pág. 66,
+  «Ella dice tan orgullosa que va a compaginar los cargos»), 188 (págs. 75 y 108), 189 (pág. 53) y 193 (pág. 34), y
+  ella contesta sobre la huelga y el Estatuto Marco.
+- **Búsquedas (10-12-2026):** web «Mónica García critica Illa candidato» (nada); Asamblea, plenos de la XI legislatura
+  de 15-10-2020 a 04-03-2021 (DS 250 a 399: plenos 258, 269, 277, 285, 296, 307, 312, 324, 329, 330, 340, 351,
+  362 y 375), sus turnos con «Illa», «candidat», «compagin», «ministro de Sanidad» y «campaña»: solo el DS 329.
+  Congreso, DSCD-15-PL-179 a 197 (copias de Web Archive) con «compagin», «candidata» y «Puerta del Sol».
+- **Notas / veredicto:** doble rasero por hechos (precedente sup-19): dice que un ministro de Sanidad no puede ser
+  candidato a la vez y ella lo es. Matiz: Illa se presentaba a unas elecciones a tres semanas (14-02-2021), en plena
+  tercera ola, y dejó el ministerio el 26-01-2021, antes de la campaña (fecha de memoria: comprobar en el BOE); las
+  autonómicas de ella son el 23-05-2027, pero lleva meses siendo las dos cosas. Si ella deja el ministerio antes
+  de la campaña, el matiz pesa más: decidir el momento de publicarlo. Falta, para proponerlo: la candidatura y la
+  frase de compaginar en fuente primaria (Más Madrid, vídeo de la jornada o del partido).
+
+### mg-09 · El Estatuto Marco, «que esté listo en el presente año» (2024)
+- **Estado:** prometedor (10-12-2026), con dos comprobaciones pendientes (abajo)
+- **Origen:** mg-04 (DSCD-15-CO-39)
+- **Persona / tipo propuesto:** Mónica García / promesa-incumplida
+- **Antes:** 26-01-2024 · Comisión de Sanidad, **DSCD-15-CO-39, pág. 6** (copias arriba, en mg-04): «Señorías, en este
+  sentido les anuncio que estamos trabajando en la reforma del estatuto marco que asegure la mejora de las condiciones
+  laborales de nuestros profesionales y que esté listo en el presente año. En estos momentos se han celebrado ya doce
+  reuniones con las organizaciones sindicales y nueve con el grupo de trabajo de las comunidades autónomas.»
+- **Después:** acuerdo con los sindicatos del Ámbito de Negociación el 26-01-2026 (nota de La Moncloa); anteproyecto
+  en el Consejo de Ministros el **02-06-2026** (referencia de ese día en La Moncloa, comprobada); proyecto 121/000112,
+  presentado el 07-09-2026, **BOCG-15-A-113-1** (18-09-2026; Mesa del 15-09-2026, plazo de enmiendas hasta el
+  06-10-2026; copia 20261004061054, SHA-256 `abd542146d10dce113c57b7fabcc987f84ecbaf9d55ebb0a4781f5b4e42561e3`).
+  Caduca con la disolución para el 29N (ficha del Congreso: BOCG serie D núm. 610, 04-11-2026, pág. 50; sin comprobar).
+- **Justificación del político:** la negociación con los sindicatos y las comunidades (la cita la menciona); la huelga
+  de médicos; según la prensa, la negociación estuvo parada de 06-2024 a 01-2025. Hay que buscar si en 2024-2025 dio
+  nuevas fechas (serían hitos) y si en algún momento dijo que el texto ya estaba «listo» (un borrador en 2024).
+- **Búsquedas (10-12-2026):** DSCD-15-CO-39; web «Estatuto Marco Consejo de Ministros anteproyecto proyecto»
+  (extendida), «Estatuto Marco 121/0000 BOCG caducado»; referencia del Consejo de Ministros del 02-06-2026; BOCG-15-A-113-1.
+- **Notas / veredicto:** plazo propio en el Diario de Sesiones («en el presente año», 2024) y el texto no llegó ni
+  al Consejo de Ministros hasta el 02-06-2026; luego caducó sin aprobarse. Precedentes: gp-02 (García-Page, ley de
+  tiempos máximos) y bol-01 (Bolaños). Pendiente: la caducidad en el BOCG y las fechas que diera después.
+  Ojo con el caso publicado mg-01: es otro tema (la huelga), pero se pueden enlazar.
+
+### mg-10 · Duplicar las plazas PIR y subir un 15 % las de medicina de familia «durante esta legislatura»
+- **Estado:** prometedor (10-12-2026)
+- **Origen:** mg-04 (DSCD-15-CO-39)
+- **Persona / tipo propuesto:** Mónica García / promesa-incumplida
+- **Antes:** 26-01-2024 · **DSCD-15-CO-39, pág. 6**: «De la misma manera, también anuncio que este Gobierno se
+  compromete a duplicar la acreditación y oferta de plazas de psicólogos internos residentes e incrementar un 15 % las
+  de medicina de familia durante esta legislatura, todo ello de la mano de las comunidades autónomas y […]». Unas
+  líneas antes cita la convocatoria de partida: «2492 plazas para medicina familiar y comunitaria».
+- **Después:** cuadro n.º 1 del anexo I de cada orden de convocatoria (BOE), total de España:
+
+  | Convocatoria (acceso) | Orden | BOE | Medicina familiar y comunitaria | Psicología clínica (PIR) |
+  | --- | --- | --- | --- | --- |
+  | 2023 (2024), la de partida | SND/990/2023 | BOE-A-2023-18623, pág. 23 del PDF | 2492 | 247 |
+  | 2024 (2025) | SND/888/2024 | BOE-A-2024-17246, págs. 24-25 | 2508 | 274 |
+  | 2025 (2026) | SND/928/2025 | BOE-A-2025-17059, pág. 30 | 2544 | 280 |
+  | 2026 (2027), la última de la legislatura | SND/854/2026 | BOE-A-2026-17429, pág. 30 | 2557 | 293 |
+
+  Objetivo: 494 PIR (×2) y 2866 de medicina de familia (+15 %). Resultado: PIR +18,6 %; medicina de familia +2,6 %.
+- **Justificación del político:** «de la mano de las comunidades autónomas»: la oferta sale de las plazas acreditadas
+  y de lo que financian las comunidades. Buscar si lo ha explicado (respuestas parlamentarias, notas de Sanidad).
+- **Búsquedas (10-12-2026):** DSCD-15-CO-39; notas de La Moncloa del 21-08-2025 y del 10-08-2026; las cuatro órdenes en
+  el BOE (SHA-256: 2023 `29c7636a…`, 2026 `2cfa677c…`; descargadas al scratchpad, no guardadas en el repo).
+- **Notas / veredicto:** compromiso con cifra y plazo propios en el Diario de Sesiones y datos del BOE que no se
+  acercan. Falta comprobar si «acreditación» se refiere a las plazas acreditadas (otra cifra en el anexo) y, si se
+  publica, la tabla del caso con los cuatro años. La legislatura acabó con la disolución para el 29N.
 
 ### mg-06 · Su etapa en la Asamblea (2019-2023): promesas y críticas que choquen con su gestión
 - **Estado:** investigando

@@ -104,3 +104,20 @@ Candidatos cerrados de [monica-garcia.md](../monica-garcia.md), en el orden orig
 - **Notas / veredicto:** como en usr-01 (Mínguez), lo que dice de los familiares de Ayuso va sobre contratos y causas
   judiciales (la del novio, abierta), no sobre su vida privada; y lo que ella pide en 2022 es que no se hable de su
   vida ni de la salud mental. El contraste no es limpio. Propuesta: no seguir.
+
+### mg-04 · Ley de gestión pública e integridad del SNS (universalidad): plazos
+- **Estado:** descartado por el usuario (10-12-2026): sin plazo propio incumplido (salen de aquí mg-09 y mg-10)
+- **Persona / tipo propuesto:** Mónica García / promesa-incumplida
+- **Antes:** 26-01-2024 · comparecencia de líneas generales en la Comisión de Sanidad del Congreso, **DSCD-15-CO-39,
+  pág. 6** (<https://www.congreso.es/public_oficiales/L15/CONG/DS/CO/DSCD-15-CO-39.PDF>; copias 20240224153414 y
+  20260314025245; SHA-256 de la copia de 2026 `4fdcf951c9e64e6df368c342f95415dafce1ebbf0f6a65e252b93d7bc81b1268`):
+  «a lo largo de los próximos meses daremos salida a la ley de universalidad del Sistema Nacional de Salud» y, de la
+  gestión pública, solo «vamos a impulsar una ley para garantizar y blindar la gestión directa», sin plazo.
+- **Después:** universalidad: proyecto aprobado el 14-05-2024 (nota de Sanidad 6421; 121/000021, BOCG-15-A-21-1),
+  dentro de los «próximos meses». Gestión pública: consulta pública el 13-05-2024 (nota de La Moncloa, sin plazo);
+  proyecto 121/000094 en el Congreso (Mesa, 19-05-2026), según la búsqueda; sin comprobar si caducó.
+- **Búsquedas (10-12-2026):** web «ley de gestión pública … plazo "este año"», «comparecencia líneas generales
+  Comisión de Sanidad enero 2024»; nota de La Moncloa del 13-05-2024 y nota 6397 de Sanidad (sin plazo); DSCD-15-CO-39
+  entero con «este año», «próximos meses», «primer semestre», «antes del verano», «esta legislatura», «estatuto marco».
+- **Notas / veredicto:** la universalidad salió del Consejo de Ministros en el plazo que dio; de la gestión pública no
+  dio plazo. En la misma comparecencia hay otros dos plazos que sí se incumplieron: mg-09 y mg-10.
