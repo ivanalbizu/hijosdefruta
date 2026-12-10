@@ -42,3 +42,25 @@ Candidatos cerrados de [angel-victor-torres.md](../angel-victor-torres.md), en e
   materia más polémica y el PP la critica: el caso solo constata el plazo, sin valorar si debía traspasarse. Etiquetas
   propuestas: PSOE y Pedro Sánchez; Torres, solo si aparece una frase suya con el plazo. No sirve para Canarias en mayo,
   pero sí para la cuenta en general.
+
+### tor-02 · La Palma: «En solo un año entregaremos 600 viviendas a los afectados por el volcán» (11-07-2022)
+- **Estado:** descartado (propuesta, 08-12-2026): el mismo día, el consejero Franquis desglosó las 600: «ya se han aportado 116 pisos. Habrá 186 casas modulares y de madera, y otras 325 se costean desde hace meses en la modalidad de alquiler» (RTVC); con los alquileres, la cifra cuadra. Balances oficiales del Gobierno de Canarias: 139 entregadas el 02-09-2022 y el 19-09-2022 (aniversario, Comisión Mixta), «otras 170 modulares o de madera» a corto plazo; 301 previstas antes de fin de 2022 (02-11-2022); 126 prefabricadas y 140 viviendas compradas a 22-12-2022. No hay balance de 2023 ni nota oficial del 11-07-2022, y el vídeo de RTVC no se ha localizado. «Los datos oficiales no la desmienten»
+- **Origen:** RTVC, 11-07-2022 (<https://rtvc.es/torres-en-solo-un-ano-entregaremos-600-viviendas-a-los-afectados/>)
+- **Persona / tipo propuesto:** Ángel Víctor Torres / promesa-incumplida o falsedad
+- **Antes:** 11-07-2022 · presidente de Canarias, ante los medios en la visita a las obras de las 121 viviendas
+  modulares de Los Llanos de Aridane: «en solo un año, las distintas administraciones entregarán unas 600 casas
+  entre pisos, viviendas modulares y de madera»; «Estamos dando una respuesta lo más digna posible y en tiempo
+  récord». La noticia dice «Vídeo RTVC», sin enlace en el texto leído.
+- **Después (solo prensa):** 116 viviendas entregadas a 11-07-2022 (RTVC, misma noticia); el 02-11-2022, «80
+  viviendas que se suman a las 140 ya en uso» y 306 previstas «antes de que acabe este año» (RTVC); a finales de 2022,
+  unas 301 entregadas (prensa). La Consejería de Franquis hablaba de 600 viviendas para cubrir «prácticamente la
+  totalidad» de la demanda y de que al año de la erupción habría pisos, modulares y de madera para «la práctica
+  totalidad» de los afectados sin alternativa. El Estado informó en 2024 de la compra de 107 viviendas (La Moncloa,
+  26-07-2024).
+- **Búsquedas (08-12-2026):** web «Torres La Palma viviendas plazo», «Gobierno de Canarias viviendas entregadas
+  balance 2023», «Franquis balance viviendas 2023»; RTVC 11-07-2022 y 02-11-2022 y Diario de Avisos 26-12-2022 (agente
+  web-fetch). No hay balance oficial consolidado de 2023 en lo encontrado.
+- **Notas / veredicto:** débil: el «año» es ambiguo (desde la erupción, 19-09-2021, o desde la visita), no está claro
+  si los alquileres cuentan como «casas», la frase solo está en la noticia de RTVC (falta el vídeo) y las cifras de
+  entregas son de prensa. Haría falta el vídeo y un balance oficial del Gobierno de Canarias (notas de prensa de la
+  Consejería de Vivienda o actas de la Comisión Mixta de La Palma) de 09-2022 o 07-2023.

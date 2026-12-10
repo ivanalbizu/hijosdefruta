@@ -10,6 +10,8 @@ prensa de choque con Almeida (Aldama, «asesinó» en la pandemia, ayudas a la n
 causas abiertas. Los diarios de sesiones del Pleno del Ayuntamiento están en transparencia.madrid.es
 (`UDCPleno/Actividad/Pleno/<año>/<fecha>/DS_<n>_PO_<fecha>.pdf`): fuente primaria para lo municipal.
 
+> Cerrados (descartados, publicados, duplicados…): [cerrados/reyes-maroto.md](cerrados/reyes-maroto.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
+
 ### rm-01 · La nueva Ley de Industria «en breve» (2018), que no llegó al Congreso mientras fue ministra
 - **Estado:** débil
 - **Origen:** búsqueda web (08-12-2026)
@@ -27,9 +29,3 @@ causas abiertas. Los diarios de sesiones del Pleno del Ayuntamiento están en tr
   19-12-2022 («antes de que finalice el año 2023», en estilo indirecto).
 - **Notas / veredicto:** no hay frase literal suya con plazo; «en breve» es del redactor. Faltaría su voz (vídeo del
   Fórum Nueva Economía del 01-10-2018 o un Diario de Sesiones con plazo concreto). Prioridad baja.
-
-### rm-02 · Bildu: «lo han hecho sobre la base del contenido» (entrevista en El Mundo, 10-2023)
-- **Estado:** descartado (opinión, sin declaración anterior que choque)
-- **Origen:** The Objective, 19-10-2023 (reacción de Almeida)
-- **Notas / veredicto:** el artículo no cita ninguna frase anterior suya contra Bildu. Si apareciera una de la campaña
-  de 05-2023, se reabre.

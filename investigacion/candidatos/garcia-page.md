@@ -4,57 +4,7 @@ Presidente de Castilla-La Mancha desde 2015 (tercer mandato); en 10-2026 aún no
 Suena para la sucesión del PSOE: lo de su trayectoria propia se publica ya; solo va en `draft` lo que dependa de que
 opte a la Secretaría General (decisión del usuario, 07-12-2026).
 
-### gp-01 · «Yo por principio propio además creo en ello»: la limitación de mandatos (2015) y su supresión (2019)
-- **Estado:** publicado `garcia-page-limitacion-de-mandatos-por-principio-propio` (08-12-2026; enlazado con `sanchez-limitar-mandatos-dos-legislaturas`; después: la respuesta a Núñez de 2022; 2023 como hecho en la cronología, porque su frase de la investidura habla de corrupción).
-- **Origen:** búsqueda web (08-12-2026); las citas, en los Diarios de Sesiones de las Cortes de Castilla-La Mancha
-- **Persona / tipo propuesto:** Emiliano García-Page / cambio de postura (alternativa: promesa incumplida, por «como
-  mucho sería en ocho años»). Etiquetas: García-Page, PSOE. Enlazar con `sanchez-limitar-mandatos-dos-legislaturas`.
-- **Antes:**
-  - 30-06-2015 · investidura, DS de las Cortes, IX legislatura, núm. 2, **pág. 23** (https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno9/pdf/002.pdf; copia
-    https://web.archive.org/web/20240712061044/https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno9/pdf/002.pdf; SHA-256 d9e53ad1083a2248…, idéntica, termina en %%EOF). Final de su
-    discurso como candidato: «Pero sobre todo quiero, que cuando yo deje de ser presidente, si es que primero lo soy,
-    cuando yo deje de ser presidente y como mucho sería en ocho años, porque ya saben que tenemos limitación de
-    mandatos, y yo por principio propio además creo en ello, cuando deje de ser presidente, pueda salir tranquilamente
-    paseando por la calle, solo, y mirar a la gente a la cara.»
-  - 30/31-10-2018 · Debate sobre el estado de la región, DS IX, núm. 88 (fascículo 1/2), **pág. 94** (https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno9/pdf/088.pdf;
-    copia https://web.archive.org/web/20230316054647/https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno9/pdf/088.pdf; SHA-256 d999f97e550a9a5d…, idéntica): «Para cualquier gobernante
-    es importante mañana, y para mí lo será la siguiente legislatura. Como bien saben, hay limitación de mandatos y, por
-    tanto, se puede estar, como mucho, ocho años.»
-- **Después:**
-  - 22-07-2019 · Pleno, DS X, núm. 3, **pág. 10** (https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno10/pdf/003.pdf; copia https://web.archive.org/web/20241201013417/https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno10/pdf/003.pdf;
-    SHA-256 b9d2c4cdf8c1413c…, idéntica). Proposición de ley de los grupos Socialista y Popular que modifica la Ley
-    11/2003, votada «sin necesidad de debate» en lectura única: 29 a favor, 0 en contra, 4 abstenciones (Cs). Es la Ley
-    5/2019, de 23 de julio (DOCM n.º 150, 30-07-2019): «La limitación de mandatos del Presidente de la Junta será la que
-    establezca la Constitución Española».
-  - 06/07-10-2021 · Debate sobre el estado de la región, DS X, núm. 57, **pág. 72** (https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno10/pdf/057.pdf; copia
-    https://web.archive.org/web/20211105081014/https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno10/pdf/057.pdf; SHA-256 d44d415b0f0f7ca7…, idéntica). Page a Núñez (PP): «Si usted quisiera
-    que yo me fuera de presidente, no hubiera sido un entusiasta del cambio de la ley que impedía que lo fuera, porque
-    usted apoyó claramente quitar la limitación de mandatos para que pudiera seguir.»
-  - 04/05-10-2022 · Debate sobre el estado de la región, DS X, núm. 84, **pág. 72** (https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno10/pdf/084.pdf; copia
-    https://web.archive.org/web/20221108084646/https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno10/pdf/084.pdf; SHA-256 2f69fc443efa1781…, idéntica): «Si yo solo tenía la posibilidad de
-    estar ocho años. ¿Quiere usted decir quién es el que tiene más responsabilidad en eliminar la limitación de mandatos,
-    y que yo pueda ser candidato? Si es usted. Si se lo agradezco, señor Núñez.»
-  - 06-07-2023 · investidura para el tercer mandato (segundo día, réplica a los grupos), DS XI, núm. 2, **pág. 64** (https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno11/pdf/002.pdf; copia
-    https://web.archive.org/web/20230815150208/https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno11/pdf/002.pdf; SHA-256 d0e92bbcd59970e2…, idéntica; el día 5 acaba en la pág. 24): «llevo ocho años de presidente, y si ustedes —la Cámara— me avalan a continuación, estaré otros
-    cuatro».
-- **Justificación del político:** la del PSOE en el mismo pleno de 2019 (DS X, núm. 3, págs. 15-16, Fernando Mora,
-  portavoz socialista en el debate general): la ley autonómica era inconstitucional, porque priva del derecho de
-  sufragio pasivo «sin que lo diga la Constitución, por una ley ordinaria», y el debate debe ir al Parlamento nacional.
-  Ese mismo día PSOE y Cs aprobaron por 33 votos una resolución para «elaborar una propuesta en el seno de la Comisión de
-  Asuntos Generales […] una proposición de ley para elevar al Congreso de los Diputados […] sobre la necesaria limitación
-  de mandatos en los cargos de representación pública». En los 16 diarios de la Comisión de Asuntos Generales de la X
-  legislatura (2019-2023) no aparece la palabra «mandatos» con ese sentido; en los plenos de la X y la XI solo sale en
-  reproches de la oposición (Cs, PP, Vox). La justificación va en el caso; la resolución incumplida, en la cronología.
-  Page no habló de la limitación en su investidura de 2019 (DS X, núm. 2).
-- **Búsquedas:** web (dos, sin la frase de 2015); Cortes de CLM, buscador de diarios (`web2/paginas/cdiario.php`, POST
-  `legislatura`, `tipo`): descargados los 98 plenos de la IX, los 96 de la X y los 75 de la XI, y los 16 diarios de
-  Asuntos Generales de la X; búsqueda de «limitación de mandatos», «límite de mandatos» y «ocho años». Ley 11/2003 en el
-  BOE (BOE-A-2004-1974). Web Archive: las seis copias, anteriores, coinciden con el original (save devolvió 520/429).
-- **Notas / veredicto:** contradicción limpia y en su voz: en 2015 y 2018 cuenta con el límite y dice creer en él «por
-  principio propio»; en 2019 su grupo lo suprime con el PP sin debate, él lo reconoce en 2021 y 2022 y en 2023 va a por
-  el tercer mandato. No toca causas judiciales ni la sucesión del PSOE: se puede publicar ya (decisión del 07-12-2026).
-  Falta: perfil de García-Page (imagen de Wikimedia Commons), recortes de las págs. 23 (2015), 94 (2018), 10 (2019) y
-  64 (2023). Si en 2027 se presenta a un cuarto mandato, añadir el hito.
+> Cerrados (descartados, publicados, duplicados…): [cerrados/garcia-page.md](cerrados/garcia-page.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
 ## Investidura de 2023: compromisos con plazo (09-12-2026)
 
@@ -67,59 +17,6 @@ universidades, de formación profesional, de cooperación internacional, de acce
 eléctrico; 20 000 usuarios más de teleasistencia y 200 000 m² de techos solares en cuatro años; el plan de 10 000
 viviendas. Para el «después» se descargaron los 75 plenos de la XI legislatura (hasta el núm. 75, 12-11-2026; lista con
 POST a `cdiario.php`) y se buscaron con `pdftexto.mjs --todo`.
-
-### gp-02 · La ley de garantía de tiempos máximos «en el primer semestre del 2024, como muy tarde»
-- **Estado:** publicado `garcia-page-ley-de-tiempos-maximos-primer-semestre-del-2024` (09-12-2026). Buscador de iniciativas de las Cortes (Chrome, 09-12-2026, XI, texto «Proyecto de Ley», todas las páginas): 18 proyectos, 11/PL-00001 a 11/PL-00014 más presupuestos; ninguno de garantías ni de tiempos máximos («tiempos máximos» y «Garantías de Atención Especializada» sin resultados). Pendiente: copias de los DS 51 y 67 (pendientes-web-archive; Web Archive dio 429 también desde el navegador); el plan normativo de 2026, sin localizar (no hace falta para el caso)
-- **Origen:** lectura de la investidura de 2023 (09-12-2026)
-- **Persona / tipo propuesto:** Emiliano García-Page / promesa incumplida. Etiquetas: García-Page, PSOE.
-- **Antes:** 05-07-2023 · investidura, DS XI, núm. 2, **pág. 13** (https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno11/pdf/002.pdf;
-  copia https://web.archive.org/web/20230815150208/https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno11/pdf/002.pdf,
-  la misma de gp-01; SHA-256 d0e92bbcd59970e2…, idéntica): «Esto, créanme que el mejor homenaje que podemos hacer es
-  establecerlo, y para establecer, además, una garantía y un listón que nos vincula a nosotros mismos, plantear que lo
-  vamos a hacer en los primeros meses de la legislatura, la ley de garantía de tiempos máximos, en el primer semestre
-  del 2024, como muy tarde.»
-- **Después:**
-  - Planes anuales normativos de la Junta: el de 2024 (Consejo de Gobierno, 05-12-2023) y el de 2025 (17-12-2024)
-    incluyen, en la Consejería de Sanidad, el «Proyecto de ley de Garantías de Atención Especializada de Castilla-La
-    Mancha» (pág. 4 de los dos). Las URL originales dan 404 (09-12-2026); copias:
-    https://web.archive.org/web/20240527090640/https://www.castillalamancha.es/sites/default/files/documentos/pdf/20231205/plan_anual_normativo_jccm_2024.pdf
-    (SHA-256 6b6dcd7cb3f0253a…) y
-    https://web.archive.org/web/20250917034204/https://www.castillalamancha.es/sites/default/files/documentos/pdf/20241217/plan_anual_normativo_jccm_2025.pdf
-    (SHA-256 39deddf909a5b22e…). El de 2025 también está en el portal de transparencia
-    (`transparencia.castillalamancha.es/sites/default/files/2026-05/17_Plan Anual Normativo JCCM 2025.docx.pdf`). El
-    plan de 2026 (Acuerdo de 09-12-2025) no se ha localizado; según el PP (DS XI, núm. 67, pág. 5), no la incluye.
-  - 16-10-2025 · Debate sobre el estado de la región, DS XI, núm. 51, **pág. 25** (https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno11/pdf/051.pdf;
-    SHA-256 ea7ecac9b9e0e34d…; sin copia en Web Archive: `save` da 520), discurso de Page: «Y queremos también plantear
-    —probablemente sea en la última parte del 2026, cuando nos dé tiempo a tener la ley— la Ley de Tiempos, nunca mejor
-    dicho, de Tiempos Máximos. En realidad, con ley o sin ley, prácticamente los tiempos que queremos regular están
-    cumpliéndose, y en algunos casos incluso se superan. Pero queremos establecer esa garantía, y la tendremos en todo
-    caso dentro de la legislatura, como comprometimos.»
-  - Hecho: en los 75 plenos de la XI legislatura (hasta el 12-11-2026) no hay proyecto de ley de tiempos máximos ni de
-    garantías de atención especializada; solo reproches de la oposición (DS 10, 14, 21, 28, 29, 30, 51, 54, 56, 59, 62,
-    66 y 67). Del 068 al 075 (07 a 11-2026), ninguna mención.
-- **Justificación del político:** la suya del 16-10-2025 («con ley o sin ley, prácticamente los tiempos que queremos
-  regular están cumpliéndose»). El 18-06-2026, ante la acusación del PP de que el Gobierno había renunciado a la ley
-  (por unas declaraciones del consejero de Sanidad del 09-06-2026 que solo constan en prensa), el diputado socialista
-  Ángel Tomás Godoy (DS XI, núm. 67, pág. 8; SHA-256 172d042795fe6c3e…; sin copia en Web Archive): «el Gobierno de
-  Castilla-La Mancha no ha renunciado a traer la Ley de Garantías. Lo que ha hecho o lo que ha dicho es que va a intentar
-  que esa Ley de Garantías esté en consonancia con la que se está desarrollando en otras comunidades autónomas».
-- **Cronología:** 25-04-2023, un mes antes de las autonómicas, el Consejo de Gobierno «toma conocimiento» del
-  anteproyecto (nota de la Junta: https://www.castillalamancha.es/actualidad/notasdeprensa/el-consejo-de-gobierno-toma-conocimiento-del-anteproyecto-de-ley-de-garantias-de-tiempos-maximos-de;
-  180 días para operaciones, 60 para consultas, 30 para pruebas). La oposición dice que ya iba en los programas de 2015
-  y 2019 (DS 67, pág. 5): sin comprobar, no se usa.
-- **Búsquedas:** investidura y 75 plenos de la XI (arriba); planes normativos de 2024, 2025 y la modificación de 2026
-  (`transparencia…/2026-05/21_1ª Res DG Coordinación- Modificación Plan Anual Normativo 2026_0.pdf`: no la menciona);
-  web, dos búsquedas (la prensa de 06-2025 sitúa la ley «a finales de este año o principios de 2026»; la de 06-2026 recoge
-  la acusación del PP y la negativa del PSOE). Buscador de iniciativas de las Cortes (`/kiniciativas`): aplicación
-  JavaScript (`/kiniciativas/do/form` y `do/search` piden la sesión del navegador; con curl, «411 Invalid Request»); Chrome
-  no conectado el 09-12-2026: pendiente.
-- **Notas / veredicto:** promesa con plazo explícito, en su voz y en el Diario de Sesiones; el plazo venció hace dos
-  años y medio y él mismo lo aplazó a «la última parte del 2026». No se usa la «renuncia» (la niega el PSOE). Matiz: la
-  legislatura acaba en 05-2027 y «la tendremos en todo caso dentro de la legislatura» sigue abierto: si llega un proyecto
-  antes de la disolución, se añade como hito; el incumplimiento del plazo de 2024 no cambia. Antes de publicar: buscar
-  el plan normativo de 2026 y la lista de proyectos de ley de la XI en las Cortes (Chrome, `/kiniciativas`) para
-  afirmar que no ha entrado ninguno; recortes de las págs. 13 (2023) y 25 (2025); copias de los DS 51 y 67 en Web
-  Archive desde el navegador (pendientes-web-archive). Momento: ya (el plazo venció) o en 04-2027 con el cierre.
 
 ### gp-03 · «Antes de un año vamos a plantear una iniciativa legislativa para la convergencia fiscal»
 - **Estado:** débil
