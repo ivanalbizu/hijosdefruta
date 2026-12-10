@@ -1,37 +1,64 @@
-// Se ejecuta en la pestaña de la búsqueda de X (javascript_tool). Baja por la página hasta que no
-// carga nada nuevo y deja los tuits en `window.__tuits` (usuario, id, fecha ISO, texto, `citado`: texto
-// del tuit citado y de la tarjeta del enlace, y `vis`, visualizaciones) y en `window.__tsv`, una línea por tuit. Devuelve solo el
-// recuento: la herramienta corta los resultados hacia los 900 caracteres, así que el TSV se lee después
-// por trozos (ver SKILL.md). Los retuits y anuncios se saltan.
-(async () => {
+// Se ejecuta en la pestaña de la búsqueda de X (javascript_tool, precedido de `await` si se llama la
+// función: `await window.__extraer()`). Baja por la página hasta que no carga nada nuevo y deja los tuits
+// en `window.__tuits` (usuario, id, fecha ISO, texto, `citado`: texto del tuit citado y de la tarjeta del
+// enlace, y `vis`, visualizaciones) y en `window.__tsv`, una línea por tuit. Devuelve solo el recuento: la
+// herramienta corta los resultados hacia los 900 caracteres, así que el TSV se lee después por trozos (ver
+// SKILL.md). Los retuits y anuncios se saltan.
+//
+// HTML de X desde diciembre de 2026: los tuits son `article` sin data-testid, el citado es un `article`
+// anidado, el texto va en el elemento con `lang` y no hay `<time>` (solo «6min», «1h»): la fecha se saca
+// del id, que lleva la marca de tiempo (snowflake). Las visualizaciones, de la etiqueta del enlace
+// `/analytics` («115 visualizaciones»).
+window.__extraer = async () => {
   const vistos = new Map();
   const limpio = el => (el?.innerText ?? "").replace(/\s*\n\s*/g, " ").trim();
+  const ruta = a => (a.getAttribute("href") ?? "").replace(/^https?:\/\/[^/]+/, "");
+  // Elementos de `art` que no están dentro de un tuit citado.
+  const propios = (art, sel) => [...art.querySelectorAll(sel)].filter(e => e.closest("article") === art);
+  const fechaDeId = id => new Date(Number((BigInt(id) >> 22n) + 1288834974657n)).toISOString();
+  // Los tuits traducidos («Traducido del catalán») no llevan el texto en el elemento con `lang` (solo
+  // «Mostrar más»): se saca del texto del tuit, sin la cabecera (nombre, usuario, hora), el aviso de la
+  // traducción, el citado y las cifras de la barra de acciones.
+  const texto = art => {
+    const t = propios(art, "[lang]")[0]?.innerText ?? "";
+    if (t.replace(/Mostrar más/g, "").trim()) return t;
+    const citado = art.querySelector("article")?.innerText ?? "";
+    const lineas = art.innerText.replace(citado, "").split("\n").slice(3);
+    return lineas
+      .filter(l => !/^(Traducido del .*|Mostrar original|[\d.,:]+(\s*mil)?)$/.test(l.trim()))
+      .join("\n")
+      .trim();
+  };
   const leer = () => {
-    for (const art of document.querySelectorAll('article[data-testid="tweet"]')) {
-      if (art.querySelector('[data-testid="socialContext"]')) continue; // retuit
-      const tiempo = art.querySelector("time");
-      const enlace = tiempo?.closest("a")?.getAttribute("href");
+    for (const art of document.querySelectorAll("article")) {
+      if (art.parentElement?.closest("article")) continue; // citado, se lee con el suyo
+      const cabecera = art.innerText.slice(0, 120);
+      if (/\b(reposte[óo]|Reposted|Anuncio|Promocionado|Ad)\b/.test(cabecera.split("\n").slice(0, 2).join(" "))) continue;
+      const enlace = propios(art, 'a[href*="/status/"]').map(ruta).find(h => /^\/\w+\/status\/\d+$/.test(h));
       if (!enlace || vistos.has(enlace)) continue;
-      // El primer tweetText es el propio; el siguiente, el del tuit citado.
-      const textos = art.querySelectorAll('[data-testid="tweetText"]');
-      const citado = [limpio(textos[1]), limpio(art.querySelector('[data-testid="card.wrapper"]'))]
-        .filter(Boolean)
-        .join(" · ");
       const [, usuario, , id] = enlace.split("/");
-      // Visualizaciones, de la etiqueta de la barra de acciones («… 21 mil reproducciones»).
-      const barra = art.querySelector('[role="group"]')?.getAttribute("aria-label") ?? "";
-      const v = barra.match(/([\d.,]+)\s*(mil)?\s*(millones?)?\s*reproducci/i);
+      const citadoArt = art.querySelector("article");
+      const tarjeta = propios(art, 'a[href^="https://t.co"]')
+        .filter(a => !a.closest("[lang]"))
+        .map(limpio)
+        .filter(t => t.length > 15)
+        .join(" ");
+      const citado = [limpio(citadoArt?.querySelector("[lang]")), tarjeta].filter(Boolean).join(" · ");
+      const etiqueta = propios(art, 'a[href$="/analytics"]')[0]?.getAttribute("aria-label") ?? "";
+      const v = etiqueta.match(/([\d.,]+)\s*(mil)?\s*(millones?)?\s*(visualizaci|reproducci)/i);
       const vis = v ? Math.round(parseFloat(v[1].replace(/\./g, "").replace(",", ".")) * (v[3] ? 1e6 : v[2] ? 1e3 : 1)) : "";
       vistos.set(enlace, {
         usuario,
         id,
-        fecha: tiempo.getAttribute("datetime"),
-        texto: textos[0]?.innerText ?? "",
+        fecha: fechaDeId(id),
+        texto: texto(art),
         ...(citado && { citado }),
         vis,
       });
     }
   };
+  // La búsqueda tarda en pintar los primeros tuits.
+  for (let i = 0; i < 10 && !document.querySelector("article"); i++) await new Promise(r => setTimeout(r, 1000));
   let quietas = 0;
   for (let i = 0; i < 40 && quietas < 3; i++) {
     const antes = vistos.size;
@@ -57,4 +84,9 @@
     .map(t => [t.usuario, t.id, t.fecha.slice(0, 16), c(t.texto), c(t.citado), t.vis].join("\t"))
     .join("\n");
   return `${window.__tuits.length} tuits, ${nuevos.length} nuevos, ${window.__tsv.length} caracteres`;
-})();
+};
+// Para las búsquedas siguientes de la misma pasada, en la misma pestaña, basta con:
+// window.__ya = new Set(JSON.parse(sessionStorage.__ya ?? "[]")); window.__extraer = eval("(" + sessionStorage.__extraer + ")"); await window.__extraer();
+sessionStorage.__extraer = window.__extraer.toString();
+if (window.__ya) sessionStorage.__ya = JSON.stringify([...window.__ya]);
+await window.__extraer();

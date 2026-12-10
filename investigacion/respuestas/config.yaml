@@ -14,6 +14,8 @@
 # resto, comprobadas en x.com. Fuera: psoedeandalucia, psoe_m y PSOE_CyL (bloqueadas en la cuenta del usuario: ni
 # se le puede responder ni salen en la búsqueda), Castilla-La Mancha (@PSOE_CLM no existe; @psoeclm no se ve
 # oficial) y Galicia (@psdegpsoe no existe). @psoearagon es de otro partido: la del PSOE de Aragón es @aragonpsoe.
+# Mónica García (@Monica_Garcia_G) y Más Madrid (@MasMadrid__), comprobadas en x.com el 10-12-2026: faltaban
+# aunque tenían perfil.
 cuentas:
   - { usuario: PSOE, etiqueta: PSOE }
   - { usuario: SocialistesVal, etiqueta: PSOE }
@@ -45,6 +47,8 @@ cuentas:
   - { usuario: socialistes_cat, etiqueta: PSC }
   - { usuario: sumar, etiqueta: Sumar }
   - { usuario: PODEMOS, etiqueta: Podemos }
+  - { usuario: Monica_Garcia_G, etiqueta: Mónica García }
+  - { usuario: MasMadrid__, etiqueta: Más Madrid }
 
 # Virales (`npm run respuestas -- url --virales`): tuits de cualquier cuenta que nombran a alguien del alcance
 # y pasan de `min_megusta`. En un hilo con mucho tráfico una respuesta se ve más que en las cuentas
@@ -97,7 +101,7 @@ temas:
   agricultura: [agricultura, agricultor, agrari, ganader]
   migracion: [migra, inmigra, extranjeros, irregular, frontex, retornos, devoluciones en caliente, llegadas, patera, cayuco, menores migrantes, menores no acompanados, valla de]
   ceuta-melilla: [ceuta, melilla]
-  proces: [amnist, indult, sedicion, rebelion, puigdemont, proces, independentis, golpe de estado, golpista]
+  proces: [amnist, indult, sedicion, rebelion, puigdemont, el proces, del proces, proces independentista, proces soberanista, independentis, golpe de estado, golpista]
   sahara: [sahara, marruecos, polisario]
   israel: [israel, gaza, palestin, armas, armamento]
   presupuestos: [presupuest]
@@ -116,7 +120,8 @@ temas:
   igualdad: [violencia de genero, violencia machista, violencias machistas, machismo, maltrat, pulsera, ley de trata, trata de mujeres, trata de seres, prostituc, abolicion, solo si es si, consentimiento, agresores sexuales]
   seguridad: [criminalidad, delincuencia, delitos]
   educacion: [lomloe, ley celaa, universidad, docente e investigador, investigadores]
-  sanidad: [vacun, pandemia, covid, estado de alarma, creditos ico]
+  sanidad: [vacun, pandemia, covid, estado de alarma, creditos ico, sistema nacional de salud, sanidad publica, sanitari, medicos, medicina de familia, medicina familiar, psicolog, atencion primaria, listas de espera, estatuto marco, farmaceutic, ley foral de salud, tiempos maximos]
+  huelgas: [huelga]
   energia: [apagon, nuclear, reactor, electrica]
   transporte: [rodalies, cercanias, tren, ferroviari, adif, renfe, urda]
   financiacion: [financiacion singular, financiacion autonomica, concierto economico, cupo catalan, instituto publico de credito, hacienda catalana]

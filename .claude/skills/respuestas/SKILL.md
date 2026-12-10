@@ -24,7 +24,9 @@ automáticas van contra las normas de X y la cuenta se juega la suspensión. Sol
    iniciar sesión, para y avisa). Ejecuta con `javascript_tool`, en una sola llamada, la línea que
    imprime `npm run respuestas -- vistos` (los ids ya revisados) seguida del contenido de
    [extraer.js](extraer.js): deja los tuits nuevos en `window.__tsv` (una línea por tuit, sin URL) y
-   devuelve el recuento y la longitud. La herramienta corta cada resultado hacia los 900 caracteres y
+   devuelve el recuento y la longitud. En las búsquedas siguientes no hace falta reenviarlo: queda en
+   `sessionStorage` y basta con la línea que hay al final de extraer.js. Si devuelve 0 tuits con la
+   página llena, X ha cambiado el HTML: mira la estructura de un `article` y ajusta extraer.js. La herramienta corta cada resultado hacia los 900 caracteres y
    bloquea los que llevan la URL de la página (no devuelvas nunca `location.href`), así que léelo por
    trozos con `window.__tsv.slice(0, 850)`, `slice(850, 1700)`…, todos en paralelo en la misma
    respuesta. Únelos tal cual (un trozo puede cortar una línea; los tabuladores van entre campos) y
