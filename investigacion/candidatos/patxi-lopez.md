@@ -43,15 +43,6 @@ usuario.
 - **Búsquedas:** WebSearch (03-12-2026), tres búsquedas sobre 2016 y dos sobre 2026; YouTube (yt-dlp, búsquedas «Patxi López congreso PSOE fecha gestora 2016» y «presenta candidatura primarias enero 2017»): nada suyo sobre la fecha. infoLibre leído con web-fetch (muro de pago).
 - **Notas / veredicto:** hoy no hay ni antes ni después de su boca. Revisar cuando hable (rueda de prensa, entrevista, X): si defiende aplazar el congreso, buscar entonces en su cuenta de X (@patxilopez) de 10-2016 a 01-2017 y en las entrevistas de su candidatura (El País `O7u5MWPwSio`, El HuffPost `tMggmGcBLvk`). Si se crea, en borrador hasta que su papel sea público ([[sucesion-psoe]]).
 
-### pat-03 · «¿Sabes lo que es una nación?» (primarias de 2017)
-- **Estado:** por investigar
-- **Origen:** criba (columnas de Vozpópuli; Orain, 25-11-2014)
-- **Persona / tipo propuesto:** Patxi López / cambio de postura
-- **Antes:** 15-05-2017 · debate de primarias (vídeo del PSOE), a Sánchez sobre la plurinacionalidad. En 2014 (entrevista en Orain, prensa) veía «posible hablar con el PNV del reconocimiento como nación».
-- **Después:** pendiente: una defensa suya, como portavoz, de la plurinacionalidad o del reconocimiento nacional (acuerdos con ERC, Junts o PNV; Diario de Sesiones de la XV).
-- **Búsquedas:** WebSearch (03-12-2026): solo columnas de opinión.
-- **Notas / veredicto:** riesgo de opinión (criterios: opiniones). Solo vale con una frase posterior suya que choque con la de 2017.
-
 ### pat-04 · Amnistía: antes del 23J frente a la firma de la proposición de ley
 - **Estado:** débil (decisión del usuario, 03-12-2026: se queda así, sin hito en el caso de la amnistía; sin «antes» propio, precedente iap-02 e iap-10)
 - **Origen:** criba (03-12-2026)
@@ -60,18 +51,3 @@ usuario.
 - **Después:** 13-11-2023 · firma como portavoz la proposición de ley orgánica de amnistía (BOCG, 122/000019). 14-11-2023, rueda de prensa (`WkH-Zke2SjE`, 4:08): «por eso hemos presentado la ley de amnistía […] la amnistía es una medida excepcional que se usa en democracia y en los estados de derecho» (subtítulos).
 - **Búsquedas:** WebSearch (03-12-2026): nada antes del 23J. Subtítulos automáticos de las ruedas de prensa e intervenciones de López del canal «PSOE Congreso» (YouTube, 06-2022 a 12-2026; ver pat-06): «amnistía» antes del 23J solo sale como «amnistía fiscal» (14-03-2023); después, el 14-09-2023 (la manifestación del PP «no es ni contra la amnistía…») y el 14-11-2023. Acto de Barcelona del 12-11-2022: subtítulos completos.
 - **Notas / veredicto:** sin un «no» suyo a la amnistía no hay cambio de postura limpio. Lo de los «santuarios» es la justificación de otra medida (la sedición), no un compromiso contra la amnistía: se podría leer como contraste (en 2022 la reforma servía para que la justicia alcanzara a los huidos; en 2023 la amnistía los exime), pero es interpretación. Como mucho, un hito de contexto en `no-aministia-para-politicos-e-independentistas-catalanes`, que ya cita ese acto (a decidir por el usuario).
-
-### pat-05 · Bildu: del lehendakari al portavoz
-- **Estado:** por investigar (probablemente débil)
-- **Origen:** criba (Vozpópuli, 12-2023)
-- **Persona / tipo propuesto:** Patxi López / cambio de postura
-- **Antes:** pendiente: una frase suya de 2009-2019 negando acuerdos con Bildu (Diario de Sesiones del Parlamento Vasco, Congreso).
-- **Después:** 12-2023 · defiende el acuerdo de Pamplona como «puntual» y dice que no se trasladará a Euskadi (prensa); en 2024 el PSE pactó con el PNV, así que eso se cumplió.
-- **Búsquedas:** WebSearch (03-12-2026): solo opinión.
-- **Notas / veredicto:** solo con un «nunca» suyo y un acuerdo posterior que él defienda; si no, opinión.
-
-### pat-07 · Otras afirmaciones del debate a siete (13-07-2023)
-- **Estado:** por investigar (prioridad baja)
-- **Origen:** criba (ind-03 salió de ahí)
-- **Persona / tipo propuesto:** Patxi López / falsedad
-- **Notas / veredicto:** revisar las verificaciones del debate de RTVE (Newtral, Maldita, EFE Verifica) en busca de otras cifras suyas comparables con el dato oficial.
