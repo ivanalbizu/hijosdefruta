@@ -4,6 +4,7 @@
  *
  *   npm run clip -- <slug>              → investigacion/clips/videos/<slug>.mp4
  *   npm run clip -- <slug>--<variante>  → otra versión del mismo caso (guion <slug>--<variante>.yaml)
+ *   npm run clip -- <slug> --portada    → solo la portada para Instagram (videos/<slug>-portada.png)
  *   npm run clip -- --lista             → casos con vídeo: guion, clip generado y publicaciones
  *
  * Organización de investigacion/clips/:
@@ -41,12 +42,17 @@
  *       credito: Congreso de los Diputados, votación nominal
  *       subtitulos: [ … ]           # resumen fiel del `hecho`, sin añadir nada
  *
+ *   portada:                        # opcional: texto de la portada de Instagram si el destacado solo
+ *     antes: 'dijimos que no…'      # no se entiende; literal de los subtítulos (se comprueba), con […]
+ *     despues: '…'                  # entre trozos. Sin él: destacados (vídeo) o resumen (documento)
+ *
  *   publicaciones:                  # se anotan a mano al publicar
  *     - { fecha: 2026-12-08, cuenta: hijoputismo_com, url: https://x.com/… }
  *
  * Cada tramo lleva arriba «ANTES»/«DESPUÉS» con su color, la fecha, el nombre y el lugar; el vídeo en
  * el centro, con el crédito del canal; y los subtítulos debajo, porque en X casi todo se ve sin sonido.
- * Entre tramos, una pausa de rótulo; al final, el título del caso y su URL.
+ * Entre tramos, una pausa de rótulo; al final, el título del caso y su URL. Con el clip sale también la
+ * portada para Instagram: el primer «antes» y el último «después» con sus subtítulos destacados.
  *
  * Solo vídeo institucional (Congreso, Senado, La Moncloa) o de los canales de los propios partidos:
  * los cortes de televisión pueden acabar en reclamaciones de derechos en X.
@@ -182,6 +188,84 @@ const cierre = ({ caso, slug }) =>
     div({ width: W - 144, fontSize: slug.length > 40 ? 30 : 36, fontWeight: 700, color: C.texto, marginTop: 12 }, `hijoputismo.com/casos/${slug}/`),
   ]);
 
+/** Subtítulos de un tramo unidos en un solo texto, tal como se oyen o se leen en el clip. */
+const textoTramo = tramo => (tramo.subtitulos ?? []).map(s => s.texto.trim()).join(" ");
+
+/** Sin la coma o el punto final; en las citas, las comillas cierran el texto. */
+const sinPuntoFinal = texto => texto.trim().replace(/[,.;:]$/, "");
+
+/**
+ * Texto por defecto de un tramo para la portada. Documento: el resumen entero (es un hecho, no una cita,
+ * y un trozo empezaría a mitad de frase). Vídeo: los subtítulos destacados; los seguidos se unen y, si
+ * entre dos hay subtítulos sin destacar, el salto se marca con […].
+ */
+function destacadosDe(tramo) {
+  if (tramo.documento) return sinPuntoFinal(textoTramo(tramo));
+  let texto = "";
+  let anterior = -2;
+  (tramo.subtitulos ?? []).forEach((s, i) => {
+    if (!s.destacado) return;
+    texto += texto ? (i === anterior + 1 ? " " : " […] ") : "";
+    texto += s.texto.trim();
+    anterior = i;
+  });
+  return sinPuntoFinal(texto);
+}
+
+/**
+ * Texto elegido a mano en `portada.antes` / `portada.despues` del guion, cuando el destacado solo no se
+ * entiende (p. ej. le falta el «no» de la frase). Cada trozo separado por […] tiene que estar, literal y
+ * en orden, en los subtítulos del tramo: la portada nunca puede decir algo que no se oye en el clip.
+ */
+function textoElegido(tramo, texto) {
+  const completo = textoTramo(tramo);
+  let desde = 0;
+  for (const trozo of texto.split("[…]").map(t => t.trim()).filter(Boolean)) {
+    const i = completo.indexOf(sinPuntoFinal(trozo), desde);
+    if (i < 0) throw new Error(`portada: «${trozo}» no está en los subtítulos del tramo ${tramo.hito}`);
+    desde = i + trozo.length;
+  }
+  return sinPuntoFinal(texto);
+}
+
+/** Tamaño de letra de la portada según el texto más largo: que quepa sin dejar de leerse en la rejilla. */
+const letraPortada = largo => (largo <= 60 ? 64 : largo <= 100 ? 54 : largo <= 140 ? 48 : 42);
+
+/**
+ * Zona de la portada que se ve en la rejilla del perfil. Instagram ajusta la portada de un reel a 9:16
+ * (la amplía hasta llenar el alto y recorta los lados) y la rejilla la recorta después a 3:4: de los
+ * 1080×1350 solo se ve el centro, unos 760×1010 px. Todo el texto va dentro, con 20 px de margen.
+ */
+const SEGURA = { x: 180, y: 190 };
+
+/**
+ * Portada para Instagram (1080×1350): el primer «Antes» y el último «Después» del guion, con sus
+ * destacados o el texto de `portada`. Los tramos de vídeo van entre comillas (son citas); los de
+ * documento, sin ellas (son el resumen del hecho).
+ */
+function portada({ caso, bloques }) {
+  const ancho = W - 2 * SEGURA.x;
+  const letra = letraPortada(Math.max(...bloques.map(b => b.texto.length)));
+  const bloque = ({ etiqueta, color, hito, texto, cita }) =>
+    div({ borderLeft: `8px solid ${color}`, paddingLeft: 24, flexDirection: "column" }, [
+      div({ alignItems: "baseline" }, [
+        div({ fontSize: 36, fontWeight: 700, letterSpacing: 2, color }, etiqueta),
+        div({ fontSize: 28, fontWeight: 700, color: C.texto, marginLeft: 16 }, fechaLarga(hito.fecha)),
+      ]),
+      div({ width: ancho - 32, fontSize: letra, fontWeight: 700, lineHeight: 1.18, color, marginTop: 12 }, cita ? `«${texto}»` : texto),
+    ]);
+  // Caja interior de tamaño fijo (satori suma el padding al alto en lugar de descontarlo).
+  return div({ width: W, height: H, alignItems: "center", justifyContent: "center", background: C.fondo, fontFamily: "Inter" }, [
+    div({ width: ancho, height: H - 2 * SEGURA.y, flexDirection: "column" }, [
+      // La marca va abajo: arriba a la derecha la tapa el icono de reel de la rejilla.
+      div({}, [insignia(caso.tipo)]),
+      div({ fontSize: 40, fontWeight: 700, color: C.texto, marginTop: 24 }, sinCargo(bloques[0].hito.quien)),
+      div({ flex: 1, flexDirection: "column", justifyContent: "center", gap: 64 }, bloques.map(bloque)),
+      marca,
+    ]),
+  ]);
+}
+
 // ---------- Vídeo ----------
 
 const X264 = ["-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-r", String(FPS)];
@@ -298,6 +382,35 @@ function hitoDe(caso, ref) {
   throw new Error(`hito desconocido: ${ref}`);
 }
 
+/** Clase del tramo (antes, despues o justificacion), con su rótulo y su color. */
+function claseDe(tramo) {
+  const clase = tramo.etiqueta ?? (tramo.hito === "despues" ? "despues" : "antes");
+  const etiqueta = { antes: "ANTES", despues: "DESPUÉS", justificacion: "JUSTIFICACIÓN" }[clase];
+  if (!etiqueta) throw new Error(`etiqueta desconocida: ${clase}`);
+  const color = { antes: C.antes, despues: C.despues, justificacion: C.justificacion }[clase];
+  return { clase, etiqueta, color };
+}
+
+/** Portada de Instagram del guion: el primer tramo «antes» y el último «después» que tengan destacados. */
+async function generarPortada({ guion, caso, nombre }) {
+  const tramos = guion.tramos.map(t => ({ ...claseDe(t), tramo: t, texto: destacadosDe(t) })).filter(t => t.texto);
+  const antes = tramos.find(t => t.clase === "antes");
+  const despues = tramos.findLast(t => t.clase === "despues");
+  if (!antes || !despues) throw new Error("la portada necesita un tramo «antes» y otro «después» con subtítulos destacados");
+  const elegido = { antes: guion.portada?.antes, despues: guion.portada?.despues };
+  const bloques = [antes, despues].map(t => ({
+    ...t,
+    texto: elegido[t.clase] ? textoElegido(t.tramo, elegido[t.clase]) : t.texto,
+    hito: hitoDe(caso, t.tramo.hito),
+    cita: !t.tramo.documento,
+  }));
+  for (const b of bloques)
+    if (/\d \d{3}(?!\d)/.test(b.texto)) throw new Error(`portada «${b.texto}»: los miles van con espacio fino (U+202F)`);
+  const archivo = await png(portada({ caso, bloques }), W, H, path.join(SALIDA, `${nombre}-portada.png`));
+  console.log(path.relative(RAIZ, archivo));
+  return archivo;
+}
+
 const leerCaso = async slug =>
   YAML.parse((await fs.readFile(path.join(CASOS, `${slug}.mdx`), "utf8")).split(/^---\s*$/m)[1]);
 /** Canal del vídeo para la lista: el paréntesis final de video.titulo, si no es una fecha. */
@@ -346,6 +459,10 @@ async function main() {
   const guion = YAML.parse(await fs.readFile(path.join(CLIPS, `${nombre}.yaml`), "utf8"));
   const slug = guion.caso ?? nombre.split("--")[0];
   const caso = await leerCaso(slug);
+  if (process.argv.includes("--portada")) {
+    await fs.mkdir(SALIDA, { recursive: true });
+    return void (await generarPortada({ guion, caso, nombre }));
+  }
 
   const tmp = path.join(SALIDA, `.${nombre}`);
   await fs.mkdir(CACHE, { recursive: true });
@@ -359,10 +476,7 @@ async function main() {
     if (esDocumento ? !imagenDoc : !hito.video?.id)
       throw new Error(`${tramo.hito} no tiene ${esDocumento ? "documento.imagen ni tuit.imagen" : "video.id"}`);
     if (esDocumento && !tramo.duracion) throw new Error(`falta «duracion» en el tramo de documento ${tramo.hito}`);
-    const clase = tramo.etiqueta ?? (tramo.hito === "despues" ? "despues" : "antes");
-    const etiqueta = { antes: "ANTES", despues: "DESPUÉS", justificacion: "JUSTIFICACIÓN" }[clase];
-    if (!etiqueta) throw new Error(`etiqueta desconocida: ${clase}`);
-    const color = { antes: C.antes, despues: C.despues, justificacion: C.justificacion }[clase];
+    const { etiqueta, color } = claseDe(tramo);
     if (!tramo.credito) throw new Error(`falta «credito» (canal del vídeo) en el tramo ${tramo.hito}`);
     const credito = tramo.credito;
 
@@ -404,6 +518,7 @@ async function main() {
   ], { maxBuffer: 1 << 26 });
   await fs.rm(tmp, { recursive: true });
   await fs.writeFile(path.join(SALIDA, `${nombre}.huella`), huella(guion));
+  await generarPortada({ guion, caso, nombre });
 
   console.log(`${path.relative(RAIZ, salida)} (${(await duracion(salida)).toFixed(1)} s)`);
   console.log(`Enlace para la respuesta propia: https://hijoputismo.com/casos/${slug}/`);

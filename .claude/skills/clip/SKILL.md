@@ -18,6 +18,7 @@ investigacion/clips/
   <slug>.yaml               guion (en git): cortes, subtítulos, notas y publicaciones
   <slug>--<variante>.yaml   otra versión del mismo caso (más corta, otro hito…)
   videos/<nombre>.mp4       clip terminado (fuera de git)
+  videos/<nombre>-portada.png   portada para Instagram (fuera de git)
   fuentes/<id>-<desde>-<hasta>.mp4   tramos originales de YouTube (fuera de git; no se borran)
 ```
 
@@ -134,6 +135,16 @@ ffmpeg -v error -y $(for t in 1 8 15 22 30 37; do echo -i <scratchpad>/f-$t.png;
 - Luego pide al usuario que lo vea **con sonido** para confirmar que los subtítulos van a la par de la
   voz. No lo des por bueno sin esa confirmación.
 
+**Portada de Instagram.** Sale con el clip; para rehacerla sola, sin descargar ni montar el vídeo:
+`npm run clip -- <slug> --portada`. Lleva el tipo, el nombre, el primer «antes» y el último «después»: de
+un tramo de vídeo, sus subtítulos destacados entre comillas; de uno de documento, el resumen entero.
+Léela con Read y comprueba que **cada texto se entiende solo y dice lo mismo que en el clip**: un
+destacado puede perder fuera del vídeo lo que le da sentido (el de Sánchez de 2016 perdía el «no»). Si
+pasa, fija el texto en `portada.antes` / `portada.despues` del guion: el script exige que cada trozo (con
+[…] entre ellos) esté literal en los subtítulos del tramo. Instagram muestra en la rejilla solo el centro
+de la portada (~760×1010 px): el diseño ya deja todo dentro; para verlo como en el perfil,
+`ffmpeg -i <portada> -vf "scale=-1:1920,crop=1080:1440" <scratchpad>/rejilla.png`.
+
 ## 5. Texto para publicar
 
 En la respuesta al usuario, junto a la ruta del vídeo:
@@ -145,11 +156,17 @@ En la respuesta al usuario, junto a la ruta del vídeo:
 - Añade el clip al final del calendario privado del usuario, `investigacion/material/clips/calendario.md`
   (fuera de git: no lo saques de ahí ni lo incluyas en commits), con su día, el tuit y la respuesta,
   alternando personas y temas. Cuando el usuario pregunte qué le toca publicar, la respuesta está ahí.
+- **Instagram** (@hijoputismo_com), el día después que en X: el mismo vídeo con recorte «Original» y la
+  portada subida en «Foto de portada» → «Seleccionar del ordenador» (solo se puede elegir al publicar;
+  luego, desde la web, no se cambia). Texto: quién, cuándo y las citas literales del caso entre «», una
+  línea «Fuentes: …» con fechas, «Cita literal, fecha y fuente de cada parte en hijoputismo.com (enlace
+  en el perfil)» y tres hashtags. En Instagram los enlaces del texto no se pueden pulsar. Enséñalo al
+  usuario antes de publicar.
 - Si el usuario lo publica, anótalo en `publicaciones` del guion
   (`{ fecha, cuenta: hijoputismo_com, url }`) para no repetirlo y para medirlo después, y márcalo como
   publicado en el calendario, con el enlace al tuit.
 
 ## 6. Commit
 
-Si el usuario lo pide: solo el guion (`investigacion/clips/<slug>.yaml`); los vídeos y el calendario están
-fuera de git.
+Si el usuario lo pide: solo el guion (`investigacion/clips/<slug>.yaml`); los vídeos, las portadas y el
+calendario están fuera de git.

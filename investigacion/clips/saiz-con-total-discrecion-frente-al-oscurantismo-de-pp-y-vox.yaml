@@ -36,4 +36,6 @@ tramos:
       - { t: 13.6, texto: 'de los españoles y de las españolas,' }
       - { t: 15.6, texto: 'ni qué están negociando,', destacado: true }
       - { t: 17.1, texto: 'ni quién está negociando.', destacado: true }
-publicaciones: []
+publicaciones:
+  - { fecha: 2026-12-09, cuenta: hijoputismo_com, url: https://x.com/hijoputismo_com/status/2130718242125553846 }
+  - { fecha: 2026-12-10, cuenta: hijoputismo_com, url: https://www.instagram.com/hijoputismo_com/reel/Dgww8mVMHn7/ }
