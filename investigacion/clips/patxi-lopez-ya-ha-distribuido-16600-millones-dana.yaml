@@ -20,4 +20,5 @@ tramos:
       - { t: 0.05, texto: 'Un Gobierno de España que ya ha distribuido', destacado: true }
       - { t: 1.95, texto: 'más de 16.600 millones de euros', destacado: true }
       - { t: 4.75, texto: 'a los afectados por esta catástrofe' }
-publicaciones: []
+publicaciones:
+  - { fecha: 2026-12-10, cuenta: hijoputismo_com, url: https://x.com/hijoputismo_com/status/2131050268284653622 }
