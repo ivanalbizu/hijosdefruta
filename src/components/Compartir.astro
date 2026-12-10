@@ -1,11 +1,13 @@
 ---
 import ExtLink from '@components/ExtLink.astro';
+import { X_USUARIO } from '../consts';
 
 /**
  * Compartir una página. Con Web Share (móvil, Safari, Chrome/Edge en Windows)
  * se muestra el menú del sistema y se ocultan los enlaces a redes; sin ella,
  * enlaces directos sin scripts de terceros. «Copiar enlace» está siempre.
- * Solo se comparte título y URL: nunca una cita recortada.
+ * Solo se comparte título y URL: nunca una cita recortada. En X, el tuit menciona la
+ * cuenta de la web («vía @…»).
  */
 interface Props {
 	titulo: string;
@@ -25,7 +27,7 @@ const tu = encodeURIComponent(`${titulo} ${url}`);
 const redes = [
 	{ nombre: 'WhatsApp', href: `https://wa.me/?text=${tu}` },
 	{ nombre: 'Telegram', href: `https://t.me/share/url?url=${u}&text=${t}` },
-	{ nombre: 'X', href: `https://x.com/intent/post?text=${t}&url=${u}` },
+	{ nombre: 'X', href: `https://x.com/intent/post?text=${t}&url=${u}&via=${X_USUARIO}` },
 	{ nombre: 'Bluesky', href: `https://bsky.app/intent/compose?text=${tu}` },
 	{ nombre: 'Facebook', href: `https://www.facebook.com/sharer/sharer.php?u=${u}` },
 ];

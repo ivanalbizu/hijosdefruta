@@ -1,6 +1,7 @@
 ---
+import ExtLink from '@components/ExtLink.astro';
 import Logo from '@components/Logo.astro';
-import { SITE_TITLE } from '../consts';
+import { REDES, SITE_TITLE } from '../consts';
 
 const REPO = 'https://github.com/ivanalbizu/hijosdefruta';
 const anio = new Date().getFullYear();
@@ -13,6 +14,20 @@ const anio = new Date().getFullYear();
 			<p class="meta">
 				Lo que dijeron y lo que hicieron, con la cita literal, la fecha y la fuente de cada declaración.
 			</p>
+			<nav aria-labelledby="pie-redes" class="redes">
+				<h2 id="pie-redes" class="eyebrow">Síguenos</h2>
+				<ul>
+					{
+						REDES.map(r => (
+							<li>
+								<ExtLink href={r.url}>
+									{r.nombre}{' '}<span class="usuario">{r.usuario}</span>
+								</ExtLink>
+							</li>
+						))
+					}
+				</ul>
+			</nav>
 		</div>
 		<nav aria-labelledby="pie-secciones">
 			<h2 id="pie-secciones" class="eyebrow">Secciones</h2>
@@ -69,6 +84,12 @@ const anio = new Date().getFullYear();
 	.marca .meta {
 		max-width: 36ch;
 	}
+	.redes {
+		margin-top: var(--space-6);
+	}
+	.usuario {
+		color: var(--color-text-muted);
+	}
 	h2 {
 		margin-bottom: var(--space-2);
 		font-size: var(--text-xs);
@@ -77,7 +98,8 @@ const anio = new Date().getFullYear();
 	ul {
 		display: grid;
 	}
-	nav a {
+	/* :global: los enlaces de ExtLink se pintan en su componente. */
+	nav :global(a) {
 		display: inline-flex;
 		align-items: center;
 		min-height: 2.25rem;

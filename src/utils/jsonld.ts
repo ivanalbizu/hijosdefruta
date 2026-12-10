@@ -1,4 +1,4 @@
-import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+import { REDES, SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 
 /* Datos estructurados schema.org compartidos por varias páginas. */
 
@@ -8,6 +8,7 @@ export const organizacion = (site: URL | undefined) => ({
 	name: SITE_TITLE,
 	url: site?.href,
 	logo: new URL('/icon-512.png', site).href,
+	sameAs: REDES.map(r => r.url),
 });
 
 /** El sitio: Google toma de aquí el nombre que muestra sobre el resultado. */

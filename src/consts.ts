@@ -2,6 +2,18 @@ export const SITE_TITLE = 'hijoputismo';
 export const SITE_DESCRIPTION =
 	'Lo que dijeron los políticos españoles frente a lo que dijeron o hicieron después, con la cita literal, la fecha y la fuente de cada declaración.';
 
+/** Usuario de la cuenta en X, sin @: tarjetas (twitter:site) y «vía» al compartir. */
+export const X_USUARIO = 'hijoputismo_com';
+
+/**
+ * Perfiles de la web en redes sociales: enlaces del pie y `sameAs` de los datos estructurados.
+ * Solo enlaces, sin widgets ni scripts de las redes (la web no usa cookies).
+ */
+export const REDES = [
+	{ nombre: 'X', usuario: `@${X_USUARIO}`, url: `https://x.com/${X_USUARIO}` },
+	{ nombre: 'Instagram', usuario: '@hijoputismo_com', url: 'https://www.instagram.com/hijoputismo_com/' },
+];
+
 /**
  * Tipos de contradicción. Llamar "mentira" a todo resta credibilidad:
  * cada caso se clasifica según lo que las pruebas permiten afirmar.
