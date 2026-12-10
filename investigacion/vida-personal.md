@@ -229,7 +229,9 @@ Candidatos: usr-12, en espera ([usuario.md](candidatos/usuario.md)), y usr-11, d
 
 ### Otros ministros sin caso (no se registran, solo para no volver a buscar)
 Mónica García (Sanidad; Senado 05-03-2024, 04-06-2024 y 10-09-2024: «la mordida del hermano de la señora
-Ayuso», «con peluca, como el novio de la señora Ayuso»), Óscar López (Transformación Digital; Senado
+Ayuso», «con peluca, como el novio de la señora Ayuso»; **B** · 12-05-2022, Asamblea, DS 239, pág. 24 del PDF:
+se queja de que Ayuso diga «que si vivo así o asá, que si como esto o lo otro» y de que iba a «hacer terapia
+porque en mi familia no me soportaban»; candidato mg-08, descartado por el usuario el 10-12-2026 por el precedente de usr-01), Óscar López (Transformación Digital; Senado
 03-12-2024: «los chanchullos del padre, del hermano, del novio de la señora Ayuso») y Ángel Víctor Torres
 (Senado 03-03-2026, la pareja de Ayuso).
 

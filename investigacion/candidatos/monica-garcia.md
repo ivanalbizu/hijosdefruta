@@ -6,7 +6,7 @@ de Más Madrid y líder de la oposición en la Asamblea de Madrid (2019-2023) y 
 `monica-garcia` y `mas-madrid` creados el 08-12-2026. Etiqueta de partido en sus casos: Sumar (decisión del usuario, 08-12-2026); el perfil
 de la persona lleva `partido: mas-madrid`.
 
-**Estado a 08-12-2026:** mg-01 publicado (con mg-07 como hito); mg-02 y mg-06 investigando; mg-03 descartado por el usuario; mg-04 y mg-05 por investigar.
+**Estado a 10-12-2026:** mg-01 publicado (con mg-07 como hito); mg-06 investigando (queda la XI legislatura, en otra tanda); mg-02, mg-03 y mg-08 descartados por el usuario; mg-04 y mg-05 por investigar.
 Material de mg-01 borrado al publicar. Los plenos de noviembre de 2022 son los DS 338, 348, 358 y 366; los PDF de la Asamblea se descargan
 directamente por número.
 
@@ -20,82 +20,7 @@ Maldita», «huelga médicos 2026 líneas rojas», «huelga atención primaria M
 consejero Escudero», «real decreto evaluación de tecnologías sanitarias», «MIR 2026 retraso». Casi todo es
 prensa (Redacción Médica, El Debate, El Español, Vozpópuli, Noticias de Navarra): sirve de pista.
 
-### mg-01 · La huelga de médicos: en 2022 se burla de que Ayuso culpe a la oposición; en 2026 culpa a los consejeros y a la portavoz del PP de «echar gasolina»
-- **Estado:** publicado `monica-garcia-huelga-de-medicos-de-quien-es-la-culpa` (08-12-2026; etiquetas Sumar y Mónica García por decisión del usuario, «podríamos tener más casos en el futuro»; perfiles nuevos de Mónica García y de Más Madrid, su partido en la ficha; recortes de los dos Diarios de Sesiones)
-- **Origen:** búsqueda propia (El Debate, 29-04-2026, «instigó protestas médicas contra Aguirre», y Redacción
-  Médica, 15-04-2026, «García culpa a los consejeros del PP de echar gasolina a la huelga médica»)
-- **Persona / tipo propuesto:** Mónica García / doble-rasero
-- **Antes:** 10-11-2022 · portavoz de Más Madrid, pregunta a Ayuso por «el caos sanitario» en los centros de
-  urgencias, con la huelga de médicos de atención primaria convocada · **Diario de Sesiones de la Asamblea de
-  Madrid núm. 348, Pleno del 10-11-2022, PCOP-3128/2022, págs. 20442-20443 (22-23 del PDF)**
-  (<https://www.asambleamadrid.es/static/doc/publicaciones/XII-DS-348.pdf>; copia
-  20240718152214). Ayuso abre: «Mire, 34 médicos no justifican dos huelgas y un boicot. Y usted sabe, mejor que
-  yo, que esto no va de sanidad, esto va de política». García (pág. 20442): «Lo que ha dicho: “vamos a presentar
-  una reforma severa y profunda de la sanidad […]”; lo que ha hecho: ha dejado la sanidad patas arriba, que le
-  han convocado una huelga y ha puesto en contra y en pie de guerra a profesionales, sociedades científicas y
-  ciudadanos, y ¿de quién es la culpa? Vaya, de la líder de la oposición.» Y más abajo: «o soy yo, según usted,
-  la que abochorna a los médicos, como me dijo la semana pasada, o soy yo la que influye en ellos y les induce a
-  una huelga; los dos odios son incompatibles.» (pág. 20443): «gracias y mil veces gracias a los compañeros que
-  están en huelga por cuidarnos a todos mejor y más.» El pleno anterior (DS 338, 03-11-2022, pág. 26) Ayuso le
-  dice: «¡Usted ya estaba llamando en estos días a las huelgas incluso en los propios hospitales!»
-- **Después:** 15-04-2026 · ministra de Sanidad, pregunta de Carmen Fúnez (PP) «¿Cuánto va a alargar esta
-  situación, ministra?» (180/001005), con la huelga de médicos contra el Estatuto Marco · **DSCD-15-PL-178,
-  pág. 30** (<https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-178.PDF>; copia
-  20260618054009; SHA-256 `67ff07c5ac5474ee7dc345597f62a875e86b6f6879238db926c9d9b4d24c1426`, 64 págs.):
-  «Si usted quiere saber cuánto tiempo se va a alargar la situación de la huelga, se lo puede preguntar a los
-  consejeros, a algunos consejeros del Partido Popular que no solamente están animando y echando más gasolina
-  a la huelga, sino que además no ejercen sus propias competencias para alimentarla.» Y en la réplica: «Mire,
-  señora Fúnez, a usted, que ha cogido carrera con esto de intentar alentar y poner gasolina en la huelga, yo se
-  lo puedo explicar más despacio».
-- **Justificación del político:** en la misma respuesta, que el comité de huelga le da la razón: «Esto no lo digo
-  yo, lo dice un sindicato del comité de huelga: Una parte sustancial de las mejoras laborales reclamadas por los
-  facultativos son competencia directa de la Consejería de Sanidad», y que las competencias de sanidad son de las
-  comunidades «desde el año 2001». Va en el matiz: en 2026 el Estatuto Marco es del Estado, pero parte de lo que
-  piden los médicos es autonómico; en 2022 la huelga era contra la Consejería de Ayuso, que tenía toda la
-  competencia.
-- **Búsquedas:** DS de la Asamblea de noviembre de 2022 descargados por número (plenos: 338 del 03-11, 348 del
-  10-11, 358 del 17-11 y 366 del 01-12); buscado «cese», «dimit», «irse» y «huelga». La frase de prensa «cesar el
-  consejero» o «irse ella» (11-2022) no está en esos plenos: sería de una rueda de prensa; no se usa. DSCD-15-PL-178
-  (15-04-2026) por la copia de Web Archive; «gasolina» en pág. 30. Sin buscar aún: el 27-04-2026 («líneas rojas»
-  e «ilegales» del comité de huelga), que sería un hito si hay fuente primaria (vídeo del Ministerio o La Moncloa).
-- **Notas / veredicto:** doble rasero con fuente primaria en los dos lados y la misma situación (huelga de médicos
-  contra quien gobierna la sanidad, el Gobierno culpa a la oposición). Lo que choca: en 2022 ridiculiza que Ayuso
-  culpe a la oposición de la huelga; en 2026 culpa ella a la oposición de «echar gasolina» a la huelga. Precedente:
-  «Doble rasero por hechos» (sup-19). Riesgo: «situaciones que no se pueden comparar» (usr-11); aquí sí se
-  comparan, porque el reproche es el mismo, aunque el reparto de competencias cambie. Recorte: los dos son
-  Diarios de Sesiones (oficiales). Etiquetas: Más Madrid en 2022; en 2026 preguntar si Más Madrid o Sumar.
-
-### mg-02 · El real decreto de evaluación de tecnologías sanitarias «antes del verano» de 2024
-- **Estado:** investigando
-- **Origen:** The Objective (11-08-2024 y 14-08-2024) y El Español (26-05-2026)
-- **Persona / tipo propuesto:** Mónica García / promesa-incumplida
-- **Antes:** 05-2024 · según la prensa, en el Gran Foro de Salud de El Economista dijo que el real decreto llegaría
-  «antes de verano» (The Objective: «antes de fin de julio») · pendiente: vídeo del foro o intervención en las
-  Cortes con la fecha
-- **Después:** Real Decreto 415/2026, de 27 de mayo (BOE núm. 131, de 29-05-2026, BOE-A-2026-11587;
-  <https://www.boe.es/eli/es/rd/2026/05/27/415>), casi dos años después
-- **Justificación del político:** pendiente (tramitación: audiencia pública, CNMC, Consejo de Estado)
-- **Búsquedas:** web «real decreto evaluación tecnologías sanitarias antes del verano 2024»; preguntas escritas del
-  Congreso que salen (e_0061511, e_0082851) sin leer.
-- **Notas / veredicto:** el retraso de una norma por su tramitación es débil si la promesa solo está en un foro
-  privado reseñado por la prensa. Haría falta la frase en fuente primaria (vídeo o Diario de Sesiones). Prioridad baja.
-
-### mg-03 · El calendario del MIR: «no va a haber ningún retraso» (09-03-2026)
-- **Estado:** descartado por el usuario (08-12-2026): la frase solo está en prensa y los datos no la desmienten
-- **Origen:** Redacción Médica (09-03-2026, «García promete cumplir con el calendario MIR: no habrá retrasos»)
-- **Persona / tipo propuesto:** Mónica García / falsedad o promesa-incumplida
-- **Antes:** 09-03-2026 · según Redacción Médica (no dice si fue rueda de prensa, entrevista o acto): «Hemos
-  mejorado las garantías jurídicas […]. Esto ha conllevado algunos retrasos porque hemos tenido que cambiar algunos
-  de los procedimientos» y «No va a haber ningún retraso en cuanto a todas las fechas que estaban marcadas». Sin
-  fuente primaria.
-- **Después:** resultados provisionales, 27-02-2026 (antes de la frase; el retraso que reconoce). Adjudicación de
-  plazas, del 04 al 27-05-2026 según la resolución del Ministerio del 15-04-2026 (Redacción Médica); el 13-05 Sanidad
-  interrumpe un día el turno ordinario para el cupo de discapacidad (sesión «previsiblemente» el 20-05, que ya
-  figuraba en el calendario) sin cambiar la fecha final. No consta ningún retraso posterior a la frase.
-- **Búsquedas (08-12-2026):** web «MIR 2026 retraso calendario»; Redacción Médica 26-02, 09-03, 15-04 y 13-05-2026
-  (agente web-fetch). No se ha leído la orden de convocatoria ni la resolución del 15-04.
-- **Notas / veredicto:** la frase solo está en prensa y los datos no la desmienten («Los datos oficiales respaldan
-  la frase o no la desmienten»). Propuesta: descartar.
+> Cerrados (descartados, publicados, duplicados…): [cerrados/monica-garcia.md](cerrados/monica-garcia.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
 ### mg-04 · Ley de gestión pública e integridad del SNS (universalidad): plazos
 - **Estado:** por investigar
@@ -123,8 +48,25 @@ prensa (Redacción Médica, El Debate, El Español, Vozpópuli, Noticias de Nava
     paciente derivado a la privada sigue en la lista hasta que se le atiende). Sin contradicción.
   - 06-10-2022 (DS 310, pág. 26): pide a Ayuso que «cese a su vicepresidente» por unas declaraciones. Sin relación
     con su gestión.
-- **Notas / veredicto:** de momento solo mg-07. Quedan la XI legislatura (2019-2021, pandemia), los plenos de
-  2021-2022 y las críticas a la privada (Quirón: Maldita tiene abierta una afirmación sobre un contrato del
+- **Búsquedas (10-12-2026):** los plenos de la XII legislatura de 08-06-2021 a 13-09-2022: DS 1 a 295 descargados por
+  número, 32 son plenos y en 29 interviene ella (páginas del PDF, no las del Diario) (DS 2, 3, 23, 31, 42, 52, 58, 70, 79, 86, 99, 106, 109, 120, 133,
+  144, 156, 168, 179, 191, 197, 208, 220, 227, 239, 256, 267, 277 y 289). Leídos el arranque de cada pregunta y el
+  contexto de «a dedo», «asesor», «puertas giratorias», «coche oficial», «propaganda», «transparen», «sin
+  especialidad», «privatiz», «concert», «derivac», «lista(s) de espera», «no contesta», «oposición a la
+  oposición», «bulo», «decreto», «en funciones», «vacaciones» y «dimi». Nada limpio. Lo más cercano:
+  - 13-09-2022 (DS 289, pág. 29, Debate del Estado de la Región): «traemos una ley, una ley de listas de espera para
+    garantizar la transparencia y unos tiempos máximos de espera de tres semanas en pruebas diagnósticas y de un mes
+    para consultas especializadas». Solo sería caso si como ministra fija plazos máximos estatales muy distintos o
+    se niega a fijarlos; la gestión es autonómica (riesgo de «situaciones que no se pueden comparar»).
+  - 03-02-2022 (DS 133, pág. 24): reprocha a Ayuso «irse de vacaciones a Nueva York en el momento en el que los
+    madrileños estaban sucumbiendo a la sexta ola». Sin hecho propio documentado que lo contradiga; no se sigue.
+  - 10-02-2022 y 10-03-2022 (DS 144 y 179): contratos de emergencia «a dedo» y el contrato del hermano de Ayuso. No se
+    sigue: los contratos de Sanidad en la pandemia que podrían contrastarse son anteriores a ella y con causas abiertas.
+  - 12-05-2022 (DS 239, pág. 24): se queja de que Ayuso hable de su vida («que si vivo así o asá, que si como esto o
+    lo otro») y de que dijera que iba a «hacer terapia porque en mi familia no me soportaban». Anotado como **B** en
+    [vida-personal.md](../vida-personal.md) → mg-08.
+- **Notas / veredicto:** de momento solo mg-07. Queda la XI legislatura (2019-2021, pandemia; numeración `XI-DS-n`
+  sin comprobar), en otra tanda (decisión del usuario, 10-12-2026), y las críticas a la privada (Quirón: Maldita tiene abierta una afirmación sobre un contrato del
   Ministerio de 62 252 €; cuidado con «datos que no se miden igual», lop-03).
 
 ### mg-07 · «Si usted no dimite a su consejero por la chapuza sanitaria, la chapuza sanitaria al final la va a hacer dimitir a usted» (2022) y su permanencia en 2026
