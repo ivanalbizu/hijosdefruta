@@ -121,3 +121,41 @@ Candidatos cerrados de [monica-garcia.md](../monica-garcia.md), en el orden orig
   entero con «este año», «próximos meses», «primer semestre», «antes del verano», «esta legislatura», «estatuto marco».
 - **Notas / veredicto:** la universalidad salió del Consejo de Ministros en el plazo que dio; de la gestión pública no
   dio plazo. En la misma comparecencia hay otros dos plazos que sí se incumplieron: mg-09 y mg-10.
+
+### mg-05 · «El señor Illa no puede ser ministro y candidato a la vez» (2021) y ella, ministra y candidata (2026)
+- **Estado:** publicado `monica-garcia-ministro-y-candidato-a-la-vez` (10-12-2026; sin esperar a ver si deja el ministerio; etiquetas Más Madrid, Sumar y Mónica García, temas cargos públicos y pactos, por decisión del usuario)
+- **Persona / tipo propuesto:** Mónica García / doble-rasero
+- **Antes:** 21-01-2021 · pleno de la Asamblea, comparecencia del consejero Ruiz Escudero sobre la vacunación (tercera
+  ola) · **DS 329 (XI legislatura), pág. 20702 (110 del PDF)**
+  (<https://www.asambleamadrid.es/static/doc/publicaciones/XI-DS-329.pdf>; sin copia: la Asamblea da 403 al
+  archivador): «Mire, voy a empezar por una cosa en la que estoy de acuerdo con usted: estoy de acuerdo en que el
+  señor Illa no puede ser ministro y candidato a la vez, porque no asume sus responsabilidades. Ahora bien, usted es
+  un referente de una persona que tiene el cien por cien de las responsabilidades y no las ejerce. ¡Ejérzalas!».
+  Responde a Ruiz Escudero (pág. 20696): «Yo entiendo que el señor Illa debe estar muy preocupado en si hace la lista
+  de Gerona, de Lérida o de donde sea, pero sigue siendo ministro de Sanidad y tiene una pandemia por delante».
+- **Después:** 25-04-2026 anuncia en la verbena de Más Madrid que se presenta a las primarias a la Comunidad de Madrid;
+  27-04-2026, a la salida de la jornada «Reset al Odio Digital»: «Sí lo voy a compaginar porque me queda casi un año
+  de ser ministra de Sanidad» (El Español, solo prensa); candidata tras las primarias (Libertad Digital, 07-07-2026:
+  «Mónica García y Rita Maestre serán las candidatas de Más Madrid»). **Fuentes primarias:** resultados de las
+  primarias en la web de Más Madrid (<https://masmadrid.org/resultados-primarias-mas-madrid-2026/>; copias
+  20261011124452 y 20261210110425), apartado «Autonómico», «Cabezas de lista»: «Mónica García Gómez y Manuela
+  Bergerot Uncal», lista «En Madrid hay partido», 78,93 % (la página no da la fecha; la votación fue del 4 al 6 de
+  julio de 2026, según El Español). Ficha de la ministra en la web de Sanidad, a 10-12-2026
+  (<https://www.sanidad.gob.es/organizacion/altosCargos/ministra.htm>; copia 20261210110508): «Mónica García
+  Gómez. Nombrada Ministra de Sanidad por el Real Decreto 835/2023, de 20 de noviembre». Illa: cese por el Real
+  Decreto 54/2021, de 26 de enero (BOE-A-2021-1139, 27-01-2021), cinco días después de la frase.
+- **Justificación del político:** «me queda casi un año de ser ministra» y «desde que llegué, no he hecho más que
+  abrir cajones» (27-04-2026, prensa). En los plenos del Congreso no responde a lo de la candidatura: el PP se lo
+  reprocha en DSCD-15-PL-179 (pág. 34, «utilizar el ministerio como trampolín para ser candidata»), 181 (pág. 66,
+  «Ella dice tan orgullosa que va a compaginar los cargos»), 188 (págs. 75 y 108), 189 (pág. 53) y 193 (pág. 34), y
+  ella contesta sobre la huelga y el Estatuto Marco.
+- **Búsquedas (10-12-2026):** web «Mónica García critica Illa candidato» (nada); Asamblea, plenos de la XI legislatura
+  de 15-10-2020 a 04-03-2021 (DS 250 a 399: plenos 258, 269, 277, 285, 296, 307, 312, 324, 329, 330, 340, 351,
+  362 y 375), sus turnos con «Illa», «candidat», «compagin», «ministro de Sanidad» y «campaña»: solo el DS 329.
+  Congreso, DSCD-15-PL-179 a 197 (copias de Web Archive) con «compagin», «candidata» y «Puerta del Sol».
+- **Notas / veredicto:** doble rasero por hechos (precedente sup-19): dice que un ministro de Sanidad no puede ser
+  candidato a la vez y ella lo es. Matiz: Illa se presentaba a unas elecciones a tres semanas (14-02-2021), en plena
+  tercera ola, y dejó el ministerio el 26-01-2021 (Real Decreto 54/2021), antes de la campaña; las
+  autonómicas de ella son el 23-05-2027, pero lleva meses siendo las dos cosas. Si ella deja el ministerio antes
+  de la campaña, el matiz pesa más; el usuario decide publicarlo ya (10-12-2026). La frase «Sí lo voy a compaginar»
+  sigue solo en prensa: va como justificación, atribuida al medio, o se busca un vídeo.
