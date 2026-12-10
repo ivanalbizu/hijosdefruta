@@ -159,3 +159,60 @@ Candidatos cerrados de [monica-garcia.md](../monica-garcia.md), en el orden orig
   autonómicas de ella son el 23-05-2027, pero lleva meses siendo las dos cosas. Si ella deja el ministerio antes
   de la campaña, el matiz pesa más; el usuario decide publicarlo ya (10-12-2026). La frase «Sí lo voy a compaginar»
   sigue solo en prensa: va como justificación, atribuida al medio, o se busca un vídeo.
+
+### mg-09 · El Estatuto Marco, «que esté listo en el presente año» (2024)
+- **Estado:** publicado (10-12-2026): `monica-garcia-estatuto-marco-listo-en-el-presente-ano`. Después: la caducidad (BOCG-15-D-610, pág. 50, con recorte); cronología: acuerdo del 26-01-2026 (La Moncloa), anteproyecto del 02-06-2026 (nota de Sanidad id=6925, copia 20260618105449), calificación del 15-09-2026 (BOCG-15-A-113-1) y «hemos cumplido» (El Debate, 14-10-2026, prensa; sin vídeo ni transcripción oficial: búsqueda del acto de los 40 años de SATSE sin resultado). Fuera por decisión del usuario (10-12-2026), a falta de fuente oficial: el «otoño» de 2025 (Redacción Médica, 30-07-2025; la nota de Sanidad id=6925 es la del anteproyecto, no la de esa reunión)
+- **Origen:** mg-04 (DSCD-15-CO-39)
+- **Persona / tipo propuesto:** Mónica García / promesa-incumplida
+- **Antes:** 26-01-2024 · Comisión de Sanidad, **DSCD-15-CO-39, pág. 6** (copias arriba, en mg-04): «Señorías, en este
+  sentido les anuncio que estamos trabajando en la reforma del estatuto marco que asegure la mejora de las condiciones
+  laborales de nuestros profesionales y que esté listo en el presente año. En estos momentos se han celebrado ya doce
+  reuniones con las organizaciones sindicales y nueve con el grupo de trabajo de las comunidades autónomas.»
+- **Después:** acuerdo con los sindicatos del Ámbito de Negociación el 26-01-2026 (nota de La Moncloa); anteproyecto
+  en el Consejo de Ministros el **02-06-2026** (referencia de ese día en La Moncloa, comprobada); proyecto 121/000112,
+  presentado el 07-09-2026, **BOCG-15-A-113-1** (18-09-2026; Mesa del 15-09-2026, plazo de enmiendas hasta el
+  06-10-2026; copia 20261004061054, SHA-256 `abd542146d10dce113c57b7fabcc987f84ecbaf9d55ebb0a4781f5b4e42561e3`).
+  Caduca con la disolución para el 29N: **BOCG-15-D-610** (04-11-2026), relación A, «iniciativas ya calificadas que se
+  hallaban en tramitación en el momento de la disolución y que han caducado», pág. 50 (copia 20261126082935;
+  SHA-256 `89856167790b9e84e8d99006b3bd16dd516dbe6387a3e74e93574b94964285ee`). En la misma relación caducan
+  la ley de gestión pública (121/000094, pág. 48) y la de universalidad (121/000021, pág. 37).
+- **Justificación del político:** la negociación con los sindicatos y las comunidades (la cita la menciona); la huelga
+  de médicos; según la prensa, la negociación estuvo parada de 06-2024 a 01-2025. En 10-2026, «una pena» que no se
+  aprobara y «Nosotros hemos cumplido» (El Debate, 14-10-2026, prensa). Pistas de fechas posteriores, solo en prensa:
+  «programa el Estatuto Marco para otoño» (Redacción Médica, sin fecha clara) y «lo antes posible» al Consejo de
+  Ministros (05-2026). No se han buscado en los Diarios de Sesiones: si aparecen, serían hitos.
+- **Búsquedas (10-12-2026):** DSCD-15-CO-39; web «Estatuto Marco Consejo de Ministros anteproyecto proyecto»
+  (extendida), «Estatuto Marco 121/0000 BOCG caducado»; referencia del Consejo de Ministros del 02-06-2026; BOCG-15-A-113-1.
+- **Notas / veredicto:** plazo propio en el Diario de Sesiones («en el presente año», 2024) y el texto no llegó ni
+  al Consejo de Ministros hasta el 02-06-2026; luego caducó sin aprobarse. Precedentes: gp-02 (García-Page, ley de
+  tiempos máximos) y bol-01 (Bolaños).
+  Ojo con el caso publicado mg-01: es otro tema (la huelga), pero se pueden enlazar.
+
+### mg-10 · Duplicar las plazas PIR y subir un 15 % las de medicina de familia «durante esta legislatura»
+- **Estado:** publicado (10-12-2026): `monica-garcia-duplicar-plazas-pir-durante-esta-legislatura`. Con las plazas acreditadas (suma propia, aprobada por el usuario). Después: Orden SND/854/2026 (firmada por García el 04-08-2026), recorte de la fila de psicología clínica (pág. 31) y, en la cronología, la de medicina familiar (pág. 30); tabla con las cuatro convocatorias; matiz con la nota de La Moncloa del 10-08-2026 (copia 20261210113320: «Desde 2018 se ha producido un incremento de 4.448 plazas»)
+- **Origen:** mg-04 (DSCD-15-CO-39)
+- **Persona / tipo propuesto:** Mónica García / promesa-incumplida
+- **Antes:** 26-01-2024 · **DSCD-15-CO-39, pág. 6**: «De la misma manera, también anuncio que este Gobierno se
+  compromete a duplicar la acreditación y oferta de plazas de psicólogos internos residentes e incrementar un 15 % las
+  de medicina de familia durante esta legislatura, todo ello de la mano de las comunidades autónomas y […]». Unas
+  líneas antes cita la convocatoria de partida: «2492 plazas para medicina familiar y comunitaria».
+- **Después:** cuadro n.º 1 del anexo I de cada orden de convocatoria (BOE), total de España:
+
+  | Convocatoria (acceso) | Orden | BOE | Medicina familiar y comunitaria | Psicología clínica (PIR) |
+  | --- | --- | --- | --- | --- |
+  | 2023 (2024), la de partida | SND/990/2023 | BOE-A-2023-18623, pág. 23 del PDF | 2492 | 247 |
+  | 2024 (2025) | SND/888/2024 | BOE-A-2024-17246, págs. 24-25 | 2508 | 274 |
+  | 2025 (2026) | SND/928/2025 | BOE-A-2025-17059, págs. 28-29 | 2544 | 280 |
+  | 2026 (2027), la última de la legislatura | SND/854/2026 | BOE-A-2026-17429, pág. 30 | 2557 | 293 |
+
+  Objetivo: 494 PIR (×2) y 2866 de medicina de familia (+15 %). Resultado: PIR +18,6 %; medicina de familia +2,6 %.
+- **Justificación del político:** «de la mano de las comunidades autónomas»: la oferta sale de las plazas acreditadas
+  y de lo que financian las comunidades. Buscar si lo ha explicado (respuestas parlamentarias, notas de Sanidad).
+- **Búsquedas (10-12-2026):** DSCD-15-CO-39; notas de La Moncloa del 21-08-2025 y del 10-08-2026; las cuatro órdenes en
+  el BOE (SHA-256: 2023 `29c7636a…`, 2026 `2cfa677c…`; descargadas al scratchpad, no guardadas en el repo).
+- **Plazas acreditadas** (suma unidad por unidad del anexo, columna «plazas acreditadas»; la suma de «plazas
+  elegibles» coincide con el cuadro resumen de cada año, lo que valida la lectura): PIR 248, 277, 284 y 297 (+19,8 %);
+  medicina de familia 2525, 2548, 2573 y 2593 (+2,7 %). Ni la acreditación ni la oferta se acercan al objetivo.
+- **Notas / veredicto:** compromiso con cifra y plazo propios en el Diario de Sesiones y datos del BOE que no se
+  acercan, ni en oferta ni en acreditación. La legislatura acabó con la disolución para el 29N. En el caso: tabla
+  con los cuatro años (cabeceras cortas, explicación en la nota).
