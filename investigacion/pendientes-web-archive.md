@@ -10,6 +10,12 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://www.asambleamadrid.es/static/doc/publicaciones/XI-DS-329.pdf
   - casos: monica-garcia-ministro-y-candidato-a-la-vez (antes: fuente y recorte)
   - el guardado con curl da 520 (10-12-2026), como el 358. Probar desde el navegador. SHA-256 del PDF descargado el 10-12-2026: e685f5763900859cd7db2b983aa7e5bb6c4e703a0270993269c291b5a2848ca0.
+- [ ] https://www.asambleamadrid.es/static/doc/publicaciones/XI-DS-63.pdf
+  - casos: monica-garcia-farmaceutica-publica-hagamoslo-ya (antes: fuente y recorte)
+  - la única copia (20221207193207) está cortada en 1 MiB; el guardado con curl da 520 (10-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 10-12-2026: 5ecfae297023a111b7d77a123f2cde2ed4cca68ef5205511a97a917c2df02ab1.
+- [ ] https://www.asambleamadrid.es/static/doc/publicaciones/XI-DS-258.pdf
+  - casos: monica-garcia-farmaceutica-publica-hagamoslo-ya (hito del 15-10-2020)
+  - sin copia; el guardado con curl da 520 (10-12-2026). Probar desde el navegador.
 - [ ] https://www.interior.gob.es/opencms/export/sites/default/.galleries/galeria-de-prensa/documentos-y-multimedia/balances-e-informes/2026/21_informe_quincenal_acumulado_01-01_al_15-11-2026.pdf
   - casos: sanchez-migracion-irregular-21-por-ciento-donde-lo-dejo-rajoy (fuente y recorte)
   - el guardado con curl da 520 (Cloudflare). Copia local descargada por el usuario el 20-11-2026 en `investigacion/material/cac-27/`, SHA-256 bba22fcb3af0ef16b2db4a65d5d9e88792c2aa80593209416637fb724fcebec6. Al guardarla desde el navegador, comprobar que la copia no es la página de Cloudflare y que la huella coincide.

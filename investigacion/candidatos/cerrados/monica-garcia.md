@@ -216,3 +216,145 @@ Candidatos cerrados de [monica-garcia.md](../monica-garcia.md), en el orden orig
 - **Notas / veredicto:** compromiso con cifra y plazo propios en el Diario de Sesiones y datos del BOE que no se
   acercan, ni en oferta ni en acreditación. La legislatura acabó con la disolución para el 29N. En el caso: tabla
   con los cuatro años (cabeceras cortas, explicación en la nota).
+
+### mg-06 · Su etapa en la Asamblea (2019-2023): promesas y críticas que choquen con su gestión
+- **Estado:** descartado (decisión del usuario, 10-12-2026): búsqueda terminada; de ella salen mg-07 y mg-11, y la línea de Quirón no se sigue
+- **Persona / tipo propuesto:** Mónica García / cambio-de-postura o doble-rasero
+- **Búsquedas (08-12-2026):** los 13 plenos de la Asamblea de 22-09-2022 a 09-03-2023 (DS 298, 310, 320, 332,
+  338, 348, 358, 366, 382, 405, 416, 428 y 439; no salió ninguno de enero de 2023 entre los DS 296-445), texto de
+  sus intervenciones con «dimi», «cese», «lista(s) de espera», «privad», «Quirón», «guardia», «MIR», «MUFACE»,
+  «Estatuto Marco» y «transparen». Quirón, MIR, MUFACE y Estatuto Marco: nada. Salen:
+  - 17-11-2022 (DS 358, pág. 21144): la petición de cese del consejero → mg-07, hito de mg-01.
+  - 15-12-2022 (DS 382, págs. 91-94 y 106): defiende la ley de Más Madrid de garantías de listas de espera
+    (transparencia, trazabilidad, tiempos máximos) y critica a Mazón porque «los excedentes de demanda […] tienen que
+    irse a la privada». Como ministra va en la misma línea (proyecto de real decreto del SISLE, 26-10-2026: un
+    paciente derivado a la privada sigue en la lista hasta que se le atiende). Sin contradicción.
+  - 06-10-2022 (DS 310, pág. 26): pide a Ayuso que «cese a su vicepresidente» por unas declaraciones. Sin relación
+    con su gestión.
+- **Búsquedas (10-12-2026):** los plenos de la XII legislatura de 08-06-2021 a 13-09-2022: DS 1 a 295 descargados por
+  número, 32 son plenos y en 29 interviene ella (páginas del PDF, no las del Diario) (DS 2, 3, 23, 31, 42, 52, 58, 70, 79, 86, 99, 106, 109, 120, 133,
+  144, 156, 168, 179, 191, 197, 208, 220, 227, 239, 256, 267, 277 y 289). Leídos el arranque de cada pregunta y el
+  contexto de «a dedo», «asesor», «puertas giratorias», «coche oficial», «propaganda», «transparen», «sin
+  especialidad», «privatiz», «concert», «derivac», «lista(s) de espera», «no contesta», «oposición a la
+  oposición», «bulo», «decreto», «en funciones», «vacaciones» y «dimi». Nada limpio. Lo más cercano:
+  - 13-09-2022 (DS 289, pág. 29, Debate del Estado de la Región): «traemos una ley, una ley de listas de espera para
+    garantizar la transparencia y unos tiempos máximos de espera de tres semanas en pruebas diagnósticas y de un mes
+    para consultas especializadas». Solo sería caso si como ministra fija plazos máximos estatales muy distintos o
+    se niega a fijarlos; la gestión es autonómica (riesgo de «situaciones que no se pueden comparar»).
+  - 03-02-2022 (DS 133, pág. 24): reprocha a Ayuso «irse de vacaciones a Nueva York en el momento en el que los
+    madrileños estaban sucumbiendo a la sexta ola». Sin hecho propio documentado que lo contradiga; no se sigue.
+  - 10-02-2022 y 10-03-2022 (DS 144 y 179): contratos de emergencia «a dedo» y el contrato del hermano de Ayuso. No se
+    sigue: los contratos de Sanidad en la pandemia que podrían contrastarse son anteriores a ella y con causas abiertas.
+  - 12-05-2022 (DS 239, pág. 24): se queja de que Ayuso hable de su vida («que si vivo así o asá, que si como esto o
+    lo otro») y de que dijera que iba a «hacer terapia porque en mi familia no me soportaban». Anotado como **B** en
+    [vida-personal.md](../../vida-personal.md) → mg-08.
+- **Búsquedas (10-12-2026, segunda tanda):** la XI legislatura entera: XI-DS-1 a 385 descargados por número
+  (`https://www.asambleamadrid.es/static/doc/publicaciones/XI-DS-<n>.pdf`); en la investidura de agosto de 2019 (DS 4)
+  no habla (portavoz desde el otoño de 2019). Plenos con turnos suyos: DS 26, 46, 53, 63, 75, 84, 103, 114, 125, 137,
+  148, 160, 170, 172, 175, 179, 188, 192, 200, 205, 211, 218, 221, 237, 249 (10-2019 a 10-2020) y 258, 269, 277, 285, 296,
+  307, 312, 324, 329, 330, 340, 351, 362, 375 (10-2020 a 03-2021). Y la XIII hasta que deja el escaño: XIII-DS-1 a 140,
+  plenos con turnos suyos DS 2 (investidura de Ayuso, 21 y 22-06-2023), 22, 32, 44, 51, 60, 63, 71 y 82 (16-11-2023).
+  Leídos el arranque de cada turno y el contexto de los términos de la primera tanda más «reprob», «MIR», «guardias de
+  24», «Estatuto Marco», «MUFACE», «farmac», «copago», «extracomunitari», «temporalidad», «carrera profesional»,
+  «Nueva York», «viaje» y «comité de expertos». Sale **mg-11** (la farmacéutica pública). Lo demás, sin caso:
+  - 25-06-2020 (DS 200, págs. 163-175 del PDF): defiende la reprobación de Ruiz Escudero y le dice «¡váyase!» por su
+    gestión de la pandemia; no fija ninguna regla general (como mg-07: no dimitir cuando lo pide la oposición no choca
+    con una frase concreta).
+  - Residentes (DS 200 y 205, 2020): critica que se les niegue «el derecho al descanso tras guardias de 24 horas» en
+    Madrid; es el convenio autonómico. Sin hecho propio que lo contradiga.
+  - 20-02-2020 (DS 148): su ley para que los especialistas extracomunitarios formados en el MIR accedan a plaza. Sin
+    contradicción conocida.
+  - 15-09-2020 (DS 221): critica los «contratos millonarios a Telepizza, a Quirón, a Ribera Salud» y que el Gobierno de
+    España transfiriera 1400 millones «sin condiciones». Queda con la línea de Quirón (abajo).
+  - 19-10-2023 (XIII-DS-60): el «viaje de lujo a Nueva York pagado por todos los madrileños» de Ayuso. Sin viaje propio
+    documentado que lo contradiga; no se sigue.
+- **Notas / veredicto:** la etapa en la Asamblea está leída entera; de ella salen mg-07 y mg-11. Solo quedan las
+  críticas a la privada (Quirón: Maldita tiene abierta una afirmación sobre un contrato del Ministerio de 62 252 €;
+  cuidado con «datos que no se miden igual», lop-03). El usuario decide cerrar mg-06 sin seguir la línea de Quirón
+  (10-12-2026).
+
+### mg-11 · La farmacéutica pública: «¡Hagámoslo ya!» (2019) y, como ministra, «aprovechar la capacidad industrial farmacéutica que ya existe» (2024)
+- **Estado:** publicado `monica-garcia-farmaceutica-publica-hagamoslo-ya` (10-12-2026; cambio-de-postura por decisión del usuario; etiquetas Más Madrid, Sumar y Mónica García, como mg-05; recortes del DS 63, del DSCD-15-CO-39, de los programas de Más Madrid y de Sumar —copia oficial de movimientosumar.es, pág. 91, copia 20230712065723— y de la Estrategia, pág. 36)
+- **Origen:** mg-06 (Diarios de Sesiones de la Asamblea, XI legislatura)
+- **Persona / tipo propuesto:** Mónica García / cambio-de-postura (alternativa: promesa-incumplida, con la promesa
+  del programa de Sumar del 23-J)
+- **Antes:** 07-11-2019 · pleno de la Asamblea, **DS 63 (XI)**, PNL-74(XI)/2019 de Más Madrid: «el Pleno de la
+  Asamblea de Madrid insta al Gobierno de la Comunidad de Madrid a crear una empresa farmacéutica pública pionera en la
+  Comunidad de Madrid» (<https://www.asambleamadrid.es/static/doc/publicaciones/XI-DS-63.pdf>; copia 20221207193207;
+  SHA-256 5ecfae29…02ab1). Ella la defiende:
+  - pág. 2725 (165 del PDF): «Nosotros queremos ser partícipes del futuro, no deberíamos tener impedimentos ideológicos
+    para la creación de un ente público de I+D+i dedicado a los medicamentos.» En el mismo turno: «el riesgo lo asumen
+    las instituciones públicas, pero los rendimientos económicos se los llevan las empresas privadas».
+  - pág. 2738 (178 del PDF), réplica: «Mire, esta medida la llevamos en nuestro programa electoral de Madrid y en
+    nuestro programa electoral estatal» … «¿Es urgente paliar ese problema? ¡Hagámoslo ya!, ¡hagámoslo ya!».
+  - Rechazada: 23 a favor, 67 en contra y 37 abstenciones (pág. 2743, 183 del PDF).
+  - Lo repite: 15-10-2020 (DS 258, pág. 15244: «¿Por qué votaron que no ustedes a tener una farmacia pública en la
+    Comunidad de Madrid?»; sin copia en Web Archive), 12-11-2020 (DS 285, pág. 17281: «una iniciativa para la creación
+    de un laboratorio farmacéutico público»; copias 20211203061622 y 20240407221817) y 04-02-2021 (DS 340, pág. 21533:
+    «nosotros hemos defendido, defendemos y defenderemos siempre que es fundamental que el Estado, que el Gobierno de
+    la Comunidad de Madrid, sea emprendedor y que sea capaz de poner bajo su paraguas cosas de bien común, como pueden
+    ser los fármacos o las vacunas»; copias 20210513122149, 20221207194310 y 20240627105427).
+  - Programa de Más Madrid para el 28-M de 2023, con ella de candidata (copia de la Asamblea:
+    <https://www.asambleamadrid.es/static/docs/historia/programa_electoral_mm_28m2023.pdf>; copias 20240413134557 y
+    20240605232524), medida 303 (pág. 67 del PDF): «Empresa Pública de I+D+Fabricación de Medicamentos. Polo
+    FarmaNorte. Crearemos una entidad farmacéutica de titularidad pública que investigue, desarrolle, fabrique y
+    comercialice medicamentos»; y medida 642 (pág. 165): «Creación de una farmacéutica pública».
+  - Programa de Sumar para el 23-J de 2023, «Un programa para ti», pág. 93 del PDF: «8. Una farmacia al servicio del
+    bien común. Se creará una empresa farmacéutica pública que investigue, fabrique y comercialice medicamentos,
+    terapias esenciales y vacunas, guiándose por principios de interés público.» Copia leída en 65ymas.com
+    (<https://www.65ymas.com/uploads/s1/14/03/53/8/un-programa-para-ti-4.pdf>, 185 págs.); **falta la copia oficial
+    de Sumar**.
+- **Después:**
+  - 26-01-2024 · comparecencia de líneas generales en la Comisión de Sanidad del Congreso, **DSCD-15-CO-39** (copia
+    20240224153414, ver mg-04). El PP la pidió «para explicar pormenorizadamente cómo y en qué plazos reales de tiempo
+    tiene previsto crear la "empresa farmacéutica pública" comprometida» (expediente 213/000097, pág. 2); la portavoz
+    del PP, Vázquez Jiménez (pág. 19): «Hemos oído hablar a su secretario de Estado y a usted misma de una empresa
+    pública de medicamentos. ¿Qué hay de esto?»; Sánchez Serna (Grupo Mixto, Podemos), si va a «retomar esa
+    propuesta» (pág. 21). Ella, **pág. 41** (y pág. 42: «Al señor Sánchez creo que ya le he contestado con la empresa
+    pública de farmacia»):
+    «En este sentido va también lo que se hablaba de la empresa pública de farmacia. Desde el año 2022, el Ministerio
+    de Sanidad está colaborando con el Ministerio de Ciencia y con el Ministerio de Industria en el desarrollo del Plan
+    Estratégico de la Industria Farmacéutica. […] Creo que se puede aprovechar la capacidad industrial farmacéutica
+    que ya existe en nuestro país, por supuesto, y tratar de que el papel público sea un papel incentivador, un papel
+    motor en la investigación básica y que luego tenga una repercusión en el interés social.» Justo antes, de las
+    terapias avanzadas: «lo que vamos a llamar colaboración público-privada».
+  - 10-12-2024 · presenta al Consejo de Ministros la **Estrategia de la Industria Farmacéutica 2024-2028** (nota de
+    Sanidad id=6585: «La ministra de Sanidad, Mónica García, ha presentado este martes al Consejo de Ministros…»,
+    elaborada con «Farmaindustria, AESEG, BioSim, AFAQUIM y ASEBIO»; «un esquema de gobernanza que fomenta la
+    colaboración público-privada»). El documento
+    (<https://www.sanidad.gob.es/areas/farmacia/infoIndustria/docs/Estrategia_de_la_industria_farmaceutica.pdf>, 44
+    págs.; copia 20250214220220, comprobar que es la misma) no crea ninguna empresa pública; pág. 36: «Sociedad
+    Mercantil de capital mixto. Se ha lanzado TERAFRONT como herramienta de colaboración público-privada […] Esta
+    sociedad cuenta con un 51% de participación de socios privados y un 49% de aportación pública».
+  - 11-2026 · el programa de Frente Amplio (Sumar, IU, Más Madrid…) para el 29-N vuelve a prometerla, pág. 29 del PDF:
+    «Industria farmacéutica pública y autonomía estratégica: Crearemos una empresa/industria farmacéutica con
+    participación 100 % pública y expansión de iniciativas existentes (Certera, Terafront)». Copia de democrata.es
+    (<https://www.democrata.es/elecciones-generales-espana/herramientas/assets/programas-2026/programa-frente-amplio-29n-2026.pdf>,
+    151 págs.); **falta la copia oficial**. Ella no iba en la lista (BOE-A-2026-23103, Frente Amplio por Madrid: 1.
+    Emilio Delgado Orgaz, 2. Teslem Andala Ubbi), aunque Redacción Médica (11-10-2026) dijo que Más Madrid la proponía de
+    número dos.
+- **Justificación del político:** en 2024, que el Plan Estratégico «va también» en ese sentido. A su favor: el
+  acuerdo de coalición PSOE-Sumar del 24-10-2023 (48 págs.; copia de psoe.es 20261123062734) no menciona los
+  medicamentos ni la industria farmacéutica: la promesa no era del Gobierno. Antes de ella, el Gobierno ya había
+  rechazado la idea en una respuesta escrita a Unidas Podemos (Redacción Médica, 21-03-2023, solo prensa) y Hacienda tumbó
+  la enmienda de Más País a los presupuestos de 2023 (prensa). Presupuestos prorrogados toda la legislatura.
+- **Búsquedas (10-12-2026):** web «Mónica García ministra farmacéutica pública», «Sumar programa 2023 empresa pública
+  medicamentos», «farmacéutica pública 2026 Más Madrid Sumar», «Frente Amplio programa 29N farmacéutica»; DSCD-15-CO-39
+  con «farmacéutica pública», «empresa pública» y «producción pública»; DSCD-15-CO-373, 431 y 509 (Comisión de
+  Sanidad, 2025-2026) sin nada; 11 respuestas escritas del Gobierno de la XV legislatura (copias de Web Archive; el
+  Congreso da 403 a curl) sin nada; acuerdo de coalición con «farmac» y «medicamento»; Estrategia y documento
+  ejecutivo del anteproyecto de Ley de los Medicamentos (abril de 2025, 24 págs.) con «pública», «titularidad» y
+  «TERAFRONT». No se ha encontrado ninguna frase suya como ministra rechazando la farmacéutica pública ni
+  defendiéndola. Lo de la portavoz del PP («a usted misma») queda sin confirmar: la prensa de noviembre de 2023 (El
+  Español, 21-11-2023; The Objective, 28 y 30-11-2023, sobre Padilla y los 369 millones) se basa en el programa de
+  Sumar y en propuestas de Padilla anteriores al cargo; isanidad confirma que el pacto de coalición no la recoge. Si
+  aparece una frase suya de 11-2023 prometiéndola como ministra, el caso pasa a promesa-incumplida con su propia
+  palabra.
+- **Notas / veredicto:** prometedor con matiz. A favor: en el Congreso le preguntan justo por la empresa pública y
+  contesta con la colaboración público-privada y la industria «que ya existe», y su Estrategia elige una sociedad
+  mixta con mayoría privada; la idea vuelve al programa de su coalición en 2026, así que no se hizo. En contra: la
+  PNL de 2019 era para la Comunidad de Madrid (aunque ella dice que también va en el programa estatal); la promesa
+  estatal es del programa de Sumar, en unas elecciones en las que ella no era candidata, y no entró en el acuerdo de
+  coalición; en 2024 no la descarta expresamente. TERAFRONT es anterior a ella (comprobar la fecha). Si se publica:
+  «antes» del 07-11-2019 con recorte del DS 63; «después» del 26-01-2024 con recorte del DSCD-15-CO-39, pág. 41;
+  cronología con los demás plenos, los dos programas de 2023, la Estrategia y el programa de 2026.
