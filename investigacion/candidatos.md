@@ -64,7 +64,10 @@ vida personal o familiar de otros y a los que piden respeto para la suya, por si
 | Clavijo (plan de mayo de 2027, 09-12-2026) | **publicado: fc-01** `clavijo-rebajar-el-igic-del-7-al-5` «vamos a rebajar el IGIC en el tipo general del 7 al 5 %» (investidura de 2023, DS 11L/3) frente a «no hemos bajado el tipo general» (DS 11L/71, 25-03-2025); el 7 % sigue en la Ley 4/2012 |
 | Collboni (plan de mayo de 2027, 09-12-2026) | débiles: col-01 «no pactarem ni per activa ni per passiva amb ERC» (es de 06-2019, investidura de aquel mandato; los acuerdos con ERC son de 2024-2025), col-02 la reserva del 30 % (la tumban los votos del pleno) |
 | Baldoví (plan de mayo de 2027, 09-12-2026) | débil: bal-01 «dejaremos de apoyarles» si no cumple con la financiación (04-2022, solo prensa) frente a «contará con nuestro voto» en los presupuestos de 2023 (DSCD-14-PL-218) |
-| Asirón (plan de mayo de 2027, 09-12-2026) | descartado (decisión del usuario, 09-12-2026): asi-01 los Caídos (su línea fue siempre la resignificación, no el derribo) |
+| Bernabé (plan de mayo de 2027, 11-12-2026) | descartados por el usuario: ber-01 el currículum («Licenciada» solo en las biografías del PSOE del 41 Congreso; La Moncloa y la Delegación, correctos), ber-02 Salazar, «contundencia ejemplar» frente al «perdón» del 04-12-2025 (lo de febrero cuadra con la nota del PSOE; Móstoles, causa abierta), ber-03 los 5000 millones de la dana (cuadran con el informe), ber-05 delegada y candidata (sin promesa); bloqueado: ber-04 la dana (causa abierta, como dana-06); por investigar: ber-06 (concejala, delegada, el 90 % de las ayudas) |
+| Pisarello (plan de mayo de 2027, 11-12-2026) | investigando: pis-01 «Vam poder construir 7.000 habitatges» (Nació, 23-01-2026, entrevista escrita) frente al IMHAB a 31-12-2024 (2051 acabadas desde 2020, 4760 en obras o previstas; parque +5202 de 2015 a 2024); faltan su voz y las acabadas de 2015-2019 (bcnroc); descartados por el usuario: pis-02 (ausencias), pis-03 (código ético, dos mandatos) |
+| Rosario Sánchez (plan de mayo de 2027, 11-12-2026) | descartados por el usuario: ros-01 comparecencia del 23-10-2024 (cifras del INE correctas), ros-02 «nunca había realizado una inversión turística tan elevada» (fondos Next Generation); en espera: ros-03 el alquiler turístico de su pareja (vida familiar, tercero) |
+| Asirón (plan de mayo de 2027, 09-12-2026) | descartado (decisión del usuario, 09-12-2026): asi-01 los Caídos (su línea fue siempre la resignificación, no el derribo); segunda pasada (11-12-2026), descartados por el usuario: asi-02 Tomás Caballero, la condena de 1998 frente a «esa dinámica de condenas» (2015; solo prensa, no niega la de 1998), asi-03 pancartas de presos; por investigar: asi-04 debates del estado de la ciudad |
 
 Descartados: usr-02 (Airbnb «no paga impuestos», exageración de mitin), usr-04 (dentista municipal) y usr-11 (Barbón y Rajoy: situaciones no equiparables), por decisión del usuario; wild-03, porque la frase resultó cierta en la fuente primaria, y wild-12, wild-13 y wild-14, porque las cifras oficiales no los desmienten. Los débiles tienen anotado qué falta para que dejen de serlo.
 
@@ -117,6 +120,9 @@ cerrados (descartados, publicados, duplicados…) pasan a [candidatos/cerrados/]
 | [clavijo.md](candidatos/clavijo.md) | Fernando Clavijo, presidente de Canarias (CC) (plan de mayo de 2027, 09-12-2026) | fc- |
 | [collboni.md](candidatos/collboni.md) | Jaume Collboni, alcalde de Barcelona (plan de mayo de 2027, 09-12-2026) | col- |
 | [baldovi.md](candidatos/baldovi.md) | Joan Baldoví, síndic de Compromís (plan de mayo de 2027, 09-12-2026) | bal- |
+| [bernabe.md](candidatos/bernabe.md) | Pilar Bernabé, candidata del PSPV a la alcaldía de València (plan de mayo de 2027, 11-12-2026) | ber- |
+| [pisarello.md](candidatos/pisarello.md) | Gerardo Pisarello, candidato de BComú a la alcaldía de Barcelona (plan de mayo de 2027, 11-12-2026) | pis- |
+| [rosario-sanchez.md](candidatos/rosario-sanchez.md) | Rosario Sánchez, candidata del PSIB al Govern balear (plan de mayo de 2027, 11-12-2026) | ros- |
 | [asiron.md](candidatos/asiron.md) | Joseba Asirón, alcalde de Pamplona (plan de mayo de 2027, 09-12-2026) | asi- |
 
 Un origen nuevo va en un archivo nuevo de esta carpeta y una fila en esta tabla y en el resumen.

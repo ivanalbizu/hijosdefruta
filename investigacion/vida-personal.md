@@ -235,6 +235,12 @@ porque en mi familia no me soportaban»; candidato mg-08, descartado por el usua
 03-12-2024: «los chanchullos del padre, del hermano, del novio de la señora Ayuso») y Ángel Víctor Torres
 (Senado 03-03-2026, la pareja de Ayuso).
 
+### Rosario Sánchez (candidata del PSIB al Govern)
+Candidato: ros-03, en espera ([rosario-sanchez.md](candidatos/rosario-sanchez.md)).
+- **B** · 11-2026 · tras publicarse los alquileres turísticos de su pareja, según un resumen de búsqueda web se
+  comparó con Begoña Gómez y se declaró víctima del «machismo» del PP. Sin frase literal, sin medio ni fecha
+  comprobados: solo pista.
+
 ### Sin resultados en la revisión del 22-11-2026
 Búsqueda en ruedas de prensa de La Moncloa (2018-2026), Senado (XIV y XV) y Congreso (XV; la XIV, parcial) de
 comentarios sobre familiares de otros políticos, sin nada atribuible a: Albares, Urtasun, Calviño, Planas,
