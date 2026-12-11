@@ -23,6 +23,29 @@ Candidatos cerrados de [psoe-actos.md](../psoe-actos.md), en el orden original. 
 - **Descartado como después:** Tribunal de Cuentas 2021 — los 12 consejeros son catedráticos, magistrados, funcionarios y abogados según Ara (22-10-2021) y El Independiente (05-11-2021); solo «órbita del PSC» o «próximo a Podemos» atribuido a fuentes.
 - **Notas:** riesgo de interpretación (en 2014 solo citó el Tribunal de Cuentas); el matiz va en el cuerpo del caso.
 
+### deb-05 · Cataluña: ni referéndum pactado ni legal; reforma federal
+- **Estado:** descartado (decisión del usuario, 11-12-2026): coherente con lo que hizo después
+- **Persona / tipo propuesto:** Pedro Sánchez / cambio de postura
+- **Antes:** 1:10:27–1:10:50 · «no creo en que se tenga que hacer un referéndum ni pactado ni legal creo que tenemos que afrontar un proceso de reforma constitucional que alumbre el verdadero ser de España que es la España Federal y a partir de ahí que se haga un refrendo entre todos los españoles» (pregunta previa: «Pedro tú no has hablado del tema de Cataluña ¿cuál es tu visión?»; en el mismo turno, «creo en el artículo 2 de la Constitución española»). Transcripción automática releída el 11-12-2026; falta confirmar en vídeo.
+- **Después:** ninguno que choque. Búsqueda web (11-12-2026): en 2017 Sánchez e Iceta propusieron una subcomisión en el Congreso para la reforma federal y apoyaron el 155; en 2018-2024 sigue rechazando el referéndum de autodeterminación (NacióDigital: «mai donarà suport al referèndum»); el acuerdo PSOE-Junts de 2023 solo recoge que Junts lo propondrá. La reforma federal se aparcó sin presentarse (2022-2024, prensa), pero en 2014 no fijó plazo ni la prometió como medida de gobierno.
+- **Búsquedas:** WebSearch «Pedro Sánchez reforma constitucional federal Cataluña…» (Valencia Plaza, El Español 14-07-2017, Público, NacióDigital, El Debate 06-12-2022). No se ha buscado fuente primaria del «después» porque no hay contradicción que probar.
+- **Notas / veredicto:** el «no al referéndum» lo ha mantenido; la reforma federal es una aspiración sin compromiso concreto (como «opiniones», criterios.md). Solo serviría como hito de contexto en un caso de Cataluña si alguna vez acepta una consulta. Propuesta: descartar.
+
+### deb-06 · Primarias abiertas en noviembre de 2014
+- **Estado:** descartado (decisión del usuario, 11-12-2026): asunto interno, primarias convocadas para julio de 2015 y «noviembre de 2015» en el mismo turno
+- **Persona / tipo propuesto:** Pedro Sánchez / promesa incumplida
+- **Antes:** debate de primarias, 07-07-2014 (vídeo del PSOE uOwZHE7Vy1g). Releído con faster-whisper (large-v3-turbo) el 11-12-2026, tramo 19:55–21:45:
+  - 20:08–20:16 · «Voy a hacer primarias abiertas y las voy a proponer en el mes de noviembre de este año. No os quepa la menor duda.»
+  - 20:16–20:29 · «lo vamos a hacer, claro que sí, compartiendo esa decisión con el Comité Federal, con los alcaldes y alcaldesas y con los candidatos y candidatas a las elecciones municipales y autonómicas»
+  - 20:35–20:42 · «Dije que iba a hacer primarias abiertas y las vamos a hacer. Y las vamos a hacer en noviembre. Es la propuesta que yo voy a llevar a la organización, al Comité Federal.»
+  - **21:10–21:17 · «Primarias sí, la propuesta es noviembre de 2015.»** (whisper y la transcripción de YouTube coinciden; probable lapsus, pero está en el mismo turno)
+  - 21:31–21:37 · «El principal objetivo que va a tener mi Ejecutiva […] es celebrar las primarias en noviembre»
+  - 55:03 (cierre) · «proponer […] al Comité Federal y también a los alcaldes y alcaldesas y candidatos y candidatas el que se convoquen las primarias abiertas en el mes de noviembre»
+- **Después:** «Intervención del secretario general, Pedro Sánchez, en el Comité Federal. 13 de septiembre de 2014» (documento de la oficina de prensa del PSOE, alojado por El País: https://ep00.epimg.net/descargables/2014/09/13/f3bc008342c7695cc36d2adccb23e1e2.pdf, 14 págs., SHA-256 d4f6a26545c09932d533c47c526d60afa26a2407cbb077f2c816df8ae39d956d; sin copia en Web Archive), pág. 6: «sabéis que tenemos el 19 de octubre y el 30 de noviembre las primarias municipales y autonómicas convocadas. […] Y el 26 de julio, celebraremos las primarias para la elección de quien vaya a ser el candidato a la Presidencia del Gobierno de España.» No da el motivo del cambio. Desenlace (prensa: Reuters/Legal Today 17-06-2015, Orain 21-06-2015): las primarias abiertas del 26-07-2015 no se votaron porque ningún otro precandidato reunió los avales; el Comité Federal lo proclamó candidato el 21-06-2015.
+- **Justificación:** en prensa (Orain 01-09-2014, Diario de León 11-07-2014), la oposición de la mayoría de las federaciones a hacerlas antes de las municipales y autonómicas de mayo de 2015. En el propio debate ya condicionaba la fecha a «compartir esa decisión» con el Comité Federal y los candidatos.
+- **Búsquedas:** transcripción local y whisper del tramo; WebSearch (aplazamiento de 2014, proclamación de 2015); PDF de la intervención leído con pdftexto.mjs; CDX de Web Archive para psoe.es/ambito/saladeprensa (sin la nota de 09-2014) y para el PDF (sin copia); YouTube: solo piezas de laSexta, no del PSOE.
+- **Notas / veredicto:** el cambio de fecha está probado con un documento del partido, pero (1) es un compromiso interno ante la militancia, como deb-02; (2) las primarias abiertas se convocaron, solo que ocho meses después; (3) en el mismo turno dice «noviembre de 2015», y citar solo «noviembre de este año» sería sacarlo de contexto (criterios: «se precisa en el mismo acto», ras-03). Propuesta: descartar.
+
 ## Origen: discurso de clausura del 40.º Congreso Federal del PSOE (17-10-2021)
 
 ### cong-01 · Abolir la prostitución

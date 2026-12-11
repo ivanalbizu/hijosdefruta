@@ -21,16 +21,6 @@ artículo 135, parece Pérez Tapias).
 - **Programas leídos:** 2015 (págs. 91–92, SHA-256 06a2f165…) y 2016 (págs. 90–91, acc501aa…): proponen financiación pública suficiente complementada con «aportaciones de pequeña cuantía», incentivos fiscales y microdonaciones por Internet de menos de 200 €, pero **ningún tope** de 2.000 €. Programa de 2019 (28-A, 5390374…): nada sobre donaciones a partidos.
 - **Notas / veredicto:** compromiso de primarias, interno del partido, sin traslado a los programas: no se puede presentar como promesa electoral incumplida. Pista abierta: si apareciera en una investidura o en un acuerdo de Gobierno.
 
-### deb-05 · Cataluña: ni referéndum pactado ni legal; reforma federal
-- **Estado:** débil
-- **Antes:** 1:10:27–1:10:50 · «no creo en que se tenga que hacer un referéndum ni pactado ni legal creo que tenemos que afrontar un proceso de reforma constitucional que alumbre el verdadero ser de España que es la España Federal»
-- **Notas:** no consta que haya aceptado después un referéndum; la reforma federal nunca se planteó, pero no fijó plazo. Útil como contexto para casos de Cataluña.
-
-### deb-06 · Primarias abiertas en noviembre de 2014
-- **Estado:** débil — asunto interno del partido
-- **Antes:** 20:06–21:27 · «voy a hacer primarias abiertas y las voy a proponer en el mes de noviembre de este año»
-- **Notas:** comprobar qué pasó (en 2015 fue proclamado candidato); interés limitado para la web.
-
 ## Origen: discurso de clausura del 40.º Congreso Federal del PSOE (17-10-2021)
 
 Vídeo de El País (https://www.youtube.com/watch?v=9Zmr5nlIjj8, 68 s) y tuit de @PSOE
