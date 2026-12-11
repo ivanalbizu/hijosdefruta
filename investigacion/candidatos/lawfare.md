@@ -19,6 +19,25 @@ Sin registrar, por criterio: el doble rasero de la sentencia de Gürtel (moción
 no se pueden comparar (usr-11). Tampoco Puente, que lo afirmó desde el principio. Sin buscar: Robles (si
 negó el *lawfare* y siguió negándolo, no hay caso; si discrepa de Sánchez, es un ministro contra otro, gem-20).
 
+**Senado (11-12-2026):** plenos de la XV revisados para Bolaños; resultado en bol-08 (bolanos.md).
+
+**Segunda pasada en X (11-12-2026), tras publicar pat-09** (`patxi-lopez-nunca-hacemos-deslegitimar-a-quien-la-produce`:
+«lo que nunca hacemos es jugar a deslegitimar a quien la produce» frente a «la derecha judicial abre causas increíbles»).
+Se buscó el mismo patrón, un «nunca» o un «respeto» absoluto a los jueces seguido de lo contrario, en otras cuentas:
+- `from:sanchezcastejon` con jueces/justicia/tribunales y nunca/jamás/respeto/acatar: casi todo «justicia social».
+  Con «separación de poderes», «independencia judicial», «poder judicial», jueces o lawfare (13 tuits, 2018-2026):
+  línea coherente, sin absolutos: «hay que respetar las decisiones del poder judicial» (06-04-2018), «la actuación
+  independiente de los jueces» (28-09-2019), «absoluto respeto y acatamiento» de la sentencia del procés
+  (14-10-2019). El 24-06-2026, «voy a confiar en la justicia […] a pesar de que haya actuaciones que cuesta mucho
+  comprender» (causa abierta: no se usa).
+- Frases exactas («respeto a los jueces», «respeto a las decisiones judiciales», «nunca cuestionamos»…) en
+  sanchezcastejon, felixbolanosg, PSOE, mjmonteroc, Pilar_Alegria y oscar_puente_: 3 tuits, ninguno útil (dos
+  sobre Zapatero, causa abierta; Bolaños, 16-09-2025, sobre la seguridad de los presidentes y los familiares).
+- `from:felixbolanosg` con jueces, «poder judicial», lawfare o togas: «No hay resultados» (4.ª búsqueda seguida;
+  probablemente el corte de X; repetir en otra tanda).
+Conclusión provisional: en X no aparece otro «nunca» como el de López. Mejor vía: Diarios de Sesiones (Bolaños como
+ministro de Justicia, 2023-2026) y las ruedas de prensa de los portavoces.
+
 > Cerrados (descartados, publicados, duplicados…): [cerrados/lawfare.md](cerrados/lawfare.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
 ### law-02 · Sánchez: «hay jueces haciendo política» (TVE, 01-09-2025)
