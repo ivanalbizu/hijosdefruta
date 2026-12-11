@@ -31,6 +31,10 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://www.poderjudicial.es/portal/site/cgpj/viewDocument?ECLI=ECLI:ES:TS:2022:4489
   - casos: solo-si-es-si-jueces-no-cumplen-la-ley
   - igual que la anterior (CENDOJ).
+- [ ] https://x.com/patxilopez/status/1924804242625134899
+  - casos: patxi-lopez-nunca-hacemos-deslegitimar-a-quien-la-produce (después)
+  - Web Archive no llega a X (error 523, 11-12-2026). Probar desde el navegador.
+  - guardar: https://web.archive.org/save/https://x.com/patxilopez/status/1924804242625134899
 - [ ] https://twitter.com/HoyPorHoy/status/1121678663739564037
   - casos: sanchez-gobernabilidad-partidos-independentistas
   - Web Archive no llega a X (error 523, dos intentos el 19-11-2026). Probar desde el navegador.
