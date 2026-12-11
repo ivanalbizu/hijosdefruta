@@ -38,4 +38,6 @@ tramos:
       - { t: 2.2, texto: 'nombra consejero, a propuesta de la SEPI,' }
       - { t: 4.4, texto: 'a Francisco Caamaño,', destacado: true }
       - { t: 6.4, texto: 'ministro de Justicia entre 2009 y 2011.', destacado: true }
-publicaciones: []
+publicaciones:
+  - { fecha: 2026-12-11, cuenta: hijoputismo_com, url: https://x.com/hijoputismo_com/status/2131304335363764684 }
+  - { fecha: 2026-12-11, cuenta: hijoputismo_com, url: https://www.instagram.com/hijoputismo_com/reel/DgzUbx2IG6M/ }

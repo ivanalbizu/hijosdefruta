@@ -259,7 +259,8 @@ function portada({ caso, bloques }) {
     div({ width: ancho, height: H - 2 * SEGURA.y, flexDirection: "column" }, [
       // La marca va abajo: arriba a la derecha la tapa el icono de reel de la rejilla.
       div({}, [insignia(caso.tipo)]),
-      div({ fontSize: 40, fontWeight: 700, color: C.texto, marginTop: 24 }, sinCargo(bloques[0].hito.quien)),
+      // El nombre es el de quien habla: si el «antes» es un documento (p. ej. un informe del Gobierno), el del «después».
+      div({ fontSize: 40, fontWeight: 700, color: C.texto, marginTop: 24 }, sinCargo((bloques.find(b => b.cita) ?? bloques[0]).hito.quien)),
       div({ flex: 1, flexDirection: "column", justifyContent: "center", gap: 64 }, bloques.map(bloque)),
       marca,
     ]),
