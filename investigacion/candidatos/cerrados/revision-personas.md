@@ -32,6 +32,21 @@ Candidatos cerrados de [revision-personas.md](../revision-personas.md), en el or
   - **Reglas.** Choca con tres a la vez: (1) causa abierta de González Amador (sin juicio; según la prensa, la vista sería en 2027), y las A atribuyen hechos de esa causa a alguien que no es cargo público («delincuente confeso», «lo facturó a través de una empresa de estética»); (2) la demanda de protección al honor de González Amador contra Sánchez precisamente por «delincuente confeso» (sin resolución conocida); el Supremo, en la sentencia del fiscal general, pidió preservar la confidencialidad del reconocimiento que contenía el intento de conformidad (prensa); (3) las B solo se entienden con las causas de Begoña Gómez y David Sánchez, también abiertas. Citar solo las palabras de Sánchez sin las causas dejaría las frases sin contexto (no se sabría por qué habla de «acusaciones infundadas» ni del «caso del novio»).
   - **Para reabrirlo hace falta:** sentencia firme en la causa de González Amador (y resolución de su demanda contra Sánchez), de modo que los hechos se puedan citar «tal cual», y aun así un B en que Sánchez reproche que se hable de los familiares de un político, no solo que las causas de los suyos sean falsas.
 
+### rp-06 · Montero (María Jesús): el hermano de Ayuso y la hermana de Feijóo frente a «todos tenemos derecho a nuestra intimidad»
+- **Estado:** descartado por el usuario (11-12-2026). Antes: débil (el «B» es sobre acoso en los domicilios, no sobre hablar de familiares) y bloqueado (vida familiar)
+- **Origen:** revisión por persona (22-11-2026)
+- **Persona / tipo propuesto:** María Jesús Montero / doble rasero
+- **B:** 22-05-2020 · rueda de prensa del Consejo de Ministros, como portavoz, tras el ataque a la vivienda de Idoia Mendia: «que no se moleste en su entorno más íntimo, en su entorno familiar se llame señora Mendía, se llame señor Avalos, o se llame señor Iglesias. Todos tenemos derecho a nuestra intimidad» (`…/2020/rpcm22052020.aspx`)
+- **A:** Senado, XV: 05-03-2024 (DS_P_15_18, p. 13, SHA-256 6359d219cb0e40cf434c77139b46917b15dc477e602c0605730ddcec6e50865b): «¿Va a pedirle usted la dimisión a la señora Ayuso, después de que su hermano se enriqueció en el peor momento de la pandemia?» y p. 16, «el hermano de Ayuso, según sus palabras, ¿es una persona de mal vivir?»; 19-03-2024 (DS_P_15_21, pp. 10 y 12), la pareja de Ayuso; 09-04-2024 (DS_P_15_25, p. 14): «¿Conocía el señor Feijóo que, mientras él era presidente, la empresa de la que era directiva su hermana contrató con la Junta de Galicia un montante de 37 millones de euros?»; 24-09-2024 (DS_P_15_47, pp. 15-16): «el único que ha confesado un delito fiscal […] el novio de la señora Ayuso». La frase de prensa «tenga un hermano y ahora un novio» (12-03-2024) **no está** en el DS del Senado de ese día: buscar en otro acto
+- **Notas / veredicto:** la hermana de Feijóo no tiene causa abierta, así que esa parte se podría citar; pero el «B» de 2020 condena el acoso físico en las casas, no hablar de los negocios de los familiares. Sin un «B» de Montero sobre Begoña Gómez (buscar), no hay contraste limpio.
+
+### rp-07 · Irene Montero: el cámara de Canal Red en casa del hermano de Ayuso y «el acoso que mi familia ha sufrido»
+- **Estado:** descartado por el usuario (11-12-2026). Antes: débil (solo prensa) y bloqueado (vida familiar)
+- **Origen:** revisión por persona (22-11-2026)
+- **Persona / tipo propuesto:** Irene Montero (ministra de Igualdad) / doble rasero
+- **Antes / después (mismo acto):** 20-05-2023 · Rivas-Vaciamadrid, a los medios (Onda Vasca, sin vídeo ni agencia citada): «ojalá nadie más tenga que sufrir nunca el tipo de acoso» que su familia «ha sufrido»; preguntada por Canal Red y el cámara enviado al domicilio de Tomás Díaz Ayuso, no lo condena: «Creo que el problema es que, en este país, a la derecha y a la extrema derecha les preocupa más una lona o una camiseta que la corrupción»
+- **Notas / veredicto:** falta el vídeo (Europa Press, canal de Podemos). Matiz: Canal Red no es de Montero (lo dirige Iglesias, su pareja) y ella no dice nada del cámara, solo esquiva. Si apareciera el vídeo con la pregunta completa, el silencio ante lo mismo que denunció podría ser un doble rasero por hechos (precedente sup-19, Iglesias y los escraches).
+
 ## Indicios generales por persona
 
 ### rp-09 · Puigdemont: dejar la «política activa» si no es investido
@@ -42,6 +57,15 @@ Candidatos cerrados de [revision-personas.md](../revision-personas.md), en el or
 - **Después:** 12-05-2024, no es investido (Illa, 08-08-2024); 27-10-2024, reelegido presidente de Junts en el congreso de Calella con el 90,18 % (prensa; buscar el acta o la nota de Junts)
 - **Justificación del político:** Comín: la promesa se refería a los cargos institucionales («no vol dir que es retiri de la política»). Volvió a Barcelona el 08-08-2024, pero no entró en el Parlament
 - **Notas / veredicto:** depende de qué entendía por «política activa» en el mismo acto: hay que oírlo entero antes de proponer (criterio «se precisa en el mismo acto»).
+
+### rp-10 · Calvo: la exhumación de Franco, «antes de final de año con toda seguridad» (2018)
+- **Estado:** descartado por el usuario (11-12-2026). Antes: débil
+- **Origen:** revisión por persona (22-11-2026), ruedas de prensa de La Moncloa
+- **Persona / tipo propuesto:** Carmen Calvo (vicepresidenta) / promesa incumplida
+- **Antes:** 24-08-2018 · rueda de prensa del Consejo de Ministros: «antes de final de año habremos culminado todo el procedimiento administrativo que nos permite la exhumación de los restos de Franco, como decía desde el principio, antes de final de año con toda seguridad» (`…/2018/cmrp20180824.aspx`)
+- **Después:** 15-03-2019 · el Consejo de Ministros «ha concluido el procedimiento» y fija la reinhumación para el 10-06-2019 (`…/2019/cpr15032019.aspx`); el Supremo la suspende y la exhumación es el 24-10-2019
+- **Justificación del político:** plazos de alegaciones de la familia y autorizaciones de otras Administraciones (ella misma los cita el 24-08-2018)
+- **Notas / veredicto:** el retraso es de dos meses y medio y en parte ajeno (alegaciones). Poco valor; se anota para no volver a buscarlo.
 
 ### rp-11 · Díaz: la jornada de 37,5 horas «en 2025»
 - **Estado:** publicado (23-11-2026) `diaz-reduccion-jornada-el-ano-que-viene-a-37-horas-y-media`; antes 30-04-2024, después la votación del 10-09-2025; en la cronología 22-01-2024, el cierre de Díaz del 10-09-2025, 28-04-2026 y la disolución; sin el acuerdo PSOE-Sumar ni el registro horario (decisión del usuario)
@@ -61,3 +85,34 @@ Candidatos cerrados de [revision-personas.md](../revision-personas.md), en el or
 - **Lo que lo debilita:** el resultado dependía del Congreso, no solo de ella (mismo matiz que bol-01 y mor-04, que el usuario aceptó). El retraso de 2024 a mayo de 2025 se debió en parte a la falta de acuerdo con la patronal y con Economía (solo prensa: no meterlo). «Será ley» no tiene plazo: lo incumplido es «el año que viene» (2025) y «esta legislatura»; «será ley» va como hito, no como promesa principal. El 04-02-2025 («pasamos de tener una jornada máxima legal de 40 horas a 37 horas y media») describe el anteproyecto, no es un plazo: no usar como «antes».
 - **Búsquedas (23-11-2026):** La Moncloa: ruedas del 30-04-2024 (HTML y PDF) y del 04-02-2025, notas del 22-01-2024 y del 20-12-2024, transcripción del 28-04-2026. Congreso: DSCD-15-CO-33 (pdftexto: «37,5», «treinta y siete», «2025», «38,5»: el 2025 no sale en la comparecencia), DSCD-15-PL-133 (Diputación Permanente del 26-08-2025), 134 (09-09-2025) y 135; datos abiertos de proyectos y proposiciones de la XV. Web: búsquedas sobre el veto, el registro horario y el acuerdo PSOE-Sumar (prensa, solo pistas). No leído: Deia 03-09-2025 («volverá a llevar la rebaja de jornada al Congreso»; WebFetch da 406), y el acuerdo PSOE-Sumar de 24-10-2023 (38,5 horas en 2024 y 37,5 en 2025 según la prensa; documento del partido, no está en `investigacion/material/acuerdos/`).
 - **Notas / veredicto:** prometedor. Antes: «el año que viene a 37 horas y media» (30-04-2024) y «queremos que esta sea la legislatura de la reducción del tiempo del trabajo» (22-01-2024). Después: veto del 10-09-2025 y ningún proyecto nuevo hasta la disolución; ella misma lo da por perdido en las Cortes (28-04-2026). Recortes posibles: DSCD-15-CO-33 p. 8, PDF del 30-04-2024 p. 13, DSCD-15-PL-135 pp. 152 y 158, PDF del 28-04-2026 p. 18. La copia `20250423162849` del PDF del 30-04-2024 termina en %%EOF y coincide en SHA-256. Falta, si se quiere el «antes» de 2023, el acuerdo PSOE-Sumar.
+
+### rp-12 · Albares: Edmundo González y la residencia del embajador
+- **Estado:** descartado por el usuario (11-12-2026). Antes: débil
+- **Origen:** revisión por persona (22-11-2026)
+- **Persona / tipo propuesto:** José Manuel Albares / falsedad
+- **Antes:** 09-2024 · Exteriores: «El Gobierno de España no tiene nada que ver con cualquier documento o negociación entre Edmundo González y el Gobierno de Venezuela»; el embajador «no se inmiscuyó en nada» (prensa)
+- **Después:** González dice que Jorge y Delcy Rodríguez le presentaron en la residencia del embajador un documento que debía firmar para salir; Delcy Rodríguez habla de «amplias conversaciones»
+- **Notas / veredicto:** el «después» es la palabra de González y del Gobierno venezolano, no un hecho documentado. Sin fuente oficial que contradiga a Albares, no hay caso. En el Senado (09-09-2025, DS_P_15_90, p. 19) vuelve a citar a González.
+
+### rp-13 · Darias: «no hemos tenido que volver sobre nuestros pasos» y la mascarilla en exteriores
+- **Estado:** descartado por el usuario (11-12-2026). Antes: débil (cambiaron los hechos: ómicron)
+- **Origen:** revisión por persona (22-11-2026), ruedas de prensa
+- **Persona / tipo propuesto:** Carolina Darias / cambio de postura
+- **Antes:** 03-12-2021 · rueda de prensa: «España es el país que ha mantenido la mascarilla obligatoria en interiores y en exteriores, si no se guarda la distancia. No hemos tenido que volver sobre nuestros pasos porque es que nunca le hemos dejado de ser obligatoria» (`…/2021/rpcm20211203.aspx`)
+- **Después:** 23-12-2021 · el Consejo de Ministros aprueba el real decreto-ley que hace obligatoria la mascarilla al aire libre: «para volver a retomar la obligatoriedad de las mascarillas en el exterior» (`…/2021/rpcm23122021.aspx`)
+- **Notas / veredicto:** criterio «sin que hayan cambiado los hechos de fondo»: aquí cambiaron (ómicron). Se anota para no volver a buscarlo.
+
+### rp-14 · Isabel Rodríguez: la Ley del Suelo
+- **Estado:** descartado por el usuario (11-12-2026). Antes: débil
+- **Origen:** revisión por persona (22-11-2026)
+- **Persona / tipo propuesto:** Isabel Rodríguez (ministra de Vivienda) / promesa incumplida
+- **Antes:** 22-02-2024 · anuncia que llevará la modificación al Consejo de Ministros en marzo (nota de La Moncloa `serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Paginas/2024/220224-rodriguez-modificacion-ley-suelo.aspx`); 02-07-2024, otra nota
+- **Después:** mayo de 2024, el Gobierno no la lleva al Pleno por falta de apoyos (Sumar, según ella, «absoluta ignorancia»); en enero de 2026, sigue bloqueada (prensa)
+- **Notas / veredicto:** depende de la mayoría parlamentaria y el propio Gobierno sí la aprobó. Solo valdría una frase con plazo de aprobación en las Cortes.
+
+### rp-16 · Promesas con plazo menores en las ruedas de prensa (Calvo, Raquel Sánchez)
+- **Estado:** descartado por el usuario (11-12-2026). Antes: débil (plazos de trámites del Gobierno, retrasos cortos o sin comprobar)
+- **Origen:** revisión por persona (22-11-2026): búsqueda en las ruedas de prensa de 2018-2026 de «antes de final de año», «antes del verano», «en esta legislatura» y variantes (88 fragmentos; casi todos balances o plazos cumplidos)
+- **Calvo:** 08-09-2020 · al presentar el Plan Anual Normativo: «Habrá una ley de formación profesional antes de final de año» (`…/2020/rpcm08092020.aspx`). Comprobar cuándo pasó el anteproyecto por el Consejo de Ministros; la Ley Orgánica 3/2022 es del 31-03-2022
+- **Raquel Sánchez:** 10-12-2021 · Ley de Vivienda: «llevarlo a Consejo de Ministros, la segunda lectura antes de que finalice el año» (`…/2021/rpcm10122021.aspx`); el proyecto se aprobó el 01-02-2022 (de memoria: comprobar en el BOCG). Retraso de un mes
+- **Notas / veredicto:** se anotan para no repetir la búsqueda; ninguno parece caso. Lista completa de fragmentos: regenerable con `buscar.py` sobre las transcripciones (ver «Material revisado»).

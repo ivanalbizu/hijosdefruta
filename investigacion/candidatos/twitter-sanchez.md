@@ -14,8 +14,6 @@ pestaña «Más reciente»), desplazando la lista y volcando fecha, texto e id d
 | Id | Tanda | Tema | Tipo | Estado | Siguiente paso |
 | --- | --- | --- | --- | --- | --- |
 | tw-01 | 1.ª | Blindar pensiones y sanidad en la Constitución (2018, programas de 2023 y 2026) | promesa incumplida | **prometedor** | confirmar en el Congreso que nunca se presentó; propuesta de Navarra (2018) |
-| tw-09 | 2.ª | «Los que decían que iba a pactar con los independentistas […] ahora callan» (15-04-2016) | hito → `sanchez-gobernabilidad-partidos-independentistas` | hito añadido | revisión del usuario en `/casos/sanchez-gobernabilidad-partidos-independentistas/` |
-| tw-08 | 2.ª | Puigdemont: «fuerza moral», «peores hojas», «no es un candidato constitucional» (2017-2018) | hitos → `sanchez-traera-a-puigdemont-a-espana` / amnistía | hito añadido | revisión del usuario en `/casos/no-aministia-para-politicos-e-independentistas-catalanes/` |
 | tw-10 | 2.ª | Podemos: «jueces y fiscales a sueldo de Iglesias» (2016) | hitos → populismo / «no dormiría» | **débil** | — (los casos ya tienen ese «antes»; lo decide el usuario) |
 | tw-04 | 1.ª | Consejo de Ministros en funciones «para hacer publicidad y propaganda» (Lastra, 2016) | hito → `psoe-junta-electoral-neutralidad-ruedas-de-prensa` | **débil** | — (sin fuente original; lo decide el usuario) |
 | tw-02 | 1.ª | «La banca pagará parte de las pensiones» (2018) | promesa incumplida | **débil** | — (caja única: no se puede probar que el ITF no pagara pensiones; lo decide el usuario) |

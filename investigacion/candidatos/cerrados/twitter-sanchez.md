@@ -76,7 +76,7 @@ Candidatos cerrados de [twitter-sanchez.md](../twitter-sanchez.md), en el orden 
   igual (wild-14).
 
 ### tw-08 · Hitos sobre Puigdemont y los independentistas (2017-2018)
-- **Estado:** hito añadido (25-11-2026) en `no-aministia-para-politicos-e-independentistas-catalanes`: Granada, tramo 20:18–20:50 (video start 1214, end 1252), transcripción confirmada por el usuario; sin los demás tuits. Pendiente de su revisión
+- **Estado:** hito añadido (25-11-2026) en `no-aministia-para-politicos-e-independentistas-catalanes`: Granada, tramo 20:18–20:50 (video start 1214, end 1252), transcripción confirmada por el usuario; sin los demás tuits; revisado por el usuario (11-12-2026)
 - **Origen:** 2.ª tanda de búsquedas (25-11-2026)
 - **Persona / tipo propuesto:** Pedro Sánchez / hitos para `sanchez-traera-a-puigdemont-a-espana` o
   `no-aministia-para-politicos-e-independentistas-catalanes` (los dos casos culminan en la negociación con Junts de 2023)
@@ -110,7 +110,7 @@ Candidatos cerrados de [twitter-sanchez.md](../twitter-sanchez.md), en el orden 
   la negociación de 2023. El de la «fuerza moral» y las «consecuencias de sus actos» es el que mejor choca con la amnistía.
 
 ### tw-09 · Hito: «Aquellos que decían que iba a pactar con los independentistas […] ahora callan»
-- **Estado:** hito añadido (25-11-2026) en `sanchez-gobernabilidad-partidos-independentistas`: tramo 22:27–23:08 (video start 1343, end 1390), transcripción confirmada por el usuario; el «ahora callan», en el contexto. Pendiente de su revisión
+- **Estado:** hito añadido (25-11-2026) en `sanchez-gobernabilidad-partidos-independentistas`: tramo 22:27–23:08 (video start 1343, end 1390), transcripción confirmada por el usuario; el «ahora callan», en el contexto; revisado por el usuario (11-12-2026)
 - **Origen:** 2.ª tanda de búsquedas (25-11-2026)
 - **Persona / tipo propuesto:** Pedro Sánchez / hito para `sanchez-gobernabilidad-partidos-independentistas`
 - **Antes:** 15-04-2016 · «Aquellos que decían que iba a pactar con los independentistas con tal de ser presidente, ahora
