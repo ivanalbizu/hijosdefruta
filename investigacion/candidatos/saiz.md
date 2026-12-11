@@ -23,11 +23,6 @@ Transcripciones de La Moncloa leídas con pdftexto: ruedas de prensa del 27-01, 
 - **Persona / tipo propuesto:** Elma Saiz / cambio de postura
 - **Notas / veredicto:** el Ministerio propuso subir las cuotas de 2026 a 2028, rebajó la propuesta el 20-10-2025 (congelar los tramos bajos) y acabó prorrogando las de 2025. Es una propuesta retirada en una negociación, no una frase contradicha. Solo serviría si hubiera una frase suya del tipo «no habrá subida» anterior a la propuesta; no aparece.
 
-### sai-04 · «Aplicar la ley de extranjería a los delincuentes extranjeros» frente a la regularización
-- **Estado:** débil (propuesta de descarte)
-- **Origen:** Esdiario (21-04-2026), que recoge un vídeo antiguo difundido por Ayuso.
-- **Notas / veredicto:** pedir expulsiones de extranjeros con delitos no choca con una regularización que, según la prensa, exige no tener antecedentes penales. Premisa dudosa y enfoque de opinión; no se ha visto el vídeo.
-
 ## Origen: el usuario oye la rueda de prensa del Consejo de Ministros (09-12-2026)
 
 Pista del usuario: Saiz se sorprende de que no se sepa nada de la negociación entre PP y Vox, cuando el PSOE no hizo

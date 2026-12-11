@@ -42,10 +42,3 @@ devuelve 406. Senado, DS_P_15_13 y 14 (25-01 y 06-02-2024): no habla de los meno
 - **Persona / tipo propuesto:** Fernando Grande-Marlaska / falsedad
 - **Notas / veredicto:** el acuerdo de 2018 (firmado con el Gobierno anterior) fijaba tramos que se pagaron; las asociaciones
   discuten la referencia (Mossos, Ertzaintza). Depende de con qué se compare: no es limpia (precedente wild-14).
-
-### mar-07 · Retirar las concertinas de Ceuta y Melilla (2018)
-- **Estado:** débil (propuesta de descarte)
-- **Origen:** búsqueda web (22-11-2026): El Faro de Ceuta y Última Hora (06-2018), eldiario.es (2019).
-- **Persona / tipo propuesto:** Fernando Grande-Marlaska / promesa incumplida
-- **Notas / veredicto:** prometió retirarlas y sustituirlas por vallas más altas y cámaras; la prensa da la retirada por hecha
-  en 2019-2020. Parece cumplida; no se ha buscado la primaria de la retirada porque no hay indicio de incumplimiento.

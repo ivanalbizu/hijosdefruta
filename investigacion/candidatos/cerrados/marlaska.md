@@ -177,3 +177,10 @@ Candidatos cerrados de [marlaska.md](../marlaska.md), en el orden original. Se c
   para la Policía Nacional y una sentencia del Supremo (05-2025) que obliga a regularlo. No aparece una promesa suya con
   plazo. Faltaría un «aprobaremos» fechado en un Diario de Sesiones o en una nota de Interior.
 - **Revisión 23-11-2026:** sin «aprobaremos» con fecha en la búsqueda. El RD 402/2025 (BOE-A-2025-10488) regula solo el procedimiento general de coeficientes reductores; el proyecto de Interior de 2026 y el bloqueo de la proposición del PP salen solo en prensa. Sin compromiso fechado, no hay caso.
+
+### mar-07 · Retirar las concertinas de Ceuta y Melilla (2018)
+- **Estado:** descartado (decisión del usuario, 11-12-2026: la retirada de las concertinas se da por hecha en 2019-2020; sin indicio de incumplimiento)
+- **Origen:** búsqueda web (22-11-2026): El Faro de Ceuta y Última Hora (06-2018), eldiario.es (2019).
+- **Persona / tipo propuesto:** Fernando Grande-Marlaska / promesa incumplida
+- **Notas / veredicto:** prometió retirarlas y sustituirlas por vallas más altas y cámaras; la prensa da la retirada por hecha
+  en 2019-2020. Parece cumplida; no se ha buscado la primaria de la retirada porque no hay indicio de incumplimiento.

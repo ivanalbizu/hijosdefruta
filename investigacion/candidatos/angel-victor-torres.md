@@ -4,7 +4,7 @@ Tercera persona del [plan de mayo de 2027](../plan-mayo-2027.md): precandidato d
 Canarias, ministro de Política Territorial y Memoria Democrática desde 11-2023 (en funciones tras el 29N),
 secretario general del PSOE canario; presidente de Canarias (2019-2023). Sin perfil ni caso propio.
 
-**Estado a 08-12-2026:** tor-05 borrador (caso del PSOE); tor-02 propuesta de descarte; tor-01, tor-03 y tor-04 débiles.
+**Estado a 08-12-2026:** tor-05 borrador (caso del PSOE); tor-02 descartado (usuario, 11-12-2026); tor-01, tor-03 y tor-04 débiles.
 
 Ya cribados en `cerrados/gemini.md` (no se reabren): el «agujero» de 2019 y La Palma sin frase concreta (débiles);
 las mascarillas y Koldo y el caso Mediador (causas abiertas, descartados por el usuario el 17-11-2026). Tampoco se
