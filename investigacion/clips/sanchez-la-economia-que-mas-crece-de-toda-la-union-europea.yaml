@@ -24,4 +24,6 @@ tramos:
       - { t: 0.25, texto: 'A lo largo de estos tres años' }
       - { t: 2.45, texto: 'España se ha convertido en la economía que más crece', destacado: true }
       - { t: 6.75, texto: 'y que más empleo crea de toda la Unión Europea', destacado: true }
+portada:
+  antes: 'Crecimiento del PIB, según la Comisión Europea […] España: 2,5 % en 2023, 3,5 % en 2024 y 2,8 % en 2025 […] Malta, Chipre y Croacia crecieron más los tres años'
 publicaciones: []

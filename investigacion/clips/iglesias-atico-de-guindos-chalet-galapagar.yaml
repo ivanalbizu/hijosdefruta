@@ -32,4 +32,6 @@ tramos:
       - { t: 0.1, texto: 'Si pienso que un ministro o una ministra' }
       - { t: 3.25, texto: 'debe comprar viviendas para vivir y no para especular,' }
       - { t: 6.75, texto: 'lo pensaba ayer y lo pienso hoy', destacado: true }
-publicaciones: []
+publicaciones:
+  - { fecha: 2026-12-12, cuenta: hijoputismo_com, url: https://x.com/hijoputismo_com/status/2131733152771051623 }
+  - { fecha: 2026-12-12, cuenta: hijoputismo_com, url: https://www.instagram.com/hijoputismo_com/reel/Dg2WZb0MiP2/ }

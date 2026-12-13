@@ -45,4 +45,6 @@ tramos:
       - { t: 0.3, texto: 'La Junta Electoral de Madrid proclama la candidatura' }
       - { t: 2.6, texto: 'del PSOE al Congreso para el 29 de noviembre,' }
       - { t: 4.9, texto: 'encabezada por Pedro Sánchez.', destacado: true }
-publicaciones: []
+publicaciones:
+  - { fecha: 2026-12-13, cuenta: hijoputismo_com, url: https://x.com/hijoputismo_com/status/2132104709112840246 }
+  - { fecha: 2026-12-13, cuenta: hijoputismo_com, url: https://www.instagram.com/p/Dg5AjsIMoGE/ }

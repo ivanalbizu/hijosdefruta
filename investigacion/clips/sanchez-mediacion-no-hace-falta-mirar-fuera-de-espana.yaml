@@ -24,4 +24,6 @@ tramos:
     subtitulos:
       - { t: 0.3, texto: 'Creo que es bueno que si dos no se entienden' }
       - { t: 3.0, texto: 'haya un tercero que nos acompañe, que verifique que los acuerdos se ponen en marcha', destacado: true }
+portada:
+  despues: 'Creo que es bueno que si dos no se entienden […] haya un tercero que nos acompañe, que verifique que los acuerdos se ponen en marcha'
 publicaciones: []

@@ -217,16 +217,36 @@ function destacadosDe(tramo) {
  * entiende (p. ej. le falta el «no» de la frase). Cada trozo separado por […] tiene que estar, literal y
  * en orden, en los subtítulos del tramo: la portada nunca puede decir algo que no se oye en el clip.
  */
-function textoElegido(tramo, texto) {
+function textoElegido(tramo, texto, cita) {
   const completo = textoTramo(tramo);
+  const trozos = texto.split("[…]").map(t => sinPuntoFinal(t)).filter(Boolean);
   let desde = 0;
-  for (const trozo of texto.split("[…]").map(t => t.trim()).filter(Boolean)) {
-    const i = completo.indexOf(sinPuntoFinal(trozo), desde);
+  for (const trozo of trozos) {
+    const i = completo.indexOf(trozo, desde);
     if (i < 0) throw new Error(`portada: «${trozo}» no está en los subtítulos del tramo ${tramo.hito}`);
     desde = i + trozo.length;
   }
-  return sinPuntoFinal(texto);
+  // En una cita, […] marca lo omitido; en el resumen propio de un documento, los trozos son frases.
+  return cita ? sinPuntoFinal(texto) : trozos.join(". ");
 }
+
+/** Texto comparable con la cita del hito: sin mayúsculas, tildes, puntuación ni espacios repetidos. */
+const comparable = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+
+/**
+ * Si el bloque de la portada es una cita (va entre comillas): siempre en un tramo de vídeo; en uno de
+ * documento, solo si cada trozo está literal en la `cita` del hito (p. ej. una transcripción de La
+ * Moncloa o el Diario de Sesiones). Un `hecho` resumido nunca lleva comillas.
+ */
+function esCita(tramo, hito, texto) {
+  if (!tramo.documento) return true;
+  if (!hito?.cita) return false;
+  const cita = comparable(hito.cita);
+  return texto.split("[…]").map(comparable).filter(Boolean).every(t => cita.includes(t));
+}
+
+/** El signo de porcentaje no se separa de su cifra al partir la línea. */
+const sinCortes = texto => texto.replace(/ %/g, "\u00a0%");
 
 /** Tamaño de letra de la portada según el texto más largo: que quepa sin dejar de leerse en la rejilla. */
 const letraPortada = largo => (largo <= 60 ? 64 : largo <= 100 ? 54 : largo <= 140 ? 48 : 42);
@@ -241,7 +261,7 @@ const SEGURA = { x: 180, y: 190 };
 /**
  * Portada para Instagram (1080×1350): el primer «Antes» y el último «Después» del guion, con sus
  * destacados o el texto de `portada`. Los tramos de vídeo van entre comillas (son citas); los de
- * documento, sin ellas (son el resumen del hecho).
+ * documento, solo si su texto está literal en la cita del hito (`esCita`).
  */
 function portada({ caso, bloques }) {
   const ancho = W - 2 * SEGURA.x;
@@ -252,7 +272,7 @@ function portada({ caso, bloques }) {
         div({ fontSize: 36, fontWeight: 700, letterSpacing: 2, color }, etiqueta),
         div({ fontSize: 28, fontWeight: 700, color: C.texto, marginLeft: 16 }, fechaLarga(hito.fecha)),
       ]),
-      div({ width: ancho - 32, fontSize: letra, fontWeight: 700, lineHeight: 1.18, color, marginTop: 12 }, cita ? `«${texto}»` : texto),
+      div({ width: ancho - 32, fontSize: letra, fontWeight: 700, lineHeight: 1.18, color, marginTop: 12 }, cita ? `«${sinCortes(texto)}»` : sinCortes(texto)),
     ]);
   // Caja interior de tamaño fijo (satori suma el padding al alto en lugar de descontarlo).
   return div({ width: W, height: H, alignItems: "center", justifyContent: "center", background: C.fondo, fontFamily: "Inter" }, [
@@ -399,12 +419,11 @@ async function generarPortada({ guion, caso, nombre }) {
   const despues = tramos.findLast(t => t.clase === "despues");
   if (!antes || !despues) throw new Error("la portada necesita un tramo «antes» y otro «después» con subtítulos destacados");
   const elegido = { antes: guion.portada?.antes, despues: guion.portada?.despues };
-  const bloques = [antes, despues].map(t => ({
-    ...t,
-    texto: elegido[t.clase] ? textoElegido(t.tramo, elegido[t.clase]) : t.texto,
-    hito: hitoDe(caso, t.tramo.hito),
-    cita: !t.tramo.documento,
-  }));
+  const bloques = [antes, despues].map(t => {
+    const hito = hitoDe(caso, t.tramo.hito);
+    const cita = esCita(t.tramo, hito, elegido[t.clase] ?? t.texto);
+    return { ...t, hito, cita, texto: elegido[t.clase] ? textoElegido(t.tramo, elegido[t.clase], cita) : t.texto };
+  });
   for (const b of bloques)
     if (/\d \d{3}(?!\d)/.test(b.texto)) throw new Error(`portada «${b.texto}»: los miles van con espacio fino (U+202F)`);
   const archivo = await png(portada({ caso, bloques }), W, H, path.join(SALIDA, `${nombre}-portada.png`));
