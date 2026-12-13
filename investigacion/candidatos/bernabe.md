@@ -22,12 +22,35 @@ como marco; nada sale de un fact-check.
   abierta. Ya descartado por regla en la criba de dana-06. Solo cabría con la excepción de CLAUDE.md (declaración
   suya ya publicada frente a lo que dijo en público, contexto neutro) y por decisión expresa del usuario.
 
-### ber-06 · Por investigar
-- **Estado:** por investigar
-- Concejala de 2015 a 2022: acuerdos de gobierno de Rialto (2015 y 2019) y programa municipal del PSPV de 2019
-  (vivienda pública, apartamentos turísticos) frente a lo que promete ahora (topar alquileres y pisos turísticos
-  «como Barcelona», Valencia Plaza). Sería de Ribó y Sandra Gómez salvo frase suya; actas de pleno en valencia.es.
-- «El 90 % del dinero repartido entre los damnificados procedía del Estado» (El Español, 29-04-2026, paráfrasis;
-  de ber-03): buscar la frase y la fecha, y compararla con lo pagado por la Generalitat a esa fecha.
-- Como delegada (2022-2026): compromisos con fecha sobre obras del Estado en València (Cercanías, Corredor
-  Mediterráneo, accesos al puerto) en notas de la Delegación (mptmd.gob.es/…/comunitat_valenciana/actualidad).
+### ber-07 · «Podremos tener para el año 2026 esa conexión València y Alicante en alta velocidad» (09-08-2023)
+- **Estado:** débil (13-12-2026)
+- **Origen:** búsqueda web (13-12-2026): compromisos con fecha como delegada (antes en ber-06)
+- **Persona / tipo propuesto:** Pilar Bernabé / promesa incumplida
+- **Antes:** 09-08-2023 · visita a la estación de La Encina (Villena) con el comisionado del Corredor Mediterráneo,
+  Josep Vicent Boira. Nota de la Delegación del Gobierno
+  (<https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad/2023/08/2023-08-09>,
+  leída): sobre la fase II (cambio a ancho estándar de Xàtiva-La Encina, 245 M€), entrecomillado de Bernabé,
+  «Supondrá conectar Alicante con València en poco más de 50 minutos. Adaptará a alta velocidad el trazado en vía doble
+  para conectar en ancho estándar las tres capitales valencianas con Europa»; sin comillas, la nota: «Las obras durarán
+  dos años, por lo que la previsión es que en 2026 se pueda poner en servicio». La frase con el año solo está en
+  EFE/EP (Valencia Plaza, 09-08-2023,
+  <https://valenciaplaza.com/valenciaplaza/bernabe-asegura-que-las-tres-capitales-valencianas-estaran-conectadas-por-alta-velocidad-en-2026>):
+  «podremos tener para el año 2026 esa conexión València y Alicante en alta velocidad». 17-08-2023, Fira d'Agost de
+  Xàtiva (EFE, Valencia Plaza): Xàtiva «estará en 2026 en plena vía del Corredor Mediterráneo»; la nota de la
+  Delegación de ese día (`…/actualidad/2023/08/2023-08-17`, leída) no lo recoge.
+- **Después:** 07-02-2025 · nota del Ministerio de Transportes en La Moncloa (Puente en Castellón,
+  <https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes-movilidad-sostenible/paginas/2025/070225-puente-alta-velocidad-valencia.aspx>):
+  «No nos obsesionemos con los plazos; que siempre pasan cosas» y «en 2027, toda la Comunitat Valenciana estará
+  vertebrada por la alta velocidad»; sin comillas, la línea València-La Encina «en año y medio». 22-04-2026 · La
+  Moncloa (`…/paginas/2026/220426-puente-corredor-mediterraneo.aspx`, sin leer; según la búsqueda): 108,24 M€ para el
+  cambio de ancho, la renovación de vía y la electrificación de La Encina-Xàtiva-València. Sin puesta en servicio
+  encontrada a 13-12-2026 (falta comprobarlo en Adif).
+- **Justificación del político:** la del Ministerio: los plazos de obra cambian («siempre pasan cosas»).
+- **Búsquedas (13-12-2026):** web «Pilar Bernabé delegada Gobierno compromete obras "estará" plazo Cercanías Corredor
+  Mediterráneo Valencia 2025 2026» (Cercanías: nada con fecha suya) y «Xàtiva La Encina ancho estándar fase II puesta en
+  servicio Valencia Alicante alta velocidad directa 2026»; notas de la Delegación del 09-08 y del 17-08-2023 (curl);
+  Valencia Plaza del 09-08 y del 17-08-2023; La Moncloa del 07-02-2025.
+- **Notas / veredicto:** débil: en la fuente oficial el año es una «previsión» de la nota, no una frase suya;
+  «podremos tener» (EFE) no es una promesa firme (como tor-03, «procurará»), y el retraso de una obra de Adif de 2026 a
+  2027 no es hacer lo contrario. Dejaría de serlo con una frase suya con el año en vídeo o en una nota oficial, o si en
+  campaña presenta la conexión como hecha.

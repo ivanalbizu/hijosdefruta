@@ -107,3 +107,29 @@ Candidatos cerrados de [bernabe.md](../bernabe.md), en el orden original. Se con
 - **Notas / veredicto:** dijo que seguiría de delegada «hasta que pueda» (prensa) y fue cesada en 10-2026 para ir
   al Congreso; a la pregunta de compatibilizar escaño y candidatura, «Lo voy a demostrar cada día». No hay promesa
   que choque con un hecho. Las críticas por usar la agenda oficial en campaña (El Debate, 24-02-2026) son opinión.
+
+### ber-06 · El «90 %» de las ayudas de la dana y la etapa de concejala
+- **Estado:** descartado por decisión del usuario (13-12-2026): el 90 % es el avance de los pagos («está ya al 90%»), no el reparto entre administraciones, y la frase de El Español no tiene fuente; de la etapa de concejala no sale ninguna pista
+- **Origen:** ber-03 y búsqueda web (11-12-2026)
+- **Persona / tipo propuesto:** Pilar Bernabé / falsedad (el 90 %); cambio de postura (concejala)
+- **Antes / Después:**
+  - El 90 %: la única frase con ese porcentaje es de la rueda de prensa de los seis meses de la dana (06-05-2025,
+    con el comisionado José María Ángel; Europa Press en iagua,
+    <https://www.iagua.es/noticias/europa-press/gobierno-hace-balance-6-meses-despues-dana-16600-meu-movilizados-y-mas-5000>):
+    en estilo indirecto, «el grueso» de las ayudas a las familias damnificadas «está ya al 90%», y la valoración de
+    infraestructuras requiere «un tiempo más largo». Habla del avance de los pagos, no del reparto entre
+    administraciones. La paráfrasis de El Español (29-04-2026), «el 90 % del dinero repartido entre los damnificados
+    procedía del Estado», no aparece en ninguna otra fuente. En esa rueda de prensa el Gobierno compara «veinte veces
+    más recursos que la Generalitat» (16 600 millones movilizados frente a 806) y «once veces más» en lo abonado: es
+    el terreno de ber-03 (cifras del informe del Gobierno; el debate es si cuentan los avales y el Consorcio).
+  - Concejala (2015-2022): ni votación ni frase suya sobre vivienda o pisos turísticos en una búsqueda web; los
+    resultados son de 2026 (moratoria de pisos turísticos aprobada por unanimidad, con el voto del PSPV; normativa del
+    2 % por barrio). Sería, en todo caso, del gobierno de Ribó y Sandra Gómez.
+- **Justificación del político:** —
+- **Búsquedas (13-12-2026):** web «Pilar Bernabé "90%" ayudas dana Estado Generalitat damnificados» y «Bernabé "90 por
+  ciento" OR "90%" dinero ayudas dana "del Estado" Generalitat 2026»: solo la rueda de prensa del 06-05-2025 (iagua,
+  leída); la nota de la Delegación de ese día (`…/comunidad_valenciana/actualidad/2025/05/2025-05-06`) no se pudo leer
+  con web-fetch (la versión /en/ devuelve el menú). Web «Pilar Bernabé concejala València 2019 2022 vivienda
+  apartamentos turísticos voto pleno».
+- **Notas / veredicto:** el 90 %: lo que dijo es otra cosa (avance de pagos) y la frase de El Español no tiene fuente.
+  Concejala: sin pista concreta. Los compromisos con fecha como delegada pasan a ber-07.
