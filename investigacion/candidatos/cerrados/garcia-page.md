@@ -108,3 +108,43 @@ Candidatos cerrados de [garcia-page.md](../garcia-page.md), en el orden original
   el plan normativo de 2026 y la lista de proyectos de ley de la XI en las Cortes (Chrome, `/kiniciativas`) para
   afirmar que no ha entrado ninguno; recortes de las págs. 13 (2023) y 25 (2025); copias de los DS 51 y 67 en Web
   Archive desde el navegador (pendientes-web-archive). Momento: ya (el plazo venció) o en 04-2027 con el cierre.
+
+## Investidura de 2019: compromisos de una legislatura cerrada (14-12-2026)
+
+### gp-04 · «Una ley para la accesibilidad» (investidura, 2019), aún sin proyecto en 12-2026
+- **Estado:** publicado `garcia-page-una-ley-para-la-accesibilidad-desde-2019` (14-12-2026; si el proyecto no llega a las Cortes en 2026, añadir el hito en 01-2027; «después», la frase de 2025; sin la intervención del consejero de Hacienda, ambigua). Proyectos de ley de la XI comprobados en el buscador de iniciativas el 14-12-2026: los mismos 18, ninguno de accesibilidad. Pendiente: copia del DS 051 (520)
+- **Origen:** discurso de investidura de 2019 (plan de mayo de 2027)
+- **Persona / tipo propuesto:** Emiliano García-Page / promesa incumplida
+- **Antes:** 02-07-2019 · investidura, DS X, núm. 2, **pág. 14**: «Tendremos, también, una ley en estas Cortes para la
+  infancia y la familia. Una ley para la accesibilidad, que pretendo negociar también con el sector, y que entendemos
+  tiene que ser avanzada. No una ley clásica, que de esas ya tenemos, y que han dado un buen rendimiento, sino una ley
+  que nos ponga en el siglo XXI de verdad». El portavoz del PSOE, al día siguiente (pág. 82): «También se comprometió a
+  aprobar la ley del tercer sector, una ley de accesibilidad avanzada».
+- **Después:** la legislatura 2019-2023 acabó sin ley (BOE: la de infancia sí, la 7/2023). Hitos, todos de Page salvo
+  el último:
+  - 04-10-2022 · debate sobre el estado de la región, DS X, núm. 84, **pág. 37**: «Iniciaremos la participación pública
+    de la ley de accesibilidad. En este caso se va a hacer en colaboración con la ONCE.»
+  - 05-07-2023 · investidura, DS XI, núm. 2, **pág. 19**: «vamos a aprobar una ley de accesibilidad. La segunda, porque
+    la primera es de 1994, y han cambiado mucho las cosas. […] Lo vamos a hacer pactado con el sector».
+  - 16-10-2025 · debate sobre el estado de la región, DS XI, núm. 51, **pág. 27**: «En el 2026 también vamos a
+    plantearles a sus señorías la aprobación de la Ley de Accesibilidad Universal. Va a ser la más ambiciosa de España,
+    se lo aseguro.»
+  - 11-02-2026 · resolución del Comisionado para la Accesibilidad que acuerda el inicio del proceso participativo del
+    anteproyecto (`participacion.castillalamancha.es/sites/default/files/documentos/inicio/Acuerdo%20Inicio%20proceso%20participaci%C3%B3n%20Ley%20Accesibilidad%20Universal%20firmado.pdf`,
+    SHA-256 14e8d06c…): jornada el 19-02-2026; «La fase de retorno finalizará antes del 31 de diciembre de 2026». Los
+    seis bloques del borrador se publicaron de 03 a 06-2026 (bloque 1, «Marzo 2026», SHA-256 b4edf156…); borrador
+    consolidado «con aportaciones» de 07-2026 en el tablón de la JCCM.
+  - 12-11-2026 · debate de presupuestos de 2027, DS XI, núm. 75, **pág. 51**, el consejero de Hacienda, Juan Alfonso
+    Ruiz Molina: «hemos presupuestado 600.000 euros también para el desarrollo de la Ley de Accesibilidad»; la ley sigue
+    sin estar en las Cortes (ningún pleno de la XI la menciona como proyecto).
+- **Justificación del político:** ninguna encontrada sobre el retraso; en 2023, «han cambiado mucho las cosas» (explica
+  la necesidad de la ley, no la demora). La consejera de Bienestar Social, el 14-03-2024 (DS XI, núm. 18), habla de
+  seguir «trabajando con el sector para poder poner en esta legislatura también la guinda».
+- **Búsquedas:** «ley de accesibilidad» en los 170 plenos (X: 002 y 084; XI: 002, 018, 051 y 075); BOE (API, CLM
+  8060); portal de participación (acuerdo de inicio y borradores); web (sin noticia de aprobación del proyecto a
+  12-2026). Web Archive caído el 14-12-2026: guardar los DS 002, 084 (X) y 002, 051, 075 (XI) y el acuerdo de inicio.
+- **Notas / veredicto:** prometedor. Promesa sin plazo de una legislatura cerrada con mayoría absoluta, que él mismo
+  reconoce sin cumplir en 2023 («La segunda, porque la primera es de 1994»); la participación que anunció en 2022 empezó
+  en 02-2026. Falta antes de publicar: confirmar en el Boletín Oficial de las Cortes que no ha entrado el proyecto
+  (buscador de iniciativas) y las copias de Web Archive. Opción: esperar a 01-2027 para añadir que 2026 acabó sin
+  llevarla a las Cortes («En el 2026 también vamos a plantearles…»).

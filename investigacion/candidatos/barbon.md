@@ -5,35 +5,6 @@ usr-12 (en espera, UCO) es suyo: no tocar.
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/barbon.md](cerrados/barbon.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
-### bar-02 · La ley LGTBI «llegará en los próximos meses» (investidura, 18-07-2023)
-- **Estado:** débil
-- **Origen:** plan de mayo de 2027 (programa de 2023 y Junta General); discurso de investidura
-- **Persona / tipo propuesto:** Adrián Barbón / promesa incumplida
-- **Antes:** 18-07-2023 · discurso de investidura en la Junta General, texto publicado por el Principado
-  (<https://actualidad.asturias.es/documents/533407/0/2023_07_18+ITV+Presidente+pleno+de+eleccion+de+presidente.pdf>,
-  29 págs., SHA-256 dd26793da778e566f6a57d9749f71c300780843732d3a67a55dced49152ee12e): «La Ley de Garantía de los
-  Derechos y Libertades de las personas LGTBI llegará en los próximos meses a esta Junta General». En el apartado «A
-  corto plazo: acciones inmediatas y compromisos electorales» (pág. 26-27): «Las urgencias legislativas incluyen, junto
-  con la Ley de Impulso Demográfico, la modificación de la Ley de Montes y Prevención de Incendios, la Ley de Proyectos
-  Estratégicos y la Ley de Derechos de las Personas LGTBI. Todas serán abordadas antes de fin de año.»
-- **Después:** anteproyecto aprobado por el Consejo de Gobierno en 03-2026 (prensa: El Salto, elDiario.es; falta la
-  nota oficial del Principado); Ley del Principado de Asturias 7/2026, de 15 de octubre (BOE de 06-11-2026,
-  BOE-A-2026-23271). Las otras tres «urgencias» salieron antes: Ley 2/2024 de Impulso Demográfico (30-04-2024), Ley
-  4/2024 de modificación de la de Montes en materia de incendios (15-05-2024) y Ley 7/2024 de Proyectos de Interés
-  Estratégico (20-12-2024).
-- **Justificación del político:** el 20-09-2023, la viceconsejera ya lo dejó en «en esta legislatura se presentará a la
-  Cámara el borrador del proyecto de ley» (nota del Principado,
-  <https://actualidad.asturias.es/documents/533407/0/2023_09_+20_NP+Comparecencia+consejero+Ordenacion+Territorio+JGPA.pdf>,
-  pág. 4).
-- **Búsquedas:** discurso de investidura (PDF del Principado, leído entero); BOE (API de legislación consolidada,
-  departamento 8150: solo trae las leyes consolidadas, falta p. ej. la 4/2024); web de la Junta General (cortafuegos
-  contra robots: no se puede descargar con curl); prensa para el anteproyecto. Web Archive: los dos PDF del Principado
-  dan 520 al guardarlos y no hay copias anteriores; reintentar.
-- **Notas / veredicto:** débil. Hay retraso (de «los próximos meses» a un anteproyecto de 2026, unos dos años y
-  medio), pero la ley se aprobó en la misma legislatura, «próximos meses» es impreciso y «abordadas» no dice
-  «aprobadas». Para que deje de serlo: la fecha oficial de entrada del proyecto en la Junta General (Boletín Oficial de
-  la Junta General) y, si la hay, una frase posterior de Barbón con fecha cerrada.
-
 ### bar-03 · Leyes de Educación y de Servicios Sociales y LOITA (investidura, 18-07-2023)
 - **Estado:** por investigar (mirar en 04-2027, al cerrar la legislatura)
 - **Origen:** mismo discurso de investidura
@@ -47,3 +18,39 @@ usr-12 (en espera, UCO) es suyo: no tocar.
 - **Notas / veredicto:** sin plazo explícito, solo hay promesa incumplida si acaba la legislatura (elecciones del
   23-05-2027) sin aprobarlas. Comprobar en 04-2027 en el BOPA y la Junta General. Cumplidas, para no volver a mirar:
   Ley de Ciencia (1/2025), Red de Escuelas Infantiles y 0-3 gratuito (5/2024), Infancia y Adolescencia (8/2026).
+
+## Investidura de 2019: compromisos de una legislatura cerrada (14-12-2026)
+
+Discurso del 11-07-2019 (Diario de Sesiones de la Junta General, XI, Pleno, núm. 2,
+`agoranet.jgpa.es/documentos/Diarios/PDF/11J002.pdf`, págs. 2-15), buscado por «ley», «esta legislatura», «aprobar»,
+«me comprometo» y cifras. Barbón gobernó en minoría (elegido en segunda votación el 15-07-2019). La ley LGTBI de 2019 va en bar-02.
+Cumplidas en 2019-2023, para no volver a mirar: Ley de Garantía de
+Derechos y Prestaciones Vitales (3/2021, «va a recuperar»). Fuera de su mano: la variante de Pajares («Espero de
+verdad que la puesta en servicio en esta Legislatura…», obra del Estado).
+
+### bar-04 · «Aprobar en esta Legislatura una ley de ciencia, tecnología e innovación» (2019): llegó en 02-2025
+- **Estado:** débil
+- **Origen:** discurso de investidura de 2019
+- **Persona / tipo propuesto:** Adrián Barbón / promesa incumplida
+- **Antes:** 11-07-2019 · DS XI, núm. 2, **pág. 6**, en una lista de medidas: «— Aprobar en esta Legislatura una ley de
+  ciencia, tecnología e innovación.»
+- **Después:** Ley del Principado de Asturias 1/2025, de 19 de febrero, de Ciencia, Tecnología e Innovación (BOE). En la
+  XI se aprobó la Ley 9/2022, de 30 de noviembre, de la Agencia de Ciencia, Competitividad Empresarial e Innovación (otra
+  ley, de organización).
+- **Notas / veredicto:** débil: el plazo («en esta Legislatura») no se cumplió, pero la ley llegó en la siguiente, con
+  unos 20 meses de retraso, y la de 2022 permite decir que legisló sobre ciencia. Faltaría: la fecha de entrada del
+  proyecto en la Junta General (BOJG XI o XII) y si en la XI hubo anteproyecto o explicación del retraso.
+
+### bar-05 · Infancia, personas mayores y participación ciudadana (investidura, 2019)
+- **Estado:** débil
+- **Origen:** discurso de investidura de 2019
+- **Persona / tipo propuesto:** Adrián Barbón / promesa incumplida
+- **Antes:** 11-07-2019 · DS XI, núm. 2, **pág. 10**: «el Gobierno que aspiro a presidir va a recuperar la Ley de
+  Garantía de Derechos y Prestaciones Vitales; presentará, además, una ley de infancia y promoverá una ley integral de
+  personas mayores.» **Pág. 11**: «Y vamos a reanudar la tramitación de la Ley de Participación Ciudadana.»
+- **Después:** infancia, Ley 8/2026, de 15 de octubre, de Infancia y Adolescencia (siete años después; ninguna en la
+  XI). Personas mayores y participación ciudadana: ninguna ley en el BOE a 12-2026 (la lista del BOE puede estar
+  incompleta).
+- **Notas / veredicto:** débil por separado («promoverá» y «reanudar la tramitación» son flojos; la de infancia, sin
+  plazo, llegó). Puede servir de contexto o de hito en bar-02 (el mismo patrón: anunciada en 2019 y aprobada en 10-2026,
+  el mismo día que la LGTBI). Faltaría: comprobar en el BOJG de la XI si se presentó algún proyecto de estas leyes.

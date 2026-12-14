@@ -36,3 +36,55 @@ POST a `cdiario.php`) y se buscaron con `pdftexto.mjs --todo`.
   central, y en 2024 habla de un «documento»; no consta que las Cortes tramitaran una proposición de ley ante el
   Congreso (art. 87.2 de la Constitución). Faltaría: comprobar en el buscador de iniciativas que no hubo proposición de
   ley y si el «documento» llegó a la Conferencia de Presidentes.
+
+## Investidura de 2019: compromisos de una legislatura cerrada (14-12-2026)
+
+Segunda vía del plan de mayo de 2027: lo que prometió en la investidura de 2019 (DS de las Cortes de CLM, X, núm. 2,
+2 y 3 de julio de 2019, `cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno10/pdf/002.pdf`), con mayoría
+absoluta, y que no llegó en 2019-2023 (criterio de `criterios.md`, precedente tor-06). Se descargaron y buscaron los 95
+plenos de la X y los 75 de la XI (`pleno10/pdf/001-096.pdf`, `pleno11/pdf/001-075.pdf`; la web devuelve una página
+HTML con estado 200 cuando el número no existe). Cumplidas, para no volver a mirar: Mecenazgo (Ley 9/2019), Economía
+Circular (7/2019), Tercer Sector (1/2020), I+D+i (4/2020), Atención Temprana (2/2023) e Infancia y Adolescencia
+(7/2023), todas en el BOE.
+
+### gp-05 · «Una ley para el cambio climático» (investidura, 2019)
+- **Estado:** débil
+- **Origen:** discurso de investidura de 2019
+- **Persona / tipo propuesto:** Emiliano García-Page / promesa incumplida
+- **Antes:** 02-07-2019 · DS X, núm. 2, **pág. 26**: «Pero avanzaremos, como vamos a hacerlo también con una ley para
+  el cambio climático.»
+- **Después:** ninguna ley autonómica de cambio climático en el BOE (2019-2026). No volvió a prometerla en la
+  investidura de 2023. Ficha de CLM en adaptecca.es (03-2025): anteproyecto en elaboración (fuente secundaria).
+- **Búsquedas:** «ley de cambio climático / del cambio climático / para el cambio climático» en los 170 plenos: solo
+  sale la ley estatal (X, 042 y 074) y el discurso de 2019; BOE.
+- **Notas / veredicto:** débil: una línea de pasada, sin reiteración ni plazo. Faltaría la declaración de emergencia
+  climática del Consejo de Gobierno (09-2019, DOCM), que según la prensa incluía el compromiso de aprobarla, y el
+  estado oficial del anteproyecto.
+
+### gp-06 · «Tenemos que actualizar la Ley del Deporte» (2019) y la nueva ley de 2023
+- **Estado:** investigando
+- **Origen:** discursos de investidura de 2019 y 2023
+- **Persona / tipo propuesto:** Emiliano García-Page / promesa incumplida
+- **Antes:** 02-07-2019 · DS X, núm. 2, **pág. 23**: «Pero, en deportes, tenemos que actualizar la Ley del Deporte.»
+  05-07-2023 · DS XI, núm. 2, **pág. 15**: «También vamos a plantear una nueva ley del deporte, porque la anterior es muy
+  antigua».
+- **Después:** sigue vigente la Ley 5/2015. 16-01-2025, DS XI, núm. 35: un diputado de la oposición pide que «la nueva
+  Ley del Deporte, que acaba de salir a información pública, entre en vigor en 2025, como así ha anunciado» (falta el
+  anuncio oficial). 15-10-2024, DS XI, núm. 30: Page, «¿Le parece mal que pongamos en marcha la Ley del Deporte…?».
+  30-04-2026: Page anuncia el borrador para mayo (El Español; falta la nota oficial).
+- **Notas / veredicto:** «tenemos que actualizar» (2019) es flojo como promesa. Solo sería caso si hay un anuncio
+  oficial con plazo (la entrada en vigor «en 2025»): buscar la nota de la JCCM de la información pública (01-2025).
+
+### gp-07 · La ley de reserva de contratos para centros especiales de empleo (investidura, 2019)
+- **Estado:** débil
+- **Origen:** discurso de investidura de 2019
+- **Persona / tipo propuesto:** Emiliano García-Page / promesa incumplida
+- **Antes:** 02-07-2019 · DS X, núm. 2, **pág. 14**: «Habrá también una ley que convertirá, como digo, con el mayor
+  rango, la estrategia que hasta ahora estamos siguiendo, para reservar parte de la contratación pública a los centros
+  especiales de empleo, sea una reserva mayor y garantizada.» El portavoz del PSOE (pág. 82): «se comprometía a aprobar
+  en esta legislatura, por ley, la reserva de contratos».
+- **Después:** no hay ley propia en el BOE, pero en un debate de presupuestos de la X se cita una enmienda del PSOE
+  «para aumentar al 10 % la reserva de contratos exclusivos para centros especiales de empleo»: la reserva pudo
+  subirse por la ley de presupuestos, que es una ley.
+- **Notas / veredicto:** débil, probablemente cumplida por otra vía. Para cerrarlo: localizar esa enmienda y la
+  disposición de la ley de presupuestos que fija la reserva.

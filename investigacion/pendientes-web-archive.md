@@ -56,7 +56,8 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
   - fuente y recorte del hito del 30-04-2024 (3 052 376 bytes, SHA-256 05ead7dbe15f168b7c56d13150dc9f32a3e2b29d72f32efd126a566e463baeda); la copia `20261127103102` está truncada (2 795 892 bytes). Volver a guardar desde el navegador otro día: el 27-11-2026 el usuario lo intentó y Web Archive devolvió la misma captura truncada del día. Alternativa: archive.ph y, cuando esté completa, poner su fecha en `archivo` del caso.
   - guardar: https://web.archive.org/save/https://transparencia.madrid.es/UnidadesDescentralizadas/UDCPleno/Actividad/Pleno/2024/2024-04-30/AC_PO_30_04_24.pdf
 - [ ] https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno11/pdf/051.pdf
-  - casos: garcia-page-ley-de-tiempos-maximos-primer-semestre-del-2024 (después, fuente y recorte); publicado el 09-12-2026
+  - casos: garcia-page-ley-de-tiempos-maximos-primer-semestre-del-2024 (después, fuente y recorte); publicado el 09-12-2026;
+    garcia-page-una-ley-para-la-accesibilidad-desde-2019 (después, fuente y recorte); publicado el 14-12-2026 (otro 520 ese día)
   - el guardado con curl da 520 y desde el navegador 429 (límite de peticiones, 09-12-2026): reintentar otro día. SHA-256 del PDF descargado el 09-12-2026: ea7ecac9b9e0e34d51ac147c29d2a999e1a48e91a434bdc5efcb570d928d6d44.
 - [ ] https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno11/pdf/067.pdf
   - casos: garcia-page-ley-de-tiempos-maximos-primer-semestre-del-2024 (hito del 18-06-2026, fuente y recorte); publicado el 09-12-2026

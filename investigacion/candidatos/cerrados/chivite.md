@@ -73,3 +73,16 @@ Candidatos cerrados de [chivite.md](../chivite.md), en el orden original. Se con
   la consejera en el Parlamento, según una búsqueda web).
 - **Búsquedas:** web, una.
 - **Notas / veredicto:** un retraso de tres meses y medio en algo que se hizo: no hay contradicción que valga un caso.
+
+## Investidura de 2019: compromisos de una legislatura cerrada (14-12-2026)
+
+### chv-05 · «En el primer año de legislatura aprobaremos una ley foral reguladora de actividades con incidencia ambiental»
+- **Estado:** descartado (decisión del usuario, 14-12-2026: cumplida con unos cuatro meses de retraso, en la pandemia)
+- **Origen:** discurso de investidura de 2019
+- **Persona / tipo propuesto:** María Chivite / promesa incumplida
+- **Antes:** 01-08-2019 · DS X, núm. 2, **pág. 11**: «En el primer año de legislatura aprobaremos una ley foral
+  reguladora de actividades con incidencia ambiental.»
+- **Después:** Ley Foral 17/2020, de 16 de diciembre, reguladora de las Actividades con Incidencia Ambiental
+  (BOE-A-2021-526).
+- **Notas / veredicto:** el primer año acababa hacia el 08-2020; la ley llegó en 12-2020, en plena pandemia. Retraso
+  pequeño y justificable: no es una contradicción limpia. Decide el usuario.
