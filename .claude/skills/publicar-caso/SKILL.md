@@ -56,7 +56,7 @@ Para **añadir un hito** a un caso existente: mismas reglas, en su sitio de la c
 
 - `npm run build`: ejecuta `astro check` y `astro build`; **solo el build valida el esquema** (fuentes,
   fechas, orden de la cronología, `destacado`). Debe terminar sin errores.
-- `npm run fuentes -- --rapido`: los 403 de podemos.info o interior.gob.es son avisos falsos conocidos.
+- `npm run fuentes -- --rapido`: los 403 de podemos.info o interior.gob.es son avisos falsos conocidos, salvo que tapen un 404: comprueba los PDF con curl y un user-agent de navegador.
 - Relee el caso entero frente a [criterios](../candidatos/criterios.md): ¿se entiende sin la pista? ¿está
   la justificación? ¿hay alguna palabra que valore en lugar de describir?
 
