@@ -24,4 +24,6 @@ tramos:
       - { t: 0.3, texto: 'Los dos partidos reconocen la necesidad' }
       - { t: 2.8, texto: 'de culminar el traspaso integral del servicio de Rodalies', destacado: true }
       - { t: 5.6, texto: 'a la Generalitat de Catalunya.' }
-publicaciones: []
+publicaciones:
+  - { fecha: 2026-12-14, cuenta: hijoputismo_com, url: https://x.com/hijoputismo_com/status/2132537237195919392 }
+  - { fecha: 2026-12-14, cuenta: hijoputismo_com, url: https://www.instagram.com/reels/Dg8DyrTMF_c/ }
