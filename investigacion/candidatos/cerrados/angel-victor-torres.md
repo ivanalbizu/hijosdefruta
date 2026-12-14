@@ -64,3 +64,88 @@ Candidatos cerrados de [angel-victor-torres.md](../angel-victor-torres.md), en e
   si los alquileres cuentan como «casas», la frase solo está en la noticia de RTVC (falta el vídeo) y las cifras de
   entregas son de prensa. Haría falta el vídeo y un balance oficial del Gobierno de Canarias (notas de prensa de la
   Consejería de Vivienda o actas de la Comisión Mixta de La Palma) de 09-2022 o 07-2023.
+
+## Investidura de 2019: compromisos de una legislatura cerrada (14-12-2026)
+
+### tor-06 · «Debemos regular por ley la vivienda vacacional» (investidura, 11-07-2019)
+- **Estado:** publicado (14-12-2026): `torres-regular-por-ley-la-vivienda-vacacional`
+- **Origen:** investidura de 2019 (arriba)
+- **Persona / tipo propuesto:** Ángel Víctor Torres (PSOE) / promesa incumplida
+- **Antes:** 11-07-2019 · investidura, DS X, núm. 3, pág. 12 (arriba): «Debemos regular por ley la vivienda
+  vacacional, para que pueda ser comparable al resto de actividades turísticas alojativas y que se someta a la
+  planificación territorial y urbanística. Esta regulación se diseñará de tal manera que la haga compatible con el
+  acceso a una vivienda a precios asequibles de la población residente y de los trabajadores del sector turístico y
+  respetando las particularidades de los diferentes territorios…». Va en la lista de medidas de turismo
+  («Elaboraremos el informe…», «Impulsaremos un nuevo modelo turístico…») y cierra el discurso con «Son cuatro años
+  los que tiene por delante el Gobierno y este presidente si así lo considera la Cámara».
+- **Después:**
+  - 27-10-2020 · la consejera de Turismo, Industria y Comercio de su Gobierno, Yaiza Castilla (ASG), contesta a la
+    pregunta 10L/PO/P-1015 de Nereida Calero (CC), que le pide «cuándo prevé ponerlo sobre la mesa»; DS X, núm. 50,
+    pág. 34 (<https://www.parcan.es/files/pub/diarios/10l/050/ds050.pdf>, SHA-256
+    d24d4ab4631417b96441385d57730947aca0564bd63befdf8da8e331e489abeb; copia 20220815191455, misma huella): la
+    vivienda vacacional «se encuentra regulada, puesto que en su reglamento se establecen tanto los requisitos mínimos
+    para ejercer la actividad como los equipamientos y los procedimientos» (Decreto 113/2015, recortado por el TSJ), y
+    para limitarla por zonas «sería deseable […] que los ayuntamientos o cabildos […] dicten las ordenanzas
+    necesarias». No anuncia ley ni fecha.
+  - 2019-2023 · ninguna ley sobre la vivienda vacacional. API de datos abiertos del BOE (departamento 8030, rango ley,
+    07-2019 a 12-2025): 17 leyes de Canarias en la X legislatura, ninguna sobre el tema; las de medidas urgentes
+    (Ley 4/2020, Ley 4/2021 y Ley 5/2021, «de impulso de los sectores primario, energético, turístico y territorial»)
+    no contienen «vacacional». En los diarios de pleno de la X legislatura no hay proyecto de ley sobre ella, y Torres
+    no vuelve a mencionarla (búsqueda por turnos de palabra).
+  - 05-2023 · programa del PSOE canario «199 medidas y un compromiso», medida 120, pág. 50
+    (<https://psoecanarias.com/web/wp-content/uploads/2023/05/199-MEDIDAS-Y-UN-COMPROMISO_v5.pdf>, SHA-256
+    2ea089c710e4fde6d32ca05b09927cc311f64066af1964e296361bd4a6f31d29; copia 20230508165951, misma huella):
+    «Defenderemos un alquiler vacacional reglado, con el control y seguimiento precisos» (ya no habla de ley).
+  - 12-11-2025 · el Parlamento aprueba el proyecto del Gobierno de Clavijo, hoy Ley 6/2025, de 10 de diciembre, de
+    Ordenación Sostenible del Uso Turístico de Viviendas (BOE-A-2025-26358); dictamen, 39 sí y 30 no; DS XI, núm. 98,
+    págs. 7-8 y 14 (<https://www.parcan.es/files/pub/diarios/11l/098/ds098.pdf>, SHA-256
+    9d9534231fbfe45890b5e1468258109fee6871559caf99b0c6695d4b40515c9d; copia 20261214181728, guardada hoy, misma
+    huella). El PSOE vota en contra; su diputado Gustavo Santana Martel (pág. 8): «Este Gobierno y su consejera de
+    Turismo derivan a los ayuntamientos y a los cabildos la responsabilidad para regular la vivienda vacacional, se
+    quitan de en medio y se lavan las manos, dando un plazo de cinco años para el cumplimiento de la ley».
+- **Datos (ISTAC, 14-12-2026):** «Viviendas vacacionales, plazas, tasas de ocupación, estancia media e ingresos. Islas
+  y municipios de Canarias por periodos» (C00065A_000061, versión 1.32, publicada el 14-12-2026; estadística oficial
+  de la Encuesta de Alojamiento Turístico, hecha con *scraping* de las plataformas digitales: «disponibles» son las
+  ofertadas en ellas en el mes; mensual desde 01-2019). Se revisa: la nota de prensa de mayo de 2026 daba 38 337 y la
+  versión 1.32, 43 414; se cita siempre con su versión. Consulta:
+  <https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/C00065A_000061/1.32?dim=TERRITORIO:ES70&fields=-metadata>
+  (copia 20261214182428, en XML, con las mismas 564 observaciones); visor:
+  <https://www3.gobiernodecanarias.org/istac/statistical-visualizer/visualizer/data.html?resourceType=dataset&agencyId=ISTAC&resourceId=C00065A_000061&version=1.32>.
+  - Viviendas vacacionales disponibles en Canarias, julio de cada año (Torres toma posesión en 07-2019 y sale en
+    07-2023): 2019, 37 036; 2020, 27 861; 2021, 30 260; 2022, 39 483; 2023, 40 239; 2024, 45 562; 2025, 46 635;
+    2026, 42 293. Media anual: 2019, 37 494; 2020, 30 771; 2021, 30 386; 2022, 38 496; 2023, 40 893; 2024, 45 901;
+    2025, 46 984. Mínimo, 06-2020: 22 616.
+  - Lectura: en su mandato, de julio a julio, +3203 (+8,6 %), con la caída de la pandemia en medio; después crecen
+    más (de julio de 2023 a julio de 2025, +6396, +15,9 %) y bajan en 2026, ya con la Ley 6/2025 (el ISTAC no valora
+    las causas). Refuerza poco: muestra que la oferta siguió creciendo sin la ley que prometió, pero no que creciera
+    más con él. Si va al caso, tabla con todos los años, no solo los de su mandato. Las 32 223 «registradas» de
+    Santana Martel salen del registro turístico, no de esta serie: no se comparan.
+- **Justificación del político:** Torres no la ha dado: no hay intervención suya sobre el tema en el pleno de
+  2019-2023 ni declaración encontrada después. La de su Gobierno (2020): la actividad ya estaba regulada por decreto y
+  limitarla por zonas corresponde al planeamiento de ayuntamientos y cabildos. Contexto que iría en el matiz: la
+  pandemia paralizó el turismo desde 03-2020; Turismo era una consejería de ASG en el Gobierno de cuatro partidos
+  (PSOE, NC, Podemos y ASG); según Calero (CC) en la misma pregunta de 2020, en 2019 «el Partido Socialista se
+  desmarcó del acuerdo» con que el Gobierno anterior quiso regularla (prensa de 03-2019: el PSOE pidió aplazar la ley
+  turística tras un dictamen del Consejo Consultivo; sin comprobar en fuente primaria).
+- **Búsquedas:** DS X núm. 3 (investidura), entero; los 165 diarios de pleno de la X legislatura, por turnos de
+  palabra, con «vivienda(s) vacacional(es)», «alquiler vacacional» y «uso turístico de (la) vivienda»: Torres solo en
+  la investidura; la consejera Castilla en el DS 6 (10-09-2019: «el compromiso de esta consejera es afrontar la
+  regulación del alquiler vacacional dentro del nuevo modelo turístico») y en el DS 50 (arriba); el consejero de
+  Vivienda, Franquis (PSOE), en el DS 151 (13-12-2022), sobre las zonas tensionadas de la ley estatal. API del BOE
+  (arriba) y texto de las leyes 4/2020, 4/2021 y 5/2021. Programa del PSOE canario de 2023. DS XI 95 a 100 para la
+  votación de 2025. Web: «Torres ley vivienda vacacional Clavijo PSOE votó 2025», «Torres vivienda vacacional
+  decreto Yaiza Castilla», «Torres alquiler vacacional ley Clavijo crítica PSOE», «programa PSOE Canarias 2023
+  vivienda vacacional», «2019 PSOE se desmarca regulación vivienda vacacional». Sin cita de Torres sobre la ley de
+  2025; en 09-2025 habló del «vacío» del Gobierno canario en vivienda (RTVC, prensa; no mirado).
+- **Notas / veredicto:** promesa sin plazo, pero de una legislatura cerrada (gem-12), y con un «después» en el que su
+  Gobierno descarta legislar porque «se encuentra regulada» (zap-11: el Gobierno decide lo contrario de lo
+  prometido). Decide el usuario: (1) «Debemos regular por ley» y no «regularemos»: está en la lista de medidas de su
+  programa de gobierno y él mismo la enmarca en los «cuatro años»; (2) quien contesta en 2020 es la consejera de ASG;
+  el caso sería de Torres por su promesa y por presidir el Gobierno que no la cumplió, con la consejera en la
+  cronología. El voto del PSOE de 2025 y la frase de Santana Martel irían como último hito, sin presentarlos como
+  doble rasero de Torres (lo dice otro: gem-20). Para reforzarlo: el número de viviendas vacacionales en 2019-2023
+  (ISTAC o el registro turístico) y el acuerdo de gobierno de 2019 (si incluía la ley, ASG también la firmó).
+  **Decisiones del usuario (14-12-2026):** (1) «Debemos regular por ley», en la lista de medidas de la investidura,
+  cuenta como promesa; (2) el caso es de Torres, con la respuesta de la consejera de ASG en la cronología y el voto
+  del PSOE de 2025 como último hito, sin presentarlo como doble rasero. Datos del ISTAC añadidos (arriba). Queda sin
+  mirar el acuerdo de gobierno de 2019.

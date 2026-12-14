@@ -4,7 +4,7 @@ Tercera persona del [plan de mayo de 2027](../plan-mayo-2027.md): precandidato d
 Canarias, ministro de Política Territorial y Memoria Democrática desde 11-2023 (en funciones tras el 29N),
 secretario general del PSOE canario; presidente de Canarias (2019-2023). Sin perfil ni caso propio.
 
-**Estado a 08-12-2026:** tor-05 borrador (caso del PSOE); tor-02 descartado (usuario, 11-12-2026); tor-01, tor-03 y tor-04 débiles.
+**Estado a 14-12-2026:** tor-05 publicado (caso del PSOE); tor-06 publicado `torres-regular-por-ley-la-vivienda-vacacional` (la vivienda vacacional, investidura de 2019; perfil de Torres creado); tor-02 descartado (usuario, 11-12-2026); tor-01, tor-03, tor-04 y tor-07 débiles.
 
 Ya cribados en `cerrados/gemini.md` (no se reabren): el «agujero» de 2019 y La Palma sin frase concreta (débiles);
 las mascarillas y Koldo y el caso Mediador (causas abiertas, descartados por el usuario el 17-11-2026). Tampoco se
@@ -59,3 +59,38 @@ noticias leídas enlaza a vídeo ni a fuente original.
   2025, prorrogado en 2026.
 - **Notas / veredicto:** los plazos dependían de que el Congreso aprobara la ley, que no la aprobó: la condición no se
   cumplió. Débil.
+
+## Investidura de 2019: compromisos de una legislatura cerrada (14-12-2026)
+
+Vía «programas e investiduras de quien gobierna» del [plan de mayo de 2027](../plan-mayo-2027.md), aplicada a la
+legislatura 2019-2023, ya cerrada (gem-12: lo que no tiene plazo se comprueba al cerrar la legislatura). Discurso de
+investidura del 11-07-2019, DS del Parlamento de Canarias, X legislatura, núm. 3
+(<https://www.parcan.es/files/pub/diarios/10l/003/ds003.pdf>, SHA-256 aa27d491fcd8e5d746aa1d3e34b59ad48dfaeda14456e2c688dba468043453ea;
+copia de Web Archive 20220319234228, misma huella), leído buscando leyes, cifras y plazos. Los 165 diarios de pleno de
+la X legislatura (`parcan.es/files/pub/diarios/10l/<nnn>/ds<nnn>.pdf`) están descargados y pasados a texto en el
+scratchpad de la sesión (se vuelven a bajar en minutos con `seq -f '%03g' 1 165 | xargs -P 8`).
+
+- **Cumplidos:** la renta ciudadana por ley (Ley 5/2022, de 19 de diciembre), la ley de cambio climático «lo antes
+  posible» (Ley 6/2022, de 27 de diciembre), la ley con los colectivos trans (Ley 2/2021, de 7 de junio) y recuperar
+  las 23 horas lectivas en Infantil y Primaria (desde el curso 2022-2023, tras un acuerdo con los sindicatos; prensa y
+  CCOO, sin mirar el BOC).
+- **Sin hacer, de poco interés o sin compromiso firme:** convertir la ley de menores en una «ley de atención integral
+  a la familia» («Hay que modificar…»), una ley del régimen jurídico del personal de la Administración autonómica,
+  modificar la ley de transparencia («valorando, si procede»), revisar la Ley del Suelo dentro de un «pacto por el
+  territorio» (la Ley 5/2021 de medidas urgentes la modifica en parte).
+- **No medibles:** «Ningún desahucio en Canarias sin alternativa habitacional» (no hay dato oficial de familias
+  desahuciadas con o sin alternativa); el 5 % del PIB en educación («trabajar para que […] pueda llegar», y depende del
+  PIB: zap-03).
+
+### tor-07 · «Aprobar una ley autonómica de accesibilidad universal de última generación» (investidura, 11-07-2019)
+- **Estado:** débil (14-12-2026)
+- **Origen:** investidura de 2019 (arriba)
+- **Persona / tipo propuesto:** Ángel Víctor Torres (PSOE) / promesa incumplida
+- **Antes:** 11-07-2019 · DS X, núm. 3: «Como también lo es, en el campo de la discapacidad, aprobar una ley
+  autonómica de accesibilidad universal de última generación».
+- **Después:** la ley no se aprobó en la X legislatura (sigue en vigor la Ley 8/1995). Llegó como proposición de ley de
+  todos los grupos (10L/PPL-0007, PSOE incluido), tomada en consideración el 09-03-2022 con 54 votos a favor (DS X,
+  núm. 114) y sin enmiendas a la totalidad el 22-06-2022 (DS X, núm. 129); decayó al acabar la legislatura. En la XI
+  se tramita otra (11L/PPL-0008).
+- **Notas / veredicto:** hubo tramitación con apoyo de todos y se quedó sin tiempo: no es una contradicción limpia.
+  Débil.

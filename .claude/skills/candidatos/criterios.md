@@ -26,6 +26,12 @@ mismo criterio y cita el precedente en el veredicto. Si una decisión nueva fija
   usuario, 14-12-2026: Arcadi España pedía el fondo transitorio «mientras se alcanza el consenso necesario
   para reformar el modelo» y como ministro lo descarta porque ya hay un modelo «con detalle», sin consenso
   ni ley).
+- **Promesa sin plazo de una legislatura cerrada:** lo que se prometió en una investidura sin fecha se comprueba al
+  cerrar la legislatura (gem-12); «Debemos regular por ley…», dicho en la lista de medidas del programa de gobierno,
+  cuenta como compromiso. El presidente responde de lo que su Gobierno no cumple aunque quien lo descarte sea un
+  consejero de otro partido de la coalición: el consejero va en la cronología con su justificación (tor-06, decisión
+  del usuario, 14-12-2026: Torres y la ley de vivienda vacacional; en 2020 la consejera de Turismo, de ASG, la da por
+  «regulada»).
 - **Lo que dice un documento se comprueba en el documento:** atribuir a un programa una cifra que no contiene es una falsedad, aunque la postura del partido fuera del programa permita una lectura parecida; esa lectura va en el matiz con sus fuentes (d4-04, que reabre cac-13: Sánchez, «el señor Feijóo y el señor Abascal lo llevan en su programa electoral», el 5 % en defensa; ningún programa da cifra y Feijóo pide «mayor plazo para conseguir el 3,5»).
 - **Media verdad dicha como absoluto:** si la frase, tal como se dijo, es falsa, no se descarta como lapsus
   ni como exageración aunque exista una versión cierta: los discursos se preparan y la media verdad confunde
