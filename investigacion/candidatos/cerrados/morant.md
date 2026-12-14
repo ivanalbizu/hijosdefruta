@@ -49,3 +49,109 @@ Candidatos cerrados de [morant.md](../morant.md), en el orden original. Se consu
 - **Búsquedas:** web (promesa incumplida 1 % PIB universidades / Ley de la Ciencia).
 - **Notas / veredicto:** el plazo de 2030 no ha llegado, así que no es una promesa incumplida. Lo mismo vale para el 1 % del PIB de la LOSU para universidades (2030). Solo valdría si la ley fija tramos anuales y no se han cumplido: habría que mirar la ley y los presupuestos (prorrogados desde 2023).
 - **Revisión 23-11-2026:** Ley 17/2022, disposición adicional sexta (BOE-A-2022-14581): marco presupuestario plurianual para que la financiación pública en I+D «aumente regularmente de forma que alcance el 1,25 % del PIB en 2030». No hay tramos anuales ni cifras intermedias; la disposición adicional cuarta condiciona el gasto a las disponibilidades presupuestarias. Sin incumplimiento medible antes de 2030. La frase de 2022 de Morant sigue sin localizar.
+
+### mor-08 · Arcadi España y el fondo transitorio: «exigimos un nuevo modelo, un fondo transitorio y una quita de la deuda» (2023) y el «no» como ministro (2026)
+- **Estado:** publicado (14-12-2026), `arcadi-espana-fondo-transitorio-objetivo-irrenunciable`: cambio de postura, por
+  decisión del usuario. Tramos confirmados por el usuario (14-12-2026): 16-01-2023, 34:29–34:43; 06-11-2026, 34:28–35:36
+  y 18:30–18:55 («no ha podido culminar su tramitación»; el usuario corrige la literalidad: «la primera vez que se hace
+  de muchos años», no «en muchos años»; esa frase no se cita en el caso)
+- **Origen:** repaso de Morant (13-12-2026); análisis de Valencia Plaza del 15-04-2026 («Un fondo de nivelación, el
+  parche que Arcadi España pedía al Gobierno... hasta que llegó al Gobierno»), solo pista
+- **Persona / tipo propuesto:** Arcadi España (PSOE; conseller de Hacienda con Puig, 2022-2023; ministro de Hacienda
+  desde 03/04-2026; perfil `arcadi-espana`) / cambio de postura
+- **Antes:** conseller de Hacienda:
+  - 26-07-2022 · nota de la Conselleria de Hacienda, víspera del CPFF del 27-07
+    (<https://comunica.gva.es/es/detalle?id=362843070&site=174859746>; copia 20261213214836): subtítulo «Apuesta por la
+    aplicación de un fondo transitorio hasta que se lleve a cabo la reforma, por una reestructuración de la deuda y por
+    objetivos de déficit asimétricos»; cuerpo, sin comillas: «Arcadi España ha explicado a los representantes de los
+    grupos parlamentarios de Les Corts que reivindicará también la necesidad de un fondo transitorio, que garantice los
+    recursos necesarios mientras se alcanza el consenso necesario para reformar el modelo de financiación autonómica».
+  - 16-01-2023 · desayuno de Fórum Europa. Tribuna Mediterránea (Nueva Economía Fórum). Nota de la Conselleria
+    (<https://comunica.gva.es/es/detalle?id=369209332&site=174859746>; copia 20261213214917): «ha exigido "un nuevo
+    modelo, un fondo transitorio y una quita de la deuda"». Vídeo completo de Nueva Economía Fórum, «NEF Online con don
+    Arcadi España, Conseller de Hacienda y Modelo Económico» (<https://www.youtube.com/watch?v=axGwVtJInY4&t=2065s>,
+    61 min), whisper, tramo 34:29–34:43 (confirmado por el usuario, 14-12-2026): «Desde la Generalitat Valenciana
+    exigimos un nuevo modelo, un fondo transitorio y una quita de la deuda. Son objetivos irrenunciables, son objetivos
+    en los que seremos incansables, son objetivos imprescindibles.» Antes, en el mismo discurso: «Y no hay excusas, ni con
+    la COVID ni la guerra de Ucrania»; «no ayuda que el principal partido de la oposición presuma de no querer pactar
+    nada con el Gobierno actual» (el «Gobierno actual» es el de Sánchez: el fondo se pedía a ese Gobierno).
+  - 10-2022 · entrevista en Plaza: «Nosotros lo hemos propuesto muchas veces y lo seguimos proponiendo gobierne quien
+    gobierne» (prensa escrita: solo contexto).
+- **Después:** ministro de Hacienda:
+  - 15-04-2026 · Pleno del Congreso, interpelación de Juan Bravo (PP), DSCD-15-PL-178 (sesión plenaria núm. 172; copia
+    de Web Archive 20260509013109 con `id_`, termina en %%EOF, SHA-256
+    67ff07c5ac5474ee7dc345597f62a875e86b6f6879238db926c9d9b4d24c1426), pág. 58. Bravo le muestra una respuesta suya
+    de conseller: «Dijo que era necesario un fondo transitorio para la financiación de las comunidades autónomas. Como
+    no le va a dar tiempo en un año, o menos, que va a estar, haga un fondo transitorio, póngalo encima la mesa.» El
+    ministro cierra el debate (págs. 58-59) hablando de impuestos, sin mencionar el fondo. En la pregunta de Alberto
+    Ibáñez (Compromís, pág. 14), tampoco. Sirve de contexto: ya en su estreno se lo recordaron.
+  - 20-05-2026 (probable) · Pleno del Congreso, convalidación de un decreto ley: César Sánchez (PP) le recuerda «Necesitamos
+    un nuevo modelo de financiación y un fondo de nivelación transitorio»; según Vozpópuli (22-05-2026) no contesta a eso.
+  - 04-06-2026 · Comisión de Hacienda, comparecencia de política general (DSCD-15-CO-577, 45 p., SHA-256
+    6340c5021658614c0d2abcf05957377ee9fb6ffe1bad3d69446ee47c3b852de8, leído): ni «fondo de nivelación» ni «transitorio»;
+    pág. 6, «siendo ex conseller de Hacienda de una comunidad autónoma».
+  - 15-06-2026 · reunión con Pérez Llorca en el Palau. Nota de Hacienda
+    (<https://www.hacienda.gob.es/es-ES/Prensa/Noticias/Paginas/2026/20260615-NP-REUNION-MINISTRO-HACIENDA-PRESIDENTE-GENERALITAT-VALENCIANA.aspx>,
+    leída): pide aprobar el nuevo modelo (3669 millones) y la quita (11 210 millones); no menciona el fondo. Según Pérez
+    Llorca (prensa), el ministro le contestó «que no a haber fondo porque considera que ya se está en una fase de
+    negociación del nuevo modelo»; según esdiario (15-06-2026), preguntado por qué no apoya el fondo que defendía como
+    conseller, «ha esgrimido que entonces no existía una propuesta que ahora sí que hay» (paráfrasis).
+  - **06-11-2026 · su voz.** Desayuno de Fórum Europa. Tribuna Mediterránea (Nueva Economía Fórum) en el hotel Las
+    Arenas de València, el mismo foro del «antes»; lo presenta Diana Morant. Vídeo completo del canal de Nueva Economía
+    Fórum, «NEF Online con don Arcadi España García, Ministro de Hacienda»
+    (<https://www.youtube.com/watch?v=QNiF6BKbbEk&t=2068s>, 1:08:19; copias de Web Archive 20261106082810,
+    20261107194312 y 20261214112652). Whisper con marcas por palabra, tramo 34:28–35:36 (confirmado por el usuario, 14-12-2026). La moderadora
+    lee la pregunta de Álex Serrano (Las Provincias): «¿Por qué ha descartado, o eso parece desde el Ministerio, el
+    fondo de nivelación que pidió como conseller?». Respuesta: «Pues, fíjese, cuando yo era conseller y lo pedía, no
+    había ningún modelo de financiación encima de la mesa. No había nada. No había un modelo de financiación, ni
+    perspectivas de haber un modelo de financiación. Es lógico de que no hay ni una propuesta, ni nada viable, pues
+    digas, necesito un fondo transitorio para poder afrontar estos años de limbo en materia de financiación
+    autonómica. Ahora las cosas han cambiado. Había un modelo de financiación con detalle, que eso es muy importante,
+    con detalle, con números, con asignaciones a las comunidades autónomas, que era muy bueno para la comunidad
+    valenciana, ya como conseller de Hacienda, bueno, aún estaría, no me había recuperado de la alegría que me había
+    dado ese modelo, y no tenía sentido. Podría haber estado en vigor el 1 de enero, pero si vuelve a haber un gobierno
+    progresista, que yo creo que lo va a haber, estará en vigor el año que viene. Entonces, no tendría sentido cuando
+    vas a tener una solución a la financiación, a la parte de ingresos y una solución a la deuda, y continuar
+    trabajando en mejorar los dos.» Moncloa.com (06-11-2026) lo resume con otra cita, «No tiene sentido si
+    vas a tener ahora una solución en los ingresos y la deuda»: es prensa, la cita sale del vídeo.
+- **Justificación del político:** la suya, del 06-11-2026 (arriba): cuando lo pedía no había ningún modelo «ni
+  perspectivas»; ahora hay un modelo «con detalle, con números», y no tiene sentido un fondo «cuando vas a tener una
+  solución». Lo que la debilita: él mismo definía el fondo por la reforma pendiente, no por la falta de propuesta
+  («mientras se alcanza el consenso necesario para reformar el modelo», 26-07-2022; «estos años de limbo», 06-11-2026),
+  y el modelo no llegó a las Cortes antes de la disolución: no hubo consenso ni ley. Comprobado en la nota del 26-07-2022: el
+  conseller decía entonces que el Gobierno había dado «un paso al frente para desbloquear la reforma con un primer
+  borrador de trabajo al que todas las CCAA alegamos», y aun así pedía el fondo (va en la cronología y en el matiz).
+- **Búsquedas (14-12-2026, el «después»):** vídeo en bruto de Europa Press de su declaración del 15-06-2026 en
+  València (europapress.tv 1096323, 8:17, parte 1; la parte 2 da 403), transcrito: es una declaración sin preguntas,
+  pide al Consell que se siente a negociar y dice «he tenido responsabilidades en Hacienda y sé lo que es la Hacienda
+  Valenciana» (6:11–6:19), pero no habla del fondo. Web: «"Arcadi España" "fondo de nivelación" ministro Congreso
+  pregunta 2026» y «"Arcadi España" "fondo transitorio" ministro Hacienda responde» → Valencia Plaza (16-04-2026, la
+  interpelación de Bravo) y Moncloa.com (06-11-2026, el desayuno de Nueva Economía Fórum). Congreso, plenos 172 a 175
+  (DSCD-15-PL-176 a 181, copias de Web Archive): el 15-04-2026 es el PL-178 (arriba). YouTube (yt-dlp, «Arcadi España
+  Nueva Economía Fórum ministro»): el vídeo del 06-11-2026, transcrito entero.
+- **Búsquedas (fuentes primarias, 13-12-2026):** buscador de comunica.gva.es por legislatura
+  (`/es/cerca/x-legislatura/<año>?q="fondo transitorio"` y `"fons transitori"`): 2022, tres notas (la del 26-07 es la
+  única del fondo); 2023, una (16-01). Web Archive de las notas del 27 al 29-07-2022: nada. Canal de Hacienda en YouTube
+  (`@haciendagob`): nada. Canal de Europa Press Comunitat Valenciana (900 vídeos): del 15-06-2026 solo un corte de
+  Arcadi España sobre Zapatero (`UJKijF29AXI`, mismo acto, transcrito: no habla del fondo). yt-dlp, búsquedas «Arcadi
+  España rueda de prensa Valencia junio 2026», «ministre Arcadi España Palau Pérez Llorca fons», «Arcadi España no habrá
+  fondo de nivelación», «Arcadi España fondo transitorio»: nada. Plenos del Senado de la XV con el ministro (121, 127,
+  131, 134, 136, 137; copia local): no sale el fondo. Congreso: solo la comparecencia del 04-06-2026 (arriba).
+- **Búsquedas (13-12-2026, primera pasada):** las de arriba; web «gva.es nota de prensa Arcadi España conseller Hacienda "fondo transitorio"…»,
+  «comunica.gva.es Arcadi España "fons transitori"…», «Arcadi España conseller enero 2023 "nuevo modelo" "fondo
+  transitorio"…» (las notas de la Generalitat no aparecen), «Arcadi España ministro Hacienda fondo transitorio
+  nivelación "no" Pérez Llorca…», «Arcadi España rueda de prensa Pérez Llorca Palau 15 junio 2026…», «congreso.es
+  DSCD-15-PL 2026 ministro de Hacienda España "fondo de nivelación"…»; YouTube con yt-dlp (dos búsquedas, sin
+  resultados). Leídos: Valencia Plaza 15-04-2026, 26-01-2024; Vozpópuli 22-05-2026; nota de Hacienda del 15-06-2026;
+  DSCD-15-CO-577.
+- **Notas / veredicto:** contradicción limpia de la misma persona: el fondo era para el tiempo que durase la reforma
+  («hasta que se lleve a cabo la reforma») y se pedía al Gobierno de Sánchez; como ministro, con la reforma sin aprobar
+  (y después decaída con la disolución), lo rechaza. Ya están las dos partes con su voz y en el mismo foro (Fórum
+  Europa. Tribuna Mediterránea, València): 16-01-2023, «exigimos un nuevo modelo, un fondo transitorio y una quita de la
+  deuda. Son objetivos irrenunciables», y 06-11-2026, «no tendría sentido» un fondo, con su justificación entera. Tipo:
+  cambio de postura, por decisión del usuario (14-12-2026): el modelo «con detalle» que alega no cambia los hechos de
+  fondo (precedente en criterios.md). Por qué: el fondo era para el tiempo «mientras se
+  alcanza el consenso» y el propio ministro habla de «años de limbo»; la propuesta no tuvo consenso ni llegó a ser ley.
+  Contexto para la cronología: Bravo se lo recordó en el Congreso el 15-04-2026 (DS, pág. 58) y no contestó; la versión
+  de Pérez Llorca del 15-06-2026. La frase «estará en vigor el año que viene» es condicional («si vuelve a haber un
+  gobierno progresista»): no sirve como promesa (igual que la de Alicante Plaza, arriba).
