@@ -20,6 +20,12 @@ mismo criterio y cita el precedente en el veredicto. Si una decisión nueva fija
   Sánchez y la migración irregular: sus cifras eran las de mayo).
 - **La referencia la fija el propio político:** «desde que he llegado al Gobierno […] el 13 de enero del
   año 20» hace limpia una cifra que sería correcta desde otra fecha (ras-02, Díaz y el SMI).
+- **El cambio que alega no cumple su propia condición:** si el político justifica el giro con un cambio de
+  circunstancias, pero cuando defendía lo contrario la condición que él mismo puso era otra y no se ha
+  cumplido, los hechos de fondo no han cambiado: hay caso, con su justificación entera (mor-08, decisión del
+  usuario, 14-12-2026: Arcadi España pedía el fondo transitorio «mientras se alcanza el consenso necesario
+  para reformar el modelo» y como ministro lo descarta porque ya hay un modelo «con detalle», sin consenso
+  ni ley).
 - **Lo que dice un documento se comprueba en el documento:** atribuir a un programa una cifra que no contiene es una falsedad, aunque la postura del partido fuera del programa permita una lectura parecida; esa lectura va en el matiz con sus fuentes (d4-04, que reabre cac-13: Sánchez, «el señor Feijóo y el señor Abascal lo llevan en su programa electoral», el 5 % en defensa; ningún programa da cifra y Feijóo pide «mayor plazo para conseguir el 3,5»).
 - **Media verdad dicha como absoluto:** si la frase, tal como se dijo, es falsa, no se descarta como lapsus
   ni como exageración aunque exista una versión cierta: los discursos se preparan y la media verdad confunde
