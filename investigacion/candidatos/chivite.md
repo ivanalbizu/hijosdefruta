@@ -42,9 +42,12 @@ discapacidad…) no se cuenta como promesa.
   Presupuestos Generales de Navarra de 2020 a 2024 (leyes forales de presupuestos y liquidaciones), medidos igual que
   el Acuerdo. El 0,7 «antes del 2030» aún no se puede medir.
 
-### Hito posible para el caso publicado de la ley foral de salud (chv-03)
+### Hito para el caso publicado de la ley foral de salud (chv-03): añadido el 14-12-2026
 01-08-2019 · DS X, núm. 2, **pág. 7**: «Navarra necesita una nueva ley foral de salud que modernice el Servicio Navarro
 de Salud y el Instituto de Salud Pública y Laboral […]. Una ley que deberá incluir la educación sanitaria y la salud
 ambiental y laboral.» No es una promesa con plazo, pero muestra que la ley ya estaba anunciada en 2019. Falta
-comprobar que no hubo anteproyecto ni proyecto en 2019-2023 (plenos de la X del Parlamento de Navarra). Propuesta: añadirlo como primer hito de la cronología de
-`chivite-proyecto-de-ley-foral-de-salud-antes-de-2025` (decide el usuario).
+comprobar que no hubo anteproyecto ni proyecto en 2019-2023 (plenos de la X del Parlamento de Navarra). Añadido como primer hito (decisión del usuario, 14-12-2026), con la justificación de la consejera Santos
+Induráin del 09-09-2021 (DS X, núm. 80, pág. 72: el borrador «quedó eclipsada por las contingencias y las urgencias
+motivadas por la covid-19») y un párrafo sobre la Comisión Especial de Salud (BOPN X, núm. 53, 30-03-2023). Se
+buscó «ley foral de salud» en los 113 plenos publicados de la X (`Plen10001`-`Plen10148`): ningún proyecto del Gobierno;
+Geroa Bai (Buil, 01-12-2022): «quedará para la próxima legislatura».

@@ -74,3 +74,9 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11091.pdf
   - casos: chivite-proyecto-de-ley-foral-de-salud-antes-de-2025 (hito del 29-01-2026, fuente y recorte); publicado el 09-12-2026
   - el guardado con curl da 520 y desde el navegador 429 (límite de peticiones, 09-12-2026): reintentar otro día. SHA-256 del PDF descargado el 09-12-2026: a65bfffc300ec4ed53680b92bd57b8bcf72ebb27c90927714479a81f524935a9.
+- [ ] https://parlamentodenavarra.es/sites/default/files/boletines/B2023053.pdf
+  - casos: chivite-proyecto-de-ley-foral-de-salud-antes-de-2025 (enlace del cuerpo: informe de la Comisión Especial de Salud, 30-03-2023); 14-12-2026
+  - el guardado con curl da 520 (14-12-2026); en Web Archive solo hay dos 301 de 2023. SHA-256 del PDF descargado el 14-12-2026: 0a39adce683d41eabd1e096e7c01591ab0a90ea75048f15dde3fb30a1f6b4431.
+- [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen10080.pdf
+  - casos: chivite-proyecto-de-ley-foral-de-salud-antes-de-2025 (hito del 09-09-2021, fuente y recorte); 14-12-2026
+  - el guardado con curl da 520 (14-12-2026) y no hay copias anteriores. SHA-256 del PDF descargado el 14-12-2026: c839ac79d1756a822dae3d56f62697d8806fecc72d955fc0c94904f22622886d.
