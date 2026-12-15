@@ -24,40 +24,6 @@ que Maldita da por falsa (no es suya: la atribuyeron Casado y Almeida, 2019).
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/maestre.md](cerrados/maestre.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
-### rma-01 · Madrid Nuevo Norte: la «Operación Chamartín rápida» de 2016 y el silencio de Más Madrid
-- **Estado:** débil
-- **Origen:** búsqueda web (14-12-2026)
-- **Persona / tipo propuesto:** Rita Maestre / cambio de postura
-- **Antes:** 09-05-2016 · como portavoz del Gobierno municipal, en una entrevista con Efe (Vozpópuli, «Rita Maestre
-  quiere una Operación Chamartín rápida y sin grandes torres»): el Ayuntamiento lo ha «encauzado» y le dará «salida»
-  más rápido que en los últimos veinticinco años; urbanismo «de otra manera», sin «cincuenta torres como las cuatro que
-  están ahora construidas». Solo prensa (agencia).
-- **Después:** pendiente. OKdiario (26-02-2023, «Maestre se distancia de la Operación Chamartín…») no trae ninguna
-  frase suya: dice que Más Madrid no se pronunció sobre la sentencia del TSJM y que se abstuvo en una PNL de la Asamblea
-  para paralizarlo (antes del 10N de 2019; el grupo de la Asamblea, no ella).
-- **Búsquedas:** las tres noticias leídas (web-fetch, 14-12-2026); Diarios de Sesiones del Pleno por «Maestre
-  Fernández» y «Madrid Nuevo Norte» en el buscador, sin resultado.
-- **Notas / veredicto:** sin frase suya en contra ni voto suyo en contra, no hay cambio de postura; callar no es
-  contradecirse. Dejaría de ser débil con una intervención suya en el Pleno o en una comisión (2019-2026) que rechace el
-  proyecto que defendía. Además, lo de 2016 es de Ahora Madrid, no de Más Madrid (ver la pregunta de alcance en rma-04).
-
-### rma-02 · El Plan Reside y las viviendas turísticas (mayo de 2026)
-- **Estado:** débil
-- **Origen:** búsqueda web (14-12-2026): Última Hora/Europa Press, 19-05-2026, «MM reclama derogar el "Plan Expulsa":
-  40 % de VUT más, solo un 2 % recuperadas de 14.000 y mil viviendas amenazadas»
-- **Persona / tipo propuesto:** Rita Maestre o Más Madrid / falsedad (cifra)
-- **Antes:** la proposición de Más Madrid para el Pleno del 26-05-2026 (registro 20268000477, 18-05-2026, presentada
-  por Lucía Lois y «apoyada» por Maestre como portavoz; SHA-256 `42e142577fba8513e95682ad06ebe56153cd20d677ac47d131fb5e87beaf8e15`,
-  `transparencia.madrid.es/…/Pleno/2026/2026-05-26/INIC/INICMM/20268000477c.pdf`): «más de 10.000 unidades
-  irregulares, sin que se haya clausurado ninguna de manera efectiva»; «uno de cada diecisiete pisos se destina a uso
-  turístico». No trae el «40 %» ni el «2 %».
-- **Después:** pendiente: el dato oficial (INE, medición experimental de viviendas turísticas, municipio de Madrid;
-  registro de la Comunidad) y la respuesta del Gobierno municipal en el Pleno del 26-05-2026.
-- **Búsquedas:** iniciativa descargada y leída; el Diario de Sesiones del 26-05-2026 no se ha bajado.
-- **Notas / veredicto:** el texto es de otra concejala y las cifras del titular son de una nota del grupo; hace falta
-  la voz de Maestre (Pleno o rueda de prensa) y que la cifra no cuadre con el último dato oficial anterior. «Ninguna
-  clausurada de manera efectiva» es una valoración difícil de medir.
-
 ### rma-04 · Lo que prometió el Gobierno de Carmena siendo ella portavoz (2015-2019)
 - **Estado:** por investigar, solo como contraste (decisión del usuario, 15-12-2026)
 - **Origen:** búsqueda web (14-12-2026)
@@ -71,17 +37,6 @@ que Maldita da por falsa (no es suya: la atribuyeron Casado y Almeida, 2019).
   si es promesa, con plazo dentro de su mandato (antes de 06-2019: lo de después lo heredó Almeida). Etiqueta de
   partido: Podemos (el suyo entonces); Ahora Madrid, en el contexto.
 
-### rma-05 · La cumbre de la OTAN, «un placer y un orgullo» (06-2022)
-- **Estado:** débil
-- **Origen:** búsqueda web (14-12-2026): Vozpópuli e Izquierda Diario (06-2022)
-- **Persona / tipo propuesto:** Rita Maestre / cambio de postura
-- **Antes:** pendiente: ninguna frase suya contra la OTAN en su etapa de Podemos; lo que hay es la postura del partido
-  (salir de la OTAN, referéndum), que no se le atribuye.
-- **Después:** 06-2022 · «Un placer y un orgullo» acoger la cumbre; las protestas «desde luego no [forman] parte de
-  nuestro catálogo de preocupaciones ni de reivindicaciones» (prensa).
-- **Notas / veredicto:** sin «antes» propio no hay caso (criterios: nadie se contradice a sí mismo con la postura de un
-  partido que ya dejó).
-
 ## Segunda pasada (15-12-2026): lo que reprocha a Almeida en el Pleno
 
 Idea del usuario: «Rita critica mucho a Almeida, aquí hay posible material». Diarios de Sesiones descargados de
@@ -90,17 +45,3 @@ Idea del usuario: «Rita critica mucho a Almeida, aquí hay posible material». 
 27-05-2025 (2449), 27-01-2026 (2518) y 24-02-2026 (2525). El del 22-03-2024 (su pregunta sobre los pisos turísticos
 ilegales) no aparece con los nombres probados. `madrid.es` y `diario.madrid.es` dan 403 a curl: Chrome.
 
-### rma-09 · «Un 99 % de viviendas turísticas ilegales, es decir, 17.000» (25-04-2023) y «el 98 %» (21-05-2025)
-- **Estado:** débil (15-12-2026)
-- **Origen:** DS 2239 (25-04-2023, p. 26) y DS 2448 (21-05-2025, p. 10: «son ya el 12 % de la oferta residencial; el
-  98 % de esos pisos turísticos son ilegales, y en Madrid se abren diez pisos ilegales por cada piso que se cierra»)
-- **Persona / tipo propuesto:** Rita Maestre / falsedad o doble rasero
-- **Notas / veredicto:** dos vías: (1) la cifra frente al dato municipal de viviendas turísticas con licencia en cada
-  fecha; (2) doble rasero: lo que decía su Gobierno de la ilegalidad de los pisos turísticos en 2018-2019 (el Plan
-  Especial de Hospedaje) frente a «Es su fracaso» (solo si hay frase suya de entonces o datos de cierres comparables;
-  criterio de rma-04).
-  Datos (15-12-2026, búsqueda web): el Ayuntamiento, según Público, 13 502 sin licencia de 14 699 establecimientos (el
-  92 %; falta la fecha y la fuente municipal); Consumo (2025), más de 15 200 sin licencia. Sus «15.000» cuadran; el
-  porcentaje lo infla unos seis puntos, pero lo esencial (casi todos son ilegales) se sostiene. El 95 % de la etapa de
-  Carmena era un objetivo del Plan Especial de Hospedaje («se van a reducir un 95 %», Calvo, prensa), no un dato.
-  Dejaría de ser débil con un dato municipal de la fecha de cada frase muy por debajo del 98-99 %.

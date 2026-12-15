@@ -123,3 +123,90 @@ Candidatos cerrados de [maestre.md](../maestre.md), en el orden original. Se con
   proyectos, y una obra tarda años) es razonable y es la misma que ella usa; la promesa de las 15 000 de Almeida no se ha
   comprobado (es su vara, no un dato del caso).
   Nota de 2017 en Web Archive: 20181203234001 y 20220127130647 (`diario.madrid.es/blog/notas-de-prensa/presentacion-del-nuevo-plan-municipal-de-vivienda-2016-2019/`).
+
+### rma-01 · Madrid Nuevo Norte: la «Operación Chamartín rápida» de 2016 y el silencio de Más Madrid
+- **Estado:** descartado (decisión del usuario, 15-12-2026): el 29-07-2019 Más Madrid votó a favor de Madrid Nuevo Norte; continuidad, no cambio de postura
+- **Origen:** búsqueda web (14-12-2026)
+- **Persona / tipo propuesto:** Rita Maestre / cambio de postura
+- **Antes:** 09-05-2016 · como portavoz del Gobierno municipal, en una entrevista con Efe (Vozpópuli, «Rita Maestre
+  quiere una Operación Chamartín rápida y sin grandes torres»): el Ayuntamiento lo ha «encauzado» y le dará «salida»
+  más rápido que en los últimos veinticinco años; urbanismo «de otra manera», sin «cincuenta torres como las cuatro que
+  están ahora construidas». Solo prensa (agencia).
+- **Después:** pendiente. OKdiario (26-02-2023, «Maestre se distancia de la Operación Chamartín…») no trae ninguna
+  frase suya: dice que Más Madrid no se pronunció sobre la sentencia del TSJM y que se abstuvo en una PNL de la Asamblea
+  para paralizarlo (antes del 10N de 2019; el grupo de la Asamblea, no ella).
+- **Búsquedas:** las tres noticias leídas (web-fetch, 14-12-2026); Diarios de Sesiones del Pleno por «Maestre
+  Fernández» y «Madrid Nuevo Norte» en el buscador, sin resultado.
+- **Notas / veredicto:** sin frase suya en contra ni voto suyo en contra, no hay cambio de postura; callar no es
+  contradecirse. Dejaría de ser débil con una intervención suya en el Pleno o en una comisión (2019-2026) que rechace el
+  proyecto que defendía. Además, lo de 2016 es de Ahora Madrid, no de Más Madrid (ver la pregunta de alcance en rma-04).
+  **Tercera pasada (15-12-2026):** dos búsquedas web («Maestre» «Madrid Nuevo Norte» Pleno; voto de Más Madrid). Según
+  la prensa (El Independiente, Público), el Pleno del 29-07-2019 aprobó Madrid Nuevo Norte por unanimidad, con el voto
+  de Más Madrid, que lo presenta como «legado» de Carmena. No sale ninguna intervención suya en contra. Es continuidad,
+  no cambio de postura. Propuesta: descartar.
+
+### rma-02 · El Plan Reside y las viviendas turísticas (mayo de 2026)
+- **Estado:** descartado (decisión del usuario, 15-12-2026): Maestre no interviene en el debate del Plan Reside (solo vota); las cifras son de Lucía Lois
+- **Origen:** búsqueda web (14-12-2026): Última Hora/Europa Press, 19-05-2026, «MM reclama derogar el "Plan Expulsa":
+  40 % de VUT más, solo un 2 % recuperadas de 14.000 y mil viviendas amenazadas»
+- **Persona / tipo propuesto:** Rita Maestre o Más Madrid / falsedad (cifra)
+- **Antes:** la proposición de Más Madrid para el Pleno del 26-05-2026 (registro 20268000477, 18-05-2026, presentada
+  por Lucía Lois y «apoyada» por Maestre como portavoz; SHA-256 `42e142577fba8513e95682ad06ebe56153cd20d677ac47d131fb5e87beaf8e15`,
+  `transparencia.madrid.es/…/Pleno/2026/2026-05-26/INIC/INICMM/20268000477c.pdf`): «más de 10.000 unidades
+  irregulares, sin que se haya clausurado ninguna de manera efectiva»; «uno de cada diecisiete pisos se destina a uso
+  turístico». No trae el «40 %» ni el «2 %».
+- **Después:** pendiente: el dato oficial (INE, medición experimental de viviendas turísticas, municipio de Madrid;
+  registro de la Comunidad) y la respuesta del Gobierno municipal en el Pleno del 26-05-2026.
+- **Búsquedas:** iniciativa descargada y leída. Diario de Sesiones del 26-05-2026 leído (15-12-2026): DS 2546,
+  `transparencia.madrid.es/…/Pleno/2026/2026-05-26/DS_2546_PO_26_05_26.pdf`, punto 32, p. 59. Defiende la proposición
+  Lucía Lois: «siguen existiendo un 40 % más de viviendas turísticas que cuando Almeida llegó al Ayuntamiento: 14.000
+  pisos turísticos ilegales en la ciudad siguen funcionando». **Maestre no interviene en el debate: solo vota «A
+  favor».** Su pregunta al alcalde de esa sesión (punto 4) es sobre el Puente de Vallecas. Carabante responde con el
+  Plan Especial de Hospedaje («provocó que aparecieran 8.182 viviendas de uso turístico ilegales»; PP, fuera de alcance).
+- **Notas / veredicto:** el texto es de otra concejala y las cifras del titular son de una nota del grupo; hace falta
+  la voz de Maestre (Pleno o rueda de prensa) y que la cifra no cuadre con el último dato oficial anterior. «Ninguna
+  clausurada de manera efectiva» es una valoración difícil de medir.
+  **Tercera pasada (15-12-2026):** sin voz de Maestre en el Pleno, el caso no es suyo. Las cifras de Lois tampoco son
+  limpias: el «40 % más» no dice frente a qué dato de 2019, y los 14 000 cuadran con lo que da el propio Ayuntamiento
+  (rma-09). Propuesta: descartar.
+
+### rma-05 · La cumbre de la OTAN, «un placer y un orgullo» (06-2022)
+- **Estado:** descartado (decisión del usuario, 15-12-2026): sin frase suya contra la OTAN antes de 2022; el «después», solo en prensa
+- **Origen:** búsqueda web (14-12-2026): Vozpópuli e Izquierda Diario (06-2022)
+- **Persona / tipo propuesto:** Rita Maestre / cambio de postura
+- **Antes:** pendiente: ninguna frase suya contra la OTAN en su etapa de Podemos; lo que hay es la postura del partido
+  (salir de la OTAN, referéndum), que no se le atribuye.
+- **Después:** 06-2022 · «Un placer y un orgullo» acoger la cumbre; las protestas «desde luego no [forman] parte de
+  nuestro catálogo de preocupaciones ni de reivindicaciones» (prensa).
+- **Notas / veredicto:** sin «antes» propio no hay caso (criterios: nadie se contradice a sí mismo con la postura de un
+  partido que ya dejó).
+  **Tercera pasada (15-12-2026):** dos búsquedas web (Maestre OTAN «salir de la OTAN» / «no a la OTAN»; la frase de
+  2022). No sale ninguna frase suya contra la OTAN antes de 2022. El «después» es de una entrevista con Servimedia que
+  solo recoge la prensa (Vozpópuli, Izquierda Diario), no fue en el Pleno. Le falta el «antes» y la fuente primaria del
+  «después». Propuesta: descartar.
+
+### rma-09 · «Un 99 % de viviendas turísticas ilegales, es decir, 17.000» (25-04-2023) y «el 98 %» (21-05-2025)
+- **Estado:** descartado (decisión del usuario, 15-12-2026): el Ayuntamiento da un 93 % sin licencia (10-2024) frente a su «98 %»; el dato oficial respalda lo esencial
+- **Origen:** DS 2239 (25-04-2023, p. 26) y DS 2448 (21-05-2025, p. 10: «son ya el 12 % de la oferta residencial; el
+  98 % de esos pisos turísticos son ilegales, y en Madrid se abren diez pisos ilegales por cada piso que se cierra»)
+- **Persona / tipo propuesto:** Rita Maestre / falsedad o doble rasero
+- **Notas / veredicto:** dos vías: (1) la cifra frente al dato municipal de viviendas turísticas con licencia en cada
+  fecha; (2) doble rasero: lo que decía su Gobierno de la ilegalidad de los pisos turísticos en 2018-2019 (el Plan
+  Especial de Hospedaje) frente a «Es su fracaso» (solo si hay frase suya de entonces o datos de cierres comparables;
+  criterio de rma-04).
+  Datos (15-12-2026, búsqueda web): el Ayuntamiento, según Público, 13 502 sin licencia de 14 699 establecimientos (el
+  92 %; falta la fecha y la fuente municipal); Consumo (2025), más de 15 200 sin licencia. Sus «15.000» cuadran; el
+  porcentaje lo infla unos seis puntos, pero lo esencial (casi todos son ilegales) se sostiene. El 95 % de la etapa de
+  Carmena era un objetivo del Plan Especial de Hospedaje («se van a reducir un 95 %», Calvo, prensa), no un dato.
+  Dejaría de ser débil con un dato municipal de la fecha de cada frase muy por debajo del 98-99 %.
+  **Tercera pasada (15-12-2026), el dato municipal:** informe «Evolución de la vivienda de uso turístico en Madrid» del
+  Observatorio Municipal de Vivienda (madrid.es da 403; copia WA 20250616044727, la primera), p. 8: «Según los datos
+  publicados por el Ayuntamiento de Madrid, en octubre de 2024 operaban en la ciudad 17.360 establecimientos turísticos,
+  de los que el 92,7 % son VUT (16.100), aunque sólo 1.131 (un 7,02%) funcionan con licencia municipal». Sin licencia, el
+  93 %. Es el último dato oficial anterior al «98 %» del 21-05-2025: 5 puntos de diferencia. Para el «99 %» de
+  25-04-2023 no aparece ningún dato municipal anterior; el listado de VUT con licencia se publicó por primera vez en
+  mayo de 2024 (mismo informe, p. 20). El Plan de acción de abril de 2024 (diario.madrid.es, PDF) no está en Web Archive
+  y no se ha leído. La memoria del PIUM 2024-2025 (inspecciones, no censo) da 1788 sin título de 1893 detectadas (94 %).
+  Veredicto: la cifra exagera unos cinco puntos, pero lo esencial que denuncia (casi todas sin licencia) lo confirma el
+  propio Ayuntamiento. Por los criterios («datos oficiales que respaldan la frase»; no basta una diferencia pequeña) y
+  porque el caso acabaría dando la razón a su crítica, propuesta: descartar.
