@@ -26,4 +26,6 @@ tramos:
       - { t: 6.75, texto: 'y que más empleo crea de toda la Unión Europea', destacado: true }
 portada:
   antes: 'Crecimiento del PIB, según la Comisión Europea […] España: 2,5 % en 2023, 3,5 % en 2024 y 2,8 % en 2025 […] Malta, Chipre y Croacia crecieron más los tres años'
-publicaciones: []
+publicaciones:
+  - { fecha: 2026-12-15, cuenta: hijoputismo_com, url: https://x.com/hijoputismo_com/status/2132823277001474268 }
+  - { fecha: 2026-12-15, cuenta: hijoputismo_com, url: https://www.instagram.com/p/Dg-F7jjMBwO/ }
