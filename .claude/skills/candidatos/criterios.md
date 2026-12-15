@@ -54,6 +54,10 @@ mismo criterio y cita el precedente en el veredicto. Si una decisión nueva fija
   cuando el Gobierno decide lo contrario de lo prometido, aunque alegue la crisis: recortar la ayuda al desarrollo y
   aplazar el 0,7 % que había fijado para 2012 (zap-11), o el SMI y la pensión mínima que fijó por real decreto
   (zap-07, zap-08).
+- **El plazo vence cuando ya no gobierna:** de un gobierno que perdió el poder solo cuentan las promesas con plazo
+  dentro de su mandato; lo que vencía después lo heredó otro (rma-04, decisión del usuario, 15-12-2026: Maestre,
+  portavoz de Carmena hasta 06-2019). Su etapa de gobierno sí sirve de contraste con lo que reprocha después a quien
+  gobierna.
 - **Se precisa en el mismo acto:** si en la misma intervención aclara o corrige la cifra, publicarla sería
   sacarla de contexto (ras-03: Colau dice «de 735 euros» y once minutos después «desde 2018»; wild-02,
   corregido en directo). Lee siempre el acto completo antes de proponer.
