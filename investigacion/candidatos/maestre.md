@@ -90,24 +90,9 @@ Idea del usuario: «Rita critica mucho a Almeida, aquí hay posible material». 
 27-05-2025 (2449), 27-01-2026 (2518) y 24-02-2026 (2525). El del 22-03-2024 (su pregunta sobre los pisos turísticos
 ilegales) no aparece con los nombres probados. `madrid.es` y `diario.madrid.es` dan 403 a curl: Chrome.
 
-### rma-07 · «En cinco años el Partido Popular ha empezado la mitad de las viviendas que empezamos durante el Gobierno de Manuela Carmena» (28-01-2025)
-- **Estado:** investigando
-- **Origen:** DS 2417, 28-01-2025 (pregunta al alcalde sobre la vivienda): «en cinco años el Partido Popular ha
-  empezado la mitad de las viviendas que empezamos durante el Gobierno de Manuela Carmena; y en cinco años, de las que
-  han entregado, dos terceras partes empezaron a construirse en el Gobierno de Manuela Carmena»
-- **Persona / tipo propuesto:** Rita Maestre / falsedad (si los datos de la EMVS no la sostienen)
-- **Después:** pendiente: viviendas de la EMVS con obra iniciada por año de 2015 a 2024 y entregadas desde 06-2019
-  (memorias anuales de la EMVS; notas municipales: 3383 terminadas desde 06-2019 en 41 promociones; en 2019, el
-  Gobierno de Carmena hablaba de 3374 «en distintas fases de promoción»).
-- **Notas / veredicto:** defiende su propia gestión con cifras: si cuadran, se descarta; es probable que cuadre en lo
-  esencial (desde 2012 no se iniciaba ninguna promoción y las primeras entregas de Almeida venían de Carmena). Cuesta:
-  `madrid.es` y las memorias de la EMVS, con Chrome. Maldita (20-05-2019) pidió los datos por transparencia y la EMVS
-  no los dio; la única cifra «oficial» era la del presidente de la EMVS, 63 viviendas nuevas entregadas en el mandato.
-  Lo interesante de esta frase es la vara de medir: ver rma-10.
-
 ### rma-09 · «Un 99 % de viviendas turísticas ilegales, es decir, 17.000» (25-04-2023) y «el 98 %» (21-05-2025)
 - **Estado:** débil (15-12-2026)
-- **Origen:** DS 2239 (25-04-2023, p. 21) y DS 2448 (21-05-2025, p. 10: «son ya el 12 % de la oferta residencial; el
+- **Origen:** DS 2239 (25-04-2023, p. 26) y DS 2448 (21-05-2025, p. 10: «son ya el 12 % de la oferta residencial; el
   98 % de esos pisos turísticos son ilegales, y en Madrid se abren diez pisos ilegales por cada piso que se cierra»)
 - **Persona / tipo propuesto:** Rita Maestre / falsedad o doble rasero
 - **Notas / veredicto:** dos vías: (1) la cifra frente al dato municipal de viviendas turísticas con licencia en cada
@@ -119,23 +104,3 @@ ilegales) no aparece con los nombres probados. `madrid.es` y `diario.madrid.es` 
   porcentaje lo infla unos seis puntos, pero lo esencial (casi todos son ilegales) se sostiene. El 95 % de la etapa de
   Carmena era un objetivo del Plan Especial de Hospedaje («se van a reducir un 95 %», Calvo, prensa), no un dato.
   Dejaría de ser débil con un dato municipal de la fecha de cada frase muy por debajo del 98-99 %.
-
-### rma-10 · La vara de medir la vivienda pública: «prometer 15.000 viviendas y no llegar a construir ni 1.500» (2023) frente a las «más de 4.000» de Carmena «hasta final de legislatura»
-- **Estado:** investigando (15-12-2026)
-- **Origen:** cruce de rma-07 con el balance de 2019 (Maldita)
-- **Persona / tipo propuesto:** Rita Maestre / doble rasero
-- **Antes:** el Gobierno de Carmena, siendo ella portavoz: nota del Ayuntamiento del 21-02-2017, «Presentación del nuevo
-  Plan Municipal de Vivienda 2016-2019» (diario.madrid.es; la presentaron Carmena, Marta Higueras y Mercedes González, del
-  PSOE): «serán más de 4.000 las viviendas que construirá el gobierno de Manuela Carmena hasta final de legislatura»
-  (de las 2500 previstas al principio). Resultado: 63 viviendas nuevas entregadas en el mandato, según el presidente de
-  la EMVS (Maldita, 20-05-2019; la EMVS no dio los datos por transparencia).
-- **Después:** Maestre mide a Almeida por lo construido: «Es su fracaso prometer 15.000 viviendas y no llegar a construir
-  ni 1.500» (DS 2239, 25-04-2023, p. 21) y a su Gobierno por lo empezado: «en cinco años el Partido Popular ha empezado
-  la mitad de las viviendas que empezamos durante el Gobierno de Manuela Carmena» (DS 2417, 28-01-2025).
-- **Justificación del político:** la EMVS en 2019: en 2015 no había suelo ni proyectos para empezar obras (desde 2012 no
-  se iniciaba ninguna promoción); 300 viviendas se terminarían en el trimestre siguiente y el resto antes de acabar 2020.
-- **Notas / veredicto:** la promesa no es suya (criterio de rma-04: solo con frase suya), pero el doble rasero sí: aplica
-  a Almeida una vara (prometidas frente a construidas) que su Gobierno no pasaría. **Falta:** el dato oficial de
-  viviendas terminadas o entregadas por la EMVS de 06-2015 a 06-2019 (memorias de la EMVS, respuestas en el Pleno o en
-  la comisión de Vivienda de 2019) y, mejor aún, una frase suya de 2015-2019 sobre el plan de las 4000 (ruedas de prensa
-  de la Junta de Gobierno). Sin el dato oficial, débil (el 63 es una declaración recogida por un verificador).

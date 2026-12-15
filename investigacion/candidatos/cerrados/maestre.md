@@ -62,3 +62,64 @@ Candidatos cerrados de [maestre.md](../maestre.md), en el orden original. Se con
   6/2018 (121/000020): Pleno del Congreso el 23-05-2018, Senado el 18-06-2018, aprobación definitiva el 28-06-2018, BOE
   del 04-07-2018. Copia en Web Archive del DS 2417 guardada (20261215085151; viene en gzip: descomprimida, misma
   SHA-256 que el original). Sin vídeo del Pleno (opcional, para un clip).
+
+### rma-07 · «En cinco años el Partido Popular ha empezado la mitad de las viviendas que empezamos durante el Gobierno de Manuela Carmena» (28-01-2025)
+- **Estado:** descartado (15-12-2026, decisión del usuario): los datos oficiales no la desmienten y sin fechas de inicio por promoción no se puede comprobar
+- **Origen:** DS 2417, 28-01-2025 (pregunta al alcalde sobre la vivienda): «en cinco años el Partido Popular ha
+  empezado la mitad de las viviendas que empezamos durante el Gobierno de Manuela Carmena; y en cinco años, de las que
+  han entregado, dos terceras partes empezaron a construirse en el Gobierno de Manuela Carmena»
+- **Persona / tipo propuesto:** Rita Maestre / falsedad (si los datos de la EMVS no la sostienen)
+- **Después:** pendiente: viviendas de la EMVS con obra iniciada por año de 2015 a 2024 y entregadas desde 06-2019
+  (memorias anuales de la EMVS; notas municipales: 3383 terminadas desde 06-2019 en 41 promociones; en 2019, el
+  Gobierno de Carmena hablaba de 3374 «en distintas fases de promoción»).
+- **Notas / veredicto:** defiende su propia gestión con cifras: si cuadran, se descarta; es probable que cuadre en lo
+  esencial (desde 2012 no se iniciaba ninguna promoción y las primeras entregas de Almeida venían de Carmena). Cuesta:
+  `madrid.es` y las memorias de la EMVS, con Chrome. Maldita (20-05-2019) pidió los datos por transparencia y la EMVS
+  no los dio; la única cifra «oficial» era la del presidente de la EMVS, 63 viviendas nuevas entregadas en el mandato.
+  Lo interesante de esta frase es la vara de medir: ver rma-10.
+  **Datos (15-12-2026):** conjunto de datos abiertos del Ayuntamiento «Viviendas promocionadas y rehabilitadas por la
+  EMVS» (`datos.madrid.es/dataset/300526-0-promociones-viviendas-emvs`, CSV actualizado el 30-10-2026; copia en Web Archive
+  20261215094737): número de
+  viviendas, distrito y «el año» de cada promoción, sin fecha de inicio de obra. Viviendas de «Promociones construidas por
+  la EMVS» por año: 2014, 203; 2015, 201; 2016-2018, 0; 2019, 256; 2020, 561; 2021, 41; 2022, 430; 2023, 85; 2024, 801;
+  2025, 515; 2026, 649 (de 2019 a 10-2026, 3338 en 40 promociones, en línea con las 3383 en 41 que el Ayuntamiento da por
+  terminadas desde 06-2019: el año es el de terminación). Terminadas de 2019 a 2024: 2174 (2019 entero, sin mes); para las
+  «dos terceras partes» harían falta unas 1450 empezadas antes de 06-2019. Dossier de la EMVS de 02-2018 («Viviendas municipales en
+  alquiler. Obra nueva», copia en Web Archive 20221207233556 de `diario.madrid.es/wp-content/uploads/2018/02/DOSSIER-PRENSA-EMVS-7-FEB.pdf`):
+  970 viviendas «en ejecución de obra (iniciada o pendiente de inicio próximo)», 458 en licitación, 212 en supervisión
+  de proyecto y licencia, 200 intergeneracionales y 516 en preparación de la licitación de los proyectos (p. 6). Cuadra con lo que dice; sin fechas de inicio por promoción no se
+  puede comprobar la «mitad». Propuesta: descartar (criterio «los datos oficiales no la desmienten»).
+
+### rma-10 · La vara de medir la vivienda pública: «prometer 15.000 viviendas y no llegar a construir ni 1.500» (2023) frente a las «más de 4.000» de Carmena «hasta final de legislatura»
+- **Estado:** publicado (15-12-2026; etiquetas Más Madrid y Rita Maestre): `maestre-vivienda-prometer-15000-y-no-construir-ni-1500`
+- **Origen:** cruce de rma-07 con el balance de 2019 (Maldita)
+- **Persona / tipo propuesto:** Rita Maestre / doble rasero
+- **Antes:** el Gobierno de Carmena, siendo ella portavoz: nota del Ayuntamiento del 21-02-2017, «Presentación del nuevo
+  Plan Municipal de Vivienda 2016-2019» (diario.madrid.es; la presentaron Carmena, Marta Higueras y Mercedes González, del
+  PSOE): «serán más de 4.000 las viviendas que construirá el gobierno de Manuela Carmena hasta final de legislatura»
+  (de las 2500 previstas al principio). Resultado: 63 viviendas nuevas entregadas en el mandato, según el presidente de
+  la EMVS (Maldita, 20-05-2019; la EMVS no dio los datos por transparencia).
+- **Después:** Maestre mide a Almeida por lo construido: «Es su fracaso prometer 15.000 viviendas y no llegar a construir
+  ni 1.500» (DS 2239, 25-04-2023, p. 21) y a su Gobierno por lo empezado: «en cinco años el Partido Popular ha empezado
+  la mitad de las viviendas que empezamos durante el Gobierno de Manuela Carmena» (DS 2417, 28-01-2025).
+- **Justificación del político:** la EMVS en 2019: en 2015 no había suelo ni proyectos para empezar obras (desde 2012 no
+  se iniciaba ninguna promoción); 300 viviendas se terminarían en el trimestre siguiente y el resto antes de acabar 2020.
+- **Notas / veredicto:** la promesa no es suya (criterio de rma-04: solo con frase suya), pero el doble rasero sí: aplica
+  a Almeida una vara (prometidas frente a construidas) que su Gobierno no pasaría. **Falta:** el dato oficial de
+  viviendas terminadas o entregadas por la EMVS de 06-2015 a 06-2019 (memorias de la EMVS, respuestas en el Pleno o en
+  la comisión de Vivienda de 2019) y, mejor aún, una frase suya de 2015-2019 sobre el plan de las 4000 (ruedas de prensa
+  de la Junta de Gobierno). Sin el dato oficial, débil (el 63 es una declaración recogida por un verificador).
+  **Datos (15-12-2026):** el conjunto de datos abiertos de la EMVS (ver rma-07) da 0 viviendas terminadas de 2016 a 2018
+  y 256 en 2019 en seis promociones (dos de Puente de Vallecas, de 44 y 19, suman las 63 que dio el presidente de la
+  EMVS en 05-2019); 201 en 2015, sin mes (la nota de 2017 dice que desde 2012 no se empezaba ninguna promoción). En el
+  mandato de Carmena se terminaron, como mucho, 457 de las «más de 4.000». En 02-2018, 970 en obra o a punto de empezar
+  (dossier de la EMVS). La misma intervención del 28-01-2025 (DS 2417, p. 12) refuerza el doble rasero: a Almeida,
+  «Si su plan para evadir esta pregunta y negar el fracaso es hablar de las promociones que usted va a construir dentro
+  de cinco, de diez o de veinte años, no vale de nada esa excusa. El problema es aquí y ahora»; para su Gobierno, «las
+  viviendas que empezamos durante el Gobierno de Manuela Carmena» (primera persona). Sin frase suya de 2015-2019 sobre el
+  plan (búsqueda web, 15-12-2026).
+  **Reservas:** la promesa de 2017 no es suya (la presentaron Carmena y Higueras); «el año» del conjunto de datos no está
+  definido (se deduce de que cuadra con las terminadas desde 06-2019); la justificación (en 2015 no había suelo ni
+  proyectos, y una obra tarda años) es razonable y es la misma que ella usa; la promesa de las 15 000 de Almeida no se ha
+  comprobado (es su vara, no un dato del caso).
+  Nota de 2017 en Web Archive: 20181203234001 y 20220127130647 (`diario.madrid.es/blog/notas-de-prensa/presentacion-del-nuevo-plan-municipal-de-vivienda-2016-2019/`).
