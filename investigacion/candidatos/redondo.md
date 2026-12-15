@@ -12,6 +12,8 @@ Sin caso en las cifras de 2026 (aborto en la sanidad pública, violencia digital
 
 > Cerrados: [cerrados/redondo.md](cerrados/redondo.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
+> Cerrados (descartados, publicados, duplicados…): [cerrados/redondo.md](cerrados/redondo.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
+
 ### red-01 · Ley de trata: «antes de finalizar el año —y yo me comprometo en esta Cámara—» (Senado, 2025)
 - **Estado:** ya existe → hitos añadidos el 15-12-2026 en `redondo-ley-de-trata-segunda-lectura-en-este-ano` (01-10-2025, DS_P_15_95 pág. 99; 18-11-2025, DS_P_15_102 págs. 39 y 42, con su justificación del retraso: la reforma constitucional del aborto)
 - **Origen:** plenos del Senado (copia local), esta pasada
@@ -38,10 +40,3 @@ Sin caso en las cifras de 2026 (aborto en la sanidad pública, violencia digital
   (Artículo 14, El Salto; falta la ficha del Congreso).
 - **Notas / veredicto:** es un deseo, no un compromiso (precedente usr-02: una frase condicional no es una promesa), y
   el Gobierno sí la aprobó y la remitió. Débil.
-
-### red-03 · Aborto: tres acciones «avanzadas antes de que termine la legislatura»
-- **Estado:** descartado (propuesta)
-- **Antes:** 18-11-2025 · Senado, DS_P_15_102, pág. 33: hacer cumplir la ley contra el acoso a las clínicas, el
-  desarrollo reglamentario de la Ley 1/2023 y la reforma del artículo 43. «Son tres acciones y, desde luego, confío que
-  estén avanzadas antes de que termine la legislatura.»
-- **Notas / veredicto:** «confío» y «avanzadas»: sin compromiso comprobable.
