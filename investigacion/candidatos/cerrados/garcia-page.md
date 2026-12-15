@@ -148,3 +148,27 @@ Candidatos cerrados de [garcia-page.md](../garcia-page.md), en el orden original
   en 02-2026. Falta antes de publicar: confirmar en el Boletín Oficial de las Cortes que no ha entrado el proyecto
   (buscador de iniciativas) y las copias de Web Archive. Opción: esperar a 01-2027 para añadir que 2026 acabó sin
   llevarla a las Cortes («En el 2026 también vamos a plantearles…»).
+
+## Debates del estado de la región de 2024 y 2025: leyes con año (15-12-2026)
+
+### gp-08 · «Aprobaremos la Ley de Calidad Ambiental en este 2025» (debate del estado de la región, 15-10-2024)
+- **Estado:** publicado `garcia-page-ley-de-calidad-ambiental-en-este-2025` (15-12-2026). Nota oficial leída (27-10-2026, consejera Mercedes Gómez; copia 20261102060424); buscador de iniciativas de las Cortes (Chrome, 15-12-2026, XI, texto «Calidad Ambiental»): cuatro iniciativas (11/INT-00075, 11/INT-00174, 11/PE-00213, 11/PE-00214), ningún proyecto de ley; acuerdo de inicio de la participación (26-09-2025: «finalizará, en todas sus fases, antes del 30 de diciembre de 2025») como hito con recorte. Si se aprueba en 2027, añadir el hito
+- **Origen:** lectura del DS XI núm. 30 (15-12-2026)
+- **Persona / tipo propuesto:** Emiliano García-Page / promesa incumplida
+- **Antes:** 15-10-2024 · DS XI, núm. 30, **pág. 39** (`https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno11/pdf/030.pdf`):
+  «En materia de calidad ambiental, aprobaremos la Ley de Calidad Ambiental en este 2025 y les pediría realmente que nos
+  ayuden a que el consenso sea la norma común en esto.»
+- **Después:** información pública del anteproyecto por resolución del 07-10-2025 (DOCM); informe final del proceso
+  participativo en el DOCM del 20-01-2026; toma en consideración del anteproyecto por el Consejo de Gobierno a finales de
+  10-2026, que lo manda al Consejo Consultivo, y previsión de aprobación por las Cortes «en el primer trimestre del
+  próximo año 2027» (Energías Renovables, 30-10-2026, que enlaza la nota oficial
+  `castillalamancha.es/actualidad/notasdeprensa/castilla-la-mancha-avanza-en-la-tramitacion-de-su-primera-ley-de-calidad-ambiental-para-reforzar-la`,
+  sin leer). En el debate de 2025 (DS 51) Page no la menciona. Memoria del anteproyecto: incluida en el Plan Anual
+  Normativo 2025 (`castillalamancha.es/sites/default/files/documentos/pdf/20251107/1._memoria_ley_calidad_ambiental.pdf`).
+- **Justificación del político:** pendiente (consenso, proceso participativo).
+- **Búsquedas:** DS 30 y 51; «calidad ambiental» en los plenos 031-075 (sin debate de ley); web «Castilla-La Mancha "Ley
+  de Calidad Ambiental" anteproyecto Cortes 2025 2026».
+- **Notas / veredicto:** plazo de un año natural con el verbo «aprobaremos», vencido hace casi un año, y la ley sigue en
+  el Gobierno. Falta: leer la nota oficial de 10-2026 (cita del consejero y fecha), comprobar en el buscador de
+  iniciativas de las Cortes que no hay proyecto y archivar el DS 30. Si se aprueba en el primer trimestre de 2027, el caso
+  sigue en pie (plazo 2025) y se añade el hito. Cuarto caso de Page del mismo patrón (gp-02, gp-04): valorar con el usuario.

@@ -61,3 +61,23 @@ Candidatos cerrados de [barbon.md](../barbon.md), en el orden original. Se consu
   acabar la segunda legislatura y hubo pandemia. Falta: buscar en los plenos de la XI si Barbón o su Gobierno explicaron
   el retraso (pregunta de algún grupo), pasar la cita de 2023 al Diario de Sesiones de la XII (12J00x) y las copias de
   Web Archive (caído el 14-12-2026).
+
+## Programa del FSA-PSOE de 2023 y urgencias de la investidura (15-12-2026)
+
+### bar-06 · La Ley de Montes y Prevención de Incendios Forestales, «primera iniciativa del próximo mandato» (2023)
+- **Estado:** descartado por el usuario (15-12-2026): la modificación en materia de incendios llegó en 05-2024
+- **Origen:** programa del FSA de 2023 (15-12-2026)
+- **Persona / tipo propuesto:** Adrián Barbón / promesa incumplida
+- **Antes:** 25-04-2023 · nota del Gobierno de Asturias tras los incendios de marzo
+  (`https://actualidad.asturias.es/documents/533407/0/2023_04_25+NP+Prevencion+incendios.pdf`, pág. 3): «La reforma de la
+  Ley de Montes, que pasará a llamarse Ley de Montes y Prevención de Incendios Forestales. Será la primera iniciativa del
+  próximo mandato.» Programa del FSA, pág. 37: «Aprobaremos la Ley De Montes y Prevención de Incendios Forestales en los
+  primeros meses de legislatura.» Investidura, 18-07-2023 (DS XII núm. 2): «me comprometí a presentar una modificación de
+  la ley de montes y prevención de incendios forestales al principio de la legislatura. Me reafirmo en este anuncio»; y
+  entre las urgencias legislativas, «Todas tienen que abordarse antes del final de año».
+- **Después:** Ley 4/2024, de 15 de mayo, de modificación en materia de incendios forestales de la Ley 3/2004 de Montes
+  (BOPA núm. 105, 30-05-2024): proposición de ley de los grupos por lectura única, siete preceptos, sin cambio de nombre.
+  El PP, 02-04-2024 (DS 27): «no está ni en el programa de iniciativas legislativas que su Gobierno ha presentado». El
+  Gobierno la presenta como la reforma prometida (DS 39, 40, 43, 78).
+- **Notas / veredicto:** la modificación en materia de incendios llegó, diez meses después y por otra vía; la ley nueva
+  con otro nombre no. Lo prometido se cumplió en lo esencial: débil.

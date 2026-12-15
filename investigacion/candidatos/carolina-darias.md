@@ -49,3 +49,15 @@ contradicción. El concurso del Guiniguada tiene denuncia en la Fiscalía: no se
   «en los próximos años»; «durante este mandato» es de la nota y de la ministra. Para el «después» hace falta, cerca
   de las elecciones del 23-05-2027, el número de viviendas terminadas o entregadas según el Ayuntamiento o GEURSA, y
   el expediente de las 74 de Tamaraceite Sur. Retomar en abril de 2027.
+- **Búsquedas (15-12-2026):** web «laspalmasgc.es acta pleno "Debate sobre el estado de la ciudad" 2026 Darias viviendas»
+  y «PSOE Las Palmas de Gran Canaria 2023 programa municipal Carolina Darias "1.000 viviendas" alquiler»: ni acta ni
+  programa local. RTVC 13-03-2026 (leído): 331 «impulsadas», sin «mil» ni entrecomillados sobre el compromiso. Pista nueva:
+  RTVC 07-10-2024, Darias en el hemiciclo del Parlamento Europeo (Semana Europea de las Regiones y Ciudades, sesión
+  inaugural, por el grupo socialista): «el Ayuntamiento […] tiene como compromiso con la ciudadanía la creación de un
+  millar de viviendas públicas en régimen de alquiler durante este mandato, de las cuales 268 ya están en construcción»
+  (estilo indirecto del periodista). Si hay vídeo de esa sesión (Comité Europeo de las Regiones o Parlamento Europeo), sería
+  el «antes» con su voz y con plazo («durante este mandato»): buscarlo con /transcribir. Sesión inaugural del 07-10-2024, 14:00-16:00,
+  hemiciclo del Parlamento Europeo (edificio Paul-Henri Spaak), código 07EU241914, con enlace «Watch replay» al streaming
+  del Parlamento Europeo en la página de la sesión (programa 2024 en `regions-and-cities.europa.eu`); Darias no figura en
+  las notas del Comité de las Regiones (Cordeiro, Ferreira, Metsola). Sin transcribir: dos horas, mejor en 04-2027 junto
+  con el «después».

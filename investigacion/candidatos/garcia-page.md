@@ -88,3 +88,67 @@ Circular (7/2019), Tercer Sector (1/2020), I+D+i (4/2020), Atención Temprana (2
   subirse por la ley de presupuestos, que es una ley.
 - **Notas / veredicto:** débil, probablemente cumplida por otra vía. Para cerrarlo: localizar esa enmienda y la
   disposición de la ley de presupuestos que fija la reserva.
+
+## Debates del estado de la región de 2024 y 2025: leyes con año (15-12-2026)
+
+Programa de 2023: solo circula el resumen en lectura fácil de Plena Inclusión («275 medidas», 80 págs.,
+`plenainclusionclm.org/wp-content/uploads/2023/05/Programa-electoral-PSOE-CLM_WEB.pdf`): adaptación de terceros, no se
+cita; el programa completo («mil propuestas») no aparece (búsqueda web normal y extendida). Las 86 propuestas de la
+investidura de 2023 (`castillalamancha.es/sites/default/files/documentos/archivosnoticias/20230705/propuestas_candidato_investidura.pdf`)
+incluyen leyes sin plazo (Industria, brecha salarial cero, incompatibilidades, universidades, FP, deporte, cooperación,
+accesibilidad, garantía de suministro): se miran al cerrar la legislatura. Incompatibilidades, cumplida (Ley 4/2024 de
+Integridad Pública). Método: frases con año de los discursos de Page en los DS XI núm. 30 (15-10-2024) y núm. 51
+(16-10-2025), y búsqueda de cada ley en los 75 plenos de la XI descargados (hasta el 12-11-2026): ninguna de las de abajo
+se ha debatido en el Pleno. No hubo debate del estado de la región en 2026 hasta el 12-11.
+
+### gp-09 · La ley contra la brecha salarial: «brecha salarial cero» (2023), «en el 2025» (2024), «a lo largo del próximo año 2026» (2025)
+- **Estado:** investigando (el plazo de 2026 vence el 31-12-2026)
+- **Origen:** lectura de los DS 30 y 51 (15-12-2026)
+- **Persona / tipo propuesto:** Emiliano García-Page / promesa incumplida
+- **Antes:** 05-07-2023 · propuestas de investidura (PDF de la Junta, arriba): «Ley de brecha salarial cero entre hombres
+  y mujeres» (sin plazo; falta la frase en el DS de la investidura). 15-10-2024 · DS XI, núm. 30, **pág. 24**: «La ley que
+  antes les anunciaba de lucha contra la brecha salarial, ya digo que somos de las primeras comunidades autónomas con
+  menos brecha, pero la vamos a plantear en el 2025 y lo queremos hacer de común acuerdo con empresarios y sindicatos.»
+  16-10-2025 · DS XI, núm. 51, **pág. 32**: «También, antes de fin de año, vamos a tener sobre la mesa el borrador de la
+  Ley contra la Brecha Económica, que queremos que sea una realidad en la legislatura a lo largo del próximo año 2026.»
+- **Después:** anteproyecto «de medidas para reducir las brechas de género en el ámbito económico»: acuerdo de inicio
+  del proceso participativo (`participacion.castillalamancha.es/sites/default/files/documentos/inicio/Acuerdo%20Inicio%20Anteproyecto%20Ley%20reducci%C3%B3n%20brechas%20%C3%A1mbito%20econ%C3%B3mico-Firmado.pdf`,
+  sin leer), informe final del proceso
+  (`participacion.castillalamancha.es/sites/default/files/documentos/retorno/Informe%20Final%20Ley%20medidas%20reducir%20brechas%20de%20g%C3%A9nero.pdf`,
+  sin leer), memoria e informes en el portal de transparencia de 05-2026; consulta pública en 07-2026 (prensa). Ningún
+  debate en el Pleno hasta el 12-11-2026.
+- **Justificación del político:** «compleja y difícil» (prensa, 06-2024); la legislación laboral es del Estado (la
+  consejera Simón).
+- **Búsquedas:** DS 2, 30 y 51; «brecha» en los plenos 031-075 (nada); web «Castilla-La Mancha anteproyecto ley brecha
+  salarial 2026 García-Page consejo de gobierno».
+- **Notas / veredicto:** «plantear en el 2025» es más flojo que «aprobar»; el de 2026 («que sea una realidad») es el
+  fuerte. Retomar en 01-2027: si no hay ley aprobada en 2026, prometedor, con la cronología 2023-2024-2025. Leer los
+  documentos del portal de participación para fechar cada paso.
+
+### gp-10 · Ley de Inversiones Empresariales Estratégicas: «en el 2025 aprobaremos» (2024) y «Vamos a tramitar en el 2026» (2025)
+- **Estado:** investigando (comprobar en 01-2027)
+- **Origen:** lectura de los DS 30 y 51 (15-12-2026)
+- **Persona / tipo propuesto:** Emiliano García-Page / promesa incumplida
+- **Antes:** 15-10-2024 · DS XI, núm. 30, **pág. 9**: «En el ámbito de la empresa, en el 2025 aprobaremos una nueva ley, la
+  Ley de Inversiones Empresariales Estratégicas, va a simplificar el procedimiento de la Ley de Proyectos Prioritarios…».
+  16-10-2025 · DS 51, **pág. 9**: «Vamos a tramitar en el 2026, tendremos una nueva Ley de Inversiones Empresariales
+  Estratégicas.»
+- **Después:** proceso participativo abierto por resolución del 24-03-2026; memoria e informes en transparencia
+  (05-2026); según la prensa, Page dijo que se aprobaría «en septiembre» (2026). Ningún debate en el Pleno hasta el
+  12-11-2026.
+- **Búsquedas:** DS 30 y 51; plenos 031-075; web «"Inversiones Empresariales Estratégicas" Castilla-La Mancha ley anteproyecto».
+- **Notas / veredicto:** el plazo de 2025 («aprobaremos») está vencido; el de 2026 vence el 31-12. Más técnico y con
+  menos interés para el votante que gp-08 y gp-09. Retomar en 01-2027.
+
+### gp-11 · Lo comprometido «en el 2026» en el debate de 2025 (comprobar en 01-2027)
+- **Estado:** por investigar (01-2027)
+- **Antes:** DS XI, núm. 51 (16-10-2025): «También vamos a plantear la Ley de Turismo en el año 2026, y la Ley de
+  Industria. Esta probablemente va a ir con algo más de retraso […] lo queremos intentar aprobar a lo largo del 2026»
+  (pág. 10); «en el año 2026 vamos a contar con la Ley de la Calidad Alimentaria» (pág. 18; el debate de presupuestos del
+  13-11-2025, DS 53, dice que «se inicia la tramitación»); «A principios del 2026 vamos a aprobar, vamos a plantear el Plan
+  Integral contra el Cáncer» (pág. 25; en 2024, DS 30: «El plan oncológico integral de Castilla-La Mancha estará en el
+  2025»); «vamos a plantear en el 2026 la Ley de Cooperación Internacional» (pág. 27); el borrador de la Ley de
+  Universidad «probablemente antes de que acabe el año, sino a principios del 2026». La Ley de Industria también está en
+  las propuestas de investidura de 2023.
+- **Notas / veredicto:** el Plan contra el Cáncer (2025 → «a principios del 2026») es el más claro si no se ha aprobado;
+  la Ley de Industria lleva la excusa del Estado en la misma frase. Ninguna se ha debatido en el Pleno hasta el 12-11-2026.
