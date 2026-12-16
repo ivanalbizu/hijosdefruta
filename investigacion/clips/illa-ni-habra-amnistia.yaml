@@ -27,4 +27,6 @@ tramos:
       - { t: 8.8, texto: 'Y os pido, además, que nuestro partido,' }
       - { t: 11.2, texto: 'que el PSC haga lo mismo,' }
       - { t: 13.3, texto: 'lo apoye sin fisuras y sin reservas.' }
-publicaciones: []
+publicaciones:
+  - { fecha: 2026-12-16, cuenta: hijoputismo_com, url: https://x.com/hijoputismo_com/status/2133102117372273030 }
+  - { fecha: 2026-12-16, cuenta: hijoputismo_com, url: https://www.instagram.com/p/DhAEmnyMDg-/ }
