@@ -26,4 +26,6 @@ tramos:
       - { t: 3.0, texto: 'haya un tercero que nos acompañe, que verifique que los acuerdos se ponen en marcha', destacado: true }
 portada:
   despues: 'Creo que es bueno que si dos no se entienden […] haya un tercero que nos acompañe, que verifique que los acuerdos se ponen en marcha'
-publicaciones: []
+publicaciones:
+  - { fecha: 2026-12-17, cuenta: hijoputismo_com, url: https://x.com/hijoputismo_com/status/2133626400733012312 }
+  - { fecha: 2026-12-17, cuenta: hijoputismo_com, url: https://www.instagram.com/p/DhDzIiwMwzF/ }
