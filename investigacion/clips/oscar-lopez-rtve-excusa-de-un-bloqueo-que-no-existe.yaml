@@ -44,4 +44,6 @@ tramos:
       - { t: 1.8, texto: 'para desbloquear el Consejo de Administración', destacado: true }
       - { t: 3.7, texto: 'de Radiotelevisión Española,', destacado: true }
       - { t: 5.0, texto: 'para que no estemos en televisión cinco años con bloqueo,' }
-publicaciones: []
+publicaciones:
+  - { fecha: 2026-12-18, cuenta: hijoputismo_com, url: https://x.com/hijoputismo_com/status/2133915777698799728 }
+  - { fecha: 2026-12-18, cuenta: hijoputismo_com, url: https://www.instagram.com/p/DhGXZUYsG7_/ }
