@@ -26,4 +26,6 @@ tramos:
       - { t: 4.3, texto: 'por parte de la Agencia Tributaria.', destacado: true }
       - { t: 6.7, texto: 'Bueno, pues se han dado ya 291 millones de euros' }
       - { t: 10.3, texto: 'a empresas y autónomos.' }
-publicaciones: []
+publicaciones:
+  - { fecha: 2026-12-20, cuenta: hijoputismo_com, url: https://x.com/hijoputismo_com/status/2134648482698866829 }
+  - { fecha: 2026-12-20, cuenta: hijoputismo_com, url: https://www.instagram.com/p/DhLEc1gMijg/ }

@@ -37,4 +37,6 @@ tramos:
       - { t: 8.7, texto: 'y desahuciar a la gente.' }
       - { t: 11.2, texto: '60.000 millones para salvar a la banca' }
       - { t: 14.2, texto: 'y desahuciar a la gente.' }
-publicaciones: []
+publicaciones:
+  - { fecha: 2026-12-20, cuenta: hijoputismo_com, url: https://x.com/hijoputismo_com/status/2134649235605999639 }
+  - { fecha: 2026-12-20, cuenta: hijoputismo_com, url: https://www.instagram.com/hijoputismo_com/reel/DhLEnbSssZu/ }
