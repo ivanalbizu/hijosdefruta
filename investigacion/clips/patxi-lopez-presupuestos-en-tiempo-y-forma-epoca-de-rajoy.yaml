@@ -1,0 +1,30 @@
+# Clip de X para /casos/patxi-lopez-presupuestos-en-tiempo-y-forma-epoca-de-rajoy/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper y energía del audio, 20-12-2026).
+tramos:
+  - hito: antes
+    documento: true
+    duracion: 9
+    zona: [150, 990]
+    lugar: Presupuestos Generales del Estado para 2016
+    credito: BOE núm. 260, de 30 de octubre de 2015
+    nota: 'Las anteriores, las de 2013, 2014 y 2015: leyes 17/2012, 22/2013 y 36/2014.'
+    subtitulos:
+      - { t: 0.3, texto: 'Ley 48/2015, de Presupuestos para 2016,' }
+      - { t: 2.4, texto: 'aprobada el 29 de octubre de 2015.' }
+      - { t: 4.4, texto: 'Es la cuarta seguida del Gobierno de Rajoy', destacado: true }
+      - { t: 6.4, texto: 'aprobada antes del 1 de enero.', destacado: true }
+  - hito: despues
+    desde: 40.2
+    hasta: 55.4
+    congelar: 1.5
+    lugar: Rueda de prensa en el Congreso
+    credito: Canal PSOE Congreso en YouTube
+    nota: 'Los de 2023 entraron en el Congreso el 6 de octubre, después del plazo constitucional del 1 de octubre. No precisa a qué años de Rajoy se refiere.'
+    subtitulos:
+      - { t: 0.3, texto: 'Había mucho agorero que decía otras cosas,' }
+      - { t: 2.7, texto: 'pero es un Gobierno que por tercera vez' }
+      - { t: 7.4, texto: 'saca los presupuestos de su seno en tiempo y forma.', destacado: true }
+      - { t: 11.3, texto: 'Esto no era normal en la época de Mariano Rajoy.', destacado: true }
+portada:
+  despues: 'es un Gobierno que por tercera vez saca los presupuestos de su seno en tiempo y forma. Esto no era normal en la época de Mariano Rajoy.'
+publicaciones: []

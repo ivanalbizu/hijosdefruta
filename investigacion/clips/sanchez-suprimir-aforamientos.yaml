@@ -1,0 +1,40 @@
+# Clip de X para /casos/sanchez-suprimir-aforamientos/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper y energía del audio, 20-12-2026).
+# El tramo de 2014 empieza donde el de sanchez-limitar-mandatos-dos-legislaturas y sigue hasta «diputadas».
+tramos:
+  - hito: cronologia.0
+    desde: 1657.15
+    hasta: 1667.3
+    congelar: 1.5
+    lugar: Debate de candidatos a la Secretaría General
+    credito: Canal del PSOE en YouTube
+    subtitulos:
+      - { t: 0.1, texto: '¿Y eso qué significa?' }
+      - { t: 1.1, texto: 'Significa que haya una nueva ley de partidos políticos' }
+      - { t: 3.9, texto: 'que haga que haya dos solamente legislaturas' }
+      - { t: 6.2, texto: 'a la presidencia del Gobierno,' }
+      - { t: 7.8, texto: 'que haya aforamiento cero', destacado: true }
+      - { t: 9.0, texto: 'de diputados y diputadas.', destacado: true }
+  - hito: antes
+    documento: true
+    duracion: 9
+    lugar: Balance de los 100 días de Gobierno
+    credito: La Moncloa, transcripción de la intervención del presidente, pág. 7
+    nota: 'Añadió que la reforma entraría en vigor «en tan solo 60 días» desde el inicio de su tramitación.'
+    subtitulos:
+      - { t: 0.3, texto: 'El Gobierno va a proponer a la Cámara' }
+      - { t: 2.4, texto: 'una reforma de la Constitución para acabar con los aforamientos.', destacado: true }
+      - { t: 5.0, texto: 'La propuesta que quiero hacerle al conjunto de la Cámara' }
+      - { t: 7.0, texto: 'es suprimir los aforamientos.', destacado: true }
+  - hito: despues
+    documento: true
+    duracion: 9
+    lugar: Iniciativas caducadas
+    credito: BOCG, Congreso de los Diputados, serie D, núm. 519, pág. 16
+    nota: 'El proyecto, de enero de 2019, ya no los suprimía: los limitaba a los delitos cometidos en el ejercicio del cargo.'
+    subtitulos:
+      - { t: 0.3, texto: 'El proyecto de reforma constitucional del Gobierno' }
+      - { t: 2.6, texto: 'caduca con la disolución de las Cortes', destacado: true }
+      - { t: 4.6, texto: 'sin haber pasado del plazo de enmiendas.', destacado: true }
+      - { t: 6.8, texto: 'El Gobierno no lo ha vuelto a presentar.' }
+publicaciones: []

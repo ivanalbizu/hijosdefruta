@@ -133,7 +133,11 @@ const cargarFuentes = () =>
     }))
   ));
 
-const div = (style, children) => ({ type: "div", props: { style: { display: "flex", ...style }, children } });
+// Inter no tiene la barra horizontal U+2015 (la raya de los Diarios de Sesiones): sale como raya U+2014.
+const div = (style, children) => ({
+  type: "div",
+  props: { style: { display: "flex", ...style }, children: typeof children === "string" ? children.replaceAll("―", "—") : children },
+});
 
 async function png(arbol, ancho, alto, archivo) {
   const svg = await satori(arbol, { width: ancho, height: alto, fonts: await cargarFuentes() });

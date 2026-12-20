@@ -1,0 +1,37 @@
+# Clip de X para /casos/patxi-lopez-nunca-hacemos-deslegitimar-a-quien-la-produce/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper y energía del audio, 20-12-2026).
+tramos:
+  - hito: antes
+    desde: 561.0
+    hasta: 584.6
+    congelar: 1.0
+    lugar: Pleno del Congreso
+    credito: Canal PSOE Congreso en YouTube
+    nota: 'Defiende la reforma del Poder Judicial pactada por PSOE y PP para renovar el CGPJ.'
+    subtitulos:
+      - { t: 0.3, texto: 'Los socialistas, cuando no nos gusta algo,' }
+      - { t: 3.4, texto: 'cuando no nos gusta una sentencia,' }
+      - { t: 5.5, texto: 'un auto, una decisión de un tribunal' }
+      - { t: 7.7, texto: 'o de un organismo público,' }
+      - { t: 9.3, texto: 'podemos criticar esa decisión,' }
+      - { t: 11.7, texto: 'podemos criticar la sentencia,' }
+      - { t: 13.3, texto: 'porque en democracia todo está abierto a la crítica,' }
+      - { t: 15.8, texto: 'estaría bueno, pero' }
+      - { t: 17.0, texto: 'lo que nunca hacemos ―nunca hacemos―', destacado: true }
+      - { t: 19.8, texto: 'es jugar a deslegitimar a quien la produce.', destacado: true }
+  - hito: despues
+    desde: 1109.1
+    hasta: 1124.5
+    congelar: 1.0
+    lugar: Rueda de prensa en el Congreso
+    credito: Canal PSOE Congreso en YouTube
+    nota: 'Justo antes: «la derecha nunca ha soportado que gobierne la izquierda en este país».'
+    subtitulos:
+      - { t: 0.1, texto: 'Y ahí está la derecha mediática' }
+      - { t: 2.5, texto: 'propagando todos los bulos,' }
+      - { t: 4.7, texto: 'todas las mentiras y todo el fango' }
+      - { t: 6.0, texto: 'que haga falta para inundarlo todo de basura.' }
+      - { t: 9.2, texto: 'Y ahí está la derecha judicial', destacado: true }
+      - { t: 10.8, texto: 'abriendo causas y procedimientos', destacado: true }
+      - { t: 12.2, texto: 'absolutamente increíbles en cualquier estado de derecho.', destacado: true }
+publicaciones: []
