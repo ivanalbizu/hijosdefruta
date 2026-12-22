@@ -48,6 +48,7 @@ const DIR_PRUEBAS = 'src/assets/pruebas';
 const ESCALA = 2; // píxeles por punto PDF
 const MARGEN_X = 14; // puntos a los lados de lo que se recorta
 const MARGEN_Y = 6; // arriba y abajo cuando no hay línea vecina (si la hay, se corta a medio camino)
+const SEPARACION = 12; // puntos entre los trozos de una cita que sigue en la otra columna
 const RESALTE = 'rgba(255, 214, 0, 0.45)';
 const UA = { 'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36' };
 
@@ -212,19 +213,44 @@ async function localizar(pdf, buscar, incluir) {
 		if (resaltes.some(r => !r)) continue;
 		const contexto = incluir.map(encontrar).filter(Boolean);
 		const conTexto = t.items.filter(i => i.str.trim());
-		const { x0: xMin, x1: xMax } = columna(conTexto, [...resaltes.flat(), ...contexto.flat()]);
-		// Solo las líneas de esa columna sirven para cortar entre líneas.
-		const lineas = conTexto
-			.filter(i => i.transform[4] < xMax && i.transform[4] + i.width > xMin)
-			.map(i => ({ base: i.transform[5], alto: Math.hypot(i.transform[2], i.transform[3]) || i.height || 10 }));
+		// Una parte por cada columna que toca lo que se muestra: una cita que sigue en la otra
+		// columna sale en dos trozos, en orden de lectura, en lugar de la página entera.
+		let partes = [];
+		for (const [tipo, rects] of [['resaltes', resaltes.flat()], ['contexto', contexto.flat()]]) {
+			for (const r of rects) {
+				const { x0, x1 } = columna(conTexto, [r]);
+				partes.push({ xMin: x0, xMax: x1, resaltes: tipo === 'resaltes' ? [r] : [], contexto: tipo === 'contexto' ? [r] : [] });
+			}
+		}
+		// Se unen las que se solapan (una línea a todo el ancho junta las dos columnas).
+		for (let unidas = true; unidas; ) {
+			unidas = false;
+			const juntas = [];
+			for (const p of partes) {
+				const q = juntas.find(q => p.xMin < q.xMax && p.xMax > q.xMin);
+				if (!q) juntas.push(p);
+				else {
+					Object.assign(q, { xMin: Math.min(q.xMin, p.xMin), xMax: Math.max(q.xMax, p.xMax) });
+					q.resaltes.push(...p.resaltes);
+					q.contexto.push(...p.contexto);
+					unidas = true;
+				}
+			}
+			partes = juntas;
+		}
 		return {
 			n,
 			pagina,
-			resaltes: unirPorLinea(resaltes.flat()),
-			contexto: contexto.flat(),
-			lineas,
-			xMin,
-			xMax,
+			partes: partes
+				.sort((a, b) => a.xMin - b.xMin)
+				.map(p => ({
+					...p,
+					resaltes: unirPorLinea(p.resaltes),
+					// Solo las líneas de esa columna sirven para cortar entre líneas.
+					lineas: conTexto
+						.filter(i => i.transform[4] < p.xMax && i.transform[4] + i.width > p.xMin)
+						.map(i => ({ base: i.transform[5], alto: Math.hypot(i.transform[2], i.transform[3]) || i.height || 10 })),
+				})),
 		};
 	}
 	return null;
@@ -236,7 +262,8 @@ const suelo = l => l.base - l.alto * 0.22;
 
 /**
  * Límites verticales del recorte (coordenadas PDF): a medio camino entre lo que se
- * muestra y la línea vecina, para no cortar ninguna línea por la mitad.
+ * muestra y la línea vecina, para no cortar ninguna línea por la mitad, y como mucho a
+ * MARGEN_Y de lo que se muestra.
  */
 function limitesVerticales(zona, lineas) {
 	const arriba = Math.max(...zona.map(techo));
@@ -245,13 +272,14 @@ function limitesVerticales(zona, lineas) {
 	const baseAbajo = Math.min(...zona.map(z => z.base));
 	const encima = lineas.filter(l => l.base > baseArriba + 1).sort((a, b) => a.base - b.base)[0];
 	const debajo = lineas.filter(l => l.base < baseAbajo - 1).sort((a, b) => b.base - a.base)[0];
+	// Si la línea vecina está lejos (una cabecera, un cambio de apartado), basta el margen fijo.
 	return {
-		top: encima ? (arriba + suelo(encima)) / 2 : arriba + MARGEN_Y,
-		bottom: debajo ? (abajo + techo(debajo)) / 2 : abajo - MARGEN_Y,
+		top: encima ? Math.min((arriba + suelo(encima)) / 2, arriba + MARGEN_Y) : arriba + MARGEN_Y,
+		bottom: debajo ? Math.max((abajo + techo(debajo)) / 2, abajo - MARGEN_Y) : abajo - MARGEN_Y,
 	};
 }
 
-async function recortar({ pagina, resaltes, contexto, lineas, xMin, xMax }) {
+async function recortar({ pagina, partes }) {
 	const viewport = pagina.getViewport({ scale: ESCALA });
 	const canvas = createCanvas(Math.ceil(viewport.width), Math.ceil(viewport.height));
 	const ctx = canvas.getContext('2d');
@@ -267,24 +295,42 @@ async function recortar({ pagina, resaltes, contexto, lineas, xMin, xMax }) {
 	ctx.save();
 	ctx.globalCompositeOperation = 'multiply';
 	ctx.fillStyle = RESALTE;
-	for (const r of resaltes.map(aPixeles)) ctx.fillRect(r.x - 2, r.y - 1, r.w + 4, r.h + 2);
+	for (const r of partes.flatMap(p => p.resaltes).map(aPixeles)) ctx.fillRect(r.x - 2, r.y - 1, r.w + 4, r.h + 2);
 	ctx.restore();
 
-	const zonaPdf = [...resaltes, ...contexto];
-	const zona = zonaPdf.map(aPixeles);
 	const mx = MARGEN_X * ESCALA;
-	const [cx0] = viewport.convertToViewportPoint(xMin, 0);
-	const [cx1] = viewport.convertToViewportPoint(xMax, 0);
-	const { top, bottom } = limitesVerticales(zonaPdf, lineas);
-	const [, yTop] = viewport.convertToViewportPoint(0, top);
-	const [, yBottom] = viewport.convertToViewportPoint(0, bottom);
-	const x = Math.max(0, Math.floor(Math.min(cx0, ...zona.map(r => r.x)) - mx));
-	const y = Math.max(0, Math.floor(Math.min(yTop, yBottom)));
-	const x2 = Math.min(canvas.width, Math.ceil(Math.max(cx1, ...zona.map(r => r.x + r.w)) + mx));
-	const y2 = Math.min(canvas.height, Math.ceil(Math.max(yTop, yBottom)));
+	const trozos = partes.map(({ resaltes, contexto, lineas, xMin, xMax }) => {
+		const zonaPdf = [...resaltes, ...contexto];
+		const zona = zonaPdf.map(aPixeles);
+		const [cx0] = viewport.convertToViewportPoint(xMin, 0);
+		const [cx1] = viewport.convertToViewportPoint(xMax, 0);
+		const { top, bottom } = limitesVerticales(zonaPdf, lineas);
+		const [, yTop] = viewport.convertToViewportPoint(0, top);
+		const [, yBottom] = viewport.convertToViewportPoint(0, bottom);
+		const x = Math.max(0, Math.floor(Math.min(cx0, ...zona.map(r => r.x)) - mx));
+		const y = Math.max(0, Math.floor(Math.min(yTop, yBottom)));
+		const x2 = Math.min(canvas.width, Math.ceil(Math.max(cx1, ...zona.map(r => r.x + r.w)) + mx));
+		const y2 = Math.min(canvas.height, Math.ceil(Math.max(yTop, yBottom)));
+		return { x, y, w: x2 - x, h: y2 - y };
+	});
 
-	const salida = createCanvas(x2 - x, y2 - y);
-	salida.getContext('2d').drawImage(canvas, x, y, x2 - x, y2 - y, 0, 0, x2 - x, y2 - y);
+	// Los trozos de una cita partida entre columnas, uno debajo de otro y separados por una línea fina.
+	const separacion = SEPARACION * ESCALA;
+	const ancho = Math.max(...trozos.map(t => t.w));
+	const alto = trozos.reduce((s, t) => s + t.h, 0) + separacion * (trozos.length - 1);
+	const salida = createCanvas(ancho, alto);
+	const sctx = salida.getContext('2d');
+	sctx.fillStyle = '#fff';
+	sctx.fillRect(0, 0, ancho, alto);
+	let arriba = 0;
+	trozos.forEach((t, i) => {
+		if (i) {
+			sctx.fillStyle = '#c8c8c8';
+			sctx.fillRect(0, arriba - Math.round(separacion / 2), ancho, 1);
+		}
+		sctx.drawImage(canvas, t.x, t.y, t.w, t.h, 0, arriba, t.w, t.h);
+		arriba += t.h + separacion;
+	});
 	return salida.encode('png');
 }
 

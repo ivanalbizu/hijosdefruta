@@ -23,7 +23,7 @@ Estado; tráfico llegó en 2023, ver chv-02); el tramo Campanas-Castejón, «en 
 (pág. 15, condicionado); Yesa, A-15 y Belate (sin plazo).
 
 ### bk-01 · La renta básica «en los seis primeros meses de la legislatura» (investidura de 2015)
-- **Estado:** prometedor (22-12-2026)
+- **Estado:** borrador (22-12-2026): `barkos-renta-basica-en-los-seis-primeros-meses` (promesa incumplida; Geroa Bai y Uxue Barkos, perfiles nuevos), pendiente de la revisión del usuario. Después: el reconocimiento del 27-10-2016; cronología: Laparra (26-11-2015), Barkos a Chivite (23-06-2016) y la Ley Foral 15/2016; sin tema (ninguno de `TEMAS` encaja). Faltan las copias en Web Archive de los DS 10, 39 y 47
 - **Origen:** plan de mayo de 2027, investidura de 2015
 - **Persona / tipo propuesto:** Uxue Barkos / promesa incumplida (etiquetas: Geroa Bai y Uxue Barkos)
 - **Antes:** 20-07-2015 · DS IX, núm. 2, **pág. 7** (`https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/diario-sesiones-Plen9002.pdf`):

@@ -105,7 +105,8 @@ antes:
 
 `npm run capturas -- <slug>` descarga el PDF (o su copia en Web Archive), localiza el texto, resalta
 el fragmento, guarda el recorte en `src/assets/pruebas/<slug>/` y añade al hito `imagen`, `pagina` y
-`sha256`. En una página a dos columnas, el recorte se limita a la columna de la cita. En la ficha se muestra con un enlace a la página del original, la copia archivada y la huella
+`sha256`. En una página a dos columnas, el recorte se limita a la columna de la cita; si la cita sigue en la otra
+columna, salen los dos trozos, uno debajo de otro. En la ficha se muestra con un enlace a la página del original, la copia archivada y la huella
 SHA-256 del PDF, para que cualquiera pueda comprobar que es el mismo documento.
 
 Si el PDF es un escaneado sin capa de texto (p. ej. las declaraciones de bienes del Congreso), no hay

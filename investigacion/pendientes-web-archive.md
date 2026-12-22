@@ -86,3 +86,12 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11112.pdf
   - casos: chivite-deuda-que-upn-dejo-en-2019-un-19-por-ciento (borrador; hito del 24-09-2026, fuente y recorte); 22-12-2026
   - igual que el anterior: 520 al guardar y captura del 403 (22-12-2026). SHA-256 del PDF descargado el 22-12-2026: 09569c3525fb83ede8d722a33c990a01f602b5c61bbbac0beaee7aa9207a38dd (copia local en investigacion/material/chivite-deuda/).
+- [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen9047.pdf
+  - casos: barkos-renta-basica-en-los-seis-primeros-meses (borrador; después: fuente y recorte); 22-12-2026
+  - sin copias; el Parlamento da 403 al rastreador de Web Archive (22-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 22-12-2026: 5b02cb441950243ec9d787c4134b4ab87be07fd521b8a2a00db860cc556d93c5 (copia local en investigacion/material/barkos-renta/).
+- [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/diario-sesiones-Plen9010.pdf
+  - casos: barkos-renta-basica-en-los-seis-primeros-meses (borrador; hito del 26-11-2015, fuente y recorte); 22-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 22-12-2026: ac27d78300001f0f3d4270385aee78cfdcf027bc22d2e6f744b75e3c92ea3e0a (copia local en investigacion/material/barkos-renta/).
+- [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen9039.pdf
+  - casos: barkos-renta-basica-en-los-seis-primeros-meses (borrador; hito del 23-06-2016, fuente y recorte); 22-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 22-12-2026: 78461d7c8db8899c2abfd59c1a17713366427059da341396940039c918542722 (copia local en investigacion/material/barkos-renta/).
