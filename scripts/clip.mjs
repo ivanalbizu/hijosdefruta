@@ -255,11 +255,11 @@ const comparable = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLow
 
 /**
  * Si el bloque de la portada es una cita (va entre comillas): siempre en un tramo de vídeo; en uno de
- * documento, solo si cada trozo está literal en la `cita` del hito (p. ej. una transcripción de La
+ * documento o de texto, solo si cada trozo está literal en la `cita` del hito (p. ej. una transcripción de La
  * Moncloa o el Diario de Sesiones). Un `hecho` resumido nunca lleva comillas.
  */
 function esCita(tramo, hito, texto) {
-  if (!tramo.documento) return true;
+  if (!tramo.documento && tramo.texto === undefined) return true;
   if (!hito?.cita) return false;
   const cita = comparable(hito.cita);
   return texto.split("[…]").map(comparable).filter(Boolean).every(t => cita.includes(t));

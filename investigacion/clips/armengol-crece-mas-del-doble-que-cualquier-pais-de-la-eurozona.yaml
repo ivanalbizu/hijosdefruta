@@ -1,0 +1,29 @@
+# Clip de X para /casos/armengol-crece-mas-del-doble-que-cualquier-pais-de-la-eurozona/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper y energía del audio, 22-12-2026).
+# Eurostat no tiene recorte (nota web): tramo de texto con el fragmento literal del hecho.
+tramos:
+  - hito: antes
+    texto: 'En el tercer trimestre de 2026, el PIB de la eurozona creció un 1,3 % respecto al mismo trimestre de 2025, y el de España, un 2,7 %. Irlanda (3,6 %) y Chipre (3,1 %) crecieron más que España'
+    duracion: 14
+    lugar: Estimación rápida del PIB
+    credito: Eurostat, Euro indicators del 13 de noviembre de 2026
+    nota: 'Variación respecto al tercer trimestre de 2025. Última estimación publicada cuando habló Armengol.'
+    subtitulos:
+      - { t: 0.4, texto: 'Tercer trimestre de 2026, según Eurostat:' }
+      - { t: 3.0, texto: 'el PIB de España crece un 2,7 %,' }
+      - { t: 5.6, texto: 'el de la eurozona, un 1,3 %.' }
+      - { t: 8.0, texto: 'Irlanda (3,6 %) y Chipre (3,1 %)', destacado: true }
+      - { t: 10.6, texto: 'crecieron más que España.', destacado: true }
+  - hito: despues
+    desde: 1044.7
+    hasta: 1050.6
+    congelar: 2
+    lugar: Comité Federal del PSOE
+    credito: Canal del PSOE en YouTube
+    nota: 'España sí crecía más del doble que la media de la eurozona (1,3 %).'
+    subtitulos:
+      - { t: 0.3, texto: 'Y ahora tenemos una España' }
+      - { t: 1.7, texto: 'que crece más del doble', destacado: true }
+      - { t: 3.1, texto: 'que cualquier otro país de la eurozona.', destacado: true }
+portada:
+  despues: 'Y ahora tenemos una España que crece más del doble que cualquier otro país de la eurozona'

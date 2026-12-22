@@ -1,0 +1,48 @@
+# Clip de X para /casos/diaz-vox-recurso-constitucional-despido-por-bajas/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper y energía del audio, 22-12-2026).
+# Orden del clip: el debate de 2020 (contexto: de ahí sale la justificación), el BOE sin recurso como «antes»
+# (es lo que contradice la frase) y Díaz en 2021. El BOE no tiene recorte: tramo de texto con el hecho literal.
+# Díaz: subtítulos con el texto del Diario de Sesiones; en el audio, whisper oye «que han interpuesto un
+# recurso ante el Constitucional».
+tramos:
+  - hito: antes
+    etiqueta: contexto
+    documento: true
+    duracion: 9
+    zona: [100, 1060]
+    lugar: Pleno del Congreso
+    credito: Diario de Sesiones del Congreso, núm. 16, pág. 11
+    nota: 'Intervención de la diputada de Vox María de los Reyes Romero Vilches.'
+    subtitulos:
+      - { t: 0.4, texto: 'Vox vota en contra del decreto' }
+      - { t: 2.6, texto: 'que deroga el despido por faltas de asistencia' }
+      - { t: 5.2, texto: 'y lo defiende con una sentencia del Constitucional.', destacado: true }
+  - hito: cronologia.0
+    texto: 'En el BOE, que publica la admisión a trámite de cada recurso de inconstitucionalidad, no consta ninguno contra esta ley ni contra el Real Decreto-ley 4/2020.'
+    duracion: 12
+    lugar: Ley 1/2020
+    credito: BOE núm. 194 y búsqueda de recursos en el BOE (15-11-2026)
+    nota: 'El plazo para recurrir la ley terminó el 16 de octubre de 2020.'
+    subtitulos:
+      - { t: 0.4, texto: 'La Ley 1/2020 deroga definitivamente el artículo 52.d.' }
+      - { t: 3.2, texto: 'Había tres meses para recurrirla ante el Constitucional.' }
+      - { t: 6.2, texto: 'En el BOE no consta ningún recurso', destacado: true }
+      - { t: 8.8, texto: 'ni contra la ley ni contra el decreto.', destacado: true }
+  - hito: despues
+    desde: 1586.4
+    hasta: 1603.0
+    congelar: 1.5
+    lugar: Sesión de control en el Congreso
+    credito: Canal Parlamento
+    nota: 'Responde a Macarena Olona (Vox). Su equipo dijo después que se refería al debate de 2020.'
+    subtitulos:
+      - { t: 0.1, texto: 'Fíjese si lo mantienen,' }
+      - { t: 1.2, texto: 'que ustedes durante la pandemia,' }
+      - { t: 3.8, texto: 'cuando la gente más lo necesitaba,' }
+      - { t: 6.0, texto: 'fueron el grupo que interpuso un recurso', destacado: true }
+      - { t: 8.3, texto: 'ante el Tribunal Constitucional para impedir', destacado: true }
+      - { t: 10.4, texto: 'que se derogase el artículo 52.d,' }
+      - { t: 12.9, texto: 'que permitía despedir a trabajadores' }
+      - { t: 15.4, texto: 'cuando estaban enfermos.' }
+portada:
+  despues: 'fueron el grupo que interpuso un recurso ante el Tribunal Constitucional para impedir que se derogase el artículo 52.d'
