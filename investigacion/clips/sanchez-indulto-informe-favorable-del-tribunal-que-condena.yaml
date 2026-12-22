@@ -1,0 +1,46 @@
+# Clip de X para /casos/sanchez-indulto-informe-favorable-del-tribunal-que-condena/
+# Sin vídeo: la entrevista de 2019 solo está en RTVE y en resubidas de terceros (22-12-2026).
+# Antes y después son recortes oficiales (transcripción de La Moncloa y BOE). El informe del Supremo no
+# está publicado en PDF (solo la nota de prensa en HTML): va como tramo de texto, con la frase literal del hito.
+# Subtítulos de unos 2,5–3 s cada uno, para que se puedan leer.
+tramos:
+  - hito: antes
+    documento: true
+    duracion: 16
+    zona: [200, 1050]
+    lugar: Entrevista en el Telediario de TVE
+    credito: La Moncloa, transcripción de la entrevista, pág. 13
+    nota: 'Le preguntaban si indultaría a los acusados del procés si eran condenados.'
+    subtitulos:
+      - { t: 0.4, texto: 'Los indultos se tienen que dar, si se dan,' }
+      - { t: 3.2, texto: '-no digo en este caso, en cualquiera de los casos-', destacado: true }
+      - { t: 6.2, texto: 'después de una condena.' }
+      - { t: 8.0, texto: 'Es que ahora mismo no la ha habido.' }
+      - { t: 10.4, texto: 'Y tiene que haber un informe favorable,', destacado: true }
+      - { t: 12.9, texto: 'en este caso, del Tribunal que condena.', destacado: true }
+  - hito: cronologia.2
+    etiqueta: contexto
+    texto: 'Quienes la promueven «no justifican en modo alguno, ni informan, sobre razones de justicia, equidad y de utilidad pública que aconsejaran la medida de gracia».'
+    duracion: 11
+    lugar: Sala Segunda
+    credito: Poder Judicial, nota del Tribunal Supremo del 11 de junio de 2026
+    nota: 'Es el informe del tribunal que lo condenó.'
+    subtitulos:
+      - { t: 0.4, texto: 'El Tribunal Supremo, por mayoría,' }
+      - { t: 2.8, texto: 'informa desfavorablemente', destacado: true }
+      - { t: 5.0, texto: 'la petición de indulto de García Ortiz.', destacado: true }
+  - hito: despues
+    documento: true
+    duracion: 12
+    zona: [150, 990]
+    lugar: Consejo de Ministros
+    credito: BOE de 22 de diciembre de 2026, Real Decreto 1146/2026
+    nota: 'El real decreto alega «razones de justicia y equidad».'
+    subtitulos:
+      - { t: 0.4, texto: 'El Consejo de Ministros indulta parcialmente', destacado: true }
+      - { t: 3.0, texto: 'al ex fiscal general del Estado Álvaro García Ortiz:', destacado: true }
+      - { t: 6.0, texto: 'la pena de inhabilitación para el cargo, de dos años,' }
+      - { t: 9.0, texto: 'queda reducida a un mes.' }
+portada:
+  antes: 'Los indultos se tienen que dar, si se dan, -no digo en este caso, en cualquiera de los casos- después de una condena. […] Y tiene que haber un informe favorable, en este caso, del Tribunal que condena'
+  despues: 'El Consejo de Ministros indulta parcialmente al ex fiscal general del Estado Álvaro García Ortiz'

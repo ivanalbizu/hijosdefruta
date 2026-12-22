@@ -20,7 +20,7 @@
  *   caso: <slug>                    # opcional; por defecto, el nombre del archivo hasta «--»
  *   tramos:
  *     - hito: antes                 # antes, despues o cronologia.N (índice desde 0)
- *       etiqueta: despues           # opcional: antes, despues o justificacion (gris); la cronología
+ *       etiqueta: despues           # opcional: antes, despues, justificacion (gris) o contexto (amarillo); la cronología
  *                                   # sale como «ANTES» si no se indica
  *       desde: 3166.8               # segundos del vídeo de YouTube del hito (video.id)
  *       hasta: 3184.0
@@ -41,6 +41,12 @@
  *                                   # de un tuit, sin la tarjeta del enlace (tuit.imagen vale igual)
  *       credito: Congreso de los Diputados, votación nominal
  *       subtitulos: [ … ]           # resumen fiel del `hecho`, sin añadir nada
+ *     - hito: cronologia.2          # tramo de texto, para un hito sin vídeo ni recorte (p. ej. una nota
+ *       etiqueta: contexto          # de prensa del Supremo en HTML): tarjeta con un fragmento literal
+ *       texto: '«no justifican…»'   # del `hecho` o la `cita` del hito (se comprueba); sin sonido
+ *       duracion: 10
+ *       credito: Poder Judicial, nota del Tribunal Supremo del 11 de junio de 2026
+ *       subtitulos: [ … ]
  *
  *   portada:                        # opcional: texto de la portada de Instagram si el destacado solo
  *     antes: 'dijimos que no…'      # no se entiende; literal de los subtítulos (se comprueba), con […]
@@ -95,6 +101,8 @@ const C = {
   antes: "#7c8cff",
   despues: "#ff6b6b",
   justificacion: "#c9cfe0", // gris claro: la respuesta del político, sin color de bando
+  contexto: "#f2cc5b", // amarillo del resaltado de los recortes: un hecho de otro (un tribunal, un organismo), sin bando
+  tarjeta: "#1b2130",
 };
 const COLOR_TIPO = {
   "falsedad": "#8a1c1c",
@@ -153,7 +161,7 @@ const insignia = tipo =>
 const marca = div({ fontSize: 26, fontWeight: 700, color: C.secundario }, "hijoputismo.com");
 
 /** Fondo de un tramo: cabecera, hueco del vídeo, crédito y nota. */
-function fondoTramo({ caso, etiqueta, color, hito, lugar, credito, prefijo, nota }) {
+function fondoTramo({ caso, etiqueta, color, hito, lugar, credito, prefijo, nota, texto }) {
   return div({ width: W, height: H, flexDirection: "column", position: "relative", background: C.fondo, fontFamily: "Inter", padding: "40px 56px 0" }, [
     div({ width: W - 112, justifyContent: "space-between", alignItems: "center" }, [insignia(caso.tipo), marca]),
     div({ marginTop: 30, borderLeft: `10px solid ${color}`, paddingLeft: 24, flexDirection: "column" }, [
@@ -163,13 +171,21 @@ function fondoTramo({ caso, etiqueta, color, hito, lugar, credito, prefijo, nota
       ]),
       div({ width: W - 146, fontSize: 28, color: C.secundario, marginTop: 6 }, `${sinCargo(hito.quien)}${lugar ? ` · ${lugar}` : ""}`),
     ]),
-    // El vídeo se superpone en VIDEO_Y; aquí solo queda su hueco.
+    // El vídeo se superpone en VIDEO_Y; aquí solo queda su hueco (o la tarjeta del tramo de texto).
+    texto ? tarjetaTexto(texto, color) : null,
     div({ position: "absolute", top: VIDEO_Y + VIDEO_H + 12, left: 56, fontSize: 22, color: C.secundario }, `${prefijo}: ${credito}`),
     nota
       ? div({ position: "absolute", top: SUB_Y + SUB_H + 14, left: 56, width: W - 112, fontSize: 23, lineHeight: 1.3, color: C.secundario }, nota)
       : null,
   ].filter(Boolean));
 }
+
+/** Tarjeta del tramo de texto, en el hueco del vídeo: el fragmento literal del hito, sin imitar un documento. */
+const tarjetaTexto = (texto, color) =>
+  // Sin padding en la caja: satori lo suma al ancho en lugar de descontarlo.
+  div({ position: "absolute", top: VIDEO_Y, left: 56, width: W - 112, height: VIDEO_H, alignItems: "center", background: C.tarjeta, borderLeft: `8px solid ${color}`, borderRadius: 8 }, [
+    div({ width: W - 112 - 8 - 96, marginLeft: 48, fontSize: texto.length > 160 ? 38 : 44, lineHeight: 1.35, color: C.texto }, texto),
+  ]);
 
 /** Subtítulo sobre fondo transparente; el destacado, en el color del tramo. */
 const subtitulo = (texto, color) =>
@@ -366,6 +382,19 @@ async function tramoVideo({ fondo, video, subs, salida, congelar = 0, ampliar })
  * Si es más alto que el hueco, baja despacio de arriba abajo: 1 s quieto arriba, desplazamiento y 2 s
  * quieto abajo (donde suele estar el fragmento resaltado).
  */
+/** Tramo de texto: el fondo ya lleva la tarjeta; solo se superponen los subtítulos, en silencio. */
+async function tramoTexto({ fondo, subs, salida, segundos }) {
+  const entradas = ["-loop", "1", "-framerate", String(FPS), "-t", String(segundos), "-i", fondo];
+  const filtros = ["[0:v]setsar=1[b0]"];
+  capasSubtitulos(subs, entradas, filtros, 1, segundos);
+  await run("ffmpeg", [
+    "-y", "-v", "error", ...entradas, "-f", "lavfi", "-t", String(segundos), "-i", "anullsrc=r=48000:cl=stereo",
+    "-filter_complex", filtros.join(";"), "-map", `[b${subs.length}]`, "-map", `${subs.length + 1}:a`,
+    "-t", String(segundos), ...X264, ...AAC, salida,
+  ], { maxBuffer: 1 << 26 });
+  return salida;
+}
+
 async function tramoDocumento({ fondo, imagen, subs, salida, segundos, tmp, zona, franja }) {
   const doc = path.join(tmp, `${path.basename(salida, ".mp4")}-doc.png`);
   let base = sharp(imagen);
@@ -410,9 +439,9 @@ function hitoDe(caso, ref) {
 /** Clase del tramo (antes, despues o justificacion), con su rótulo y su color. */
 function claseDe(tramo) {
   const clase = tramo.etiqueta ?? (tramo.hito === "despues" ? "despues" : "antes");
-  const etiqueta = { antes: "ANTES", despues: "DESPUÉS", justificacion: "JUSTIFICACIÓN" }[clase];
+  const etiqueta = { antes: "ANTES", despues: "DESPUÉS", justificacion: "JUSTIFICACIÓN", contexto: "CONTEXTO" }[clase];
   if (!etiqueta) throw new Error(`etiqueta desconocida: ${clase}`);
-  const color = { antes: C.antes, despues: C.despues, justificacion: C.justificacion }[clase];
+  const color = { antes: C.antes, despues: C.despues, justificacion: C.justificacion, contexto: C.contexto }[clase];
   return { clase, etiqueta, color };
 }
 
@@ -495,19 +524,25 @@ async function main() {
   const partes = [];
   for (const [n, tramo] of guion.tramos.entries()) {
     const hito = hitoDe(caso, tramo.hito);
+    const esTexto = typeof tramo.texto === "string";
     const esDocumento = Boolean(tramo.documento);
     const imagenDoc = hito.documento?.imagen ?? hito.tuit?.imagen;
-    if (esDocumento ? !imagenDoc : !hito.video?.id)
+    if (esTexto) {
+      const fragmento = comparable(tramo.texto);
+      if (!fragmento || ![hito.hecho, hito.cita].some(t => t && comparable(t).includes(fragmento)))
+        throw new Error(`texto del tramo ${tramo.hito}: no está literal en el hecho ni en la cita del hito`);
+    } else if (esDocumento ? !imagenDoc : !hito.video?.id)
       throw new Error(`${tramo.hito} no tiene ${esDocumento ? "documento.imagen ni tuit.imagen" : "video.id"}`);
-    if (esDocumento && !tramo.duracion) throw new Error(`falta «duracion» en el tramo de documento ${tramo.hito}`);
+    if ((esDocumento || esTexto) && !tramo.duracion) throw new Error(`falta «duracion» en el tramo ${tramo.hito}`);
     const { etiqueta, color } = claseDe(tramo);
     if (!tramo.credito) throw new Error(`falta «credito» (canal del vídeo) en el tramo ${tramo.hito}`);
     const credito = tramo.credito;
 
-    const video = esDocumento ? null : await descargar(hito.video.id, tramo.desde, tramo.hasta);
-    const dur = esDocumento ? tramo.duracion : (await duracion(video)) + (tramo.congelar ?? 0);
-    const prefijo = !esDocumento ? "Vídeo" : hito.documento?.imagen ? "Documento" : "Tuit";
-    const fondo = await png(fondoTramo({ caso, etiqueta, color, hito, lugar: tramo.lugar, credito, prefijo, nota: tramo.nota }), W, H, path.join(tmp, `fondo-${n}.png`));
+    const fijo = esDocumento || esTexto;
+    const video = fijo ? null : await descargar(hito.video.id, tramo.desde, tramo.hasta);
+    const dur = fijo ? tramo.duracion : (await duracion(video)) + (tramo.congelar ?? 0);
+    const prefijo = esTexto ? "Fuente" : !esDocumento ? "Vídeo" : hito.documento?.imagen ? "Documento" : "Tuit";
+    const fondo = await png(fondoTramo({ caso, etiqueta, color, hito, lugar: tramo.lugar, credito, prefijo, nota: tramo.nota, texto: esTexto ? tramo.texto : null }), W, H, path.join(tmp, `fondo-${n}.png`));
 
     const subs = [];
     for (const [i, s] of (tramo.subtitulos ?? []).entries()) {
@@ -525,7 +560,9 @@ async function main() {
     }
     const salidaTramo = path.join(tmp, `tramo-${n}.mp4`);
     partes.push(
-      esDocumento
+      esTexto
+        ? await tramoTexto({ fondo, subs, salida: salidaTramo, segundos: tramo.duracion })
+        : esDocumento
         ? await tramoDocumento({ fondo, imagen: path.resolve(CASOS, imagenDoc), subs, salida: salidaTramo, segundos: tramo.duracion, tmp, zona: tramo.zona, franja: tramo.franja })
         : await tramoVideo({ fondo, video, subs, salida: salidaTramo, congelar: tramo.congelar ?? 0, ampliar: tramo.ampliar })
     );
