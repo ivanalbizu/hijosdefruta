@@ -34,4 +34,6 @@ tramos:
       - { t: 9.2, texto: 'Y ahí está la derecha judicial', destacado: true }
       - { t: 10.8, texto: 'abriendo causas y procedimientos', destacado: true }
       - { t: 12.2, texto: 'absolutamente increíbles en cualquier estado de derecho.', destacado: true }
-publicaciones: []
+publicaciones:
+  - { fecha: 2026-12-22, cuenta: hijoputismo_com, url: https://x.com/hijoputismo_com/status/2135317203436392504 }
+  - { fecha: 2026-12-22, cuenta: hijoputismo_com, url: https://www.instagram.com/p/DhP0i4vs9j4/ }
