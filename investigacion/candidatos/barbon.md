@@ -85,3 +85,61 @@ legislatura (con bar-03): leyes de Educación, Servicios Sociales, Vivienda, Uni
   Fondo de Cooperación Municipal, «comenzando en 2024 con una aportación de 10M/€» (pág. 28).
 - **Notas / veredicto:** La Vega es el de más interés para el votante de Oviedo (suelo de Defensa; Ayuntamiento del PP:
   buscar la justificación). Los 123 bomberos se comprueban con las RPT o los presupuestos de 2024 y 2025.
+
+## Debates de orientación política general de 2024, 2025 y 2026 (22-12-2026)
+
+Discursos de Barbón (DS de la Junta General, XII, núms. 39, 24-09-2024; 80, 23-09-2025; 121, 22-09-2026; texto en
+`investigacion/material/jgpa-plenos-xii/`), buscados por plazos («este año», «en 2025», «antes de fin de año», «primer
+semestre», «aprobaremos»…). Proyectos de ley comprobados en el Boletín de la Junta General (serie A, `12A-3001` a
+`12A-6001`). Cumplidos o sin plazo, para no volver a mirar: bebidas energéticas a menores de 16 años (proyecto admitido el
+11-11-2025, BOJG A 34.1), Infancia y Adolescencia (10-02-2026, A 42.1), nuevo mapa sanitario (prometido para el primer
+semestre de 2025; en 09-2025, «ya aprobada»; fecha sin comprobar). Sin comprobar: la estrategia para el alumnado autista
+«antes de fin de año» (2024), la estrategia contra la soledad no deseada («en el 2025 elaboraremos», 2024; «la Consejería
+presentará este año», 2025), la ventanilla única de suelo industrial «en 2025» y el PIRECA («con la intención de aprobarlo
+en el 2025»). Del discurso de 2026, a 01-2027: Cabueñes, el PET-TAC y la sede judicial de Pravia «en 2026» (promesas de
+2025) y lo anunciado para «antes de que finalice este año».
+
+### bar-09 · «El Consejo de Gobierno aprobará, también este mismo año, el proyecto de ley LGTBI» (23-09-2025): hito para bar-02
+- **Estado:** ya existe `barbon-ley-lgtbi-entre-los-primeros-proyectos-2019`: propuesta de hito, decide el usuario
+- **Antes:** DS XII, núm. 80, 23-09-2025, **pág. 13** (`https://agoranet.jgpa.es/documentos/Diarios/PDF/12J080.pdf`):
+  «Para consolidar ese reconocimiento, desterrar la homofobia y la aversión a la diversidad, el Consejo de Gobierno
+  aprobará, también este mismo año, el proyecto de ley LGTBI.»
+- **Después:** el proyecto entra en 2026: registro de entrada 22249 y admisión por la Mesa el 17-03-2026 (BOJG XII, A,
+  44.1, ya citado en el caso; los de 2025 llevan registros 20104 a 20294). Según la prensa (El Salto, elDiario.es), el Consejo
+  de Gobierno lo aprobó el lunes 09-03-2026; falta la nota oficial (la de ese día en actualidad.asturias.es,
+  `2026_03_09+NP+Consejo+de+Gobierno.pdf`, trata de ayudas agrarias).
+- **Notas / veredicto:** otro plazo incumplido de la misma ley (2019 «entre los primeros proyectos», 2022 «en las próximas
+  semanas», 2023 «antes del final de año» y «en los próximos meses»). Iría entre el hito de 18-07-2023 y la admisión del
+  17-03-2026. Falta la fecha oficial del acuerdo del Consejo de Gobierno.
+
+### bar-10 · La ley de salud mental: «enviaremos a la Cámara este mismo año» (23-09-2025)
+- **Estado:** investigando (comprobar en 01-2027 y al cerrar la legislatura)
+- **Origen:** debates de orientación política general
+- **Persona / tipo propuesto:** Adrián Barbón / promesa incumplida
+- **Antes:** DS XII, núm. 39, 24-09-2024, pág. 13: «Ese acuerdo que confiamos en cerrar a mediados de 2025 será seguido,
+  además, por la ley de salud mental.» DS XII, núm. 80, 23-09-2025, **pág. 11**: «El Pacto por la Salud Mental, preludio
+  de la ley que enviaremos a la Cámara este mismo año, también tiene ese ánimo reformista.» Prensa (Redacción Médica,
+  13-02-2026): Barbón se compromete a aprobar la ley en 2026 (falta la fuente primaria; no está en los plenos).
+- **Después:** Proyecto de Ley de Salud Mental (12/0142/0023/24502), admitido por la Mesa el 09-06-2026 (BOJG XII, A, 53.1,
+  `https://agoranet.jgpa.es/documentos/Boletines/PDF/12A-5301.pdf`, SHA-256
+  2a0075887a01e704cf7bb0e551802394b9b3f372727c9b2a4a4a8546f006a336); plazo de enmiendas abierto el 18-09-2026 y prorrogado
+  (A 53.6, Mesa de 05-10-2026); enmiendas admitidas por la Mesa de la Comisión de Salud el 28-10-2026 (A 53.7); ponencia
+  designada (A 53.8). El 22-09-2026, la Consejería «ha promovido un proyecto de ley» (DS núm. 121, pág. 8).
+- **Notas / veredicto:** el plazo de 2025 se pasó por unos cinco meses; solo con eso, débil. Se refuerza si en 01-2027 la
+  ley no está aprobada (compromiso de 2026, con fuente primaria) o si caduca al disolverse la Junta antes del 23-05-2027:
+  cadena «mediados de 2025» → «este mismo año» → «en 2026». Precedente: gp-08.
+
+### bar-11 · El derribo del viejo HUCA: «en 2025 [...] se acometerá» (2024) y «completar el derribo del viejo hospital en el 2026» (2025)
+- **Estado:** débil (comprobar en 01-2027)
+- **Persona / tipo propuesto:** Adrián Barbón / promesa incumplida
+- **Antes:** DS XII, núm. 39, 24-09-2024, pág. 14: «Por cierto, en 2025, les anuncio, se acometerá el derribo del antiguo
+  HUCA.» DS XII, núm. 80, 23-09-2025, pág. 10: «Es cierto que algunas iniciativas van con retraso, como la ampliación del
+  Campus de El Cristo. Nuestra voluntad es agilizarlo al máximo, completar el derribo del viejo hospital en el 2026.» DS
+  XII, núm. 121, 22-09-2026, pág. 10: «además de haber reanudado el proyecto del derribo del viejo HUCA, el Gobierno ha
+  decidido adquirir el terreno y el edificio de la antigua Residencia».
+- **Después:** según los debates de la Junta (DS núms. 61, 79, 89, 99 y 125), el contrato de demolición se firmó el
+  28-01-2025, las obras empezaron en 2025 y se suspendieron a los tres meses (amianto); el 14-10-2026 un diputado de la
+  oposición dice que aún no se han reanudado. Prensa (Vivir Ediciones, sin fecha): el Principado aprueba el modificado con
+  fin de la demolición en mayo de 2027; falta el acuerdo oficial.
+- **Notas / veredicto:** lo de 2024 (empezar en 2025) se cumplió; lo de 2025 (terminar en 2026) no se cumplirá según el
+  propio modificado, pero hay una causa técnica alegada (amianto). Débil salvo que aparezca una fecha incumplida más clara.

@@ -51,3 +51,70 @@ Induráin del 09-09-2021 (DS X, núm. 80, pág. 72: el borrador «quedó eclipsa
 motivadas por la covid-19») y un párrafo sobre la Comisión Especial de Salud (BOPN X, núm. 53, 30-03-2023). Se
 buscó «ley foral de salud» en los 113 plenos publicados de la X (`Plen10001`-`Plen10148`): ningún proyecto del Gobierno;
 Geroa Bai (Buil, 01-12-2022): «quedará para la próxima legislatura».
+
+## Debates sobre el estado de la Comunidad de 2025 y 2026 (22-12-2026)
+
+Vía «parlamentos autonómicos» del plan de mayo de 2027. En la XI hubo dos: 13-11-2025 (DS núm. 84, sigue en el 85) y
+24-09-2026 (DS núms. 112 y 113); en 2024 no hubo. Turnos de Chivite buscados por plazos y cifras. Los 111 plenos
+publicados (`Plen11001`-`Plen11116`) se bajaron y pasaron a texto de nuevo para comprobar el «después».
+
+### chv-07 · «La deuda que UPN dejó en el año 2019, situada en un 19 %» (2025) y «lo que nos dejó UPN de un 19 %» (2026)
+- **Estado:** prometedor (22-12-2026)
+- **Origen:** lectura del debate sobre el estado de la Comunidad de 2025
+- **Persona / tipo propuesto:** María Chivite / falsedad. Etiquetas: PSOE, María Chivite.
+- **Antes (la frase):** 13-11-2025 · DS del Parlamento de Navarra, XI, núm. 84, **pág. 4**
+  (`https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11084.pdf`; SHA-256
+  60ad9c7f7a27eddb2fc7ea3c8e61b213c4b0bc9b601a395d22a170e2a8960264; `web.archive.org/save` da 520, 22-12-2026), discurso
+  inicial: «Tenemos unas condiciones de vida sustentadas en una economía que sigue creciendo, con el menor endeudamiento de
+  España. Antes de finalizar esta legislatura habremos conseguido reducir a la mitad la deuda que UPN dejó en el año 2019,
+  situada en un 19 %.»
+  Lo repite el 24-09-2026 · DS XI, núm. 112, **págs. 5-6** (`…/diarios-sesiones/Plen11112.pdf`; SHA-256
+  09569c3525fb83ede8d722a33c990a01f602b5c61bbbac0beaee7aa9207a38dd; `save` da 520): «Tenemos la menor tasa de
+  endeudamiento de España, un 8,6 sobre el PIB, con respecto a lo que nos dejó UPN de un 19 %».
+- **Después (el dato):** Banco de España, Boletín Estadístico, tabla 13.10 (deuda según el PDE por comunidades, % del PIB).
+  Versión del 14-11-2025, un día después de la primera frase
+  (<https://web.archive.org/web/20251114090647/https://www.bde.es/webbe/es/estadisticas/compartido/datos/pdf/a1310.pdf>; la
+  del 12-03-2026, anterior a la segunda, da lo mismo:
+  <https://web.archive.org/web/20260312122228/https://www.bde.es/webbe/es/estadisticas/compartido/datos/pdf/a1310.pdf>):
+  Navarra, 18,1 % en 2013, 2014 y 2015 (UPN gobernó hasta julio de 2015, con Barcina), 18,3 % en 2016, 18,4 % en 2017, 17,0 % en 2018,
+  **15,6 % en 2019** (fin del Gobierno de Barkos, Geroa Bai; Chivite entra en agosto), **18,9 % en 2020** (máximo de la
+  serie, ya con Chivite), 15,1 % en 2021, 13,6 % en 2022. Versión actual
+  (<https://web.archive.org/web/20261215170615/https://www.bde.es/webbe/es/estadisticas/compartido/datos/pdf/a1310.pdf>):
+  11,8 % en 2023, 10,4 % en 2024, 9,5 % en 2025 y 8,6 % en el segundo trimestre de 2026 (el 8,6 que cita; es el menor de
+  España). Tabla 13.9, en millones
+  (<https://web.archive.org/web/20261215170615/https://www.bde.es/webbe/es/estadisticas/compartido/datos/pdf/a1309.pdf>):
+  3322 en 2015, 3297 en 2019, 3617 en 2020 y 2647 en 2025.
+- **Justificación del político:** no la hay. Lecturas posibles: el 18,1 % de 2015 redondeado al alza y con el año
+  cambiado, o el 18,9 % de 2020, que es de su propio Gobierno.
+- **Búsquedas:** los 111 plenos de la XI en texto: la cifra solo sale en esos dos discursos y nadie se la corrige en el
+  debate. Versiones antiguas de la tabla 13.10 en Web Archive (2016-2017, base anterior del PIB): Navarra, en torno al
+  18 % en 2013-2015, nunca el 19 %. Prensa (Noticias de Navarra): la deuda «alcanzó su porcentaje más alto en 2015, cuando
+  superó el 18%». Sin comprobar: la ratio de la Cámara de Comptos en la fiscalización de la Cuenta General de 2015.
+- **Notas / veredicto:** prometedor como falsedad con cifra (criterio «Falsedad con cifra»: el último dato publicado antes
+  de cada frase es el de las versiones del 14-11-2025 y del 12-03-2026). En la frase de 2025, dos errores: en 2019 no
+  gobernaba UPN, sino Geroa Bai (UPN salió en 2015), y la deuda era del 15,6 %. En la de 2026, el 19 % atribuido a UPN
+  tampoco cuadra (18,1 % en sus últimos años), y UPN no «nos» lo dejó a su Gobierno, sino al de Barkos. Discurso escrito y repetido: no es un
+  lapsus (criterio «Media verdad dicha como absoluto»). Para el matiz: la ratio sí ha bajado mucho (del 15,6 % de 2019 al
+  8,6 %) y es la menor de España; en euros, la deuda bajó un 20 % de 2019 a 2025 (3297 → 2647 millones), así que la caída
+  de la ratio se debe sobre todo al crecimiento del PIB; desde el 15,6 % de 2019, «la mitad» sería el 7,8 %. Barkos
+  (Geroa Bai), socia de Chivite y candidata en 2027, está en el alcance: texto neutro; el caso es de Chivite. Falta: vídeo
+  del debate (opcional, basta el DS), la Cámara de Comptos y las copias en Web Archive de los dos DS (probar desde el
+  navegador).
+
+### chv-08 · Compromisos con plazo del debate de 13-11-2025
+- **Estado:** por investigar (los de 2025, ya; los de 2026, en 01-2027)
+- **Origen:** DS XI, núm. 84 (13-11-2025), discurso inicial
+- **Persona / tipo propuesto:** María Chivite / promesa incumplida
+- **Antes:** «antes de que acabe este año presentaremos el plan estratégico del suicidio»; «antes de que finalice el año
+  firmaremos el protocolo para la cesión del Fuerte San Cristóbal y su uso como lugar de memoria»; «Acabaremos este año
+  aprobando el II Plan de Gobierno Abierto»; la ley foral de ciencia, «que prevemos aprobar en el seno del Gobierno este
+  año y que llegará el año que viene a esta Cámara»; la reforma de la renta garantizada, «que esperamos que venga a este
+  Parlamento [...] en el año 2026»; el anteproyecto de despoblación, «previsto que [...] pueda ser una realidad el primer
+  semestre del año 2026»; «En el año 2026 comenzaremos los trabajos de la línea ferroviaria entre los polígonos de
+  Landaben y Arazuri-Orcoyen»; «En el año 2026, el HUN contará con cirugía robótica».
+- **Búsquedas:** cumplido: «en las próximas semanas traeremos a esta Cámara» la reforma de la Ley Foral 5/2018 de
+  transparencia y la ley foral del voluntariado (expedientes 11-25/LEY-00011 y 11-25/LEY-00014, de 2025; aprobadas en el
+  pleno del 12-03-2026, DS núm. 97). El resto, sin comprobar.
+- **Notas / veredicto:** «prevemos», «esperamos» y «está previsto que pueda» no son promesas firmes. Los de más fuerza: el
+  plan del suicidio y el protocolo del Fuerte San Cristóbal (plazo de 2025). Del debate de 2026 (DS núm. 112): el plan de
+  regadíos «antes de que finalice la legislatura» y la licitación del transporte de Estella en el primer trimestre de 2027.
