@@ -100,7 +100,7 @@ en el 2025»). Del discurso de 2026, a 01-2027: Cabueñes, el PET-TAC y la sede 
 2025) y lo anunciado para «antes de que finalice este año».
 
 ### bar-09 · «El Consejo de Gobierno aprobará, también este mismo año, el proyecto de ley LGTBI» (23-09-2025): hito para bar-02
-- **Estado:** ya existe `barbon-ley-lgtbi-entre-los-primeros-proyectos-2019`: propuesta de hito, decide el usuario
+- **Estado:** hito añadido (22-12-2026) en `barbon-ley-lgtbi-entre-los-primeros-proyectos-2019`, con recorte de la pág. 13, y otro hito con la nota oficial del Principado del 02-03-2026 (la llegada del anteproyecto al Consejo de Gobierno está «muy cerquita ya»: en 2025 no se aprobó); pendiente de la revisión del usuario
 - **Antes:** DS XII, núm. 80, 23-09-2025, **pág. 13** (`https://agoranet.jgpa.es/documentos/Diarios/PDF/12J080.pdf`):
   «Para consolidar ese reconocimiento, desterrar la homofobia y la aversión a la diversidad, el Consejo de Gobierno
   aprobará, también este mismo año, el proyecto de ley LGTBI.»

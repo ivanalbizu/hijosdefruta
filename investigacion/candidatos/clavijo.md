@@ -22,19 +22,6 @@ habrán oído de nadie de este Gobierno que vamos a resolver el problema de la v
 coherente con lo que dijo el 11-06-2024 (DS 39, pág. 20: «seguro que no vamos a resolver el problema de la vivienda en
 estos cuatro años»); en los 119 diarios ningún miembro del Gobierno lo promete. Sin caso.
 
-### fc-02 · «Primer trimestre, cuota cero» para los nuevos autónomos (12-03-2024)
-- **Estado:** débil (propuesta de descarte)
-- **Origen:** debate sobre el estado de la nacionalidad de 2024
-- **Persona / tipo propuesto:** Fernando Clavijo / promesa incumplida
-- **Antes:** DS XI, núm. 26, 12-03-2024, réplicas a Franquis (PSOE), pág. 25: «la cuota cero de los autónomos va a estar
-  en el primer trimestre y va a aplicarse con carácter retroactivo desde el día 1 de enero»; pág. 29: «Primer trimestre,
-  cuota cero. Será a partir del 1 de enero y se pondrá en funcionamiento en el primer trimestre. Yo creo que ustedes son muy
-  exquisitos con los plazos que tienen que cumplir otros –que se van a cumplir, ya se lo digo de antemano–».
-- **Después:** Orden de 18-03-2024 de bases reguladoras (BOC núm. 59, 21-03-2024), dentro del primer trimestre; la
-  convocatoria de 2024 es de 18-04-2024 (extracto en el BOC núm. 95, 15-05-2024, según la búsqueda; sin abrir).
-- **Notas / veredicto:** las bases salieron en el primer trimestre y la ayuda se aplica desde enero; la convocatoria llegó
-  semanas después. No es una contradicción limpia.
-
 ### fc-03 · La actualización de la Ley del Suelo: «su remisión al Parlamento es uno de los objetivos prioritarios de este año» (11-03-2025)
 - **Estado:** débil (comprobar en 04-2027)
 - **Origen:** debate sobre el estado de la nacionalidad de 2025

@@ -116,6 +116,22 @@ async function caracteres(pagina) {
 	return { items, chars, texto: chars.map(c => c.ch).join('') };
 }
 
+const medidor = createCanvas(1, 1).getContext('2d');
+medidor.font = '100px "Liberation Serif", serif';
+
+/**
+ * Borde izquierdo de cada carácter de un elemento de texto (y su final), en fracción de su
+ * ancho. Se mide con una letra proporcional, como hace pdf.js para seleccionar texto, para no
+ * dar a una «i» el mismo ancho que a una «M» (el resalte se desplazaba en las líneas largas).
+ */
+function fracciones(str) {
+	const letras = [...str];
+	const total = medidor.measureText(str).width;
+	if (!total) return [...letras.keys(), letras.length].map(k => k / (letras.length || 1));
+	let prefijo = '';
+	return [0, ...letras.map(c => medidor.measureText((prefijo += c)).width / total)];
+}
+
 /** Rectángulos (en puntos PDF) que ocupa un tramo de caracteres. */
 function rectangulos({ items, chars }, inicio, fin) {
 	const porItem = new Map();
@@ -130,10 +146,10 @@ function rectangulos({ items, chars }, inicio, fin) {
 		const it = items[i];
 		const [, , c, d, e, f] = it.transform;
 		const alto = Math.hypot(c, d) || it.height || 10;
-		const largo = [...it.str].length || 1;
+		const borde = fracciones(it.str);
 		return {
-			x0: e + (it.width * desde) / largo,
-			x1: e + (it.width * (hasta + 1)) / largo,
+			x0: e + it.width * borde[desde],
+			x1: e + it.width * borde[hasta + 1],
 			y0: f - alto * 0.25,
 			y1: f + alto * 0.9,
 			base: f,
@@ -153,6 +169,35 @@ function unirPorLinea(rects) {
 	return lineas;
 }
 
+/**
+ * Límites horizontales de la columna de texto de lo que se muestra: crecen desde la zona con
+ * las líneas cercanas que se solapan con ella o quedan a menos de un espacio. En una página a
+ * dos columnas, la otra queda fuera del recorte y sus líneas, que pueden ir a otra altura (en
+ * los Diarios de Sesiones de Navarra, a media línea), no cortan la cita; con una sola columna,
+ * es todo su ancho.
+ */
+function columna(items, zona) {
+	const alto = Math.max(...zona.map(z => z.alto));
+	const arriba = Math.max(...zona.map(z => z.base)) + 3 * alto;
+	const abajo = Math.min(...zona.map(z => z.base)) - 3 * alto;
+	const cerca = items
+		.filter(i => i.transform[5] <= arriba && i.transform[5] >= abajo)
+		.map(i => [i.transform[4], i.transform[4] + i.width]);
+	const holgura = alto * 0.8; // más que un espacio entre palabras, menos que el hueco entre columnas
+	let x0 = Math.min(...zona.map(z => z.x0));
+	let x1 = Math.max(...zona.map(z => z.x1));
+	for (let crece = true; crece; ) {
+		crece = false;
+		for (const [a, b] of cerca) {
+			if (a <= x1 + holgura && b >= x0 - holgura && (a < x0 || b > x1)) {
+				[x0, x1] = [Math.min(x0, a), Math.max(x1, b)];
+				crece = true;
+			}
+		}
+	}
+	return { x0, x1 };
+}
+
 /** Busca todos los fragmentos; devuelve la primera página donde aparecen todos. */
 async function localizar(pdf, buscar, incluir) {
 	for (let n = 1; n <= pdf.numPages; n++) {
@@ -166,17 +211,20 @@ async function localizar(pdf, buscar, incluir) {
 		const resaltes = buscar.map(encontrar);
 		if (resaltes.some(r => !r)) continue;
 		const contexto = incluir.map(encontrar).filter(Boolean);
-		// Límites horizontales de la columna de texto de la página.
-		const xs = t.items.filter(i => i.str.trim()).flatMap(i => [i.transform[4], i.transform[4] + i.width]);
-		const lineas = t.items.filter(i => i.str.trim()).map(i => ({ base: i.transform[5], alto: Math.hypot(i.transform[2], i.transform[3]) || i.height || 10 }));
+		const conTexto = t.items.filter(i => i.str.trim());
+		const { x0: xMin, x1: xMax } = columna(conTexto, [...resaltes.flat(), ...contexto.flat()]);
+		// Solo las líneas de esa columna sirven para cortar entre líneas.
+		const lineas = conTexto
+			.filter(i => i.transform[4] < xMax && i.transform[4] + i.width > xMin)
+			.map(i => ({ base: i.transform[5], alto: Math.hypot(i.transform[2], i.transform[3]) || i.height || 10 }));
 		return {
 			n,
 			pagina,
 			resaltes: unirPorLinea(resaltes.flat()),
 			contexto: contexto.flat(),
 			lineas,
-			xMin: Math.min(...xs),
-			xMax: Math.max(...xs),
+			xMin,
+			xMax,
 		};
 	}
 	return null;

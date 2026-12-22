@@ -59,7 +59,7 @@ Vía «parlamentos autonómicos» del plan de mayo de 2027. En la XI hubo dos: 1
 publicados (`Plen11001`-`Plen11116`) se bajaron y pasaron a texto de nuevo para comprobar el «después».
 
 ### chv-07 · «La deuda que UPN dejó en el año 2019, situada en un 19 %» (2025) y «lo que nos dejó UPN de un 19 %» (2026)
-- **Estado:** prometedor (22-12-2026)
+- **Estado:** borrador (22-12-2026): `chivite-deuda-que-upn-dejo-en-2019-un-19-por-ciento` (falsedad; PSOE y María Chivite), pendiente de la revisión del usuario. Recortes de los DS 84 (pág. 4) y 112 (pág. 6); faltan sus copias en Web Archive (el guardado da 520: probar desde el navegador)
 - **Origen:** lectura del debate sobre el estado de la Comunidad de 2025
 - **Persona / tipo propuesto:** María Chivite / falsedad. Etiquetas: PSOE, María Chivite.
 - **Antes (la frase):** 13-11-2025 · DS del Parlamento de Navarra, XI, núm. 84, **pág. 4**

@@ -80,3 +80,9 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen10080.pdf
   - casos: chivite-proyecto-de-ley-foral-de-salud-antes-de-2025 (hito del 09-09-2021, fuente y recorte); 14-12-2026
   - el guardado con curl da 520 (14-12-2026) y no hay copias anteriores. SHA-256 del PDF descargado el 14-12-2026: c839ac79d1756a822dae3d56f62697d8806fecc72d955fc0c94904f22622886d.
+- [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11084.pdf
+  - casos: chivite-deuda-que-upn-dejo-en-2019-un-19-por-ciento (borrador; después: fuente y recorte); 22-12-2026
+  - el guardado con curl da 520 (22-12-2026) y la captura de ese día es un 403 del Parlamento (text/html). Probar desde el navegador. SHA-256 del PDF descargado el 22-12-2026: 60ad9c7f7a27eddb2fc7ea3c8e61b213c4b0bc9b601a395d22a170e2a8960264 (copia local en investigacion/material/chivite-deuda/).
+- [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11112.pdf
+  - casos: chivite-deuda-que-upn-dejo-en-2019-un-19-por-ciento (borrador; hito del 24-09-2026, fuente y recorte); 22-12-2026
+  - igual que el anterior: 520 al guardar y captura del 403 (22-12-2026). SHA-256 del PDF descargado el 22-12-2026: 09569c3525fb83ede8d722a33c990a01f602b5c61bbbac0beaee7aa9207a38dd (copia local en investigacion/material/chivite-deuda/).

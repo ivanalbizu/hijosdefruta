@@ -49,3 +49,16 @@ Candidatos cerrados de [clavijo.md](../clavijo.md), en el orden original. Se con
   Hacienda si se cita). La cita del «antes» tiene que ir entera, con la condición. Lo que falta: el proyecto de
   presupuestos de 2027 en el Boletín del Parlamento (para cerrar que no lo baja en la legislatura) y, opcional, el
   programa electoral de CC de 2023 con la medida (él mismo dice que la llevaban en el programa).
+
+### fc-02 · «Primer trimestre, cuota cero» para los nuevos autónomos (12-03-2024)
+- **Estado:** descartado (decisión del usuario, 22-12-2026): las bases salieron en el primer trimestre y la ayuda se aplica desde enero
+- **Origen:** debate sobre el estado de la nacionalidad de 2024
+- **Persona / tipo propuesto:** Fernando Clavijo / promesa incumplida
+- **Antes:** DS XI, núm. 26, 12-03-2024, réplicas a Franquis (PSOE), pág. 25: «la cuota cero de los autónomos va a estar
+  en el primer trimestre y va a aplicarse con carácter retroactivo desde el día 1 de enero»; pág. 29: «Primer trimestre,
+  cuota cero. Será a partir del 1 de enero y se pondrá en funcionamiento en el primer trimestre. Yo creo que ustedes son muy
+  exquisitos con los plazos que tienen que cumplir otros –que se van a cumplir, ya se lo digo de antemano–».
+- **Después:** Orden de 18-03-2024 de bases reguladoras (BOC núm. 59, 21-03-2024), dentro del primer trimestre; la
+  convocatoria de 2024 es de 18-04-2024 (extracto en el BOC núm. 95, 15-05-2024, según la búsqueda; sin abrir).
+- **Notas / veredicto:** las bases salieron en el primer trimestre y la ayuda se aplica desde enero; la convocatoria llegó
+  semanas después. No es una contradicción limpia.
