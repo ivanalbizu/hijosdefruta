@@ -118,3 +118,32 @@ publicados (`Plen11001`-`Plen11116`) se bajaron y pasaron a texto de nuevo para 
 - **Notas / veredicto:** «prevemos», «esperamos» y «está previsto que pueda» no son promesas firmes. Los de más fuerza: el
   plan del suicidio y el protocolo del Fuerte San Cristóbal (plazo de 2025). Del debate de 2026 (DS núm. 112): el plan de
   regadíos «antes de que finalice la legislatura» y la licitación del transporte de Estella en el primer trimestre de 2027.
+
+### chv-09 · «Actualizar la Ley Foral de Servicios Sociales» (investidura de 2023)
+- **Estado:** por investigar (23-12-2026)
+- **Origen:** investigación de bk-02 (Barkos y la ley foral de la dependencia)
+- **Persona / tipo propuesto:** María Chivite / promesa incumplida
+- **Antes:** 14-08-2023 · DS XI, núm. 2, **pág. 7** (`Plen11002.pdf`): «Las políticas sociales, los derechos sociales, seguirán
+  siendo un referente y queremos, de hecho, actualizar la Ley Foral de Servicios Sociales para adaptarla a las nuevas realidades y
+  retos que tenemos como sociedad.» En el mismo párrafo: «nos planteamos tener una ley del tercer sector […] además de hacer un
+  diagnóstico en torno a los recursos en materia de dependencia para llegar a una nueva ley».
+- **Después:** 26-03-2026 · la consejera de Derechos Sociales, Carmen Maeztu, a Javier Arza (EH Bildu), que le pregunta por el
+  cumplimiento de los compromisos normativos, DS XI, núm. 98, **pág. 55** (`Plen11098.pdf`, SHA-256
+  03ba421726d527b5dd28541f85bab0ca34be10ddbb519f69acb5e86186ba489c; sin copia en Web Archive, PDF en
+  `investigacion/material/barkos-dependencia/`): «No es que no consideremos necesario modificar la Ley de Servicios Sociales, como
+  estaba incluido en el acuerdo programático, sí que consideramos que hay que modificarla, pero entendemos que requiere de un
+  proceso previo de análisis sostenido, participativo. Porque la Ley de Servicios Sociales no incumbe solo a la Administración
+  Foral, sino a las entidades locales, y entendemos que, desde luego, no va a poder ser abordada en esta legislatura.» Y la cartera
+  de servicios sociales: «no tenemos previsto, aunque está recogido en el acuerdo programático, modificarla en este periodo
+  legislativo».
+- **Justificación del político:** la de la consejera (arriba) y «no se avanza solo en materia de servicios sociales, en este caso
+  promulgando leyes» (pág. 55). La cartera se modificó en 2022, en la legislatura anterior.
+- **Búsquedas (23-12-2026):** plenos de la XI: García Malo (UPN) reprocha el incumplimiento el 16-10-2025 (DS 80, págs. 49-50); según
+  Arza, la reforma estaba en el plan normativo de 2025 y no en el de 2026 (DS 98, pág. 54). El 25-09-2026, el PSN defiende una
+  propuesta de resolución (la núm. 6, aprobada por 30 a 17 y 3 abstenciones) que, según UPN, propone «actualizar la Ley Foral de
+  Servicios Sociales» (DS 113, págs. 15-23): seis meses después de descartarla su consejera.
+- **Falta:** el texto del acuerdo programático de 2023, el del plan normativo de 2025 y el de la propuesta de resolución núm. 6
+  (Boletín del Parlamento), y si Chivite ha dicho algo de esta ley después de 2023. En 04-2027, comprobar que no entró ningún
+  proyecto, tampoco el de dependencia (en los planes normativos de 2025 y 2026; sin proyecto a 17-12-2026).
+- **Notas / veredicto:** «queremos» y «nos planteamos» son flojos por sí solos; lo que da fuerza es que la consejera admite que era un
+  compromiso del acuerdo y que no se va a hacer. La de dependencia, más débil («para llegar a una nueva ley»).
