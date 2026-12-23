@@ -157,3 +157,6 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://participa.navarra.es/processes/servicios-sociales
   - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (hito de 08-2025, fuente, sin recorte); publicado el 23-12-2026
   - la copia del 20-09-2025 da 404 y el guardado con curl, 520 (23-12-2026). Los enlaces a sus PDF caducan en una semana: guardar la página y, el mismo día, los dos borradores. SHA-256: el de junio, a925cb8936c6effe601cdefba13255f375112d6f683aa12b1d5374fd640c2f52; el de agosto, c17932cad2e2e971782baee4d3b9950f29fee31313f9a1f5e84fc88d0f8f1b65 (copias locales en investigacion/material/chivite-servicios-sociales/pess/).
+- [ ] https://compromis.net/wp-content/uploads/2020/01/acord.pdf
+  - casos: sanchez-la-legislatura-de-la-financiacion-autonomica (hito del 03-01-2020, fuente y recorte); publicado el 23-12-2026
+  - sin copias (23-12-2026) y el guardado con curl da 520. Probar desde el navegador. SHA-256 del PDF descargado el 23-12-2026: 49fac52d543a7bb0f3597b3315d594f07d947847ac740fc5d558752c2b67a728 (copia local en investigacion/material/baldovi-financiacion/acord.pdf).

@@ -15,14 +15,6 @@ ProyectosDeLey (versión 21-11-2026).
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/bolanos.md](cerrados/bolanos.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
-### bol-05 · Subida salarial de los funcionarios de Justicia
-- **Estado:** débil
-- **Origen:** Vozpópuli, The Objective, El Debate (12-2023 a 04-2024, pistas)
-- **Persona / tipo propuesto:** Félix Bolaños / promesa incumplida
-- **Antes:** 21-12-2023 · comparecencia en la Comisión de Justicia: según los sindicatos, compromiso de «negociar» las retribuciones. DS pendiente.
-- **Después:** abril de 2024, acuerdo de 165 a 250 euros al mes solo en el «territorio Ministerio».
-- **Notas / veredicto:** se comprometió a negociar, y negoció y pactó una subida; el desacuerdo es sobre la cuantía y el ámbito. No es una contradicción limpia salvo que el DS contenga una promesa concreta (cuantía o «todos los funcionarios»).
-
 ### bol-08 · Pide al PP y a Junts no desacreditar a los jueces; después, «hay alguna instrucción que conocemos que no tiene ninguna garantía»
 - **Estado:** débil (decisión del usuario, 11-12-2026): la frase más clara («Objetivamente es muy anormal», 21-04-2026) solo se entiende con las razones que él mismo da en el turno (revocaciones de la Audiencia Provincial, denuncias ante el CGPJ, la exposición motivada que rechazó el Supremo), que resumen una causa abierta; citarla sin ellas omitiría su justificación. Sin esa frase, «hay alguna instrucción que conocemos que no tiene ninguna garantía» (23-06-2026) queda en una alusión. Se reabriría si la causa se cierra o con una frase suya que no dependa de ella
 - **Origen:** búsqueda en los Diarios de Sesiones de los plenos del Senado de la XV legislatura (DS_P_15_1 a 139, sus 291 turnos como ministro), tras publicar pat-09 (11-12-2026)

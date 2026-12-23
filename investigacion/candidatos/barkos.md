@@ -24,12 +24,41 @@ Estado; tráfico llegó en 2023, ver chv-02); el tramo Campanas-Castejón, «en 
 (pág. 15, condicionado); Yesa, A-15 y Belate (sin plazo).
 
 ### bk-03 · El Instituto Navarro de Calidad y Evaluación del Sistema Educativo (investidura de 2015)
-- **Estado:** débil (22-12-2026)
-- **Antes:** DS IX, núm. 2, pág. 10: «Por ello, crearemos el Instituto Navarro de Calidad y Evaluación del Sistema
-  Educativo, porque en Navarra debemos y podemos ser vanguardia europea en modelos educativos.»
-- **Después:** ninguna mención en los plenos de 2015-2019.
-- **Falta:** los decretos forales de estructura del Departamento de Educación (BON) para saber si se creó con otro nombre o
-  forma (un servicio, una sección).
+- **Estado:** prometedor, en reserva (decisión del usuario, 23-12-2026): no se pasa a borrador de momento, por ser de interés menor
+- **Persona / tipo propuesto:** Uxue Barkos / promesa incumplida (mismo modelo que bk-01 y bk-02)
+- **Antes:** 20-07-2015 · investidura, DS IX, núm. 2, pág. 10: «Por ello, crearemos el Instituto Navarro de Calidad y
+  Evaluación del Sistema Educativo, porque en Navarra debemos y podemos ser vanguardia europea en modelos educativos.»
+  (SHA-256 8925af917208b5767770f604ebccd147786586501bf058ca00efe4f1de404eff; copias desde 20200916062858).
+  Refuerzo: acuerdo programático del 17-07-2015, pág. 18, punto 30: «Crear el Instituto Navarro de Calidad y Evaluación del
+  sistema educativo que funcionará como elemento dinamizador para la mejora de la calidad de la enseñanza.»
+  (`material/barkos-dependencia/acuerdo-programatico-2015-07-17.pdf`, SHA-256
+  a711de02db93d701bf1a28a3e9d0972db45d22f18063edbdc6a7457396ae0a7b).
+- **Después:** las dos estructuras del Departamento de Educación que firmó Barkos no tienen instituto:
+  - Decreto Foral 136/2015, de 28 de agosto (BON 170, 31-08-2015, <https://bon.navarra.es/es/anuncio/-/texto/2015/170/3>;
+    copias 20220617112338 y 20250123014358): «Servicio de Evaluación, Calidad, Formación y Convivencia», con una
+    «Sección de Evaluación y Calidad».
+  - Decreto Foral 5/2017, de 11 de enero (BON 24, 03-02-2017, <https://bon.navarra.es/es/anuncio/-/texto/2017/24/1>;
+    copias 20220617112320 y 20220617112328): deroga el anterior; el servicio «cambia su denominación» a «Servicio de
+    Evaluación, Calidad, Formación, Igualdad y Convivencia».
+  - Decreto Foral 267/2019, de 30 de octubre, ya con Chivite (BON 220, 07-11-2019,
+    <https://bon.navarra.es/es/anuncio/-/texto/2019/220/8>; copia 20230826195252): deroga el 5/2017; tampoco hay instituto (la
+    evaluación, en una sección de la Inspección Educativa).
+- **Balance que hizo su Gobierno:** 18-10-2018, Barkos a Esparza (UPN), DS IX, núm. 124, pág. 66: «Incumplimientos en el
+  acuerdo programático. No, incumplimientos no. El acuerdo programático tiene desarrollo más que suficiente, probablemente
+  para otra legislatura.» (<https://www.parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen9124.pdf>, SHA-256
+  51d27086dc112b6d274a8dc988734f9c502575f8c23139f39f23e831a6dd78e4; copia 20230316054545). 21-03-2019, la consejera de
+  Educación, Solana, DS IX, núm. 144, pág. 38: «este Gobierno ha conseguido cumplir con más del 90 por ciento de los
+  compromisos adquiridos en el acuerdo programático» (`Plen9144.pdf`, SHA-256
+  19af3abec95d23b2805afc7df8e127af865145ccf5ff45da674ff2db5066d1de; copias 20220706063715 y 20240426223726).
+- **Justificación del político:** no se ha encontrado ninguna sobre el instituto.
+- **Búsquedas (23-12-2026):** los 145 plenos de la IX (el instituto solo sale en la investidura); 88 actas de la Comisión de
+  Educación (`EDUC9001`-`EDUC9088`, hasta el 20-03-2019; textos en `material/navarra-comisiones-ix/educ/`), ninguna mención;
+  pleno del 22-09-2016 (DS IX, núm. 42, págs. 9 y 11), interpelación de Catalán (UPN) sobre la evaluación del sistema
+  educativo: el consejero Mendoza habla de «la coordinación de la Sección de Evaluación y Calidad» y no del instituto;
+  preacuerdo de 2019 y programa de Geroa Bai de 2023, no lo repiten; lexnavarra, nada. PDF en `material/barkos-instituto/`.
+- **Notas / veredicto:** promesa sin plazo, pero de una legislatura cerrada y con el decreto como prueba. En contra: es un
+  asunto administrativo, de interés menor, y las funciones sí existían en un servicio. No se han mirado una a una las
+  modificaciones de los decretos entre 2017 y 2019; el de 2019 deroga el 5/2017 sin citar ningún instituto.
 
 ### bk-04 · Una ley integral de movilidad sostenible y transporte (investidura de 2015)
 - **Estado:** débil (22-12-2026)

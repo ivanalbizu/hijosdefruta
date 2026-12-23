@@ -79,3 +79,26 @@ Candidatos cerrados de [bolanos.md](../bolanos.md), en el orden original. Se con
 - **Rueda de prensa del 05-05-2026 (21-11-2026):** no está en el canal de La Moncloa en YouTube ni hay transcripción en PDF. Localizada en una copia de Hermes TV (https://www.youtube.com/watch?v=y1cN1RXsqLQ&t=3580s, 59:40–1:01:06, whisper sobre el audio; pendiente de confirmar por el usuario): «no incluye la ley de secretos oficiales porque ya está aprobada por el Gobierno. Está en tramitación parlamentaria y es una de las leyes que tenemos voluntad de impulsar en los próximos meses. […] tenemos que convertir eso en un acuerdo donde seamos capaces de aprobar la democrática ley de información clasificada». A otra pregunta (rebajar plazos), unos minutos después: «esta es una ley que debiera salir aprobada en el Parlamento». Es «voluntad de impulsar», no compromiso de aprobación con plazo: no refuerza el caso.
 - **Rueda de prensa del 03-03-2026:** en el canal de La Moncloa (https://www.youtube.com/watch?v=W_1GzJt05uI), sin subtítulos ni transcripción en PDF; no se llegó a transcribir (el usuario lo dejó al ver la del 05-05).
 - **Notas / veredicto:** descartado por el usuario (21-11-2026): lo que prometió en firme en el Senado (aprobar y remitir el proyecto) se cumplió; la frase de la legislatura es una valoración («yo creo […] será la oportunidad») y la del 05-05-2026 es «voluntad de impulsar», sin compromiso de aprobación con plazo. Se reabriría con una frase suya en fuente primaria que comprometa la aprobación final en la legislatura. Ya hay un caso de Morant sobre esta ley (gem-30, desclasificación a los 45 años); si se publica, enlazarlos. No encaja como hito de bol-01 (allí son las reformas de la justicia: LECrim y carreras judicial y fiscal).
+
+### bol-05 · Subida salarial de los funcionarios de Justicia
+- **Estado:** descartado por el usuario (23-12-2026). Antes: débil
+- **Origen:** Vozpópuli, The Objective, El Debate (12-2023 a 04-2024, pistas)
+- **Persona / tipo propuesto:** Félix Bolaños / promesa incumplida
+- **Antes:** 21-12-2023 · comparecencia en la Comisión de Justicia, DSCD-15-CO-31. Pág. 7: «Vamos a retomar las conversaciones
+  para tratar las reivindicaciones salariales de los cuerpos generales y especiales de la Administración de Justicia» […]
+  «intentar conseguir que los cuerpos generales y especiales de la Administración tengan un acuerdo que sea razonable y
+  adecuado a sus reivindicaciones». Pág. 33: «también vamos a resolver ese conflicto que afecta a los cuerpos generales y
+  especiales de la Administración General del Estado» [sic]. (SHA-256
+  79804c37ef839c6e19d5b681172dd559533ada82008edf350e6de0e35ec5d4e7, 63 págs.; copias 20250122093442, 20240112162844 y
+  20240616205050.)
+- **Después:** 11-04-2024 · acuerdo con CSIF y UGT. La nota de La Moncloa dice que «pone fin a un conflicto que llevaba tiempo
+  bloqueado» (redacción de la nota, no cita suya)
+  (<https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/presidencia-justicia-relaciones-cortes/paginas/2024/110424-bolanos-acuerdo-sindicatos-justicia.aspx>).
+  BOE-A-2024-8589 (29-04-2024): el acuerdo es para el «personal de la Administración de Justicia no transferido» (SHA-256
+  3d008ac297243af5a1da136e98e1992216f0d39f689c99d6a1558210248bab67). Según la prensa, unos 12 000 de 45 000; STAJ, CCOO y CIG no
+  firmaron.
+- **Búsquedas (23-12-2026):** el DS de la comparecencia, los tramos salariales; BOE; La Moncloa (mjusticia.gob.es daba error);
+  los plenos del Senado de la XV (`material/senado-plenos-xv/`): ninguna frase suya que dé el conflicto por cerrado.
+- **Notas / veredicto:** el DS no contiene ninguna cuantía ni «todos los funcionarios», que era lo que faltaba por mirar. Prometió
+  negociar y resolver, y pactó una subida con dos sindicatos en menos de cuatro meses; el desacuerdo es sobre la cuantía y el
+  ámbito. Solo se reabriría con una frase literal suya que dé el conflicto por cerrado para todos los funcionarios.
