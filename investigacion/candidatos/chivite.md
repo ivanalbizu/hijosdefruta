@@ -59,7 +59,14 @@ Vía «parlamentos autonómicos» del plan de mayo de 2027. En la XI hubo dos: 1
 publicados (`Plen11001`-`Plen11116`) se bajaron y pasaron a texto de nuevo para comprobar el «después».
 
 ### chv-07 · «La deuda que UPN dejó en el año 2019, situada en un 19 %» (2025) y «lo que nos dejó UPN de un 19 %» (2026)
-- **Estado:** borrador (22-12-2026): `chivite-deuda-que-upn-dejo-en-2019-un-19-por-ciento` (falsedad; PSOE y María Chivite), pendiente de la revisión del usuario. Recortes de los DS 84 (pág. 4) y 112 (pág. 6); faltan sus copias en Web Archive (el guardado da 520: probar desde el navegador)
+- **Estado:** borrador, **no publicar tal cual** (23-12-2026): `chivite-deuda-que-upn-dejo-en-2019-un-19-por-ciento` (falsedad; PSOE y
+  María Chivite). El usuario pidió publicar los borradores el 23-12-2026 y este se retuvo al repasarlo: el título y el «antes» dicen
+  que UPN dejó la deuda en el 18,1 %, que es el dato del cierre de 2015, cinco meses después del relevo (22-07-2015). El último dato
+  con UPN, **junio de 2015, es el 20,0 % del PIB** (3586 millones), y el de septiembre, el 19,4 %. Así que «lo que nos dejó UPN de un
+  19 %» (2026) es defendible, y en la frase de 2025 solo está mal el año (en 2019, 15,6 % y Gobierno de Barkos). Recomendado:
+  descartarlo (criterio «Los datos oficiales respaldan la frase o no la desmienten»). Alternativa: rehacerlo solo sobre el año, con
+  otro título, y con el tercer trimestre de 2026 en la tabla (8,9 % y 2581 millones, ya publicado). Decide el usuario.
+  Recortes de los DS 84 (pág. 4) y 112 (pág. 6); faltan sus copias en Web Archive (el guardado da 520: probar desde el navegador)
 - **Origen:** lectura del debate sobre el estado de la Comunidad de 2025
 - **Persona / tipo propuesto:** María Chivite / falsedad. Etiquetas: PSOE, María Chivite.
 - **Antes (la frase):** 13-11-2025 · DS del Parlamento de Navarra, XI, núm. 84, **pág. 4**
@@ -87,8 +94,13 @@ publicados (`Plen11001`-`Plen11116`) se bajaron y pasaron a texto de nuevo para 
 - **Justificación del político:** no la hay. Lecturas posibles: el 18,1 % de 2015 redondeado al alza y con el año
   cambiado, o el 18,9 % de 2020, que es de su propio Gobierno.
 - **Búsquedas:** los 111 plenos de la XI en texto: la cifra solo sale en esos dos discursos y nadie se la corrige en el
-  debate. Versiones antiguas de la tabla 13.10 en Web Archive (2016-2017, base anterior del PIB): Navarra, en torno al
-  18 % en 2013-2015, nunca el 19 %. Prensa (Noticias de Navarra): la deuda «alcanzó su porcentaje más alto en 2015, cuando
+  debate. Versiones antiguas de la tabla 13.10 en Web Archive (2015-2017, base anterior del PIB): Navarra, en torno al
+  18 % al cierre de 2013, 2014 y 2015. **Corrección (23-12-2026):** aquí ponía «nunca el 19 %», y no es verdad por trimestres.
+  Serie completa del Banco de España (`https://www.bde.es/webbe/es/estadisticas/compartido/datos/csv/be1310.csv`, columna de Navarra):
+  19,1 en 09-2013; 20,5, 19,3 y 19,0 en 03, 06 y 09-2014; 18,5 en 03-2015; **20,0 en 06-2015**; 19,4 en 09-2015; 18,1 en 12-2015;
+  20,3 en 06-2016. La tabla que se publicaba entonces decía lo mismo: 20,0 en el segundo trimestre de 2015
+  (<https://web.archive.org/web/20151004203223/http://www.bde.es/webbde/es/estadis/infoest/a1310.pdf>) y 19,3 en el tercero
+  (copia 20151228142312). Prensa (Noticias de Navarra): la deuda «alcanzó su porcentaje más alto en 2015, cuando
   superó el 18%». Sin comprobar: la ratio de la Cámara de Comptos en la fiscalización de la Cuenta General de 2015.
 - **Notas / veredicto:** prometedor como falsedad con cifra (criterio «Falsedad con cifra»: el último dato publicado antes
   de cada frase es el de las versiones del 14-11-2025 y del 12-03-2026). En la frase de 2025, dos errores: en 2019 no

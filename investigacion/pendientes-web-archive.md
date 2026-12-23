@@ -87,29 +87,29 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
   - casos: chivite-deuda-que-upn-dejo-en-2019-un-19-por-ciento (borrador; hito del 24-09-2026, fuente y recorte); 22-12-2026
   - igual que el anterior: 520 al guardar y captura del 403 (22-12-2026). SHA-256 del PDF descargado el 22-12-2026: 09569c3525fb83ede8d722a33c990a01f602b5c61bbbac0beaee7aa9207a38dd (copia local en investigacion/material/chivite-deuda/).
 - [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen9047.pdf
-  - casos: barkos-renta-basica-en-los-seis-primeros-meses (borrador; después: fuente y recorte); 22-12-2026
+  - casos: barkos-renta-basica-en-los-seis-primeros-meses (después: fuente y recorte); publicado el 23-12-2026
   - sin copias; el Parlamento da 403 al rastreador de Web Archive (22-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 22-12-2026: 5b02cb441950243ec9d787c4134b4ab87be07fd521b8a2a00db860cc556d93c5 (copia local en investigacion/material/barkos-renta/).
 - [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/diario-sesiones-Plen9010.pdf
-  - casos: barkos-renta-basica-en-los-seis-primeros-meses (borrador; hito del 26-11-2015, fuente y recorte); 22-12-2026
+  - casos: barkos-renta-basica-en-los-seis-primeros-meses (hito del 26-11-2015, fuente y recorte); publicado el 23-12-2026
   - igual que el anterior. SHA-256 del PDF descargado el 22-12-2026: ac27d78300001f0f3d4270385aee78cfdcf027bc22d2e6f744b75e3c92ea3e0a (copia local en investigacion/material/barkos-renta/).
 - [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen9039.pdf
-  - casos: barkos-renta-basica-en-los-seis-primeros-meses (borrador; hito del 23-06-2016, fuente y recorte); 22-12-2026
+  - casos: barkos-renta-basica-en-los-seis-primeros-meses (hito del 23-06-2016, fuente y recorte); publicado el 23-12-2026
   - igual que el anterior. SHA-256 del PDF descargado el 22-12-2026: 78461d7c8db8899c2abfd59c1a17713366427059da341396940039c918542722 (copia local en investigacion/material/barkos-renta/).
 - [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/diario-sesiones-DERE9001.pdf
-  - casos: barkos-ley-de-dependencia-a-lo-largo-de-la-legislatura (borrador; hito del 16-09-2015, fuente y recorte); 23-12-2026
+  - casos: barkos-ley-de-dependencia-a-lo-largo-de-la-legislatura (hito del 16-09-2015, fuente y recorte); publicado el 23-12-2026
   - sin copias (23-12-2026). Probado con el DERE9021: el guardado con curl da 520 y la captura de ese día es un 403 del Parlamento (text/html). Probar desde el navegador. SHA-256 del PDF descargado el 23-12-2026: 68efdedb4bd3b4010b91487c0f4ab8b1be528ac63af47ccc4c8e9993c47b33ae (copia local en investigacion/material/barkos-dependencia/diario-sesiones-DERE9001.pdf).
 - [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/DERE9021.pdf
-  - casos: barkos-ley-de-dependencia-a-lo-largo-de-la-legislatura (borrador; hito del 20-12-2016, fuente y recorte); 23-12-2026
+  - casos: barkos-ley-de-dependencia-a-lo-largo-de-la-legislatura (hito del 20-12-2016, fuente y recorte); publicado el 23-12-2026
   - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: f54eebbfe1a277a2f16583303fb16f6bef33dbb1a7e4345a85644f2c88beee2f (copia local en investigacion/material/barkos-dependencia/DERE9021.pdf).
 - [ ] https://parlamentodenavarra.es/sites/default/files/contenido-estatico-archivos/Geroa%20Bai.pdf
-  - casos: barkos-ley-de-dependencia-a-lo-largo-de-la-legislatura (borrador; hito de 2023, fuente y recorte: el programa de Geroa Bai); 23-12-2026
+  - casos: barkos-ley-de-dependencia-a-lo-largo-de-la-legislatura (hito de 2023, fuente y recorte: el programa de Geroa Bai); publicado el 23-12-2026
   - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: 657bc28a5cbfe64edc3cefc344b19d338bdd758fcdc5051d1c8d9e877c5007cc (copia local en investigacion/material/barkos-dependencia/gb-programa2023.pdf).
 - [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11103.pdf
-  - casos: barkos-ley-de-dependencia-a-lo-largo-de-la-legislatura (borrador; hito del 14-05-2026, fuente y recorte); 23-12-2026
+  - casos: barkos-ley-de-dependencia-a-lo-largo-de-la-legislatura (hito del 14-05-2026, fuente y recorte); publicado el 23-12-2026
   - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: a8e5512973a1479315c5b4cca63ab15fcffa0c8d2fa1feea52daaa603c200873 (copia local en investigacion/material/barkos-dependencia/Plen11103.pdf).
 - [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/DERE9072.pdf
-  - casos: barkos-ley-de-dependencia-a-lo-largo-de-la-legislatura (borrador; enlace del cuerpo: García Malo, 26-03-2019); 23-12-2026
+  - casos: barkos-ley-de-dependencia-a-lo-largo-de-la-legislatura (enlace del cuerpo: García Malo, 26-03-2019); publicado el 23-12-2026
   - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: a7b91ae825f9b0e1cbac16dbe857c313f2ca1cc3aa57af148bb91dfae8b83099 (copia local en investigacion/material/barkos-dependencia/DERE9072.pdf).
 - [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/DERE11057.pdf
-  - casos: barkos-ley-de-dependencia-a-lo-largo-de-la-legislatura (borrador; enlace del cuerpo: Maeztu, 20-10-2026); 23-12-2026
+  - casos: barkos-ley-de-dependencia-a-lo-largo-de-la-legislatura (enlace del cuerpo: Maeztu, 20-10-2026); publicado el 23-12-2026
   - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: b5697c9c5bd125a5265fdf6a47b3f2a601b21a2e27b3d1478602846f60a88aa5 (copia local en investigacion/material/barkos-dependencia/DERE11057.pdf).
