@@ -107,3 +107,9 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/DERE11057.pdf
   - casos: barkos-ley-de-dependencia-a-lo-largo-de-la-legislatura (enlace del cuerpo: Maeztu, 20-10-2026); publicado el 23-12-2026
   - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: b5697c9c5bd125a5265fdf6a47b3f2a601b21a2e27b3d1478602846f60a88aa5 (copia local en investigacion/material/barkos-dependencia/DERE11057.pdf).
+- [ ] https://artxiboa.eitb.eus/es/contenido/m/la-entrevista-de-boulevard-jauregi-sobre-talgo-ya-se-pueden-cerrar-acuerdos-de-financiacion-con-los-bancos-202507301000
+  - casos: jauregi-sede-social-hay-que-desmitificar (antes); publicado el 23-12-2026
+  - el guardado con curl da 520 y el navegador, 429 (23-12-2026). Guardar también el audio: https://cdn.primeran.eus/media/audios/18lufs_Radio%20Euskadi_4002539_9258920_Jauregi%20sob_-2025-07-30-07-57-39.mp3. SHA-256 del mp3: a6adcdc3e0648aa0632377b707bb6c035b82110de5ac36f39ba4d292c13e744d (copia local en investigacion/material/jauregi-azkoyen/20250730-radio-euskadi-talgo-entrevista.mp3).
+- [ ] https://artxiboa.eitb.eus/es/contenido/m/la-entrevista-de-boulevard-mikel-jauregi-tenemos-que-seguir-buscando-alternativas-para-tener-un-proyecto-industrial-a-futuro-en-amurrio-202612231152
+  - casos: jauregi-sede-social-hay-que-desmitificar (después); publicado el 23-12-2026
+  - igual que el anterior. Audio: https://cdn.primeran.eus/media/audios/18lufs_Radio%20Euskadi_4002822_13015947_La%20entrevi_-2026-12-23-08-31-51.mp3. SHA-256 del mp3: c4d9b60b1a42445518e783ab55f0ec75de019d948f93aa1d63ebbf633e04d06b (copia local en investigacion/material/jauregi-azkoyen/20261223-radio-euskadi-entrevista.mp3).
