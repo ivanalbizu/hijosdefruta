@@ -1,0 +1,42 @@
+# Clip de X para /casos/puente-seguir-adelante-dimision-urda/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper y energía del audio, 22-12-2026).
+# La cita del caso une dos trozos de la misma respuesta con […]: van como dos tramos «antes».
+tramos:
+  - hito: antes
+    desde: 2501.6
+    hasta: 2510.1
+    congelar: 1.5
+    lugar: Rueda de prensa sobre el accidente de Urda
+    credito: Canal del Ministerio de Transportes en YouTube
+    nota: 'Dos días después del accidente de Urda (28 de octubre), le preguntan por su dimisión.'
+    subtitulos:
+      - { t: 0.2, texto: 'lo fácil para mí es salir,' }
+      - { t: 3.1, texto: 'pero ni es eso lo que va con mi carácter,' }
+      - { t: 5.6, texto: 'ni tampoco es lo que el presidente del Gobierno me ha pedido' }
+  - hito: antes
+    desde: 2531.1
+    hasta: 2538.8
+    congelar: 1.5
+    lugar: Rueda de prensa sobre el accidente de Urda
+    credito: Canal del Ministerio de Transportes en YouTube
+    nota: 'Antes dice que se iría si perjudicara al proyecto o si quien lo nombró lo prefiriera.'
+    subtitulos:
+      - { t: 0.25, texto: 'No creo que se dé el caso' }
+      - { t: 1.6, texto: 'y, por tanto, voy a seguir adelante', destacado: true }
+      - { t: 4.4, texto: 'tratando de cumplir con mi deber', destacado: true }
+  - hito: despues
+    documento: true
+    duracion: 13
+    zona: [170, 990]
+    lugar: Diputación Permanente del Congreso
+    credito: Diario de Sesiones del Congreso, núm. 212, pág. 54
+    nota: 'Anuncia su dimisión. La hizo pública, dijo, tras «realizar las primeras pesquisas» y adoptar las primeras medidas.'
+    subtitulos:
+      - { t: 0.4, texto: 'la decisión sobre mi futuro la tomé', destacado: true }
+      - { t: 2.9, texto: 'en los primeros minutos', destacado: true }
+      - { t: 5.0, texto: 'en los que se produjo la tragedia,', destacado: true }
+      - { t: 7.4, texto: 'en cuanto tuve conocimiento de ella,' }
+      - { t: 9.8, texto: 'según me dirigía al centro H24 de ADIF.' }
+portada:
+  antes: 'voy a seguir adelante tratando de cumplir con mi deber'
+  despues: 'la decisión sobre mi futuro la tomé en los primeros minutos en los que se produjo la tragedia'
