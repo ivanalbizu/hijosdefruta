@@ -180,37 +180,72 @@ publicados (`Plen11001`-`Plen11116`) se bajaron y pasaron a texto de nuevo para 
   24-09-2026; es una nota, no una cita suya.
 
 ### chv-11 · La opa de Azkoyen: del «máximo respeto» a comprar el 10,7 % (Irujo, Remírez, Arasti)
-- **Estado:** por investigar (23-12-2026), con la primera comprobación hecha: falsedad, no; posible cambio de postura
+- **Estado:** débil (23-12-2026): no aparece ninguna frase que descarte entrar en el capital, y ocho días antes del pleno Irujo anunció por
+  escrito «medidas […] en el momento oportuno». Volver a mirar a mediados de enero de 2027 («Qué lo reabriría»)
 - **Origen:** búsqueda del INI en los plenos, para chv-10
 - **Persona / tipo propuesto:** Mikel Irujo (Geroa Bai), consejero de Industria, o Javier Remírez (PSN), portavoz del Gobierno / cambio
   de postura
 - **Antes:**
-  - 08-10-2026 · DS XI, núm. 115, **pág. 65** (https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11115.pdf), Irujo
-    a Ana María Elizalde (UPN), sobre la opa de Ohmnia: «debemos expresar nuestro máximo respeto por ser una operación que se
-    desarrolla en el ámbito del mercado de capitales» y «ni el Gobierno de Navarra ni Sodena ni el Instituto Navarro de Inversiones
-    han intervenido de manera alguna».
-  - 26-08-2026 · Remírez, tras la sesión de Gobierno: respeto a una operación que sitúa en el ámbito privado, y ya entonces pide que
-    no afecte a los centros de decisión ni al empleo (solo prensa, en inglés:
-    [democrata.es](https://www.democrata.es/en/economy/navarra-expects-that-the-entry-of-new-shareholders-in-azkoyen-will-not-affect-its-investments/)).
-- **Después:**
-  - El INI, sin posición previa, compra el 5,100 % el **19-11-2026** (CNMV, registro 2026146726, 20-11-2026, SHA-256
-    889114b9b83773e5944fe0b0edb39b8e5eadfeb8dde5055cda6912b19a6a2529; presentada de nuevo por la CPEN el 23-11, 2026147511) y llega al
-    10,744 % el **04-12-2026** (registro 2026152899, 09-12-2026, SHA-256
-    4307b8eba249aa72a59fec201e8e94367e2e03ae732c786c44120f985523bd14). Listado:
-    https://www.cnmv.es/portal/Consultas/DerechosVoto/PS_AC_INI.aspx?nif=A-31065618; PDF en `investigacion/material/azkoyen-opa/`.
+  - 30-09-2026 · Irujo, respuesta escrita a Javier García Jiménez (PPN) sobre la continuidad de Azkoyen (PES-00222), BOPN XI, núm. 104,
+    11-11-2026, **pág. 23** (https://parlamentodenavarra.es/sites/default/files/boletines/B2026104.pdf, SHA-256
+    8a502f39af558beda2023898276c27b33ddfdf52583e62bf5f395802b5ab713d; Web Archive da 520): «no se ha asumido ningún compromiso concreto. No
+    obstante, es compromiso del Gobierno de Navarra la adopción de las medidas que correspondan en el momento oportuno con el fin de
+    garantizar la continuidad industrial el empleo de calidad, la inversión en innovación y los órganos de decisión». **Va contra el caso.**
+  - 08-10-2026 · DS XI, núm. 115, **pág. 65** (https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11115.pdf, SHA-256
+    580fd5229d32e05a7043fa7736bb310b32882910ab60413568eb4bcb87d96863), Irujo a Ana María Elizalde (UPN), sobre la opa de Ohmnia: «para la
+    que **en este momento** debemos expresar nuestro máximo respeto por ser una operación que se desarrolla en el ámbito del mercado de
+    capitales» y «ni el Gobierno de Navarra ni Sodena ni el Instituto Navarro de Inversiones han intervenido de manera alguna». En el mismo
+    turno lamenta que falte «un inversor local con músculo suficiente para poder abordar situaciones como esta».
+  - Solo prensa: 29-07-2026, Remírez, «toda la prudencia del mundo», e Irujo, «hay que ser especialmente cuidadoso»
+    ([Noticias de Navarra](https://www.noticiasdenavarra.com/economia/2026/07/29/gobierno-navarra-pide-prudencia-opa-11387568.html));
+    26-08-2026, Remírez, respeto, pero que no afecte a los centros de decisión ni al empleo
+    ([Crónica Vasca](https://cronicavasca.elespanol.com/empresas/20260826/navarra-respeta-opa-jainaga-azkoyen-mantener-inversion/1003742789465_0.html)).
+- **Después** (CNMV, https://www.cnmv.es/portal/Consultas/DerechosVoto/PS_AC_INI.aspx?nif=A-31065618; PDF en
+  `investigacion/material/azkoyen-opa/`):
+  - **Primero compró Cenit**, no el INI: Compañía de Empresas Navarras de Inversión Territorial, S.L., de la que son socios el INI, Caja
+    Rural de Navarra y Fundación Caja Navarra, y que declara no estar controlada por nadie. 1,045 % el **27-10-2026**, sin posición previa
+    (registro 2026138411, escaneado, SHA-256 d5bcbec6ba1a7630186b05ab7943875ba43c51d5314d3b0209ca22e30b434905), 5,208 % el 19-11-2026
+    (2026146680, SHA-256 c404318905dfd8ccd8f8dc1fbfff88468efcae607b03fb9bfba220ba7f73d6a4) y 7,677 % el 09-12-2026 (2026153444, SHA-256
+    792f59631f96fa180b5552b7d7ee821b12c30e5512f4ce41fb69b07cca247cad).
+  - El INI, sin posición previa, 5,100 % el **19-11-2026** (registro 2026146726, SHA-256
+    889114b9b83773e5944fe0b0edb39b8e5eadfeb8dde5055cda6912b19a6a2529; presentada de nuevo por la CPEN el 23-11, 2026147511) y 10,744 % el
+    **04-12-2026** (registro 2026152899, SHA-256 4307b8eba249aa72a59fec201e8e94367e2e03ae732c786c44120f985523bd14). Con Cenit, el 18,421 %.
   - Notas del INI: [20-11-2026](https://www.ininavarra.es/el-ini-adquiere-una-participacion-del-51-en-grupo-azkoyen/) y
     [09-12-2026](https://www.ininavarra.es/el-ini-incrementa-su-participacion-en-el-grupo-azkoyen-alcanzando-ya-un-1074-de-su-accionariado/): «aspira a
-    consolidarse como accionista de referencia».
+    consolidarse como accionista de referencia». Hablan de arraigo y relevancia estratégica; no citan la opa ni la sede.
+  - 14-12-2026, Federico Conchillo, consejero dominical de Azkoyen (OIR 44056). El 22-12-2026 Ohmnia comunica el 59,634 %.
   - Solo prensa: Arasti, «ganar posiciones dentro de la sociedad para que tengamos algo que decir sobre las decisiones»
     ([ondavasca.com, 26-11-2026](https://www.ondavasca.com/nafarroa-se-opone-al-cambio-de-sede-de-azkoyen-a-euskadi/)); Remírez,
     «tener presencia en el Consejo de Administración y condicionar las decisiones»
     ([democrata.es, 11-12-2026](https://www.democrata.es/economia/el-gobierno-de-navarra-pide-a-los-accionistas-de-azkoyen-mantener-su-centro-de-decision-en-la-region)).
-    El 22-12-2026, Ohmnia comunica el 59,634 % (CNMV).
-- **Justificación del político:** Ohmnia quiere llevar la sede social de Peralta a Bizkaia (prensa, 26-11-2026).
-- **Falta:** (1) si alguno descartó entrar en el capital antes del 19-11-2026: ruedas de prensa del Gobierno, comisiones y la respuesta
-  escrita que cita Irujo («la PEI572»); (2) cuándo se supo lo de la sede, antes o después de la primera compra (folleto de la opa y
-  comunicados en la CNMV); (3) qué dijo de la sede el Gobierno Vasco (PNV y PSE), que participa en la opa con el fondo Finkatuz.
-- **Búsquedas (23-12-2026):** CNMV; plenos 100-117 de la XI (Azkoyen, solo en el 112, por la oposición, y en el 115); una búsqueda en la web. Ojo: la
-  frase de Arasti que empieza «No vamos a entrar en» acaba «la legitimidad de una OPA»; no habla de comprar.
-- **Notas / veredicto:** «han intervenido» habla del pasado y el INI compró después: no es falso. Respetar una opa y comprar acciones
-  no se excluyen: sin una frase que descarte la entrada, es débil.
+- **Justificación del político:** el arraigo y, desde el 26-11-2026, el traslado de la sede a Bizkaia. **La sede no explica las primeras
+  compras**, porque se supo después:
+  - No está en el anuncio previo (24-07-2026, IP 3303, SHA-256 5e0e23ac311e1516dceab670de29a62a3a90976b4c10138592415605aa4aae95), ni en la
+    comunicación de Azkoyen (28-07, OIR 42131), ni en la solicitud (24-08, OIR 42504).
+  - Está en el folleto, autorizado el **25-11-2026** (OIR 43834), **pág. 100 del PDF**: «Los socios de Ohmnia han acordado […] modificar los
+    estatutos sociales de Azkoyen en el marco de la Fusión Inversa para que el domicilio social y la sede efectiva de Azkoyen estén
+    ubicados en Bizkaia», antes del 31-12-2027 (pág. 53)
+    (https://www.cnmv.es/webservices/verdocumento/ver?e=W7TsTjydCztGRGcmOK6%2f5E%2bGdzDW%2br8xdxvYJ6h7QbouVaha1OXoqrOfTTgx%2bSwV, SHA-256
+    29fea8112ad7e542ac45fe8891f761c3eef21c46408ee96a94e21cbfeb05a56b, [copia](https://web.archive.org/web/20261223135258/https://www.cnmv.es/webservices/verdocumento/ver?e=W7TsTjydCztGRGcmOK6%2F5E%2BGdzDW%2Br8xdxvYJ6h7QbouVaha1OXoqrOfTTgx%2BSwV)).
+  - Son 29 días después de la primera compra de Cenit y 6 después de la del INI. Sí puede explicar las de diciembre. No aparece nadie del
+    Gobierno diciendo que las primeras fueran por la sede: tampoco aquí hay falsedad.
+- **Qué lo reabriría:**
+  1. La respuesta del Gobierno sobre Cenit (PES-00338, Cristina López Mañero, UPN), **registrada el 04-12-2026** y sin publicar en el boletín
+     (visto hasta el 120, 23-12-2026). La de septiembre tardó seis semanas en salir. Ficha:
+     https://parlamentodenavarra.es/es/expedientes/11-26pes-00338. Sin respuesta aún, la PES-00360 (Elizalde, 10-12-2026), sobre la aportación
+     del INI a Cenit.
+  2. Las actas del consejo del INI de julio a noviembre (en su web, solo hasta la del 10-06-2026): si la compra se preparaba antes del
+     08-10-2026, «no han intervenido de manera alguna» sería discutible. OKdiario (26-11-2026) atribuye a Arasti, sin comillas, que el Gobierno
+     «lleva tiempo intentando aumentar su presencia».
+  3. Los plenos de noviembre y diciembre, sin publicar.
+- **Búsquedas (23-12-2026):** buscador del Parlamento, en Chrome (a curl le da 403): desde la opa, «Azkoyen» sale en cinco expedientes y tres
+  diarios, los plenos 112 (la oposición) y 115 y la Comisión de Economía 38.1, del 01-12-2026 (págs. 18-19, un grupo parlamentario). La
+  **PEI-00572** consta como «concluida» y no se publica; según Irujo (DS 115, pág. 65), respondía que no hay comunicaciones, informes ni actas
+  con el Gobierno Vasco ni con Ohmnia, no si pensaba comprar. Boletines 72 a 120, comisiones de Industria, Economía y Presidencia y plenos 110 a
+  117. CNMV: opa, participaciones y comunicaciones. INI: notas y actas. Unas veinte búsquedas en la web, con las de jau-01; el 14-12-2026,
+  UPN y PP reprochan que se compre tarde, sin citar ninguna negativa anterior
+  ([democrata.es](https://www.democrata.es/comunidad-foral-de-navarra/upn-y-pp-ven-tardia-la-compra-de-acciones-de-azkoyen-y-los-socios-del-gobierno-la-respaldan/)).
+  Ojo: la frase de Arasti que empieza «No vamos a entrar en» acaba «la legitimidad de una OPA»; no habla de comprar.
+- **Notas / veredicto:** **débil.** «Han intervenido» habla del pasado y las compras son posteriores: no es falso. Respetar una opa y comprar
+  acciones no se excluyen, Irujo dice «en este momento» y había anunciado medidas para mantener «los órganos de decisión»: tampoco es un cambio
+  de postura. Lo que dijo de la sede el Gobierno Vasco sí da para un candidato propio: jau-01 ([jauregi.md](jauregi.md)).
