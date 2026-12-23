@@ -65,6 +65,11 @@ mismo criterio y cita el precedente en el veredicto. Si una decisión nueva fija
   13 y 14; nt-10). Tampoco basta una diferencia mínima (gem-32: 52 centros frente a 53), ni un redondeo
   que cuadra con otra suma del mismo informe cuando en el mismo acto avisa de que no tiene el detalle
   (dana-04: 7000 millones frente a 6190 abonados más 720 financiados con avales del ICO).
+- **Lo que «dejó» un gobierno se mide en la fecha del relevo:** con el dato más cercano a ese día (trimestral o
+  mensual, si lo hay), no con el del cierre del año, que ya es de quien entra. Si ese dato sostiene la cifra y
+  solo está mal el año, no hay caso (chv-07, decisión del usuario, 23-12-2026: Chivite, «la deuda que UPN dejó
+  en el año 2019, situada en un 19 %»; UPN salió en julio de 2015 con el 20,0 % de junio, no con el 18,1 % de
+  diciembre).
 - **Equivalencias con «o»:** si la frase da dos equivalencias y una cuadra con el dato oficial, no hay caso
   aunque la otra esté mal, y menos si el error rebaja la cifra en vez de inflarla (d4-03: el recorte de
   112 000 millones que atribuye a Vox, «el gasto anual en pensiones de jubilación o sanidad»; jubilación,
