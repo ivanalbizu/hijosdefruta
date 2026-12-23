@@ -64,6 +64,7 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
   - el guardado con curl da 520 y desde el navegador 429 (límite de peticiones, 09-12-2026): reintentar otro día. SHA-256 del PDF descargado el 09-12-2026: 172d042795fe6c3e32261a3af7661cddfd9695a9b143d427081710c868aad49b.
 - [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11002.pdf
   - casos: chivite-proyecto-de-ley-foral-de-salud-antes-de-2025 (antes, fuente y recorte); publicado el 09-12-2026
+    chivite-actualizar-la-ley-foral-de-servicios-sociales (antes, fuente y recorte); publicado el 23-12-2026
   - el guardado con curl da 520 y desde el navegador 429 (límite de peticiones, 09-12-2026): reintentar otro día. SHA-256 del PDF descargado el 09-12-2026: 5844d9560eb9bcbfb16dfc067f8e1ecd81c51dd8ad9ea2d449a6e18d8fdfc143.
 - [ ] https://parlamentodenavarra.es/sites/default/files/boletines/B2026106.pdf
   - casos: chivite-proyecto-de-ley-foral-de-salud-antes-de-2025 (después, fuente y recorte); publicado el 09-12-2026
@@ -73,6 +74,7 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
   - el guardado con curl da 520 y desde el navegador 429 (límite de peticiones, 09-12-2026): reintentar otro día. SHA-256 del PDF descargado el 09-12-2026: e6013260857f7b8efbf0a50ac092968660bfd4d642be308556b252b860dae36f.
 - [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11091.pdf
   - casos: chivite-proyecto-de-ley-foral-de-salud-antes-de-2025 (hito del 29-01-2026, fuente y recorte); publicado el 09-12-2026
+    chivite-actualizar-la-ley-foral-de-servicios-sociales (enlace del cuerpo: Chivite, 29-01-2026); publicado el 23-12-2026
   - el guardado con curl da 520 y desde el navegador 429 (límite de peticiones, 09-12-2026): reintentar otro día. SHA-256 del PDF descargado el 09-12-2026: a65bfffc300ec4ed53680b92bd57b8bcf72ebb27c90927714479a81f524935a9.
 - [ ] https://parlamentodenavarra.es/sites/default/files/boletines/B2023053.pdf
   - casos: chivite-proyecto-de-ley-foral-de-salud-antes-de-2025 (enlace del cuerpo: informe de la Comisión Especial de Salud, 30-03-2023); 14-12-2026
@@ -113,3 +115,45 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://artxiboa.eitb.eus/es/contenido/m/la-entrevista-de-boulevard-mikel-jauregi-tenemos-que-seguir-buscando-alternativas-para-tener-un-proyecto-industrial-a-futuro-en-amurrio-202612231152
   - casos: jauregi-sede-social-hay-que-desmitificar (después); publicado el 23-12-2026
   - igual que el anterior. Audio: https://cdn.primeran.eus/media/audios/18lufs_Radio%20Euskadi_4002822_13015947_La%20entrevi_-2026-12-23-08-31-51.mp3. SHA-256 del mp3: c4d9b60b1a42445518e783ab55f0ec75de019d948f93aa1d63ebbf633e04d06b (copia local en investigacion/material/jauregi-azkoyen/20261223-radio-euskadi-entrevista.mp3).
+- [ ] https://parlamentodenavarra.es/sites/default/files/contenido-estatico-archivos/PSN.pdf
+  - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (hito de 05-2023, fuente y recorte: el programa del PSN); publicado el 23-12-2026
+  - sin copias (23-12-2026). El guardado con curl no responde con el Parlamento y da 520 con gobiernoabierto, participa y euskadi.eus. Probar desde el navegador. SHA-256 del PDF descargado el 23-12-2026: 6060723ccd1018daa3725f9a674272f001d47fa093c988ccf6731df000aa2cb0 (copia local en investigacion/material/chivite-servicios-sociales/PSN-parlamento.pdf).
+- [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11098.pdf
+  - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (hito del 26-03-2026, fuente y recorte); publicado el 23-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: 03ba421726d527b5dd28541f85bab0ca34be10ddbb519f69acb5e86186ba489c (copia local en investigacion/material/chivite-servicios-sociales/Plen11098.pdf).
+- [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11104.pdf
+  - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (hito del 21-05-2026, fuente y recorte); publicado el 23-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: 360ee681b8334de183ba9812b48613d6f8a91cf3e276fa75e9f68a1e465587d3 (copia local en investigacion/material/chivite-servicios-sociales/Plen11104.pdf).
+- [ ] https://parlamentodenavarra.es/sites/default/files/boletines/B2026089.pdf
+  - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (hito del 25-09-2026, fuente y recorte); publicado el 23-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: 262d431a685f413b51df915fab24a2a501a83ef3d227595b732399df0518f197 (copia local en investigacion/material/chivite-servicios-sociales/boletines/B2026089.pdf).
+- [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11113.pdf
+  - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (enlace del cuerpo: debate y votación del 25-09-2026); publicado el 23-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: 550c74128c9add2877f5da3c7d53e4109013886edfad9abb6973cd9b6aa6941a (copia local en investigacion/material/chivite-servicios-sociales/Plen11113.pdf).
+- [ ] https://parlamentodenavarra.es/sites/default/files/noticias-archivos-adjuntos/Preacuerdo%20de%20Pacto%20de%20Legislatura%202019-23.pdf
+  - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (enlace del cuerpo: preacuerdo de 2019); publicado el 23-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: 80a2d5162d06b86d204a2311391203aff60b7ef041231f917ee969bfa80dfe2b (copia local en investigacion/material/chivite-servicios-sociales/Preacuerdo-2019-parlamento.pdf).
+- [ ] https://gobiernoabierto.navarra.es/sites/default/files/assets/files/planes-programas/Plan_Anual_Normativo_2027.pdf
+  - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (después, fuente y recorte); publicado el 23-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: 62ca9018366bffda700de25e0532901b57c3a894cbdf6dfde2a2918ed66ac55f (copia local en investigacion/material/chivite-servicios-sociales/planes/plan-2027.pdf).
+- [ ] https://gobiernoabierto.navarra.es/sites/default/files/assets/files/planes-programas/Plan%20Anual%20Normativo%202025.pdf
+  - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (hito del 18-12-2024, fuente y recorte); publicado el 23-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: e712e74411095d16ae1bc76d3b5a0a9cc4bb58e4b200633e5b92e5a92ea9274c (copia local en investigacion/material/chivite-servicios-sociales/planes/plan-2025.pdf).
+- [ ] https://gobiernoabierto.navarra.es/sites/default/files/assets/files/planes-programas/Informe_de_Evaluaci%C3%B3n_sobre_Plan_2025.pdf
+  - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (hito del 08-04-2026, fuente y recorte); publicado el 23-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: e7ba9e244e945fce302c4810db6c9bf5339ea19b220a0a0edd4ec1af7d1a996a (copia local en investigacion/material/chivite-servicios-sociales/planes/evaluacion-2025.pdf).
+- [ ] https://gobiernoabierto.navarra.es/sites/default/files/assets/files/planes-programas/Acuerdo_Plan_Anual_Normativo_2027.pdf
+  - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (enlace del cuerpo); publicado el 23-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: 99d336c6948ac24ef0d8d8e8db3dee214a2593af6da4670111e3d3b97075e629 (copia local en investigacion/material/chivite-servicios-sociales/planes/acuerdo-2027.pdf).
+- [ ] https://gobiernoabierto.navarra.es/sites/default/files/assets/files/planes-programas/Acdo.%20Plan%20Anual%20Normativo%202025.pdf
+  - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (enlace del cuerpo); publicado el 23-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: afae71b396f183f8a398568b075581fd4e57da2f4c05233e05816ce7c9cd5c5e (copia local en investigacion/material/chivite-servicios-sociales/planes/acuerdo-2025.pdf).
+- [ ] https://gobiernoabierto.navarra.es/sites/default/files/assets/files/planes-programas-acciones/Balance%20Plan%20SS%20Navarra%20vf.pdf
+  - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (enlace del cuerpo: balance del plan 2019-2023); publicado el 23-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: ae9aff0832f18342f0017905f2fa608a552e316c54974ca988e2f8ca1f46762d (copia local en investigacion/material/chivite-servicios-sociales/pess/Balance_Plan_SS_Navarra_vf.pdf).
+- [ ] https://www.euskadi.eus/contenidos/documentacion/doc_sosa_plan_e_ss_navarra/eu_def/adjuntos/Plan_estrategico_servicios_sociales_Navarra_2019_2023.pdf
+  - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (enlace del cuerpo: plan 2019-2023); publicado el 23-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: 7c214ad9bd30d3b029f4c22055153388320528b5cb9370637610dbe0d7a85b46 (copia local en investigacion/material/chivite-servicios-sociales/pess/II-PESS-2019-2023.pdf).
+- [ ] https://participa.navarra.es/processes/servicios-sociales
+  - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (hito de 08-2025, fuente, sin recorte); publicado el 23-12-2026
+  - la copia del 20-09-2025 da 404 y el guardado con curl, 520 (23-12-2026). Los enlaces a sus PDF caducan en una semana: guardar la página y, el mismo día, los dos borradores. SHA-256: el de junio, a925cb8936c6effe601cdefba13255f375112d6f683aa12b1d5374fd640c2f52; el de agosto, c17932cad2e2e971782baee4d3b9950f29fee31313f9a1f5e84fc88d0f8f1b65 (copias locales en investigacion/material/chivite-servicios-sociales/pess/).

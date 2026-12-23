@@ -141,3 +141,116 @@ Candidatos cerrados de [chivite.md](../chivite.md), en el orden original. Se con
   (Geroa Bai), socia de Chivite y candidata en 2027, está en el alcance: texto neutro; el caso es de Chivite. Falta: vídeo
   del debate (opcional, basta el DS), la Cámara de Comptos y las copias en Web Archive de los dos DS (probar desde el
   navegador).
+
+### chv-09 · «Actualizar la Ley Foral de Servicios Sociales» (investidura de 2023)
+- **Estado:** publicado (23-12-2026) · `chivite-actualizar-la-ley-foral-de-servicios-sociales`; decisión del usuario: sin esperar al cierre de la
+  legislatura
+- **Origen:** investigación de bk-02 (Barkos y la ley foral de la dependencia)
+- **Persona / tipo propuesto:** María Chivite / promesa incumplida. Caso propio, enlazado con el de la ley foral de salud (chv-03)
+- **Antes** (páginas del PDF, comprobadas una a una; PDF en `investigacion/material/chivite-servicios-sociales/`):
+  - 14-08-2023 · **Chivite, investidura**, DS XI, núm. 2, **pág. 7**
+    (https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11002.pdf, SHA-256
+    5844d9560eb9bcbfb16dfc067f8e1ecd81c51dd8ad9ea2d449a6e18d8fdfc143; sin copia): «Las políticas sociales, los derechos sociales,
+    seguirán siendo un referente y queremos, de hecho, actualizar la Ley Foral de Servicios Sociales para adaptarla a las nuevas
+    realidades y retos que tenemos como sociedad.»
+  - 2023 · **programa electoral del PSN, pág. 96**
+    (https://parlamentodenavarra.es/sites/default/files/contenido-estatico-archivos/PSN.pdf, SHA-256
+    6060723ccd1018daa3725f9a674272f001d47fa093c988ccf6731df000aa2cb0; sin copia): «Elaboraremos una nueva Ley Foral de Servicios
+    Sociales, con el objetivo de adaptarla a las nuevas realidades y retos sociales.» y «En base a dicha ley, realizaremos una
+    revisión de la cartera de servicios sociales». Es firme: resuelve lo flojo de «queremos».
+  - 08-08-2023 · **acuerdo programático** de PSN, Geroa Bai y Contigo-Zurekin, **pág. 10** (impresa 9), Políticas Sociales, punto 1
+    (https://gobiernoabierto.navarra.es/sites/default/files/2023_acuerdo_programatico.pdf, SHA-256
+    1c959c27e449f05a3688b5679ec0d8c2ede50686fc8e98603b6838bf83a496ac; copia 20240921054926, misma huella): «Desarrollar la revisión y
+    la actualización de la Ley Foral 15/2006, de Servicios Sociales, con el objetivo de adaptarla a las nuevas realidades y retos
+    sociales.»
+  - 18-12-2024 · **Plan Anual Normativo 2025**, **pág. 3**: «Ley Foral por la que se modifica la Ley Foral 15/2006, de 14 de diciembre,
+    de Servicios Sociales»
+    (https://gobiernoabierto.navarra.es/sites/default/files/assets/files/planes-programas/Plan%20Anual%20Normativo%202025.pdf, SHA-256
+    e712e74411095d16ae1bc76d3b5a0a9cc4bb58e4b200633e5b92e5a92ea9274c; sin copia). La fecha y la frase «que se pretenden aprobar durante el referido periodo de tiempo» (pág. 2) no
+    están en el plan, sino en el acuerdo que lo aprueba (https://gobiernoabierto.navarra.es/sites/default/files/assets/files/planes-programas/Acdo.%20Plan%20Anual%20Normativo%202025.pdf,
+    SHA-256 afae71b396f183f8a398568b075581fd4e57da2f4c05233e05816ce7c9cd5c5e; sin copia).
+  - **Con plazo, en dos borradores** del III Plan Estratégico de Servicios Sociales (https://participa.navarra.es/processes/servicios-sociales;
+    sin copia: el CDX lista una del 20-09-2025, pero da 404), medida 2.1.2, «Actualización de la Ley Foral de los Servicios Sociales»: «Plazo/Año: **2025**» en
+    el de junio de 2025 (**pág. 20**, SHA-256 a925cb8936c6effe601cdefba13255f375112d6f683aa12b1d5374fd640c2f52) y «Plazo/Año: **2026**» en el
+    de agosto de 2025, tras las aportaciones (**pág. 23**, SHA-256 c17932cad2e2e971782baee4d3b9950f29fee31313f9a1f5e84fc88d0f8f1b65).
+    **Citarlos como borradores:** el 19-09-2025 el Gobierno lo estaba «ultimando»
+    ([nota](https://www.navarra.es/es/-/nota-prensa/la-presidenta-chivite-felicita-a-las-profesionales-servicios-sociales-de-base-por-sus-40-anos-de-trabajo-por-la-equidad-y-dignidad-de-las-personas))
+    y no he encontrado su aprobación.
+  - **Antecedentes:** preacuerdo de 2019 (PSN, Geroa Bai, Podemos e I-E, «pendiente de rúbrica y revisión»), **pág. 21**, punto 42:
+    «Revisión de la Ley Foral 15/2006 […] con el objetivo de adaptarla a las nuevas realidades»
+    (https://parlamentodenavarra.es/sites/default/files/noticias-archivos-adjuntos/Preacuerdo%20de%20Pacto%20de%20Legislatura%202019-23.pdf,
+    SHA-256 80a2d5162d06b86d204a2311391203aff60b7ef041231f917ee969bfa80dfe2b); la versión firmada no aparece. Plan Estratégico de Servicios
+    Sociales 2019-2023, aprobado el 22-05-2019, todavía con Barkos, **pág. 84**: «Nueva Ley de servicios sociales», «PLAZO: 2023», con un
+    «proceso participativo de valoración» previo: no escribir que la ley estaba decidida
+    (https://www.euskadi.eus/contenidos/documentacion/doc_sosa_plan_e_ss_navarra/eu_def/adjuntos/Plan_estrategico_servicios_sociales_Navarra_2019_2023.pdf,
+    SHA-256 7c214ad9bd30d3b029f4c22055153388320528b5cb9370637610dbe0d7a85b46; sin copia). Su balance (07-2024, **pág. 48**): «finalmente no se ha desarrollado»
+    (https://gobiernoabierto.navarra.es/sites/default/files/assets/files/planes-programas-acciones/Balance%20Plan%20SS%20Navarra%20vf.pdf,
+    SHA-256 ae9aff0832f18342f0017905f2fa608a552e316c54974ca988e2f8ca1f46762d).
+- **Después:**
+  - **«No iniciado» en los dos balances** del Gobierno, compromiso 01.02.01: el de 09-2023 a 09-2024, **pág. 40**
+    (https://gobiernoabierto.navarra.es/sites/default/files/assets/files/pagina-interior/RendicionCuentasNavarra2023_24.pdf, SHA-256
+    96e8b6f2d47d17c6d0b99a97eae4ee083a1b4dcb91ed0307d3757a4af1ddfdda; copia 20250704090741, misma huella) y el de 2025, **pág. 48**
+    (https://analisisyprospectiva.navarra.es/documents/56417073/56419029/Rendici%C3%B3n+de+cuentas+2025.pdf/44863f2d-0674-86ee-00a7-25466f583c6f?t=1769157335439,
+    SHA-256 4d41edaedc2ce1f85bd858087c817832e9fbb64a95d0c0c95e6c7ab1c925c3b7; copia 20260129025253, misma huella). Es uno de los 19 sin
+    iniciar de 347.
+  - 30-12-2025 · el Plan Anual Normativo 2026 ya no la incluye.
+  - 26-03-2026 · **la consejera Carmen Maeztu** a Javier Arza (EH Bildu), 11-26/POR-00073 (pregunta en el BOPN XI, núm. 18, 20-02-2026, pág.
+    18), DS XI, núm. 98, **pág. 55** (https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11098.pdf, SHA-256
+    03ba421726d527b5dd28541f85bab0ca34be10ddbb519f69acb5e86186ba489c; sin copia, PDF en `material/barkos-dependencia/`): «No es que no
+    consideremos necesario modificar la Ley de Servicios Sociales, como estaba incluido en el acuerdo programático, sí que consideramos
+    que hay que modificarla, pero entendemos que requiere de un proceso previo de análisis sostenido, participativo. Porque la Ley de
+    Servicios Sociales no incumbe solo a la Administración Foral, sino a las entidades locales, y entendemos que, desde luego, **no va a
+    poder ser abordada en esta legislatura**. Sí que vamos a abordar lo que es el inicio de ese proceso de reflexión». Y la cartera: «no
+    tenemos previsto, aunque está recogido en el acuerdo programático, modificarla en este periodo legislativo».
+  - 08-04-2026 · **informe de evaluación del Plan Normativo 2025, pág. 46** (impresa 45): «no está previsto abordarla en breve, al existir
+    iniciativas más prioritarias en el Departamento»
+    (https://gobiernoabierto.navarra.es/sites/default/files/assets/files/planes-programas/Informe_de_Evaluaci%C3%B3n_sobre_Plan_2025.pdf,
+    SHA-256 e7ba9e244e945fce302c4810db6c9bf5339ea19b220a0a0edd4ec1af7d1a996a; sin copia).
+  - 21-05-2026 · **Chivite, ocho semanas después**, DS XI, núm. 104, **pág. 9**
+    (https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11104.pdf, SHA-256
+    360ee681b8334de183ba9812b48613d6f8a91cf3e276fa75e9f68a1e465587d3): «hemos ratificado que el acuerdo programático que firmamos en el
+    año 2023 tiene plena vigencia y quienes gobernamos tenemos voluntad de seguir llevándolo adelante» y «ratifico que mi voluntad es
+    cumplir con el mandato encomendado y hacerlo con lealtad al acuerdo y mejor aún si cabe». No habla de esta ley: contesta a Ainhoa Unzu
+    (PSN) tras la crisis por los conciertos educativos.
+  - 25-09-2026 · **el Parlamento aprueba la propuesta núm. 6, del PSN**, 30 a 17 y 3 abstenciones (DS XI, núm. 113, págs. 15-23, SHA-256
+    550c74128c9add2877f5da3c7d53e4109013886edfad9abb6973cd9b6aa6941a). Texto en el BOPN XI, núm. 89, 02-10-2026, **pág. 28**, resolución
+    segunda, punto 3 (https://parlamentodenavarra.es/sites/default/files/boletines/B2026089.pdf, SHA-256
+    262d431a685f413b51df915fab24a2a501a83ef3d227595b732399df0518f197): insta al Gobierno a «Impulsar la actualización de la Ley Foral
+    15/2006, de 14 de diciembre, de Servicios Sociales, con el objetivo de reforzar y blindar el sistema público de servicios sociales».
+  - 23-12-2026 · **Plan Anual Normativo 2027, pág. 5**: del departamento, solo tres decretos forales; en todo el plan no hay ninguna ley foral
+    (https://gobiernoabierto.navarra.es/sites/default/files/assets/files/planes-programas/Plan_Anual_Normativo_2027.pdf, SHA-256
+    62ca9018366bffda700de25e0532901b57c3a894cbdf6dfde2a2918ed66ac55f; sin copia). La fecha y «que se pretenden aprobar» (pág. 2), en el
+    acuerdo (https://gobiernoabierto.navarra.es/sites/default/files/assets/files/planes-programas/Acuerdo_Plan_Anual_Normativo_2027.pdf, SHA-256
+    99d336c6948ac24ef0d8d8e8db3dee214a2593af6da4670111e3d3b97075e629; sin copia).
+  - **Ningún proyecto ni proposición** sobre esta ley en los boletines del Parlamento del 26-08-2025 al 23-12-2026 (núm. 120): «15/2006»
+    sale diez veces y ninguna en una ley que la modifique. De los proyectos de 2026 salen del 1 al 19, menos el 7, que no está en ningún
+    boletín. La última
+    modificación que consolida el BOE es del 24-04-2023, anterior a la investidura (https://www.boe.es/buscar/act.php?id=BOE-A-2007-2008).
+- **Justificación del político:** la de la consejera (arriba) y «no se avanza solo en materia de servicios sociales, en este caso
+  promulgando leyes»; hace falta «un análisis conjunto entre entidades locales, Administraciones y tercer sector» (pág. 55). La cartera se
+  modificó en 2022. Chivite, el 29-01-2026: «el 70 % de los compromisos […] están o bien realizados o bien en un alto grado de ejecución»
+  y «esos compromisos van más allá de la presente legislatura, como digo, para la materialización de algunos de esos compromisos» (DS XI,
+  núm. 91, págs. 14-15, SHA-256 a65bfffc300ec4ed53680b92bd57b8bcf72ebb27c90927714479a81f524935a9).
+- **Matices que tiene que llevar el caso:**
+  1. **No escribir que la ley «no se ha tocado».** En la legislatura anterior tuvo dos retoques dentro de otras leyes: la de discapacidad
+     (Ley Foral 31/2022, disposición final cuarta: arts. 4, 6, 8, 86, 87 y 89 y disposición adicional 11) y la 16/2023 (disposición
+     adicional 12, Historia Social Única). No son la revisión prometida y son anteriores a ella.
+  2. La legislatura no ha terminado (elecciones, 23-05-2027). Lo que hay es que el Gobierno la descarta por escrito y en el pleno. No
+     estar en el plan no impide enviarla: en 2025 se aprobó fuera de él un proyecto del Gobierno, el del impuesto sobre el margen de
+     intereses (11-25/LEY-00006, Ley Foral 11/2025; evaluación de 2025, **pág. 37**).
+  3. La resolución de septiembre es del grupo del PSN, no del Gobierno.
+  4. Del «proceso de reflexión» no hay rastro (no está en el Plan de participación de 2026, aprobado seis días después, ni en
+     participa.navarra.es), pero ese plan admite añadidos: no afirmar que no ha empezado.
+  5. Según el balance de 07-2024 (págs. 48-49), no había consenso sobre la prioridad de una nueva ley; el Tercer Sector la veía urgente.
+- **Búsquedas (23-12-2026):** los 112 plenos (hasta el núm. 117, del 22-10-2026) y las 57 comisiones de Derechos Sociales de la XI (Chivite solo nombra la ley en la
+  investidura; Maeztu no la promete en su primera comparecencia, 22-09-2023); planes normativos de 2020 a 2027 (solo está en el de 2025) y
+  sus evaluaciones; planes de participación de 2024 a 2026; plan estratégico y anexos; 61 boletines de 2023, 26 de 2022, del 95 al 151 de
+  2025 y los 120 de 2026; BOE. En la web, nada nuevo sobre la reforma. `web.archive.org/save` da 520 con el Parlamento, gobiernoabierto y
+  participa. Los enlaces a los PDF de participa.navarra.es caducan en una semana: enlazar la página del proceso.
+- **Pista cerrada:** el «70 %» de Chivite cuadra con el balance (68,6 % finalizado o por encima del 50 %; finalizado, 13,5 %). No hay caso.
+- **Notas / veredicto:** **prometedor.** Está prometida en el programa, el acuerdo y la investidura; el departamento le puso fecha (2025, luego
+  2026) y el propio Gobierno la descarta. Precedentes: tor-06 (la presidenta responde aunque lo descarte la consejera) y gem-12 (promesa sin
+  plazo, que se mide al cerrar la legislatura; aquí se adelanta porque el Gobierno ya la da por descartada: **lo decide el usuario**).
+  Propuesta: antes, la investidura; después, el Plan Normativo 2027 con la frase de la consejera; en la cronología, el programa, el acuerdo, el
+  plan de 2025, el balance «No iniciado», Maeztu, Chivite («plena vigencia») y la resolución del PSN. En 04-2027, comprobar que no entró nada.
+  La ley de dependencia (planes de 2025 y 2026, no en el de 2027; sin proyecto) sigue más débil: «para llegar a una nueva ley».
