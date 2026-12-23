@@ -59,22 +59,45 @@ Vía «parlamentos autonómicos» del plan de mayo de 2027. En la XI hubo dos: 1
 publicados (`Plen11001`-`Plen11116`) se bajaron y pasaron a texto de nuevo para comprobar el «después».
 
 ### chv-08 · Compromisos con plazo del debate de 13-11-2025
-- **Estado:** por investigar (los de 2025, ya; los de 2026, en 01-2027)
-- **Origen:** DS XI, núm. 84 (13-11-2025), discurso inicial
+- **Estado:** investigando hasta 01-2027 (los de 2025, comprobados el 23-12-2026: cumplidos, o débiles por llegar tarde; el del
+  INI, aparte, en chv-10; los de 2026, en 01-2027)
+- **Origen:** DS XI, núm. 84 (13-11-2025), discurso inicial (https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11084.pdf, SHA-256
+  60ad9c7f7a27eddb2fc7ea3c8e61b213c4b0bc9b601a395d22a170e2a8960264; sin copia en Web Archive, PDF en
+  `investigacion/material/chivite-deuda/`)
 - **Persona / tipo propuesto:** María Chivite / promesa incumplida
-- **Antes:** «antes de que acabe este año presentaremos el plan estratégico del suicidio»; «antes de que finalice el año
-  firmaremos el protocolo para la cesión del Fuerte San Cristóbal y su uso como lugar de memoria»; «Acabaremos este año
-  aprobando el II Plan de Gobierno Abierto»; la ley foral de ciencia, «que prevemos aprobar en el seno del Gobierno este
-  año y que llegará el año que viene a esta Cámara»; la reforma de la renta garantizada, «que esperamos que venga a este
-  Parlamento [...] en el año 2026»; el anteproyecto de despoblación, «previsto que [...] pueda ser una realidad el primer
-  semestre del año 2026»; «En el año 2026 comenzaremos los trabajos de la línea ferroviaria entre los polígonos de
-  Landaben y Arazuri-Orcoyen»; «En el año 2026, el HUN contará con cirugía robótica».
-- **Búsquedas:** cumplido: «en las próximas semanas traeremos a esta Cámara» la reforma de la Ley Foral 5/2018 de
-  transparencia y la ley foral del voluntariado (expedientes 11-25/LEY-00011 y 11-25/LEY-00014, de 2025; aprobadas en el
-  pleno del 12-03-2026, DS núm. 97). El resto, sin comprobar.
-- **Notas / veredicto:** «prevemos», «esperamos» y «está previsto que pueda» no son promesas firmes. Los de más fuerza: el
-  plan del suicidio y el protocolo del Fuerte San Cristóbal (plazo de 2025). Del debate de 2026 (DS núm. 112): el plan de
-  regadíos «antes de que finalice la legislatura» y la licitación del transporte de Estella en el primer trimestre de 2027.
+- **Plazo de 2025: qué dijo y qué pasó (23-12-2026):**
+  - **Protocolo del Fuerte San Cristóbal: 28 días tarde, débil.** Pág. 16: «También les anuncio que antes de que finalice el año
+    firmaremos el protocolo para la cesión del Fuerte San Cristóbal y su uso como lugar de memoria.» Lo firmaron Chivite y el
+    ministro Torres el 28-01-2026
+    ([nota](https://www.navarra.es/es/-/nota-prensa/la-presidenta-chivite-destaca-que-navarra-da-un-paso-mas-junto-al-estado-en-pro-de-la-convivencia-la-memoria-y-la-democracia-)).
+    No cede todavía el Fuerte: la cláusula segunda, 1.f, prevé facilitar la transmisión «cuando se den las condiciones adecuadas»
+    y sigue siendo de Defensa (consejera Ollo, 12-02-2026, DS 93, pág. 50; BOE-A-2026-8784). «Protocolo para la cesión» no es falso.
+  - **II Plan de Gobierno Abierto: 28 días tarde, débil.** Pág. 14: «Acabaremos este año aprobando el II Plan de Gobierno Abierto».
+    Aprobado el 28-01-2026 ([nota](https://www.navarra.es/es/-/nota-prensa/aprobado-el-ii-plan-de-gobierno-abierto-de-navarra)).
+  - **Plan del suicidio: 82 días tarde, débil.** Pág. 10: «antes de que acabe este año presentaremos el plan estratégico del
+    suicidio». El consejero Domínguez presentó la Estrategia el 23-03-2026
+    ([nota](https://www.navarra.es/es/-/nota-prensa/salud-presenta-la-estrategia-de-prevencion-y-atencion-a-las-personas-con-conductas-suicidas-en-navarra-))
+    y la llevó a la Comisión de Salud el 28-04-2026 (`SALU11043.pdf`). No he encontrado justificación del retraso. Sin verificar: según el
+    buscador, una declaración municipal de Pamplona de 09-2026 la da por pendiente de aprobar (lo prometido era presentarla).
+  - **Ley de ciencia: cumplido, por un día.** Pág. 12: «que prevemos aprobar en el seno del Gobierno este año y que llegará el año
+    que viene a esta Cámara». Acuerdo del Gobierno de 30-12-2025 (11-25/LEY-00015, BOPN XI, núm. 3, 16-01-2026, pág. 19); aprobada en
+    el pleno del 12-03-2026 (DS 97).
+  - **«Comercio Seguro»: cumplido.** Pág. 13: «se va a poner en marcha en diciembre». La Policía Foral lo cita en marcha en su
+    [nota del 22-12-2025](https://www.navarra.es/es/-/noticia/fin-de-semana-22-personas-detenidas-imputadas-y-42-accidentes-atendidos).
+  - **Transparencia y voluntariado: cumplido.** Pág. 14: «en las próximas semanas traeremos a esta Cámara dos normas»
+    (11-25/LEY-00011 y 11-25/LEY-00014, de 2025; aprobadas el 12-03-2026, DS 97).
+- **Plazo de 2026 (comprobar en 01-2027):** la reforma de la renta garantizada, «que esperamos que venga a este Parlamento para su
+  correspondiente debate en el año 2026» (pág. 6); el anteproyecto de despoblación, «previsto que [...] pueda ser una realidad el
+  primer semestre del año 2026» (pág. 8); «En el año 2026 comenzaremos los trabajos de la línea ferroviaria entre los polígonos de
+  Landaben y Arazuri-Orcoyen» (pág. 8); «En el año 2026, el HUN contará con cirugía robótica» (pág. 10).
+- **Búsquedas (23-12-2026):** plenos 84-116 de la XI; los 90 boletines del Parlamento de 2026 y los 34 últimos de 2025; notas de
+  navarra.es y del Ministerio de Política Territorial; BOE. En la segunda parte del debate (DS 85), Chivite no añade plazos.
+  `web.archive.org/save` da 520 con navarra.es y con el Parlamento. Sin plazo cierto, no cuentan: el reglamento de centros y la
+  Barnahus, «en breve» (págs. 11 y 14).
+- **Notas / veredicto:** «prevemos», «esperamos» y «está previsto que pueda» no son promesas firmes. Los tres retrasos son de semanas
+  y lo prometido se hizo: no dan para caso (como chv-05, descartada por el usuario). De los de 2026, los firmes son la línea
+  ferroviaria y la cirugía robótica. Del debate de 2026 (DS núm. 112): el plan de regadíos «antes de que finalice la legislatura» y
+  la licitación del transporte de Estella en el primer trimestre de 2027.
 
 ### chv-09 · «Actualizar la Ley Foral de Servicios Sociales» (investidura de 2023)
 - **Estado:** por investigar (23-12-2026)
@@ -104,3 +127,69 @@ publicados (`Plen11001`-`Plen11116`) se bajaron y pasaron a texto de nuevo para 
   proyecto, tampoco el de dependencia (en los planes normativos de 2025 y 2026; sin proyecto a 17-12-2026).
 - **Notas / veredicto:** «queremos» y «nos planteamos» son flojos por sí solos; lo que da fuerza es que la consejera admite que era un
   compromiso del acuerdo y que no se va a hacer. La de dependencia, más débil («para llegar a una nueva ley»).
+
+### chv-10 · El INI: «antes de que acabe el año cerraremos una nueva inversión» (debate de 2025)
+- **Estado:** débil (23-12-2026): el incumplimiento está probado, pero lo causó un tercero; retomar en 01-2027
+  (notas en `investigacion/material/chivite-ini/`)
+- **Origen:** lectura de los compromisos de 2025 de chv-08; no estaba en la lista del 22-12-2026
+- **Persona / tipo propuesto:** María Chivite / promesa incumplida
+- **Antes:** 13-11-2025 · DS XI, núm. 84, **pág. 4** (`Plen11084.pdf`, datos en chv-08): «También seguimos trabajando en inversiones
+  con apoyo público. Lo hacemos a través de herramientas como Sodena, como el INI, donde antes de que acabe el año cerraremos una
+  nueva inversión para continuar reforzando los sectores estratégicos.»
+- **Después:**
+  - 09-02-2026 · respuesta escrita del consejero de Economía y Hacienda, José Luis Arasti, a Cristina López Mañero (UPN), que
+    preguntaba «¿A qué nueva inversión se refería? ¿Se ha materializado?» (11-26/PES-00010; pregunta en el BOPN XI, núm. 5,
+    23-01-2026, pág. 17, https://parlamentodenavarra.es/sites/default/files/boletines/B2026005.pdf, SHA-256
+    5808fdd76405bff17f5e5f56f76053e595039b61d0792a8220a5a5aa876b08ad). BOPN XI, núm. 26, 16-03-2026, **pág. 39**
+    (https://parlamentodenavarra.es/sites/default/files/boletines/B2026026.pdf, SHA-256
+    bc4378751e2869cb0d5d7afeed4eabbcbf2f66ad5b49e5a7c0b416edb25608e1): «La potencial inversión consistía en la posible
+    participación en el capital de una entidad perteneciente a un ámbito económico considerado de interés estratégico, sin que la
+    misma se haya realizado ya que el proceso fue interrumpido por la parte propietaria tras producirse cambios en su contexto
+    corporativo que afectaron a la continuidad de la negociación. En cuanto a la última cuestión, el escenario sigue abierto, aunque
+    su avance requiere determinaciones externas al INI.»
+  - 31-12-2025 · cuentas anuales auditadas del INI (https://www.ininavarra.es/wp-content/uploads/2026/06/INI-CCAA-2025.pdf, SHA-256
+    5b99bbe2115169119cd4d66f3ae717bc2be226f6dc988bb317efb600ba103c14,
+    [copia completa](https://web.archive.org/web/20261223111847/https://www.ininavarra.es/wp-content/uploads/2026/06/INI-CCAA-2025.pdf); escaneadas, sin texto): balance
+    (pág. 1; 7 del PDF) y nota 10 (pág. 31; **37 del PDF**). Una sola participada, AR Racking, con 8.055.000 euros al empezar y al
+    acabar 2025, sin «altas».
+  - 19-12-2025 · acta del consejo del INI, pág. 1 (https://www.ininavarra.es/wp-content/uploads/2026/04/Acta-Consejo-Adm-INI-19-12-2025.pdf, SHA-256
+    e2c457392195cc62e99240cfea6ad48771fb5fc4f42e7392d58d75ea497aa7fa,
+    [copia completa](https://web.archive.org/web/20261223111847/https://www.ininavarra.es/wp-content/uploads/2026/04/Acta-Consejo-Adm-INI-19-12-2025.pdf)): «explicando los
+    motivos por los cuales una operación no ha podido cristalizar, dando detalles sobre la cronología de los hechos». No dice qué operación: encaja, pero no
+    consta que sea la misma.
+  - Las inversiones del INI: la primera, AR Racking, el 13-11-2024
+    ([nota](https://www.ininavarra.es/el-ini-formaliza-una-inversion-de-8-millones-de-euros-y-entra-en-el-capital-de-la-firma-tudelana-ar-racking-2/));
+    la siguiente, Industrial Barranquesa, el 23-07-2026, 204 días después del plazo
+    ([nota](https://www.ininavarra.es/el-ini-participa-en-una-operacion-de-8-millones-de-euros-para-impulsar-el-crecimiento-de-industrial-barranquesa/));
+    después, Eosol y Azkoyen, en 11-2026. Las dos notas enlazadas, con copia en Web Archive del 23-12-2026.
+- **Justificación del político:** la de la respuesta: «el proceso fue interrumpido por la parte propietaria». En los plenos
+  publicados, Chivite no vuelve a hablar de esa inversión; el 24-09-2026 nombra el INI por la sociedad público-privada (DS 112, pág. 8).
+- **Lo que lo debilita:** (1) no lo decidió el Gobierno: por analogía con zap-03 y zap-09, el tipo exige que «hiciera lo contrario»;
+  (2) interés modesto, sin importe ni empresa conocidos; (3) «donde» podría leerse como Sodena, que el 12-12-2025 aprobó entrar en
+  otra empresa, aunque el Gobierno contesta por el INI. El acta de Sodena de ese día habla de una operación con el INI que
+  «finalmente no cristalizó» ([copia](https://web.archive.org/web/20261223112203/https://sodena.com/wp-content/uploads/2026/08/Acta-CA-Sodena-12-12-2025-v2-1.pdf)):
+  **no consta que sea la misma, no afirmarlo**.
+- **Búsquedas (23-12-2026):** plenos 84-116 (cualquier orador) y comisiones de Economía 22-37 (falta la 30, da 404): solo UPN, «únicamente se le
+  conoce una operación financiera. Una.» (19-02-2026, DS 94, pág. 72) y «se ha cerrado una única operación financiera» (19-05-2026,
+  `ECON11034.pdf`, pág. 12), que Arasti no desmiente. Actas publicadas del consejo del INI: ninguna entre el 27-06 y el 19-12-2025, ni
+  otra que dé el visto bueno a una segunda operación (la de AR Racking sí consta, 22-10-2024). Prensa: nada en una búsqueda. PDF y
+  recortes de las cuentas en `investigacion/material/chivite-ini/`; el Parlamento no se deja guardar en Web Archive (520).
+- **Notas / veredicto:** el contraste es bueno («cerraremos» frente a «potencial inversión» y «posible participación») y las
+  pruebas, oficiales. Hilo relacionado, también débil: el fondo público-privado para la industria, con el «objetivo» de «comenzar a
+  operar este mismo año» (nota del Gobierno, 24-03-2025), sin funcionar el 19-02-2026 (DS 94, pág. 76) y operativo según Chivite el
+  24-09-2026; es una nota, no una cita suya.
+
+### chv-11 · El INI y la opa de Azkoyen (Mikel Irujo, Geroa Bai)
+- **Estado:** por investigar (23-12-2026)
+- **Origen:** búsqueda del INI en los plenos, para chv-10
+- **Persona / tipo propuesto:** Mikel Irujo, consejero de Industria / cambio de postura, o falsedad si el INI ya compraba
+- **Antes:** 08-10-2026 · DS XI, núm. 115, **pág. 65** (`Plen11115.pdf`), a Ana María Elizalde (UPN), sobre la opa de Ohmnia:
+  «debemos expresar nuestro máximo respeto por ser una operación que se desarrolla en el ámbito del mercado de capitales» y «ni el
+  Gobierno de Navarra ni Sodena ni el Instituto Navarro de Inversiones han intervenido de manera alguna».
+- **Después:** el INI compra el 5,1 % de Azkoyen
+  ([nota del 20-11-2026](https://www.ininavarra.es/el-ini-adquiere-una-participacion-del-51-en-grupo-azkoyen/)) y llega al 10,74 %
+  ([nota del 09-12-2026](https://www.ininavarra.es/el-ini-incrementa-su-participacion-en-el-grupo-azkoyen-alcanzando-ya-un-1074-de-su-accionariado/)): «aspira a
+  consolidarse como accionista de referencia».
+- **Falta:** cuándo empezó a comprar (participaciones significativas en la CNMV), la respuesta escrita que cita («la PEI572») y cómo
+  explica el Gobierno la entrada.
+- **Notas / veredicto:** «han intervenido» habla del pasado: comprar después no lo desmiente por sí solo.
