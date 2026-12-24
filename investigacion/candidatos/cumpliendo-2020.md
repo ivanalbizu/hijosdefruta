@@ -7,17 +7,16 @@ cum-65 en adelante, lo que ha salido por el camino. Modelo: `sanchez-la-legislat
 (bal-02). Criterio: promesa sin plazo de una legislatura cerrada (gem-12, tor-06, chv-09).
 
 **Resultado:** 11 prometedores (en 10 fichas), 8 débiles y 45 que no siguen: 14 cumplidos después de 12-2022, 10 que ya
-tienen caso o promesa, 9 sin frase de Sánchez y 12 con frase vaga o cumplidos a medias. Publicado, cum-09 (24-12-2026).
+tienen caso o promesa, 9 sin frase de Sánchez y 12 con frase vaga o cumplidos a medias. Publicados, cum-09 y cum-20 (24-12-2026).
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/cumpliendo-2020.md](cerrados/cumpliendo-2020.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
 ## Para retomar (24-12-2026)
 
-Criba y registro terminados; cum-09, publicado (24-12-2026). **Falta que el usuario elija** qué pasa después;
-propuesta: cum-20, cum-30 y cum-28, en ese orden, con `/publicar-caso`. Segunda tanda: cum-64 y cum-16. En espera o reserva:
+Criba y registro terminados; cum-09 y cum-20, publicados (24-12-2026). **Falta que el usuario elija** qué pasa después;
+propuesta: cum-30 y cum-28, en ese orden, con `/publicar-caso`. Segunda tanda: cum-64 y cum-16. En espera o reserva:
 cum-12, 02, 37 y 05. Antes de crear cada uno:
 
-- **cum-20:** confirmar si el Gobierno aprobó el plan de ocho años de la LOMLOE. Decidir el ancla: 2020 (Sánchez) o el acuerdo de 2023.
 - **cum-30:** guardar en Web Archive el informe del Consejo de Transparencia.
 - **cum-28:** centrarlo en el plan, no en la ley; cortar la cita de 09-07-2025 antes de la causa abierta.
 - **Después:** cum-65 (Somalo), cum-68 (listas de espera: revisar los proyectos 121/000029 y 121/000094) y los cuatro hitos del final.
@@ -52,47 +51,6 @@ página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `cita
 - **Cierre:** la XIV acabó el 30-05-2023 (RD 400/2023, BOE-A-2023-12663) y la XV, el 06-10-2026 (RD 806/2026, BOE-A-2026-20742).
 
 ## Prometedores, por orden de recomendación
-
-### cum-20 · La educación de 0 a 3 años: «esta legislatura debe ser […] la legislatura de la universalización»
-- **Estado:** prometedor (gemelo del caso modelo)
-- **Origen:** n.º 20 (ACP 2.1.11), «En proceso CON avances»
-- **Persona / tipo propuesto:** Pedro Sánchez / promesa incumplida
-- **Antes:**
-  - 04-01-2020 · pág. 19: «Del mismo modo, esta legislatura debe ser, con el concurso de las comunidades autónomas, la
-    legislatura de la universalización del acceso a la educación infantil de 0 a 3 años a través de una red pública y en
-    condiciones de equidad.»
-  - 24-10-2023 · acuerdo PSOE-Sumar, pág. 26, la única con fecha: «Al final de la legislatura el acceso a la educación
-    pública para niñas y niños de 2 años será universal.»
-  - 15-11-2023 · investidura, PL-7, pág. 16: «universalizando también la educación de 0 a 3 años, en este caso desde los 2
-    años». Patxi López, 16-11-2023, PL-8, pág. 37: «que va a universalizar la educación de 0 a 3 años».
-- **Después:**
-  - 15-11-2023 · PL-7, pág. 58, en respuesta a Díaz: «Comparto que, efectivamente, tenemos que caminar a esa universalidad de la
-    educación pública de 0 a 3 años en nuestro país. Desgraciadamente, esas competencias están en manos de las comunidades
-    autónomas y sabemos qué es lo que hacen el Partido Popular y VOX en ellas, pero no podemos sustraernos de esa
-    responsabilidad».
-  - 11-2026 · programa del PSOE: «faltan plazas en escuelas infantiles» (pág. 45; lo achaca a las comunidades gobernadas por la
-    derecha) y medida 157 (pág. 51), otra vez «Universalizar la educación de 0 a 3 años».
-  - 11-09-2026 · Sánchez con la plataforma de escuelas infantiles: el Gobierno «está comprometido en seguir trabajando para que la
-    0-3 sea una etapa educativa universal, pública y gratuita» (nota de La Moncloa, no es cita suya;
-    <https://www.lamoncloa.gob.es/presidente/actividades/paginas/2026/110926-sanchez-plataforma-escuelas-infantiles.aspx>).
-  - Escolarización de 0 a 2 años: 45,6 % en 2022-23 (La Moncloa, 29-06-2023) y 50,2 % en 2025-26 (avance del Ministerio, 31-07-2026,
-    <https://www.educacionfpydeportes.gob.es/prensa/actualidad/2026/07/20260731-datosavance.html>). A los 2 años: 63,1 % en
-    2019-20, 56,2 % en 2020-21, 71,2 % en 2022-23 (INEE) y 76,4 % en 2025-26 (avance). En 2022-23, 250 205 de los 471 099 alumnos
-    del primer ciclo iban a centros públicos (53,1 %, EDUCAbase).
-  - **Por comprobar:** la LOMLOE (disposición adicional tercera) mandaba al Gobierno elaborar en un año «un plan de ocho años de
-    duración para la extensión del primer ciclo de educación infantil». Vencido el plazo, en 12-2022 «Cumpliendo» seguía sin dar por
-    aprobado un plan de universalización, y un decreto-ley balear (BOE, 07-10-2022, BOE-A-2022-16339, pág. 3) hablaba del «plan que
-    debe establecer el Gobierno del Estado». No se ha localizado su aprobación (dos búsquedas web, BOE y plenos del Senado): hay
-    que confirmarlo con el Ministerio. Si nunca existió, es el mejor «después» de 2020.
-- **Justificación del político:** la competencia es autonómica: lo avisó en 2020 («con el concurso de las comunidades autónomas») y
-  lo repite en 2023. Invirtió 670 millones de fondos europeos (cum-66); Pilar Alegría, Senado, 09-09-2025, DS_P_15_90, pág. 53:
-  Andalucía «renunció, devolvió 112 millones de euros».
-- **Búsquedas:** los dos debates, acuerdos, programas, «Cumpliendo» (07-2026, compromiso 203: «Se está trabajando en un nuevo
-  programa de cooperación territorial» para que las familias con menos recursos no paguen), INEE y notas de datos avance de
-  2024, 2025 y 2026.
-- **Notas / veredicto:** en contra, «debe ser» y el aviso sobre las comunidades (también estaban en el caso modelo); universalizar
-  el acceso no es matricular al 100 %; la tasa sube, salvo en 2020-21, el curso de la pandemia. La frase del acuerdo de 2023 le da el
-  plazo que no tenía la de 2020.
 
 ### cum-30 · La reforma de la ley de transparencia y su reglamento
 - **Estado:** prometedor (la prueba más sólida: el propio Gobierno anota la «cancelación»)
