@@ -160,3 +160,6 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://compromis.net/wp-content/uploads/2020/01/acord.pdf
   - casos: sanchez-la-legislatura-de-la-financiacion-autonomica (hito del 03-01-2020, fuente y recorte); publicado el 23-12-2026
   - sin copias (23-12-2026) y el guardado con curl da 520. Probar desde el navegador. SHA-256 del PDF descargado el 23-12-2026: 49fac52d543a7bb0f3597b3315d594f07d947847ac740fc5d558752c2b67a728 (copia local en investigacion/material/baldovi-financiacion/acord.pdf).
+- [ ] https://www.senado.es/legis15/publicaciones/pdf/senado/ds/DS_C_15_85.PDF
+  - casos: sanchez-la-legislatura-del-nuevo-estatuto-de-los-trabajadores (contexto del hito del 22-01-2024: frase de Yolanda Díaz del 12-04-2024, pág. 4, citada sin enlace); publicado el 24-12-2026
+  - sin copias (24-12-2026) y el guardado con curl da 520. Probar desde el navegador. SHA-256 del PDF descargado el 24-12-2026: f16b5235dfe61fcd07c2ce753dbdbbe1fb10e4b64125dcb52a1c8e399072ef86 (copia local en investigacion/material/investidura-2020/pdf/DS_C_15_85.PDF).

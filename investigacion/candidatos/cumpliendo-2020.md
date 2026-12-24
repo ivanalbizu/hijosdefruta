@@ -7,14 +7,16 @@ cum-65 en adelante, lo que ha salido por el camino. Modelo: `sanchez-la-legislat
 (bal-02). Criterio: promesa sin plazo de una legislatura cerrada (gem-12, tor-06, chv-09).
 
 **Resultado:** 11 prometedores (en 10 fichas), 8 débiles y 45 que no siguen: 14 cumplidos después de 12-2022, 10 que ya
-tienen caso o promesa, 9 sin frase de Sánchez y 12 con frase vaga o cumplidos a medias. No se ha creado ningún caso.
+tienen caso o promesa, 9 sin frase de Sánchez y 12 con frase vaga o cumplidos a medias. Publicado, cum-09 (24-12-2026).
 
-## Para retomar (23-12-2026)
+> Cerrados (descartados, publicados, duplicados…): [cerrados/cumpliendo-2020.md](cerrados/cumpliendo-2020.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
-Criba y registro terminados; **falta que el usuario elija** qué pasa a borrador. Propuesta: cum-09, cum-20, cum-30 y cum-28, en ese
-orden, con `/publicar-caso`. Segunda tanda: cum-64 y cum-16. En espera o reserva: cum-12, 02, 37 y 05. Antes de crear cada uno:
+## Para retomar (24-12-2026)
 
-- **cum-09:** nada pendiente. Ancla, la frase de 2023; enlazar con `sanchez-derogar-toda-la-reforma-laboral`.
+Criba y registro terminados; cum-09, publicado (24-12-2026). **Falta que el usuario elija** qué pasa después;
+propuesta: cum-20, cum-30 y cum-28, en ese orden, con `/publicar-caso`. Segunda tanda: cum-64 y cum-16. En espera o reserva:
+cum-12, 02, 37 y 05. Antes de crear cada uno:
+
 - **cum-20:** confirmar si el Gobierno aprobó el plan de ocho años de la LOMLOE. Decidir el ancla: 2020 (Sánchez) o el acuerdo de 2023.
 - **cum-30:** guardar en Web Archive el informe del Consejo de Transparencia.
 - **cum-28:** centrarlo en el plan, no en la ley; cortar la cita de 09-07-2025 antes de la causa abierta.
@@ -50,48 +52,6 @@ página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `cita
 - **Cierre:** la XIV acabó el 30-05-2023 (RD 400/2023, BOE-A-2023-12663) y la XV, el 06-10-2026 (RD 806/2026, BOE-A-2026-20742).
 
 ## Prometedores, por orden de recomendación
-
-### cum-09 · «Esta legislatura será la legislatura del nuevo Estatuto de los Trabajadores»
-- **Estado:** prometedor (el más limpio)
-- **Origen:** n.º 9 de la lista (ACP 1.2), «En proceso CON avances»
-- **Persona / tipo propuesto:** Pedro Sánchez / promesa incumplida, en dos legislaturas cerradas. Ancla recomendada, la
-  frase de 2023; las de 2015 y 2020, en la cronología
-- **Antes:**
-  - 15-11-2023 · investidura, DSCD-15-PL-7, pág. 12: «Por eso, les anuncio que esta legislatura será la legislatura del
-    nuevo Estatuto de los Trabajadores, la legislatura en la que vamos a garantizar por ley que el salario mínimo
-    interprofesional siga aumentando cada año para mantenerse en el 60 % del sueldo medio, la legislatura en la que
-    impulsaremos una reducción de la jornada laboral a las 37,5 horas semanales».
-  - 04-01-2020 · pág. 14: «También tenemos que avanzar junto a los agentes sociales en la elaboración de un nuevo estatuto de
-    los trabajadores que tenga en cuenta las nuevas realidades laborales, y afronte los retos del empleo del siglo XXI».
-  - 05-01-2020 · réplica al Grupo Mixto, PL-3, pág. 24: «Nosotros hemos planteado no una derogación completa sino mirar hacia
-    el futuro. Tenemos que aprobar un nuevo Estatuto de los Trabajadores, que es lo que nos están pidiendo también los
-    agentes sociales.»
-  - 06-11-2015 · «a aprobar un nuevo estatuto de los trabajadores que sea de verdad una carta de derechos laborales»: ya es el
-    «antes» de `sanchez-derogar-toda-la-reforma-laboral` (enlazar los dos).
-  - Acuerdos: 2019, pág. 4, «Elaboraremos un nuevo Estatuto de los Trabajadores del siglo XXI»; 2023, pág. 10, «Culminaremos un
-    Estatuto del Trabajo del siglo XXI». Patxi López, 16-11-2023, PL-8, pág. 37: «A partir de hoy, vamos a tener un Gobierno
-    […] que aprobará un nuevo Estatuto de los Trabajadores».
-- **Después:**
-  - Ningún proyecto de ley en las dos legislaturas.
-  - 12-2022 · «Cumpliendo»: ni siquiera el grupo de trabajo, «Se continúa trabajando para constituir el grupo de trabajo para la
-    elaboración del Estatuto de los Trabajadores del s. XXI».
-  - 07-2026 · «Cumpliendo», compromiso 60, «Culminar un nuevo Estatuto del Trabajo» («Discurso de investidura: Sí»): la casilla de
-    iniciativas del semestre está **vacía**. Antes, reformas parciales y «una Comisión internacional de personas expertas».
-  - 11-2026 · el programa del PSOE no lo menciona (buscado «Estatuto de los Trabajadores», «Estatuto del Trabajo», «nuevo
-    Estatuto» y «siglo XXI»; solo «Estatuto del Trabajo Autónomo», pág. 42). Las otras dos partes de la frase vuelven como
-    promesa: medida 87, pág. 37, «Blindar por ley el SMI por encima del 60% del salario medio», y 108, pág. 41, «Completar la
-    reducción de la jornada a 37,5 horas». El art. 27.1 del Estatuto vigente no fija el 60 %.
-- **Justificación del político:** ninguna de Sánchez localizada. Ministerio de Trabajo (textos de las notas, no citas de Díaz):
-  02-06-2022, «en breve se constituirá una comisión de expertos»
-  (<https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/trabajo14/Paginas/2022/020622-diaz-congreso.aspx>); 22-01-2024, «Otro
-  de los ejes de la legislatura será abordar la transformación del Estatuto de los trabajadores de 1980 para avanzar en una nueva
-  norma básica: el Estatuto del Trabajo del siglo XXI»
-  (<https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/trabajo14/paginas/2024/220124-diaz-legislatura-reduccion-jornada.aspx>).
-- **Búsquedas:** los dos debates, acuerdos, programas de 2023 y 2026 y 270 proyectos (arriba). Infobae, 04-12-2026 (pista): no
-  llegó a presentarse como borrador.
-- **Notas / veredicto:** en contra, que hubo reforma laboral pactada (RDL 32/2021) y se envió la ley de jornada (121/000058,
-  «Rechazado»); en 2020, «avanzar» es blando, y por eso conviene anclar en 2023. No basta como hito del caso de la reforma
-  laboral: es otra promesa, con su propia frase rotunda.
 
 ### cum-20 · La educación de 0 a 3 años: «esta legislatura debe ser […] la legislatura de la universalización»
 - **Estado:** prometedor (gemelo del caso modelo)
@@ -404,6 +364,18 @@ página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `cita
   del Ministerio de Sanidad al firmar y al cerrar.
 - **Notas / veredicto:** en contra, la competencia autonómica. En la investidura, Sánchez lo rebaja a «un plan para lograr una reducción
   drástica de las listas de espera» (PL-7, pág. 13).
+
+### cum-69 · La comisión de expertos del Estatuto, «en las próximas semanas» (Yolanda Díaz)
+- **Estado:** por investigar
+- **Origen:** sale de cum-09 (24-12-2026)
+- **Persona / tipo propuesto:** Yolanda Díaz (Sumar) / promesa incumplida con plazo
+- **Antes:** 22-01-2024 · DSCD-15-CO-33, pág. 9: «les anuncio también que en las próximas semanas constituiremos una comisión de personas
+  expertas para iniciar estos trabajos». Antes, 02-06-2022, nota del Ministerio: «en breve se constituirá una comisión de expertos».
+- **Después:** 12-04-2024 · Senado, DS_C_15_85, pág. 4 (SHA-256 f16b5235…, sin copia en Web Archive: 520): «no será para estos meses, como
+  saben, en los siguientes se propiciará la reforma». No consta que se constituyera. No confundir con la «Comisión internacional de personas
+  expertas» de 02-2025, que es de democracia en la empresa (art. 129.2 de la Constitución).
+- **Falta:** una fuente oficial que diga que no llegó a constituirse.
+- **Notas / veredicto:** ya es un hito de cum-09; solo daría caso propio con esa fuente.
 
 ## Los 45 que no siguen
 
