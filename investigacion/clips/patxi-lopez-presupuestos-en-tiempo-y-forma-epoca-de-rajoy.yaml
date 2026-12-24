@@ -27,4 +27,6 @@ tramos:
       - { t: 11.3, texto: 'Esto no era normal en la época de Mariano Rajoy.', destacado: true }
 portada:
   despues: 'es un Gobierno que por tercera vez saca los presupuestos de su seno en tiempo y forma. Esto no era normal en la época de Mariano Rajoy.'
-publicaciones: []
+publicaciones:
+  - { fecha: 2026-12-24, cuenta: hijoputismo_com, url: https://x.com/hijoputismo_com/status/2136052726694105488 }
+  - { fecha: 2026-12-24, cuenta: hijoputismo_com, url: https://www.instagram.com/p/DhVC_cHMcI8/ }
