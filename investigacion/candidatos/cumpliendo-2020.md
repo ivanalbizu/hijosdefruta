@@ -7,19 +7,18 @@ cum-65 en adelante, lo que ha salido por el camino. Modelo: `sanchez-la-legislat
 (bal-02). Criterio: promesa sin plazo de una legislatura cerrada (gem-12, tor-06, chv-09).
 
 **Resultado:** 11 prometedores (en 10 fichas), 8 débiles y 45 que no siguen: 14 cumplidos después de 12-2022, 10 que ya
-tienen caso o promesa, 9 sin frase de Sánchez y 12 con frase vaga o cumplidos a medias. Publicados, cum-09, cum-20 y
-cum-30 (24-12-2026).
+tienen caso o promesa, 9 sin frase de Sánchez y 12 con frase vaga o cumplidos a medias. Publicados, cum-09, cum-20,
+cum-28 y cum-30 (24-12-2026).
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/cumpliendo-2020.md](cerrados/cumpliendo-2020.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
 ## Para retomar (24-12-2026)
 
-Criba y registro terminados; cum-09, cum-20 y cum-30, publicados (24-12-2026). **Falta que el usuario elija** qué pasa después;
-propuesta: cum-28, con `/publicar-caso`. Segunda tanda: cum-64 y cum-16. En espera o reserva: cum-12, 02, 37 y 05. Antes de
-crear cada uno:
+Criba y registro terminados; cum-09, cum-20, cum-28 y cum-30, publicados (24-12-2026). Segunda tanda: cum-64 y cum-16. En espera
+o reserva: cum-12, 02, 37 y 05.
 
-- **cum-28:** centrarlo en el plan, no en la ley; cortar la cita de 09-07-2025 antes de la causa abierta.
-- **Después:** cum-65 (Somalo), cum-68 (listas de espera: revisar los proyectos 121/000029 y 121/000094) y los hitos del final.
+- **Después:** cum-65 (Somalo), cum-68 (listas de espera: revisar los proyectos 121/000029 y 121/000094), cum-70 (los doce meses del plan
+  de 2025) y los hitos del final.
 
 Todo lo descargado está en `investigacion/material/investidura-2020/` (fuera de git): `texto/`, `pdf/` y `herramientas/` (`pag.py` da la
 página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `citas.py` comprueba las citas de este registro).
@@ -51,41 +50,6 @@ página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `cita
 - **Cierre:** la XIV acabó el 30-05-2023 (RD 400/2023, BOE-A-2023-12663) y la XV, el 06-10-2026 (RD 806/2026, BOE-A-2026-20742).
 
 ## Prometedores, por orden de recomendación
-
-### cum-28 · El plan nacional y la ley integral contra la corrupción (con el n.º 55)
-- **Estado:** prometedor
-- **Origen:** n.º 28 (ACP 2.11.2, plan), «En proceso CON avances», y n.º 55 (ACP 2.11.3, ley), «En tramitación por terceros»
-- **Persona / tipo propuesto:** Pedro Sánchez / promesa incumplida
-- **Antes:** 04-01-2020 · pág. 21: «El Gobierno también elaborará un plan nacional contra la corrupción, reforzando los medios
-  operativos de las Fuerzas y Cuerpos de Seguridad del Estado, estudiando la introducción de nuevas figuras penales, y vamos a
-  aprobar una ley integral contra la corrupción y un estatuto del denunciante que refuerce esta figura esencial para combatir
-  una lacra como esta que es intolerable para la sociedad.» Acuerdo de 2019, págs. 21 y 22: «Elaboraremos un Plan Nacional contra
-  la Corrupción» y «Aprobaremos una Ley integral contra la corrupción».
-- **Después:**
-  - En el acuerdo PSOE-Sumar y en el discurso de investidura de 2023 ya no están ni el plan ni la ley.
-  - 09-07-2025 · DSCD-15-PL-130, pág. 8 (copia `20261123110532`, SHA-256 ff316140…): «quiero anunciarles que el Gobierno de coalición
-    progresista les propone, a ustedes y también a los ciudadanos, la aprobación de un plan estatal de lucha contra la
-    corrupción». Cortar ahí: lo siguiente menciona una causa abierta.
-  - 07-2026 · «Cumpliendo», informe, pág. 10: el Gobierno cuenta el plan entre los compromisos nuevos, «Durante estos años se han
-    sumado 8 compromisos como el de […] “Aprobar y desarrollar un Plan de Lucha contra la Corrupción”»; la hoja de datos
-    (compromiso 23) le pone como origen «Comparecencia posterior del presidente del Gobierno», no la investidura.
-  - 06-10-2026 · el Proyecto de Ley Orgánica de Integridad Pública (121/000111), presentado el 31-07-2026 (BOCG A-112-1, copia
-    `20260911114141`), caduca con la disolución.
-  - 11-2026 · programa, pág. 102: «En 2025 aprobamos el Plan Estatal de Lucha contra la Corrupción y en la próxima legislatura lo
-    completaremos con la aprobación de la Ley Orgánica de Integridad Pública»; medida 445, «una Estrategia Nacional
-    Anticorrupción».
-- **Justificación del político:** PL-130, pág. 7: «ha puesto en marcha o adoptado más de treinta medidas para combatir esta lacra»;
-  pág. 8: «Empezó en enero del año 2020, el año de la pandemia, y ha ido avanzando a lo largo de las dos legislaturas»; pág. 55:
-  «Es verdad que si en algunas ocasiones las iniciativas parlamentarias tardan en materializarse es como consecuencia del
-  proceso democrático». 28-07-2026, rueda de prensa (copia `20260813152119`): «En este semestre hemos puesto en marcha mediante
-  tres proyectos de ley, la práctica totalidad de las medidas que anunciamos hace un año».
-- **Búsquedas:** en PL-130 nadie le recuerda el plan ni la ley de 2020. Programa de 2023: solo «Estrategia de lucha contra la
-  corrupción: pondremos en funcionamiento la Autoridad Independiente de protección del informante» (pág. 252).
-- **Notas / veredicto:** en contra, que parte se cumplió: la protección del denunciante y las figuras penales (LO 14/2022,
-  BOE-A-2022-21800). Ojo con la ley: el informe de 12-2022 llama «Ley nacional contra la corrupción» al proyecto de protección del
-  informante, aprobado dos meses después (Ley 2/2023, de 20-02, BOE-A-2023-4513), aunque Sánchez y el acuerdo de 2019 hablaban de
-  una ley integral **y** de un estatuto del denunciante. **Lo limpio es el plan:** no se aprobó en la legislatura en que lo
-  prometió, desapareció en 2023 y en 2025 se anunció como nuevo. Redactar sin ninguna referencia a causas abiertas.
 
 ### cum-64 · El «blindaje constitucional» de los servicios sociales
 - **Estado:** prometedor
@@ -303,6 +267,24 @@ página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `cita
 - **Falta:** una fuente oficial que diga que no llegó a constituirse.
 - **Notas / veredicto:** ya es un hito de cum-09; solo daría caso propio con esa fuente.
 
+### cum-70 · El plan contra la corrupción de 2025: doce meses para «toda la infraestructura legal y operativa»
+- **Estado:** por investigar
+- **Origen:** sale de cum-28 (24-12-2026)
+- **Persona / tipo propuesto:** Pedro Sánchez / promesa incumplida con plazo
+- **Antes:** 09-07-2025 · plan que presenta ese día en el Congreso (fuente en cum-28), pág. 33: «El plan contará con un periodo inicial de
+  implementación de 12 meses, durante el cual se desplegará toda la infraestructura legal y operativa necesaria para poner en marcha las
+  medidas y sus componentes.» Aprobado el 26-08-2025: el plazo acababa el 26-08-2026. En la réplica de ese pleno (PL-130, pág. 55): «mi
+  compromiso es cumplir hasta la última coma de este plan, como hemos hecho con todo».
+- **Después:** 28-07-2026 · rueda de prensa (copia `20260813152119`): «En este semestre hemos puesto en marcha mediante tres proyectos de
+  ley, la práctica totalidad de las medidas que anunciamos hace un año». 23-09-2026 · contestación a 184/41595-41597
+  (<https://www.congreso.es/entradap/l15p/e12/e_0128741_n_000.pdf>, copia `20261008211857`, SHA-256
+  b6d4e8d5a00176cc982974d7c5c3c1800e83df92f4daa27f23e2db4fe31160da), pág. 4: el proyecto de Ley Orgánica de Integridad Pública «incorpora precisamente buena parte de esas medidas». Caduca trece días después, el 06-10-2026. La Agencia
+  Independiente de Integridad Pública (medida 1, y encargada del seguimiento según la pág. 33) no llegó a crearse.
+- **En contra:** el calendario que dio Hacienda el 24-02-2026 ya llevaba la aprobación de la ley a junio de 2027, y las Cortes se
+  disolvieron antes de tiempo.
+- **Falta:** cuáles son los tres proyectos y cómo acabaron; el estado de las quince medidas, una a una; la evaluación intermedia de la OCDE,
+  prevista para 07-2026 y sin localizar.
+
 ## Los 45 que no siguen
 
 - **Cumplidos entre enero y mayo de 2023 (10):** 23 lagunas de cotización (RDL 2/2023, BOE-A-2023-6967); 24 bonificaciones (RDL 1/2023,
@@ -338,6 +320,12 @@ Los cuatro vuelven a prometer lo que el caso da por incumplido y aún no lo cita
 Y uno de cum-30, que no sale del programa: en `bolanos-en-esos-tres-anos-implementaremos-la-totalidad-de-las-medidas`, la medida 1.1.1 del
 Plan de Acción por la Democracia (pág. 12), la Ley de Administración Abierta, que tampoco llegó a las Cortes. Para `/promesas`, sin
 crear: «Culminaremos la reforma de la Ley de Transparencia» (programa del PSOE de 2023, pág. 245), incumplida.
+
+**Puestos el 24-12-2026**, dos de cum-28 para el mismo caso de Bolaños: la medida 1.3.1 (pág. 14), la estrategia contra la corrupción «en los próximos seis
+meses», que tardó once (26-08-2025); y la contestación del Gobierno a 184/26605, de 22-09-2025
+(<https://www.congreso.es/entradap/l15p/e8/e_0081451_n_000.pdf>, copia `20251019041904`), pág. 1: las medidas del plan contra la corrupción
+«se encuentran ya casi totalmente ejecutadas»; de la primera de la lista, la Ley de Administración Abierta, dice que «se encuentra en fase
+de anteproyecto».
 
 ## Pistas para otra criba
 

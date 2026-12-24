@@ -183,3 +183,135 @@ Candidatos cerrados de [cumpliendo-2020.md](../cumpliendo-2020.md), en el orden 
   que se publicara el caso; el error era nuestro, por citar la versión antigua.
 - **Notas / veredicto:** en contra, «es preciso» en vez de «vamos a» (como gem-12, cuenta), que la ley dice «podrá» y que es un tema técnico. A
   favor, que la cancelación consta por escrito y que el reglamento no necesitaba votos.
+
+### cum-28 · El plan nacional y la ley integral contra la corrupción (con el n.º 55)
+- **Estado:** publicado (24-12-2026): `sanchez-un-plan-nacional-contra-la-corrupcion`, con la frase de 2020 como «antes» y el anuncio del
+  plan en el Congreso (09-07-2025) como «después»; dos hitos, además, en el caso de las 31 medidas de Bolaños
+- **Origen:** n.º 28 (ACP 2.11.2, plan), «En proceso CON avances», y n.º 55 (ACP 2.11.3, ley), «En tramitación por terceros»
+- **Persona / tipo propuesto:** Pedro Sánchez / promesa incumplida
+- **Antes:** 04-01-2020 · pág. 21: «El Gobierno también elaborará un plan nacional contra la corrupción, reforzando los medios
+  operativos de las Fuerzas y Cuerpos de Seguridad del Estado, estudiando la introducción de nuevas figuras penales, y vamos a
+  aprobar una ley integral contra la corrupción y un estatuto del denunciante que refuerce esta figura esencial para combatir
+  una lacra como esta que es intolerable para la sociedad.» Abre el bloque con «en esta cuestión tenemos el deber moral de ser
+  ambiciosos».
+- **Después:** 09-07-2025 · DSCD-15-PL-130, pág. 8 (copia `20261123110532`, SHA-256 ff316140…): «quiero anunciarles que el
+  Gobierno de coalición progresista les propone, a ustedes y también a los ciudadanos, la aprobación de un plan estatal de lucha
+  contra la corrupción». La cita del caso acaba en «como es la OCDE»: poco después menciona una causa abierta. Ni él ni nadie recuerda
+  el plan de 2020: en toda la sesión no aparecen «plan nacional» ni «ley integral». En el mismo discurso, págs. 6 y 7: «En enero de 2020 presenté en esta
+  Cámara las prioridades y compromisos que guiarían la acción del Gobierno de coalición progresista […] podemos decir con humildad y
+  también con datos que estamos cumpliendo con esa hoja de ruta».
+- **Cronología** (citas y páginas comprobadas el 24-12-2026; las páginas son las del PDF):
+  - 2015 y 2016 · programas del PSOE, págs. 97 y 96 (en `material/`): «Elaborar un Plan Nacional de Prevención y Lucha contra la
+    Corrupción».
+  - 28-04-2019 · programa, pág. 166: «Promover un Pacto de Estado que incluya una ley integral sobre la lucha contra la corrupción que
+    incluya la protección del denunciante».
+  - 22-07-2019 · Sánchez, investidura fallida, DSCD-13-PL-2, pág. 23 (SHA-256
+    50e64eeb51801bab02a6e77a87092e9232122c49af968a3dd7993508efa06233): «les anuncio que impulsaremos una ley integral de protección de
+    testigos y denunciantes de casos de corrupción».
+  - 31-10-2019 · programa para el 10-N, **el de esta investidura**, pág. 32: «El Gobierno aprobará un Plan sobre regeneración
+    democrática, incluyendo una ley integral sobre la lucha contra la corrupción, que contemple la protección del denunciante. La norma
+    regulará de manera más efectiva las Declaraciones de Intereses de altos cargos para combatir los conflictos de intereses».
+  - 30-12-2019 · acuerdo con Unidas Podemos, pág. 21, «Elaboraremos un Plan Nacional contra la Corrupción, que estudiará una reforma del
+    Código Penal», y pág. 22, «Aprobaremos una Ley integral contra la corrupción, en la que se incluirá un Estatuto del denunciante».
+  - 22-09-2021 · GRECO (Consejo de Europa), informe de cumplimiento, en español, pág. 4: «Las autoridades de España destacan su compromiso
+    de adoptar un plan nacional anticorrupción»; pág. 5: el GRECO dice que «debería constituir una acción prioritaria».
+  - 13-07-2022 · Comisión Europea, informe sobre el Estado de Derecho, págs. 2, 13 y 14: «Se está estudiando la adopción de un plan
+    nacional de lucha contra la corrupción».
+  - 20-02-2023 · Ley 2/2023 (BOE-A-2023-4513, la firma Sánchez), disposición adicional quinta: «El Gobierno, en el plazo máximo de
+    dieciocho meses a contar desde la entrada en vigor de la presente ley, y en colaboración con las Comunidades Autónomas, deberá aprobar
+    una Estrategia contra la corrupción». En vigor el 13-03-2023: **vencía el 13-09-2024**.
+  - 30-05-2023 · se disuelven las Cortes sin plan ni ley integral. 05-07-2023 · Comisión, pág. 18: «la intención del Gobierno era
+    adoptar un plan nacional de lucha contra la corrupción» y «todavía no se ha desarrollado una estrategia global». En el
+    acuerdo PSOE-Sumar y en la investidura de 2023 ya no están ni el plan ni la ley; en el programa del PSOE (pág. 252), solo
+    «Estrategia de lucha contra la corrupción: pondremos en funcionamiento la Autoridad Independiente de protección del informante».
+  - 24-07-2024 · Comisión, pág. 18: «a pesar de haber manifestado su intención de adoptar dicha estrategia, el Gobierno aún no ha
+    empezado esta labor».
+  - 17-09-2024 · Plan de Acción por la Democracia, pág. 14: «se va a aprobar, en los próximos seis meses, un Real Decreto para el
+    desarrollo de una estrategia global para combatir este problema» (hasta el 17-03-2025; medida 1.3.1).
+  - 08-07-2025, **la víspera del anuncio** · Comisión, pág. 12: «Aún no se ha empezado a elaborar la estrategia nacional contra la
+    corrupción que la Ley exige que se apruebe para septiembre de 2024». La corrección del 29-10-2025 no toca la frase.
+  - 09-07-2025 · el propio plan, pág. 9: «España es uno de los cinco países de la OCDE que no cuenta con un enfoque estratégico para
+    mitigar los riesgos de la corrupción»; pág. 10: «Ha sido elaborado a lo largo del último mes».
+  - 26-08-2025 · el Consejo de Ministros **aprueba el plan** y el RD 711/2025 (BOE-A-2025-17185). Cinco años y casi ocho meses después
+    de prometerlo, casi uno después de vencer el plazo legal y en otra legislatura.
+  - 22-09-2025 · contestación del Gobierno a cinco preguntas del PP de 25-06-2025, entre ellas por qué había incumplido la estrategia
+    (184/25719) y para cuándo la preveía (184/25720). Describe el plan ya aprobado, que «continúa la senda de cumplimiento de compromisos
+    adquiridos en esta materia»; **no da la razón del retraso** ni cita 2020.
+  - 10-2025 (cumbre del 7 al 9) · nota de Justicia: «Bolaños ha anunciado que el Gobierno aprobará de manera inminente una Ley Integral
+    Anticorrupción»; la nota la distingue de la autoridad del informante. La ley de 2020 seguía pendiente.
+  - 26-03-2026 · nota de Función Pública, pág. 2: el plan «supone el primer marco estratégico formalmente aceptado por esta
+    organización para España» (la OCDE).
+  - 07-2026 · «Cumpliendo», pág. 10 y compromiso 23: el plan cuenta como compromiso **nuevo**, con origen en una «Comparecencia
+    posterior del presidente del Gobierno», no en la investidura.
+  - 06-10-2026 · caduca el Proyecto de Ley Orgánica de Integridad Pública (121/000111; visto «Caducado» en la ficha del Congreso),
+    presentado el 31-07-2026 y calificado el 08-09-2026, por urgencia (ficha del Congreso; BOCG A-112-1, pág. 1, copia `20260911114141`;
+    D-610, pág. 50, copia `20261126082935`).
+  - 11-2026 · programa, pág. 102: «En 2025 aprobamos el Plan Estatal de Lucha contra la Corrupción y en la próxima legislatura lo
+    completaremos con la aprobación de la Ley Orgánica de Integridad Pública»; medida 445: «Aprobar una Ley Orgánica de Integridad
+    Pública y una Estrategia Nacional Anticorrupción». Se vuelven a prometer las dos cosas de 2020.
+- **Justificación del político:** PL-130, pág. 7: «ha puesto en marcha o adoptado más de treinta medidas para combatir esta lacra»;
+  pág. 8: «Empezó en enero del año 2020, el año de la pandemia, y ha ido avanzando a lo largo de las dos legislaturas»; pág. 55:
+  «Es verdad que si en algunas ocasiones las iniciativas parlamentarias tardan en materializarse es como consecuencia del
+  proceso democrático». El plan, pág. 10: «Damos cumplimento al compromiso adquirido en la Ley de protección del informante de 2023»
+  (sic) y «da continuidad al trabajo que el Gobierno ha llevado a cabo en estos últimos años».
+- **En contra (para el matiz):**
+  - El plan llegó, tarde y en otra legislatura (precedente bar-04, débil).
+  - **La ley:** la 2/2023 se titula «reguladora de la protección de las personas que informen sobre infracciones normativas y de lucha
+    contra la corrupción», y «Cumpliendo» de 12-2022 llama «Ley nacional contra la corrupción» a su proyecto: el Gobierno puede decir
+    que era esa. Lo que lo contesta: Sánchez y el acuerdo hablaban de una ley integral **y** de un estatuto; el programa del 10-N le
+    daba más contenido (declaraciones de intereses e incompatibilidades de los altos cargos), y la 2/2023 no nombra a los altos cargos; la
+    propia ley manda aprobar después una estrategia, y Bolaños anunció en 10-2025, aparte, una «Ley Integral Anticorrupción».
+  - Se cumplieron el estatuto del denunciante (Ley 2/2023) y las figuras penales (LO 14/2022, BOE-A-2022-21800), y hubo otras medidas: dos
+    fiscalías de sala (RD 1100/2024) y el sistema de integridad de la Administración (01-2025).
+  - La Comisión de 2023 dice que las prioridades estaban «repartidas en múltiples planes y estrategias». Pandemia y dos legislaturas
+    acortadas.
+- **Notas / veredicto:** prometedor, y más fuerte que en la criba. Lo que le falta a bar-04 y aquí hay: un plazo legal vencido, otro del
+  propio Gobierno también vencido y un tercero oficial que certifica cada año que no se había empezado. Título y descripción tienen que
+  decir que el plan se aprobó en 08-2025; lo que no llegó es la ley. La ley ya puede ir en el caso (antes: «lo limpio es el plan»).
+- **Precauciones:** ninguna referencia a causas abiertas. No usar el GRECO de 2023 (pág. 21, «a dedicated anticorruption strategy is
+  yet to be devised»): habla de la Policía y la Guardia Civil. La pregunta del PP da el plazo por vencido en octubre de 2024; es
+  septiembre.
+- **Fuentes nuevas** (PDF en `material/investidura-2020/pdf/`, texto en `texto/`):
+  - Comisión Europea, en español: 2022, <https://commission.europa.eu/document/download/abdcd1f9-681e-43be-980b-f4205c3e0556_es?filename=24_1_194017_coun_chap_spain_es.pdf>,
+    copia `20250225184215`, SHA-256 7fb742ae765372fab4522980fe333b27e115317ea7b5408d39e5c7be60ad7f1d. 2023,
+    <https://commission.europa.eu/document/download/62fdb34b-78d4-4d53-b9ea-67286facc01e_es?filename=24_1_52576_coun_chap_spain_es.pdf>, copia
+    `20230706193021`, SHA-256 3b9ff1f193ba5a316c0faa79a7dad3248d14e6cd6719932c20136470a126bd03. 2024,
+    <https://commission.europa.eu/document/download/2bd09a6f-ef56-494a-8303-e0de808ee981_es?filename=24_1_58063_coun_chap_spain_es.pdf>, copia
+    `20240725154158`, SHA-256 52773a2fce4bc2f7d529e0008f9bbb7a2f96f99cf8d2b9fa1538d805cdaee4c3. 2025
+    (publicado el 08-07-2025), <https://commission.europa.eu/document/download/3457bf3b-e321-49af-80fd-de0617ef5b28_es?filename=13_2_63946_coun_chap_spain_es.pdf>,
+    copia `20250708140238`, **del mismo día**, SHA-256 6549d393dce0b7bd18a3c28a1f95d350eafd84cd371b54904e53755ea5d4085b. La versión del
+    Consejo (ST-11482-2025-ADD-10) trae la frase en la pág. 13; su copia del 24-12-2026 está cortada: no usarla. Los de 2020 (pág. 9) y 2021
+    (pág. 2), solo en inglés, ya decían que no había estrategia.
+  - Programa del 10-N de 2019: <https://www.psoe.es/media-content/2019/10/Ahora-progreso-programa-PSOE-10N-31102019.pdf> (psoe.es no lo
+    sirve a curl), copia `20191109163211`, SHA-256 d1ba573a965e095ff70ec0943d1aaa54f9031848b26717dd4db2f04c48942409.
+  - GRECO 2021: <https://rm.coe.int/quinta-ronda-de-evaluacion-prevencion-de-la-corrupcion-y-promocion-de-/1680a5f3c2> (403 a curl), copia
+    `20220329113641`, SHA-256 26a96ec8a1f66a4a423c9a1738e088f7be9da7ecea4a2389891a6cb07b856490.
+  - Plan de 2025: <https://www.lamoncloa.gob.es/presidente/actividades/Documents/2025/090725-plan-estatal-lucha-contra-corrupcion.pdf>, copia
+    `20261208132752`, SHA-256 de578b875f0a8b9342536cd665e2f29e1cb8b6db6fa142cf056db992edb4f7be. Aprobación:
+    <https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2025/26082025-referencia-rueda-de-prensa-ministros.aspx>, copia
+    `20250827085205`.
+  - Plan de Acción por la Democracia: <https://mpr.gob.es/prencom/notas/Documents/2024/2024-3002_Plan_de_accion.pdf>, copia `20261012115141`,
+    SHA-256 e6e3519b6c1f4ed4e0ca3dee07d287d843957a6f5fe895fd6ad69a1b8dcd9b3a (recorte con `escaneado`).
+  - Contestación: <https://www.congreso.es/entradap/l15p/e8/e_0080984_n_000.pdf>, copia `20251019041748`, SHA-256
+    f2139e3b671055116a3dbdecad3159f3b1f01357ae933da1b19ef2911b3fcc19.
+  - Función Pública: <https://digital.gob.es/content/dam/portal-mtdfp/comunicacion/comunicacion_sefp/2026/03/25032026/260325NP_OCDEintegridad.pdf>,
+    copia `20260327084903`, SHA-256 07eca37c5a3d3b894c7ef8c4d293e4ad098bad60b2460202ab589f158888f3a7. Justicia:
+    <https://www.mjusticia.gob.es/w/bola%C3%B1os-destaca-en-la-cumbre-global-de-gobierno-abierto-el-compromiso-de-espa%C3%B1a-con-la-transparencia-y-la-lucha-contra-la-corrupci%C3%B3n>
+    (copia `20261224174241`; la nota no lleva fecha).
+  - Rueda de prensa del 26-08-2025, pág. 2 (Pilar Alegría: «hoy, en el Consejo de Ministros, se ha aprobado también el Plan de la Lucha contra
+    la Corrupción»): <https://www.lamoncloa.gob.es/consejodeministros/ruedas/Documents/2025/20250826TranscripcionRdPCMin.pdf>, copia
+    `20261224174238`, SHA-256 ba1ee54ba7ab52ac155adf663e82e3b0911978f4c6e73da10f6c6a4c4b3b493c. Ley 2/2023, pág. 45 del
+    [PDF](https://www.boe.es/boe/dias/2023/02/21/pdfs/BOE-A-2023-4513.pdf), copia `20230307185150`, SHA-256
+    8bd573f36971c7956621ba6042b2377d21048d2c556208a9a0e8c995a5f14a1a.
+  - Anteproyecto de Ley Orgánica de Integridad Pública, 17-02-2026:
+    <https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20260217-referencia-rueda-de-prensa-ministros.aspx>, copia
+    `20260222093933`. En la rueda de prensa de ese día nadie lo llama «ley integral»
+    (<https://www.lamoncloa.gob.es/consejodeministros/ruedas/Documents/2026/20260217TranscripcionRDPconsejoMinistros.pdf>).
+- **Búsquedas sin resultado:** la investidura de 2016 (DSCD-11-PL-2) y el pleno del 17-07-2024 (DSCD-15-PL-57) no mencionan un plan ni una
+  estrategia; el ministro Campo no habla de corrupción en su primera comparecencia (17-02-2020, DSCD-14-CO-31); el IV Plan de Gobierno
+  Abierto no recoge el plan. Buscador de iniciativas del Congreso, por título: en la XIV, ninguna con «plan nacional» y «corrupción»;
+  en la XV, trece con «estrategia» o «plan estatal»: las citadas, las de su ejecución (184/41595 a 184/41597, en cum-70) y otras que no
+  añaden nada. Sin leer: DSCD-15-CO-568.
+- **Enlaces de vuelta** (24-12-2026) en `bolanos-en-esos-tres-anos-implementaremos-la-totalidad-de-las-medidas`,
+  `sanchez-reformar-la-ley-de-transparencia-y-aprobar-su-reglamento`, `sanchez-la-legislatura-de-la-financiacion-autonomica` y
+  `sanchez-la-legislatura-de-la-universalizacion-de-0-a-3-anos`.
