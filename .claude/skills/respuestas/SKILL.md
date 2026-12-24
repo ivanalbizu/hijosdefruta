@@ -26,7 +26,8 @@ automáticas van contra las normas de X y la cuenta se juega la suspensión. Sol
    [extraer.js](extraer.js): deja los tuits nuevos en `window.__tsv` (una línea por tuit, sin URL) y
    devuelve el recuento y la longitud. En las búsquedas siguientes no hace falta reenviarlo: queda en
    `sessionStorage` y basta con la línea que hay al final de extraer.js. Si devuelve 0 tuits con la
-   página llena, X ha cambiado el HTML: mira la estructura de un `article` y ajusta extraer.js. La herramienta corta cada resultado hacia los 900 caracteres y
+   página llena, o avisa de que casi todos van sin «me gusta», X ha cambiado el HTML: mira la estructura
+   de un `article` y ajusta extraer.js. La herramienta corta cada resultado hacia los 900 caracteres y
    bloquea los que llevan la URL de la página (no devuelvas nunca `location.href`), así que léelo por
    trozos con `window.__tsv.slice(0, 850)`, `slice(850, 1700)`…, todos en paralelo en la misma
    respuesta. Únelos tal cual (un trozo puede cortar una línea; los tabuladores van entre campos) y
@@ -45,8 +46,9 @@ automáticas van contra las normas de X y la cuenta se juega la suspensión. Sol
      mismo María Jesús Montero que Irene Montero).
    - En los **virales** (de usuarios, no de políticos, también los de `virales.cuentas`), el caso tiene que tratar de lo mismo que el tuit
      (la persona y el asunto de los que habla); si no, sin borrador. Tampoco si el tuit trata de una
-     causa judicial abierta (salen muchos: joyas, sumarios, imputaciones). La bandeja los ordena por
-     visualizaciones: preséntalos primero.
+     causa judicial abierta (salen muchos: joyas, sumarios, imputaciones). La bandeja ordena los tuits
+     por «me gusta» (la búsqueda de X no da las visualizaciones desde el 15-12-2026): presenta los
+     virales primero.
    Sin borrador, aunque comparta tema, si responder parecería aprovechar una desgracia: necrológicas,
    ataques o pintadas contra el partido, víctimas de un accidente. Dilo en la bandeja. Abre el caso
    (`src/content/casos/<slug>.mdx`, solo el frontmatter) para cada borrador.

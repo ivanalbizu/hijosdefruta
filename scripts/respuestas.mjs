@@ -195,26 +195,32 @@ const peso = r => Math.log(casos.length / (df.get(r) ?? casos.length));
 
 /* ---------- Cruce ---------- */
 
-// JSON (array de objetos) o TSV de extraer.js: usuario, id, fecha (UTC), texto, citado y visualizaciones, uno por línea.
+// JSON (array de objetos) o TSV de extraer.js, una línea por tuit: usuario, id, fecha (UTC), texto, citado,
+// visualizaciones y «me gusta» (los TSV anteriores al 24-12-2026 no llevan esta última columna).
 const bruto = await fs.readFile(args[1], "utf8");
 const tuits = args[1].endsWith(".tsv")
   ? bruto
       .split("\n")
       .filter(l => l.trim())
       .map(l => {
-        const [usuario, id, fecha, texto, citado, vis] = l.split("\t");
-        return { usuario, id, fecha: `${fecha}Z`, texto, ...(citado?.trim() && { citado }), ...(vis?.trim() && { vis: Number(vis) }) };
+        const [usuario, id, fecha, texto, citado, vis, mg] = l.split("\t");
+        return { usuario, id, fecha: `${fecha}Z`, texto, ...(citado?.trim() && { citado }), vis, mg };
       })
   : JSON.parse(bruto);
 for (const t of tuits) {
   t.url ??= `https://x.com/${t.usuario}/status/${t.id}`;
   t.id ??= t.url.match(/status\/(\d+)/)?.[1];
+  // Una cifra vacía es que X no la da, no un cero.
+  for (const k of ["vis", "mg"]) t[k] = `${t[k] ?? ""}`.trim() ? Number(t[k]) : undefined;
 }
+// De más a menos alcance. La búsqueda de X no da las visualizaciones desde el 15-12-2026: mandan los «me gusta», y
+// las visualizaciones solo deciden si no hay otra cosa (los TSV anteriores) o en caso de empate.
+const porAlcance = (a, b) => (b.mg ?? 0) - (a.mg ?? 0) || (b.vis ?? 0) - (a.vis ?? 0);
 // Un tuit puede salir en dos búsquedas de la misma pasada (el de un político con muchos «me gusta», en la suya y en
-// la de virales; el de una cuenta de `virales.cuentas`, en las dos de virales): se queda uno, el de más visualizaciones.
+// la de virales; el de una cuenta de `virales.cuentas`, en las dos de virales): se queda uno, el de más alcance.
 {
   const porId = new Map();
-  for (const t of tuits) if ((t.vis ?? 0) >= (porId.get(t.id)?.vis ?? -1)) porId.set(t.id, t);
+  for (const t of tuits) if (!porId.has(t.id) || porAlcance(t, porId.get(t.id)) <= 0) porId.set(t.id, t);
   tuits.splice(0, tuits.length, ...porId.values());
 }
 
@@ -260,13 +266,15 @@ const ahora = new Date();
 const hoy = dia(ahora);
 const hora = d => new Intl.DateTimeFormat("es-ES", { timeZone: ZONA, hour: "2-digit", minute: "2-digit" }).format(d);
 // Primero los de más alcance: es donde una respuesta se ve.
-const conCaso = resultados.filter(r => r.candidatos.length).sort((a, b) => (b.t.vis ?? 0) - (a.t.vis ?? 0));
+const conCaso = resultados.filter(r => r.candidatos.length).sort((a, b) => porAlcance(a.t, b.t));
 
 let md = `## Pasada de las ${hora(ahora)}\n\n`;
 md += `${tuits.length} tuits nuevos${repetidos ? ` (${repetidos} ya estaban en la bandeja)` : ""}; ${conCaso.length} con algún caso posible.\n\n`;
 for (const { t, candidatos } of conCaso) {
   const cuando = t.fecha ? hora(new Date(t.fecha)) : "s. h.";
-  const alcance = t.vis ? `, ${t.vis.toLocaleString("es-ES")} visualizaciones` : "";
+  const alcance =
+    (t.mg === undefined ? "" : `, ${t.mg.toLocaleString("es-ES")} «me gusta»`) +
+    (t.vis ? `, ${t.vis.toLocaleString("es-ES")} visualizaciones` : "");
   md += `### @${t.usuario}, ${cuando}${alcance}\n\n${t.url}\n\n> ${(t.texto ?? "").replace(/\n+/g, "\n> ")}\n\n`;
   if (t.citado) md += `Cita o enlaza: ${t.citado}\n\n`;
   for (const { c, autor, puntos, temas, palabras } of candidatos) {
