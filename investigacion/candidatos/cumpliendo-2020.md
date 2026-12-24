@@ -7,19 +7,19 @@ cum-65 en adelante, lo que ha salido por el camino. Modelo: `sanchez-la-legislat
 (bal-02). Criterio: promesa sin plazo de una legislatura cerrada (gem-12, tor-06, chv-09).
 
 **Resultado:** 11 prometedores (en 10 fichas), 8 débiles y 45 que no siguen: 14 cumplidos después de 12-2022, 10 que ya
-tienen caso o promesa, 9 sin frase de Sánchez y 12 con frase vaga o cumplidos a medias. Publicados, cum-09 y cum-20 (24-12-2026).
+tienen caso o promesa, 9 sin frase de Sánchez y 12 con frase vaga o cumplidos a medias. Publicados, cum-09, cum-20 y
+cum-30 (24-12-2026).
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/cumpliendo-2020.md](cerrados/cumpliendo-2020.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
 ## Para retomar (24-12-2026)
 
-Criba y registro terminados; cum-09 y cum-20, publicados (24-12-2026). **Falta que el usuario elija** qué pasa después;
-propuesta: cum-30 y cum-28, en ese orden, con `/publicar-caso`. Segunda tanda: cum-64 y cum-16. En espera o reserva:
-cum-12, 02, 37 y 05. Antes de crear cada uno:
+Criba y registro terminados; cum-09, cum-20 y cum-30, publicados (24-12-2026). **Falta que el usuario elija** qué pasa después;
+propuesta: cum-28, con `/publicar-caso`. Segunda tanda: cum-64 y cum-16. En espera o reserva: cum-12, 02, 37 y 05. Antes de
+crear cada uno:
 
-- **cum-30:** guardar en Web Archive el informe del Consejo de Transparencia.
 - **cum-28:** centrarlo en el plan, no en la ley; cortar la cita de 09-07-2025 antes de la causa abierta.
-- **Después:** cum-65 (Somalo), cum-68 (listas de espera: revisar los proyectos 121/000029 y 121/000094) y los cuatro hitos del final.
+- **Después:** cum-65 (Somalo), cum-68 (listas de espera: revisar los proyectos 121/000029 y 121/000094) y los hitos del final.
 
 Todo lo descargado está en `investigacion/material/investidura-2020/` (fuera de git): `texto/`, `pdf/` y `herramientas/` (`pag.py` da la
 página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `citas.py` comprueba las citas de este registro).
@@ -29,8 +29,8 @@ página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `cita
 
 - **Discurso (04-01-2020):** DSCD-14-PL-2-C1, págs. 7-25,
   <https://www.congreso.es/public_oficiales/L14/CONG/DS/PL/DSCD-14-PL-2-C1.PDF>, copia `20261014211626`, SHA-256
-  ca3c27376392cfd641fcc626b34b552c1d424c744d27056e3ce93641ebd5a863. Es la versión corregida, con el mismo texto y la misma
-  paginación que la que enlaza el caso modelo (PL-2, copia `20230206162245`, SHA-256 f971dd70…). **Las págs. 2-5 son el sumario
+  ca3c27376392cfd641fcc626b34b552c1d424c744d27056e3ce93641ebd5a863. Es la versión corregida y vigente; la
+  primera (PL-2, copia `20230206162245`, SHA-256 f971dd70…) da 404. Mismos discursos y misma paginación. **Las págs. 2-5 son el sumario
   de la Cámara, no palabras de Sánchez: no citarlas.** Las págs. sin más indicación son de este diario.
 - **Réplicas:** DSCD-14-PL-3 (05-01-2020, copia `20261221063954`, SHA-256 ddb01be6…) y PL-4 (07-01-2020, copia
   `20261215112010`, SHA-256 9227b3f0…). De los finalistas, solo sale el Estatuto de los Trabajadores (PL-3, pág. 24).
@@ -51,38 +51,6 @@ página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `cita
 - **Cierre:** la XIV acabó el 30-05-2023 (RD 400/2023, BOE-A-2023-12663) y la XV, el 06-10-2026 (RD 806/2026, BOE-A-2026-20742).
 
 ## Prometedores, por orden de recomendación
-
-### cum-30 · La reforma de la ley de transparencia y su reglamento
-- **Estado:** prometedor (la prueba más sólida: el propio Gobierno anota la «cancelación»)
-- **Origen:** n.º 30 (ACP 2.11.6 y 4.2), «En proceso CON avances»
-- **Persona / tipo propuesto:** Pedro Sánchez / promesa incumplida
-- **Antes:** 04-01-2020 · pág. 21: «también es preciso reformar la Ley de transparencia y buen gobierno y aprobar su reglamento para
-  hacerla efectiva sobre la base de la experiencia que hemos acumulado durante estos últimos años». Acuerdo de 2019, pág. 22:
-  «Aprobaremos una reforma de la Ley de Transparencia y Buen Gobierno y aprobaremos su Reglamento sobre la base de la
-  experiencia acumulada».
-- **Contexto:** el reglamento estaba listo desde 2019 y solo dependía del Consejo de Ministros. Dictamen del Consejo de Estado
-  344/2019, de 27-06-2019 (<https://www.boe.es/buscar/doc.php?id=CE-D-2019-344>, copia `20220710044205`): «puede someterse a la
-  aprobación del Consejo de Ministros el proyecto de Real Decreto».
-- **Después:**
-  - 25-01-2023 · Ministerio de Hacienda y Función Pública, consulta pública previa de la reforma de la ley, pág. 4
-    (<https://transparencia.gob.es/content/dam/transparencia_home/gobierno-abierto/participacion/cdp/0025012023-Consulta-previa-transpa.pdf>,
-    copia `20251029220217`, SHA-256 2c240fc212045d30297540e3c9dd261e575c3fb34b18be066fa064bb49e2e195): «con motivo de la evaluación
-    intermedia del citado Plan se ha decidido la cancelación de este compromiso, en la medida en que se ha confirmado que el
-    proceso de reforma de la propia Ley 19/2013, de 9 de diciembre, condiciona necesariamente su desarrollo reglamentario».
-  - La reforma tampoco llegó: el anteproyecto de Ley de Administración Abierta pasó por el Consejo de Ministros el 07-10-2025, en
-    primera vuelta (copia `20251219111411`), y nunca entró en el Congreso.
-  - Consejo de Transparencia, seguimiento del Plan de Objetivos de 2025, pág. 6: «finalmente no se ha materializado el desarrollo
-    reglamentario de la Ley 19/2013»
-    (<https://consejodetransparencia.es/content/dam/ctransparencia/portal-ctbg/nosotros/memorias-y-plan-estrategico/Plan-estrategico-2022-2025/Informe-Final-Seguimiento-PO-2025.pdf>,
-    SHA-256 02d4f384f4a78aa24c38a308deb052842b53700feed845beb008e0d207473e1f, **sin copia en Web Archive**).
-  - Programas: 2023, pág. 245, «Culminaremos la reforma de la Ley de Transparencia»; el de 2026 no menciona la ley.
-- **Justificación del político:** la de la consulta de 2023: el reglamento se para porque se va a reformar la ley.
-- **Búsquedas:** análisis de la Ley 19/2013 en el BOE (solo se ha dictado el estatuto del Consejo de Transparencia: RD 919/2014 y RD
-  615/2024), 270 proyectos, Consejo de Estado, planes de Gobierno Abierto. No choca con
-  `bolanos-en-esos-tres-anos-implementaremos-la-totalidad-de-las-medidas` ni con `psoe-ley-de-acceso-a-la-informacion-2004-y-2008`:
-  enlazarlos.
-- **Notas / veredicto:** en contra, «es preciso» en vez de «vamos a» (como gem-12, cuenta) y que es un tema técnico. A favor, que la
-  cancelación consta por escrito y que el reglamento no necesitaba votos.
 
 ### cum-28 · El plan nacional y la ley integral contra la corrupción (con el n.º 55)
 - **Estado:** prometedor
@@ -366,6 +334,10 @@ Los cuatro vuelven a prometer lo que el caso da por incumplido y aún no lo cita
 - `2023-07-07-psoe-ley-de-lobbies`: medida 446, pág. 102, «Aprobar una ley de grupos de interés, con registro obligatorio».
 - `sanchez-la-legislatura-de-la-financiacion-autonomica`: medida 229, pág. 60, «Impulsaremos el nuevo sistema de financiación autonómica
   propuesto por el Gobierno de España».
+
+Y uno de cum-30, que no sale del programa: en `bolanos-en-esos-tres-anos-implementaremos-la-totalidad-de-las-medidas`, la medida 1.1.1 del
+Plan de Acción por la Democracia (pág. 12), la Ley de Administración Abierta, que tampoco llegó a las Cortes. Para `/promesas`, sin
+crear: «Culminaremos la reforma de la Ley de Transparencia» (programa del PSOE de 2023, pág. 245), incumplida.
 
 ## Pistas para otra criba
 
