@@ -8,14 +8,14 @@ cum-65 en adelante, lo que ha salido por el camino. Modelo: `sanchez-la-legislat
 
 **Resultado:** 11 prometedores (en 10 fichas), 8 débiles y 45 que no siguen: 14 cumplidos después de 12-2022, 10 que ya
 tienen caso o promesa, 9 sin frase de Sánchez y 12 con frase vaga o cumplidos a medias. Publicados, cum-09, cum-20,
-cum-28 y cum-30 (24-12-2026).
+cum-28, cum-30 y cum-64 (24-12-2026).
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/cumpliendo-2020.md](cerrados/cumpliendo-2020.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
 ## Para retomar (24-12-2026)
 
-Criba y registro terminados; cum-09, cum-20, cum-28 y cum-30, publicados (24-12-2026). Segunda tanda: cum-64 y cum-16. En espera
-o reserva: cum-12, 02, 37 y 05.
+Criba y registro terminados; cum-09, cum-20, cum-28, cum-30 y cum-64, publicados (24-12-2026). Siguientes: cum-71 (recomendado: tiene cifra y
+plazo) y cum-16. En espera o reserva: cum-12, 02, 37 y 05.
 
 - **Después:** cum-65 (Somalo), cum-68 (listas de espera: revisar los proyectos 121/000029 y 121/000094), cum-70 (los doce meses del plan
   de 2025) y los hitos del final.
@@ -50,32 +50,6 @@ página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `cita
 - **Cierre:** la XIV acabó el 30-05-2023 (RD 400/2023, BOE-A-2023-12663) y la XV, el 06-10-2026 (RD 806/2026, BOE-A-2026-20742).
 
 ## Prometedores, por orden de recomendación
-
-### cum-64 · El «blindaje constitucional» de los servicios sociales
-- **Estado:** prometedor
-- **Origen:** n.º 64 (discurso de investidura), «En tramitación por terceros»
-- **Persona / tipo propuesto:** Pedro Sánchez / promesa incumplida. Hermano de `sanchez-blindar-las-pensiones-en-nuestra-constitucion`
-- **Antes:** 04-01-2020 · pág. 20: «En materia de servicios sociales, nos proponemos el blindaje constitucional del sistema público de
-  servicios sociales como cuarto pilar del Estado del bienestar.» Condición que se puso el Gobierno: «Realizar una propuesta para
-  blindar los servicios sociales en la constitución española». Acuerdo de 2023, pág. 23: «Aprobaremos una Ley de Garantía de la
-  Igualdad de Acceso a los Servicios Sociales».
-- **Después:**
-  - Los únicos proyectos de reforma constitucional del Gobierno fueron el del art. 49 (102/000001, XIV) y el del art. 43 (102/000001,
-    XV): ninguno trata de servicios sociales.
-  - Tampoco hubo ley: anteproyecto aprobado el 17-01-2023 (referencia del Consejo de Ministros, copia `20260817195949`), sin proyecto.
-  - 09-10-2024 · respuesta del Gobierno 184/13931 (<https://www.congreso.es/entradap/l15p/e4/e_0044030_n_000.pdf>, copia
-    `20241112112802`, SHA-256 6bfc0001051970c6067a5cf90eb14d6a806151c7e2472e34e56dda57b2c8a444): «está previsto que en la presente
-    Legislatura se retome este proyecto, aunque no hay una fecha prevista para dar inicio a su tramitación».
-  - 07-2026 · «Cumpliendo», compromiso 182: el contenido del anteproyecto se irá «desarrollando, a través de diversas disposiciones
-    normativas u otros instrumentos».
-  - 11-2026 · programa, medida 202, pág. 57: «Aprobar la primera Ley de Servicios Sociales para blindar el cuarto pilar del Estado de
-    bienestar».
-- **Justificación del político:** en 12-2022 el Gobierno lo daba en trámite por dos vías: la reforma del art. 49, que es sobre las
-  personas con discapacidad, y la ley de servicios sociales. La disolución de 2023 interrumpió el anteproyecto (respuesta
-  184/13931). La competencia es autonómica.
-- **Búsquedas:** expedientes 100, 101 y 102 (n.º 1 a 3) de las dos legislaturas; en las réplicas de 2020 no vuelve sobre ello.
-- **Notas / veredicto:** en contra, «nos proponemos» y que reformar la Constitución pide tres quintos. A favor, que no consta
-  ninguna propuesta para los servicios sociales, que era su propia condición.
 
 ### cum-16 · El acuerdo y la ley para racionalizar los horarios
 - **Estado:** prometedor
@@ -285,6 +259,24 @@ página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `cita
 - **Falta:** cuáles son los tres proyectos y cómo acabaron; el estado de las quince medidas, una a una; la evaluación intermedia de la OCDE,
   prevista para 07-2026 y sin localizar.
 
+### cum-71 · Las listas de espera de la dependencia, «al menos un 75%» menos
+- **Estado:** por investigar (de lo mejor que ha salido: cifra, plazo y el Gobierno lo dio por «Cumplido»)
+- **Origen:** sale de cum-64 (24-12-2026). Fuera de los 64: en 12-2022 figura como «Cumplido»
+- **Persona / tipo propuesto:** Pedro Sánchez, que firma el acuerdo (o PSOE y Unidas Podemos) / promesa incumplida
+- **Antes:** 30-12-2019 · acuerdo de coalición, 2.3.2, pág. 15: «Impulsaremos la reducción drástica de las listas de espera en todo el territorio
+  nacional con el objetivo de conseguir una disminución a largo de la legislatura de al menos un 75%.» Programa del 10-N, pág. 29: «reduciremos
+  en al menos un 75% las listas de espera de los beneficiarios del Sistema de Atención a la Dependencia». 04-01-2020 · investidura, pág. 20, sin
+  la cifra: «Es fundamental abordar una de sus principales tareas: la reducción de listas de espera».
+- **Después:**
+  - 12-2022 · «Cumpliendo» (tabla de cum-64, fila 163): «Mejorar la financiación del sistema de atención a la dependencia para disminuir las
+    listas de espera un 75%», «Cumplido», con esta condición: «Incrementar la financiación económica del sistema de dependencia».
+  - Imserso, lista de espera total: 311 445 (12-2020), 242 358 (12-2021), 224 693 (12-2022: −27,9 %), 204 755 (12-2023), 187 162 (12-2024),
+    152 693 (12-2025: −51 %) y 152 088 (04-2026). `estsisaad_evolucion_20251231.pdf`, SHA-256 7cca3c13…, y `…20260430.pdf`, 9604289b… (en
+    `material/investidura-2020/pdf/`).
+- **Falta:** el dato de 12-2019 o 01-2020 (la serie del Imserso empieza en 12-2020), y si antes se medía igual: ahora solo cuenta a quien lleva
+  más de seis meses «sin motivo». La explicación del Gobierno y la nota de La Moncloa de 24-04-2025 («baja un 9,4%»).
+- **Notas / veredicto:** en contra, «con el objetivo de», la gestión es autonómica, la pandemia y que la lista ha bajado a la mitad.
+
 ## Los 45 que no siguen
 
 - **Cumplidos entre enero y mayo de 2023 (10):** 23 lagunas de cotización (RDL 2/2023, BOE-A-2023-6967); 24 bonificaciones (RDL 1/2023,
@@ -317,6 +309,10 @@ Los cuatro vuelven a prometer lo que el caso da por incumplido y aún no lo cita
 - `sanchez-la-legislatura-de-la-financiacion-autonomica`: medida 229, pág. 60, «Impulsaremos el nuevo sistema de financiación autonómica
   propuesto por el Gobierno de España».
 
+**Puestos el 24-12-2026**, tres de cum-64 en `sanchez-blindar-las-pensiones-en-nuestra-constitucion`, que saltaba de 2018 a 2023: la investidura
+de 04-01-2020 (pág. 20), la resolución del 41.º Congreso (12-2024, pág. 143), que lo repite para las pensiones y para la sanidad, y Sánchez, ya
+presidente, el 06-12-2024 (transcripción de La Moncloa, pág. 3): «debemos blindar en la Constitución para que nadie pueda tocarlos en el futuro».
+
 Y uno de cum-30, que no sale del programa: en `bolanos-en-esos-tres-anos-implementaremos-la-totalidad-de-las-medidas`, la medida 1.1.1 del
 Plan de Acción por la Democracia (pág. 12), la Ley de Administración Abierta, que tampoco llegó a las Cortes. Para `/promesas`, sin
 crear: «Culminaremos la reforma de la Ley de Transparencia» (programa del PSOE de 2023, pág. 245), incumplida.
@@ -332,7 +328,7 @@ de anteproyecto».
 1. **El acuerdo PSOE-Sumar de 2023, entero.** La XV también está cerrada y el acuerdo es más rotundo que el discurso («Aprobaremos»,
    «Al final de la legislatura»). De ahí salen ya cum-68 y los refuerzos de cum-09, 12, 16, 20 y 64. «Cumpliendo» de 07-2026 trae el mapa de los
    203 compromisos, sin estado.
-2. **Lo que el Gobierno dio por «Cumplido» sin estarlo:** 175 de los 239 compromisos del discurso de 2020. Además de cum-67, el 5 % del PIB en
+2. **Lo que el Gobierno dio por «Cumplido» sin estarlo:** 175 de los 239 compromisos del discurso de 2020. Además de cum-67 y cum-71, el 5 % del PIB en
    educación «en el año 2025» (pág. 19), dado por «Cumplido» con «la previsión de mantener el 4,9% del PIB»: el gasto fue del 4,48 % en 2024
    (Eurydice España, Ministerio de Educación); falta el dato de 2025.
 3. **Sueltas de 2020, sin investigar:** recuperar los bienes inmatriculados por la Iglesia («el Gobierno realizará las modificaciones

@@ -315,3 +315,95 @@ Candidatos cerrados de [cumpliendo-2020.md](../cumpliendo-2020.md), en el orden 
 - **Enlaces de vuelta** (24-12-2026) en `bolanos-en-esos-tres-anos-implementaremos-la-totalidad-de-las-medidas`,
   `sanchez-reformar-la-ley-de-transparencia-y-aprobar-su-reglamento`, `sanchez-la-legislatura-de-la-financiacion-autonomica` y
   `sanchez-la-legislatura-de-la-universalizacion-de-0-a-3-anos`.
+
+### cum-64 · El «blindaje constitucional» de los servicios sociales
+- **Estado:** publicado (24-12-2026)
+- **Slug:** `sanchez-blindaje-constitucional-de-los-servicios-sociales`
+- **Origen:** n.º 64 (discurso de investidura), «En tramitación por terceros»
+- **Persona / tipo propuesto:** Pedro Sánchez / promesa incumplida. Hermano de `sanchez-blindar-las-pensiones-en-nuestra-constitucion`
+- **Antes:** 04-01-2020 · pág. 20: «En materia de servicios sociales, nos proponemos el blindaje constitucional del sistema público de servicios
+  sociales como cuarto pilar del Estado del bienestar.» El acuerdo con Unidas Podemos (2.3.1, págs. 14-15) solo lleva la ley: lo de la
+  Constitución lo puso Sánchez, desde el programa del PSOE. En la pág. 21 promete aparte «la modificación del artículo 49 de la Constitución».
+  El «se blindará» del sumario (pág. 4) lo redacta el Congreso: no es cita.
+  - Programa del 10-N de 2019, pág. 29 (URL y copia en `sanchez-un-plan-nacional-contra-la-corrupcion`; SHA-256 d1ba573a…): «Propondremos el
+    blindaje en la Constitución del Sistema Público de servicios sociales, como derecho fundamental». Antes, 2015 (pág. 298) y 2016 (pág. 297):
+    «Blindar el Sistema Público de Servicios Sociales como Cuarto Pilar del Estado del Bienestar, incorporando a la Constitución […]»; 28-A de
+    2019, págs. 56-57, con condición: «si se aborda una reforma de la Constitución».
+  - 07-2021 · ponencia del 40.º Congreso, párr. 606, pág. 81 (<https://www.psoe.es/media-content/2021/07/Ponencia_Marco_21.pdf>, copia
+    `20221009044934`, SHA-256 4db908de9f7b74fbe3f1837ca33f94f820cced758681eba8830ee32b16ebef55): «debemos reafirmar nuestro compromiso con una
+    reforma constitucional que incorpore como derechos fundamentales […] el acceso a la educación y a los servicios sociales».
+  - 12-2024 · **resolución aprobada en el 41.º Congreso**, pág. 143 (<https://www.psoe.es/media-content/2024/12/RESOLUCION-41C.pdf>, copia
+    `20250906113532`, SHA-256 9f150024329894866378961ee48d03aceb92bd5931f96fc6b64b767a3943f805): «situaremos el acceso a la sanidad pública
+    universal y gratuita y el acceso a los servicios sociales públicos y universales al mismo nivel jurídico que el derecho a la educación». No
+    estaba en la ponencia que publicó El Independiente (pág. 65): entró en el congreso. Pág. 108: «aprobaremos la Ley de Servicios Sociales».
+  - Programa de 2023: los servicios sociales no están en la lista de derechos que blindaría (pág. 235); pág. 175, «la mejora de la protección
+    constitucional de los derechos sociales».
+- **Lo que apuntó el Gobierno en «Cumpliendo»** (solo en las tablas XLSX; el recorte del caso es la definición de «en
+  tramitación por terceros», pág. 13 del informe de 06-2021, SHA-256 34df0898…). Compromiso: «Proponer el
+  blindaje constitucional del sistema publico de servicios sociales […]»; condición, desde 12-2021: «Realizar una propuesta para blindar los
+  servicios sociales en la constitución española». La tabla fecha el discurso el 05/01/2020; fue el 04.
+  - 12-2020: «No iniciado» (`…/presidente/actividades/Documents/2021/04032021_CumplimientoDic.xlsx`, fila 240, copia `20230920234233`).
+  - 06-2021: «En proceso. En tramitación por terceros», por «el Proyecto de reforma del artículo 49 […] relativo a la protección y promoción de
+    los derechos de las personas con discapacidad» (`…/2021/290721_CumpliendoJunio21_Datos-abiertos.xlsx`, fila 984, copia `20210730090429`). Ese
+    proyecto no nombra los servicios sociales y tenía su propia línea en la tabla (fila 1382).
+  - 12-2021: la iniciativa del semestre es una declaración sobre las esterilizaciones forzosas
+    (`…/2021/291221_CumpliendoDiciembre21_Datos-abiertos.xlsx`, fila 984, copia `20220709170555`). 07-2022 y 12-2022, sin cambios (copias
+    `20220729212351` y `20250422233716`, fila 983).
+  - 07-2026: el mapa de compromisos (pág. 10, el 88; id 182 en el CSV) ya no lleva el blindaje, solo la ley «que los declare como servicios
+    esenciales».
+- **Después:** 05-10-2026 · disolución (RD 806/2026) sin ninguna propuesta.
+  - **La Constitución se reformó dos veces en la XV y en ninguna están los servicios sociales:** art. 49 (BOE-A-2024-3099, 17-02-2024) y art.
+    69.3, el senador de Formentera (BOE-A-2026-10881, 20-05-2026, SHA-256 7c2e5550…). Tampoco en los proyectos del Gobierno: art. 49 (102/000001,
+    XIV; BOCG-14-A-54-1) y art. 43, el aborto (102/000001, XV; BOCG-15-A-92-1). Leídos los cuatro textos.
+    El de 2021 caducó (`cerrados/twitter-sanchez.md`, tw-01). La Constitución solo nombra los servicios sociales en el art. 50.
+  - 11-2026 · programa, medida 366, pág. 89: «avanzando en la protección efectiva como derechos fundamentales de la salud y la vivienda». Los
+    servicios sociales, que en 12-2024 iban con la sanidad, ya no están; queda la medida 202, pág. 57: «Aprobar la primera Ley de Servicios
+    Sociales para blindar el cuarto pilar del Estado de bienestar».
+- **La ley, que tampoco llegó:**
+  - 22-07-2019 · primera investidura, DSCD-13-PL-2, pág. 18: «una nueva ley marco estatal de servicios sociales».
+  - 25-11-2020 · el Congreso, a propuesta del PSOE (161/000988), insta al Gobierno a «Impulsar a la mayor brevedad posible, una nueva ley básica
+    de servicios sociales» (BOCG-14-D-203, pág. 42; debate, DSCD-14-CO-242, pág. 20, copia `20230716112214`; 27 a favor, 3 en contra y 6
+    abstenciones, pág. 49). La proposición es sobre el «cuarto pilar» y no menciona reformar la Constitución (BOCG-14-D-109, págs. 35-36).
+  - 17-01-2023 · anteproyecto (Consejo de Ministros, copia `20260817195949`), sin proyecto. En los planes normativos de 2022 (pág. 115), 2023
+    (pág. 65) y 2024 (pág. 106); no en los de 2020, 2021, 2025 y 2026. Tampoco entre los 115 proyectos de la XV (copia `20261020142254`).
+  - 24-10-2023 · acuerdo con Sumar, pág. 23: «Aprobaremos una Ley de Garantía de la Igualdad de Acceso a los Servicios Sociales, que declare
+    estos servicios públicos como esenciales». 26-01-2024 · Bustinduy en el Congreso, según la nota de su Ministerio
+    (<https://www.dsca.gob.es/es/comunicacion/notas-prensa/pablo-bustinduy-actualizara-ley-dependencia-pondra-marcha-ley-consumo>): «una de sus
+    prioridades para esta legislatura» (palabras de la nota). El 09-01-2024, con Chivite: aprobarla «cuanto antes» (otra nota, misma web).
+  - 09-10-2024 · respuesta del Gobierno 184/13931 (<https://www.congreso.es/entradap/l15p/e4/e_0044030_n_000.pdf>, copia `20241112112802`,
+    SHA-256 6bfc0001051970c6067a5cf90eb14d6a806151c7e2472e34e56dda57b2c8a444): «está previsto que en la presente Legislatura se retome este
+    proyecto, aunque no hay una fecha prevista para dar inicio a su tramitación».
+  - 22-09-2025 · respuesta 184/26130 (<https://www.congreso.es/entradap/l15p/e8/e_0080966_n_000.pdf>, copia `20251019041903`, SHA-256
+    1bdbf76736f0eb75a63b25830a64a865cf028d51b19411a1c68cee61d8120469), pág. 2: «está trabajando en la incorporación progresiva de sus contenidos
+    esenciales en otras disposiciones normativas o instrumentos sectoriales». Ojo: dice que «se ha previsto incluir» el proyecto en el plan de
+    2025, y el plan no lo lleva (parece faltar un «no»): no citar esa frase. Preguntaban siete diputados del PP.
+  - **Hito 315 del Plan de Recuperación (C22.R2):** «Entrada en vigor de la Ley de Servicios Sociales», segundo trimestre de 2023
+    (ST-10150-2021-ADD-1-REV-2, pág. 238, SHA-256 9adcd20a…). En 01-2025, a petición de España, pasa a «Publicación en el Diario Oficial de los
+    Acuerdos del Consejo Territorial», tercer trimestre de 2026 (ST-17099-2024-ADD-1, págs. 342 y 347, SHA-256 82c7766f…; el motivo, «aplicar
+    mejores alternativas», en ST-17099-2024-INIT, considerando 6, págs. 5-7). En `data.consilium.europa.eu/doc/document/<ST>/es/pdf`.
+- **Justificación del político:** ninguna sobre la Constitución. Sobre la ley: la disolución de 2023 (184/13931), la DANA y la guerra de Ucrania
+  (184/26130) y la competencia autonómica (Consejo de Ministros de 17-01-2023).
+- **Para el matiz (lo que sí se hizo):**
+  - **Ley 4/2026, disposición adicional novena** (BOE-A-2026-20528, 03-10-2026, dos días antes de la disolución): «Se otorga a la red integrada
+    de sistemas públicos de servicios sociales […] la consideración de servicio esencial». Cumple lo de «esenciales» del acuerdo de 2023, por ley
+    y no en la Constitución.
+  - Acuerdo del Consejo Territorial de 15-06-2026 (BOE-A-2026-14002, 27-06-2026, pág. 3, SHA-256 1e177f9f…): 50 servicios y prestaciones, 41
+    comunes, «existiendo un compromiso compartido de mantener ese mínimo común» (BOE-A-2026-18362 solo añade los anexos). Orden DCA/448/2026, el sistema
+    de información (BOE-A-2026-10043).
+  - «Nos proponemos» es un propósito y no lleva plazo; reformar la Constitución pide al menos tres quintos; pandemia; las dos disoluciones.
+- **Búsquedas (24-12-2026):**
+  - Congreso, tipo «Reforma Constitucional»: XII, 6; XIII, 4; XIV, 4; XV, 5; XVI, 0. Ninguna de servicios sociales. Las 30 enmiendas al art. 49
+    (BOCG-14-A-54-2, 13-01-2023): ninguna los nombra, y el PSOE no presentó. Por texto, en la XIV el buscador da 0 (falla).
+  - Senado, «Reforma Constitucional»: solo las dos aprobadas, que venían del Congreso. Sí hay una petición: el Pleno de Calvià (29-10-2020,
+    810/000609) instó a las Cortes a blindar «los servicios sociales» en la Constitución.
+  - Réplicas de 2020 e investidura de 2023: no vuelve sobre ello. 06-12-2024, Día de la Constitución, transcripción de La Moncloa, pág. 3
+    (SHA-256 7fd1f7c1…): «reformas de la Constitución para blindar derechos»; cita el aborto, el matrimonio igualitario y las pensiones, no los
+    servicios sociales.
+  - Sin localizar: la resolución definitiva del 40.º Congreso y el diario de la comparecencia de Bustinduy.
+- **Notas / veredicto:** las dos objeciones se contestan. El «nos proponemos» era «Propondremos» en el programa y «Realizar una propuesta» en la
+  condición del Gobierno; y proponer no pide mayoría: el Gobierno mandó los proyectos del art. 49 y del art. 43 sin tenerla asegurada. Lo mejor,
+  que el Gobierno lo diera por encaminado con una reforma sobre discapacidad. No decir que el PSOE lo abandonó antes de 2026: lo aprobó en
+  12-2024. «Después»: la disolución, como en el hermano, con el programa de 2026 de cierre. Es menos conocido que otros. Material, en
+  `investigacion/material/cum-64/` (fuera de git).
+- **Copias guardadas al publicar (24-12-2026):** BOE-A-2026-14002, `20261224212604`, y la transcripción del 06-12-2024, `20261224212540`; las dos,
+  iguales al original.
