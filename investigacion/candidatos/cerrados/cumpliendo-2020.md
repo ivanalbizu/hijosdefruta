@@ -504,6 +504,10 @@ Candidatos cerrados de [cumpliendo-2020.md](../cumpliendo-2020.md), en el orden 
   drástica de las listas de espera» (PL-7, pág. 13).
 - **25-12-2026:** ninguno de los 115 proyectos de ley de la XV fija esos plazos (datos abiertos del Congreso, copia `20261020142254`; incluidos el
   121/000029 y el 121/000094). Tabla con los datos del Ministerio de Sanidad en el borrador. Sin explicación localizada del Gobierno.
+- **25-12-2026, corregido tras publicar:** la frase de Junts (Calvo Gómez, DSCD-15-CO-39, pág. 26) era sobre un real decreto, no sobre la ley;
+  diciembre de 2025, con la rectificación del Ministerio (`Nota_Aclaratoria_Rectificacion_Dic_2025.pdf`: 853 740 y 122 días); el informe de
+  06-2026 salió en 12-2026, tras las elecciones; y la réplica de García (pág. 43). Leídos los cuatro proyectos sanitarios (121/000021, 29, 94
+  y 112): sin tiempos máximos de espera.
 
 ### cum-71 · Las listas de espera de la dependencia, «al menos un 75%» menos
 - **Estado:** publicado (25-12-2026): `iglesias-reducir-la-lista-de-espera-de-la-dependencia-un-75-por-ciento`
