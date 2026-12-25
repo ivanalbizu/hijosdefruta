@@ -6,7 +6,8 @@
 # en Wikidata) y coalicion (tampoco). Fuera por decisión del usuario (24-11-2026): Ábalos y Cerdán, y quienes ya no
 # están en política (Calviño, Celaá, Campo, Carmen Calvo, Iceta, Raquel Sánchez, Pablo Iglesias, Errejón). Sin
 # cuenta: Grande-Marlaska (@MarlaskaGrande es de un particular), Griñán, Dolores Delgado (@LolaDelgadoG, cerrada),
-# Frente Amplio (@frenteamplioesp no es oficial: 0 posts) y Unidas Podemos (ya no existe). Fuera también por
+# Unidas Podemos (ya no existe). Frente Amplio es @Frente_Amplio_ (comprobada en x.com el 25-12-2026: verificada,
+# enlaza a frenteamplio.info y la citan Mónica García, Más Madrid y Colau); @frenteamplioesp no es oficial. Fuera también por
 # decisión del usuario (25-11-2026), aunque tengan perfil: Puigdemont (KRLS), ERC, Junts, EH Bildu, PNV, BNG,
 # Coalición Canaria y Barcelona en Comú; y Ada Colau (26-11-2026: no se le puede responder). Al crear un perfil de persona o partido, añade aquí su cuenta salvo que
 # sea de una de estas.
@@ -49,6 +50,7 @@ cuentas:
   - { usuario: PODEMOS, etiqueta: Podemos }
   - { usuario: Monica_Garcia_G, etiqueta: Mónica García }
   - { usuario: MasMadrid__, etiqueta: Más Madrid }
+  - { usuario: Frente_Amplio_, etiqueta: Frente Amplio }
 
 # Virales (`npm run respuestas -- url --virales`): tuits de cualquier cuenta que nombran a alguien del alcance
 # y pasan de `min_megusta`. En un hilo con mucho tráfico una respuesta se ve más que en las cuentas
