@@ -653,3 +653,82 @@ Candidatos cerrados de [cumpliendo-2020.md](../cumpliendo-2020.md), en el orden 
 - **Notas / veredicto:** caso propio, no hito: cum-09 es la ley y Sánchez; esto es la comisión, con plazo, y Díaz. Enlazarlos entre sí (el hito del
   22-01-2024 se repite en los dos). Etiqueta: Unidas Podemos, la de la fecha de la promesa (decisión del usuario, 25-12-2026). Enlaces de
   vuelta en cum-09 y en los casos de Díaz del becario y de la jornada.
+
+### cum-70 · El plan contra la corrupción de 2025: «vamos a cumplir hasta la última coma», con examen a los doce meses
+- **Estado:** publicado (25-12-2026): `sanchez-cumplir-hasta-la-ultima-coma-el-plan-contra-la-corrupcion`
+- **Origen:** sale de cum-28 (24-12-2026); analizado el 25-12-2026
+- **Persona / tipo propuesto:** Pedro Sánchez (PSOE) / promesa incumplida con plazo
+- **Antes:** 09-07-2025 · Pleno del Congreso, DSCD-15-PL-130, **pág. 11**
+  (<https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-130.PDF>, copia `20261123110532`, SHA-256
+  ff316140185227d769df591674d77b3f15a15f860681db6327802229ae85ffd4): «Y quiero decirles, además, señorías, que vamos a cumplir hasta la última
+  coma de este plan. Y, para demostrarlo, también les anuncio que hemos acordado con la OCDE un sistema de seguimiento y evaluación que dará
+  cuenta de los avances realizados a los doce y a los veinticuatro meses y que emitirá un dictamen técnico que será de dominio público y, por
+  tanto, de libre acceso». Lo repite en la réplica, pág. 55. No está en el caso de cum-28.
+- **El plazo:** el plan (La Moncloa, copia `20261208132752`, SHA-256 de578b875f0a8b9342536cd665e2f29e1cb8b6db6fa142cf056db992edb4f7be), pág. 33: «El
+  plan contará con un periodo inicial de implementación de 12 meses, durante el cual se desplegará toda la infraestructura legal y operativa
+  necesaria para poner en marcha las medidas y sus componentes. Una vez finalizado este periodo, la OCDE llevará a cabo su primer análisis de
+  desempeño.» Aprobado el 26-08-2025: vencía el **26-08-2026**, 40 días antes de la disolución (05-10-2026). El adelanto no lo explica.
+- **Después (el hecho):** vencidos los doce meses, ni la Agencia Independiente de Integridad Pública (medida 1, encargada del seguimiento) ni
+  ninguna de las leyes. Los tres proyectos caducaron el 06-10-2026: Integridad Pública (121/000111, entró el 31-07-2026), reforma de la LECrim
+  (121/000074, 30-10-2025) y grupos de interés (121/000046, 30-01-2025, **anterior** al plan). La Ley de Administración Abierta (medida 3) no
+  llegó a las Cortes. El decreto ley de los lobbies (RDL 21/2026, de 25-08-2026, un día antes del plazo) lo derogó el Congreso el 16-09-2026
+  (BOE-A-2026-19419).
+- **Lo que dijo por el camino:**
+  - 24-06-2026 · Pleno, DSCD-15-PL-196, pág. 9 (<https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-196.PDF>, copia
+    `20261013140422`, SHA-256 e08f5c74d0b8e6d385a4bd0638f57d1f82d4e653afe23a0270da9e179e112062): «el Poder Ejecutivo, como he dicho antes, ya
+    ha hecho su parte tramitando todas esas medidas. La mayoría de ellas —lo saben ustedes, señorías— se incluyen en ese anteproyecto de Ley
+    Orgánica de Integridad Pública, que se aprobó en primera vuelta en el Consejo de Ministros y ministras el pasado mes de febrero y que se
+    va a debatir en esta Cámara antes del verano». Entró el 31-07-2026. Pág. 76, entre las seis medidas del primer eje: «la creación de la Autoridad
+    Independiente de Protección del Informante […] ya está funcionando desde septiembre del año pasado»; después, «hemos creado dos fiscalías
+    especializadas» y «todo está en marcha y se está consiguiendo».
+  - 28-07-2026 · rueda de prensa (copia `20260813152119`): «En este semestre hemos puesto en marcha mediante tres proyectos de ley, la práctica
+    totalidad de las medidas que anunciamos hace un año». No dice cuáles; la presentación oficial de ese día cita los tres de arriba y el
+    anteproyecto de Administración Abierta. Dos de los tres no son de ese semestre.
+  - 23-09-2026 · contestación a 184/41595-41597 (<https://www.congreso.es/entradap/l15p/e12/e_0128741_n_000.pdf>, copia `20261008211857`,
+    SHA-256 b6d4e8d5a00176cc982974d7c5c3c1800e83df92f4daa27f23e2db4fe31160da), pág. 4: el proyecto «incorpora precisamente buena parte de esas
+    medidas»; pág. 3: «la ejecución del Plan se concibió desde su origen como un proceso progresivo». La evaluación externa, en futuro. Le
+    preguntaban cuántas reuniones había celebrado la comisión y qué mapas de riesgos estaban aprobados (pregunta: `…/e12/e_0122027_n_000.pdf`,
+    copia `20261010002252`, pág. 2) y no da ninguno de los dos datos.
+  - 30-09-2026, **vencido el plazo** · Félix Bolaños, Pleno, DSCD-15-PL-209, pág. 47
+    (<https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-209.PDF>, copia `20261208155441`, SHA-256
+    720413cba5cafc7e8844132de7f14f5754511372e59ff5ef3cadeeee552ebf07): «Nosotros aprobamos un plan de lucha contra la corrupción en el año 2025. (La
+    señora Muñoz de la Iglesia: ¡Que no se aplicó!). Sí, sí, claro que está en vigor, desde el año 2025. Tiene leyes y algunas cosas se han
+    aplicado ya; de hecho, están ya funcionando dos unidades en la Fiscalía especializada en la lucha contra la corrupción.»
+- **Lo mejor del «después»:** lo que Sánchez y Bolaños ponen como aplicado **es anterior al plan, y el propio plan lo dice**. Pág. 7: «También se ha
+  puesto en marcha la Autoridad Independiente de Protección del Informante» y «se han creado dos fiscalías de sala, además de la Fiscalía
+  Anticorrupción […] (Real Decreto 1100/2024, de 29 de octubre)»; pág. 19: su presidente «fue nombrado en mayo de este mismo año». La Autoridad no está entre
+  las seis medidas del primer eje: la medida 1 es la Agencia, que no se creó.
+- **La comisión interministerial:** el RD 711/2025 (BOE-A-2025-17185, en vigor el 28-08-2025) daba un mes para constituirla (disp. adic. 1.ª) y pide una
+  reunión ordinaria cada trimestre (art. 6.2). Se constituyó el 24-02-2026, casi cinco meses tarde (nota de Hacienda, copia `20260305231743`), y la
+  segunda reunión fue el 28-07-2026 (<https://www.mpr.gob.es/prencom/notas/Paginas/2026/bolanos-segunda-CIPELUCO.aspx>, copia `20260807150238`).
+- **La OCDE:** contrato de 980 000 € autorizado el 23-12-2025 (nota de Hacienda, copia `20261225121306`). *Anti-Corruption and Integrity Outlook 2026: Spain*, 24-03-2026
+  (<https://www.oecd.org/en/publications/anti-corruption-and-integrity-outlook-2026_0c8910f8-en/spain_ce059d33-en.html>, copia `20260324093218`): «the
+  State Plan does not have an action plan in force, although one is currently under development […] no monitoring reports on its implementation
+  are available». La evaluación intermedia, que Hacienda fechó en 07-2026, **no se ha localizado** (siete búsquedas, 25-12-2026). En el caso solo
+  se puede decir que no consta publicada, con la fecha de la búsqueda.
+- **Las quince medidas, comprobadas:** en el proyecto de Integridad Pública (BOCG-15-A-112-1, copia `20260911114141`, SHA-256
+  e074f1a3bcedd5c97b3082be047f983757bf00cd2b5fddf3118abd711fbedd99), 1, 2, 3.1, 6, 7, 8.1, 8.4, 9, 10, 11, 14 (campaña anual, art. 6.2, pág. 23) y 15
+  (encuesta anual del CIS, art. 5, pág. 22). Exposición de motivos, pág. 6: «la Ley dota al Estado de las herramientas necesarias para hacer efectivo
+  el Plan Estatal de Lucha contra la Corrupción». En otros proyectos caducados, 5 y 8.3. La Ley de Administración Abierta (3), en anteproyecto.
+  - 4 (Plataforma de Contratación): el anexo del V Plan de Gobierno Abierto (pág. 199, 201 del PDF, copia `20251025211133`) pone el fin de la
+    primera versión del sistema de analítica en octubre de 2028.
+  - 13 (formación): **aplicada en parte y dentro del plazo**. RD 387/2026, de 6 de mayo (BOE-A-2026-9946, págs. 6 y 7, copia `20260507063118`): «en
+    cumplimiento de la medida 13 del Plan Estatal de Lucha contra la Corrupción los cursos selectivos incluirán formación específica». El
+    EBEP, que el plan quería cambiar, solo se ha modificado desde entonces en los permisos (arts. 48 y 49). «Ninguna de las quince» sería falso.
+  - 14 y 15: el 23-09-2026 el Gobierno las pone en futuro, «Se prevé una encuesta periódica sobre percepción de la corrupción» (respuesta 184/41595, pág. 5).
+  - 8.2 (Fiscalía Anticorrupción, pág. 22: «se aprobará un nuevo Real Decreto»): 27 fiscales antes y después del RD 560/2026 (BOE-A-2026-14879), que
+    crea 200 plazas y ninguna ahí; una más en el RD 995/2026 (BOE-A-2026-24003, 16-11-2026, con efectos de 31-12-2027).
+  - 12: el plan solo proponía «abrir un proceso de reflexión» (pág. 28). 3.2 (exámenes aleatorios del patrimonio de los altos cargos): no se ha encontrado en el proyecto.
+- **En contra:** casi todo exigía leyes y el Gobierno no tiene mayoría (en la réplica del 09-07-2025, pág. 55, ya avisaba de que las iniciativas «tardan en
+  materializarse»); el proyecto de Integridad Pública se remitió dentro del plazo y el decreto ley de los lobbies lo tumbó el Congreso; el
+  examen de los 24 meses no había vencido; los «12 meses» para desplegar el plan son del documento, no de su boca (él dijo «hasta la última coma»
+  y la evaluación «a los doce»). Precedentes: bol-01 y bol-04, publicados con ese matiz. Además, Hacienda ya preveía el 24-02-2026 aprobar la ley en junio de 2027,
+  diez meses después del plazo.
+- **Descartado como falsedad:** «tramitando todas esas medidas» (24-06-2026) es ambiguo, porque un anteproyecto también se tramita. Sirve de hito.
+- **No citar:** los dos plenos hablan de causas abiertas; las citas se cortan para dejarlas fuera.
+- **Pistas de prensa** (The Objective, Moncloa.com, Qué.es, OKDiario): dan «ninguna de quince», y alguna atribuye al plan medidas que no tiene (indultos, aforamientos).
+- **Plenos posteriores al plazo:** buscado «contra la corrupción», «integridad pública» y «quince medidas» en los del 15-09 al 02-10-2026 (PL-204 a 210). Del plan solo salen Bolaños (arriba) y Àgueda Micó (Compromís, Grupo Mixto, 16-09-2026,
+  PL-205, pág. 67, copia `20261013140434`): «el Plan Estatal de Lucha contra la Corrupción sigue aún a medio hacer».
+- **Enlaces de vuelta** puestos en los dos casos relacionados. El dictamen de la OCDE seguía sin localizarse al publicar (25-12-2026).
+- **Notas / veredicto:** caso propio, enlazado con `sanchez-un-plan-nacional-contra-la-corrupcion` (cum-28, la promesa de 2020) y
+  `bolanos-en-esos-tres-anos-implementaremos-la-totalidad-de-las-medidas`.

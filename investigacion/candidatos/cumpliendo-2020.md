@@ -8,7 +8,7 @@ cum-65 en adelante, lo que ha salido por el camino. Modelo: `sanchez-la-legislat
 
 **Resultado:** 10 prometedores (en 9 fichas), 9 débiles y 45 que no siguen: 14 cumplidos después de 12-2022, 10 que ya
 tienen caso o promesa, 9 sin frase de Sánchez y 12 con frase vaga o cumplidos a medias. Publicados, cum-09, cum-20,
-cum-28, cum-30 y cum-64 (24-12-2026) y cum-05, 12, 16, 37 y cinco derivados, cum-65, cum-66, cum-68, cum-69 y cum-71 (25-12-2026).
+cum-28, cum-30 y cum-64 (24-12-2026) y cum-05, 12, 16, 37 y seis derivados, cum-65, cum-66, cum-68, cum-69, cum-70 y cum-71 (25-12-2026).
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/cumpliendo-2020.md](cerrados/cumpliendo-2020.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
@@ -16,7 +16,7 @@ cum-28, cum-30 y cum-64 (24-12-2026) y cum-05, 12, 16, 37 y cinco derivados, cum
 
 Los prometedores de los 64 están todos publicados; cum-02 pasó a débil.
 
-- **Siguientes:** cum-70 (los doce meses del plan de 2025) y los hitos del final.
+- **Siguientes:** los hitos del final.
 
 Todo lo descargado está en `investigacion/material/investidura-2020/` (fuera de git): `texto/`, `pdf/` y `herramientas/` (`pag.py` da la
 página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `citas.py` comprueba las citas de este registro).
@@ -117,6 +117,17 @@ página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `cita
 
 ## Derivados
 
+### cum-73 · «Hemos creado una autoridad independiente de integridad pública» (Félix Bolaños)
+- **Estado:** débil
+- **Origen:** sale de cum-70 (25-12-2026)
+- **Persona / tipo propuesto:** Félix Bolaños (PSOE) / falsedad
+- **Dijo:** 30-09-2026 · Pleno, DSCD-15-PL-209, pág. 47 (fuente en cum-70, en `cerrados/`), al defender el plan contra la corrupción: «Hemos creado una autoridad
+  independiente de integridad pública, hemos aprobado la ley de protección del denunciante y hemos aprobado la primera ley de lobbies.»
+- **Hecho:** la Agencia Independiente de Integridad Pública estaba en un proyecto de ley (121/000111) que entró en el Congreso el 31-07-2026 y
+  caducó el 06-10-2026. Lo que existía era la Autoridad Independiente de Protección del Informante.
+- **En contra:** puede ser un lapsus con ese otro nombre, casi igual. De los lobbies dice a continuación que el Congreso tumbó la norma.
+- **Falta:** otra ocasión en que lo diga. Sin ella, no llega a caso.
+
 ### cum-72 · «45 000 plazas» de 0 a 3 años ya creadas (Milagros Tolón)
 - **Estado:** débil
 - **Origen:** sale de cum-66 (25-12-2026)
@@ -136,24 +147,6 @@ página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `cita
   horizonte del 7 % del PIB en el año 2023», y que el Gobierno lo dio por «Cumplido» con una previsión: «7,0% del PIB en 2022 y en 2023, según el
   escenario 1». La estadística del Ministerio de Sanidad da 6,7 % en 2022 y 6,5 % en 2023.
 - **Notas / veredicto:** la previsión usa otra clasificación (COFOG). Añadir la frase al contexto de la promesa, si el usuario quiere.
-
-### cum-70 · El plan contra la corrupción de 2025: doce meses para «toda la infraestructura legal y operativa»
-- **Estado:** por investigar
-- **Origen:** sale de cum-28 (24-12-2026)
-- **Persona / tipo propuesto:** Pedro Sánchez / promesa incumplida con plazo
-- **Antes:** 09-07-2025 · plan que presenta ese día en el Congreso (fuente en cum-28), pág. 33: «El plan contará con un periodo inicial de
-  implementación de 12 meses, durante el cual se desplegará toda la infraestructura legal y operativa necesaria para poner en marcha las
-  medidas y sus componentes.» Aprobado el 26-08-2025: el plazo acababa el 26-08-2026. En la réplica de ese pleno (PL-130, pág. 55): «mi
-  compromiso es cumplir hasta la última coma de este plan, como hemos hecho con todo».
-- **Después:** 28-07-2026 · rueda de prensa (copia `20260813152119`): «En este semestre hemos puesto en marcha mediante tres proyectos de
-  ley, la práctica totalidad de las medidas que anunciamos hace un año». 23-09-2026 · contestación a 184/41595-41597
-  (<https://www.congreso.es/entradap/l15p/e12/e_0128741_n_000.pdf>, copia `20261008211857`, SHA-256
-  b6d4e8d5a00176cc982974d7c5c3c1800e83df92f4daa27f23e2db4fe31160da), pág. 4: el proyecto de Ley Orgánica de Integridad Pública «incorpora precisamente buena parte de esas medidas». Caduca trece días después, el 06-10-2026. La Agencia
-  Independiente de Integridad Pública (medida 1, y encargada del seguimiento según la pág. 33) no llegó a crearse.
-- **En contra:** el calendario que dio Hacienda el 24-02-2026 ya llevaba la aprobación de la ley a junio de 2027, y las Cortes se
-  disolvieron antes de tiempo.
-- **Falta:** cuáles son los tres proyectos y cómo acabaron; el estado de las quince medidas, una a una; la evaluación intermedia de la OCDE,
-  prevista para 07-2026 y sin localizar.
 
 ## Los 45 que no siguen
 
