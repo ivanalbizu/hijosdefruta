@@ -8,7 +8,7 @@ cum-65 en adelante, lo que ha salido por el camino. Modelo: `sanchez-la-legislat
 
 **Resultado:** 10 prometedores (en 9 fichas), 9 débiles y 45 que no siguen: 14 cumplidos después de 12-2022, 10 que ya
 tienen caso o promesa, 9 sin frase de Sánchez y 12 con frase vaga o cumplidos a medias. Publicados, cum-09, cum-20,
-cum-28, cum-30 y cum-64 (24-12-2026) y cum-05, 12, 16, 37 y dos derivados, cum-68 y cum-71 (25-12-2026).
+cum-28, cum-30 y cum-64 (24-12-2026) y cum-05, 12, 16, 37 y tres derivados, cum-65, cum-68 y cum-71 (25-12-2026).
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/cumpliendo-2020.md](cerrados/cumpliendo-2020.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
@@ -16,7 +16,7 @@ cum-28, cum-30 y cum-64 (24-12-2026) y cum-05, 12, 16, 37 y dos derivados, cum-6
 
 Los prometedores están todos publicados; cum-02 pasó a débil.
 
-- **Siguientes:** cum-65 (Somalo), cum-70 (los doce meses del plan de 2025), cum-66, cum-69 y los hitos del final.
+- **Siguientes:** cum-70 (los doce meses del plan de 2025), cum-66, cum-69 y los hitos del final.
 
 Todo lo descargado está en `investigacion/material/investidura-2020/` (fuera de git): `texto/`, `pdf/` y `herramientas/` (`pag.py` da la
 página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `citas.py` comprueba las citas de este registro).
@@ -116,18 +116,6 @@ página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `cita
   en la XIV y 121/000021 en la XV) y caducó.
 
 ## Derivados
-
-### cum-65 · «Hoy tenemos un Estatuto del Becario» (Paula Somalo)
-- **Estado:** por investigar
-- **Origen:** sale de cum-12
-- **Persona / tipo propuesto:** Paula Somalo García (senadora del PSOE por La Rioja) / falsedad
-- **Antes:** 16-12-2025 · Senado, DS_P_15_108, pág. 31 (`material/senado-plenos-xv/`, SHA-256
-  6c7a95f052e70bcdbb6827df7d1934d637a83056934cb1e576099bbc3887871e, sin copia en Web Archive): «Hoy tenemos un Estatuto del Becario, porque
-  este Gobierno ha entendido que incluso el trabajo formativo debe tener derechos, salario y protección. Y eso es política socialista, eso
-  es política progresista.»
-- **Después:** ese día solo había un anteproyecto (04-11-2025); el proyecto entró en el Congreso el 05-03-2026 y caducó el 06-10-2026.
-- **Notas / veredicto:** contradicción limpia; leído el turno entero, no lo matiza. En contra, que es poco conocida. No confundir con María
-  Somalo San Juan.
 
 ### cum-66 · Las plazas públicas de 0 a 3 años: de «más de 65 000» a 45 611
 - **Estado:** por investigar

@@ -523,3 +523,31 @@ Candidatos cerrados de [cumpliendo-2020.md](../cumpliendo-2020.md), en el orden 
 - **Notas / veredicto:** en contra, «con el objetivo de», la gestión es autonómica, la pandemia y que la lista ha bajado a la mitad.
 - **25-12-2026:** el dato de partida está en el informe del Imserso de 05-2023, que da la serie anterior: de finales de 2019 a mayo de 2023 la lista
   baja un 32,5 %. El Gobierno lo daba por «Cumplido» desde 07-2021.
+
+### cum-65 · «Hoy tenemos un Estatuto del Becario» (Paula Somalo)
+- **Estado:** publicado (25-12-2026): `somalo-hoy-tenemos-un-estatuto-del-becario`
+- **Origen:** sale de cum-12
+- **Persona / tipo propuesto:** Paula Somalo García, senadora electa por Álava del PSE-EE (PSOE), Grupo Socialista, de 07-2023 a la disolución del
+  05-10-2026 (ficha del Senado, id1=19947; el registro decía La Rioja, por error) / falsedad
+- **Antes:** 16-12-2025 · Senado, DS_P_15_108, pág. 31,
+  <https://www.senado.es/legis15/publicaciones/pdf/senado/ds/DS_P_15_108.PDF> (`material/senado-plenos-xv/`, SHA-256
+  6c7a95f052e70bcdbb6827df7d1934d637a83056934cb1e576099bbc3887871e, copia `20261225085835`): «Hoy tenemos un Estatuto del Becario, porque
+  este Gobierno ha entendido que incluso el trabajo formativo debe tener derechos, salario y protección. Y eso es política socialista, eso
+  es política progresista.»
+- **Después:** ese día solo había un anteproyecto. Referencia del Consejo de Ministros del 04-11-2025: «ha aprobado el Anteproyecto de Ley del
+  Estatuto de las personas en formación práctica no laboral […] coloquialmente denominado como Estatuto del Becario»
+  (<https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2025/20251104-referencia-rueda-de-prensa-ministros.aspx>, copia
+  `20251118055954`); la portavoz, ese día: «aprobando en primera vuelta». Proyecto: Consejo del 03-03-2026, Congreso el 05-03-2026
+  (BOCG-15-A-87-1, copia `20260313121411`, SHA-256 91832d87…); entraba en vigor a los veinte días de publicarse en el BOE. Caducó con la
+  disolución del 05-10-2026 (BOCG-15-D-610, pág. 47).
+- **Contexto que lo refuerza:** 02-12-2025, DS_P_15_106, pág. 46 (copia `20260409143008`): en la interpelación de la que salió esta moción, la
+  ministra Sira Rego cita «el Estatuto del becario y la regulación del contrato formativo, que acaban de aprobarse en el Consejo de Ministras»
+  y añade «espero que voten a favor en los próximos meses»: faltaba el voto de las Cortes.
+- **Justificación del político:** no se ha encontrado. La mejor defensa: el RD 1065/2025, del contrato formativo (BOE-A-2025-24011, 27-11-2025, en
+  vigor el 17-12-2025, el día después), sí era norma aprobada; pero desarrolla un contrato laboral, no las prácticas no laborales, y no
+  menciona a los becarios. Además, desde el 01-01-2024 cotizan las prácticas no remuneradas.
+- **Búsquedas (25-12-2026):** turno entero y réplica del PP (nadie la corrige; ella no lo matiza); «becari» en los plenos del Senado de la XV
+  (1 a 138): no lo repite; una búsqueda web, sin aclaración suya. Sin mirar: sus redes y el vídeo del pleno.
+- **Notas / veredicto:** contradicción limpia, «media verdad dicha como absoluto» (ras-08). En contra: es una frase suelta de una senadora poco
+  conocida, y cabe leer «tenemos» como «el Gobierno ha aprobado». Al ser otra persona, caso propio enlazado con
+  `diaz-aprobar-por-fin-el-estatuto-del-becario`. No confundir con María Somalo San Juan.
