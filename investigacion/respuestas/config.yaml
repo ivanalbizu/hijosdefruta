@@ -97,7 +97,7 @@ virales:
 # casos que se quedan sin tema.
 temas:
   pensiones: [pension, hucha de las pensiones, fondo de reserva, revaloriz, jubilac]
-  vivienda: [vivienda, alquiler, okupa, desahucio, expropi, inquilin, habitatge, lloguer, especulac, rentis, fondos buitre]
+  vivienda: [vivienda, alquiler, okupa, desahucio, expropi, inquilin, habitatge, lloguer, especulac, rentis, fondos buitre, grandes tenedores, vpo]
   empleo: [paro, desemple, contratos, indefinid, afiliad, afiliacion, epa, ocupados, empleo joven, jovenes trabajando]
   laboral: [reforma laboral, despido, erte, reduccion de la jornada, reduccion de jornada, reducir la jornada, jornada laboral, 37 horas, 37,5 horas, salario minimo, smi]
   agricultura: [agricultura, agricultor, agrari, ganader]
