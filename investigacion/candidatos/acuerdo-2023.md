@@ -5,7 +5,7 @@ en su investidura (15-11-2023). Sale de la pista 1 de [cumpliendo-2020.md](cumpl
 de una legislatura cerrada (gem-12, tor-06, chv-09); la XV acabó con la disolución del 05-10-2026 (Real Decreto 806/2026,
 BOE-A-2026-20742).
 
-**Resultado:** 13 prometedores (acu-01, acu-02 y acu-03, ya publicados), 2 a medio investigar, 5 débiles y el resto no sigue (lista al final). Donde Sánchez lo dijo en la
+**Resultado:** 13 prometedores (acu-01 a acu-04, ya publicados), 2 a medio investigar, 5 débiles y el resto no sigue (lista al final). Donde Sánchez lo dijo en la
 investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE y Sumar.
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/acuerdo-2023.md](cerrados/acuerdo-2023.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
@@ -23,16 +23,6 @@ investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE 
 - Material descargado: `material/acuerdo-2023/` y `material/investidura-2020/` (fuera de git).
 
 ## Prometedores, por orden
-
-### acu-04 · La ley de agricultura familiar
-- **Estado:** prometedor
-- **Origen:** acuerdo, pág. 20
-- **Persona / tipo propuesto:** Pedro Sánchez (o Luis Planas) / promesa incumplida
-- **Antes:** 15-11-2023 · «Y quiero anunciarles que vamos a aprobar una ley de agricultura familiar» (PL-7, pág. 15). Acuerdo, pág. 20: «Impulsaremos una Ley de Agricultura Familiar»
-- **Después:** ningún proyecto en la XV. 10-07-2024, el Ministerio preveía el anteproyecto para «final de año o comienzos de 2025»; 03-03-2025, consulta pública de un «compromiso de legislatura adquirido por el presidente del Gobierno, Pedro Sánchez, en su investidura»; 02-07-2025, «va a acelerar todo lo que sea posible»; 25-06-2026, Planas: «queremos una ley útil, con medidas concretas y plenamente coherente con la futura Política Agraria Común (PAC)» (notas de La Moncloa). «Cumpliendo», 07-2026: se sigue trabajando en el anteproyecto
-- **Justificación del político:** esperar a la negociación de la PAC
-- **Búsquedas:** volcado de proyectos, La Moncloa, «Cumpliendo», programa 2026
-- **Notas / veredicto:** limpio y con cronología completa en fuente oficial. Programa 2026, pág. 69: vuelve a prometer una «Ley de Agricultura Familiar y Profesional»
 
 ### acu-05 · Las familias monoparentales con dos hijos, como las numerosas
 - **Estado:** prometedor
