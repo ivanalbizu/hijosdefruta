@@ -197,14 +197,12 @@ de anteproyecto».
 
 ## Pistas para otra criba
 
-1. **El acuerdo PSOE-Sumar de 2023, entero.** La XV también está cerrada y el acuerdo es más rotundo que el discurso («Aprobaremos»,
-   «Al final de la legislatura»). De ahí salen ya cum-68 y los refuerzos de cum-09, 12, 16, 20 y 64. «Cumpliendo» de 07-2026 trae el mapa de los
-   203 compromisos, sin estado.
+1. **El acuerdo PSOE-Sumar de 2023, entero:** cribado el 25-12-2026 en [acuerdo-2023.md](acuerdo-2023.md) (`acu-`).
 2. **Lo que el Gobierno dio por «Cumplido» sin estarlo:** 175 de los 239 compromisos del discurso de 2020. Además de cum-67 y cum-71, el 5 % del PIB en
    educación «en el año 2025» (pág. 19), dado por «Cumplido» con «la previsión de mantener el 4,9% del PIB»: el gasto fue del 4,48 % en 2024
    (Eurydice España, Ministerio de Educación); falta el dato de 2025.
 3. **Sueltas de 2020, sin investigar:** recuperar los bienes inmatriculados por la Iglesia («el Gobierno realizará las modificaciones
    legislativas oportunas», pág. 22); la auditoría de los bienes expoliados (pág. 22); la Conferencia de Presidentes anual (pág. 24).
-4. **Sueltas de 2023, sin investigar:** «vamos a fijar por ley un máximo de treinta días» para recibir prestaciones (PL-7, pág. 14).
+4. **Sueltas de 2023:** los treinta días «por ley» para recibir prestaciones son acu-01.
 5. El programa de 2026 promete «Incorporar por ley el programa Cumpliendo» (medida 447, pág. 102), cuyos informes no dan el estado de cada
    compromiso desde 07-2024.

@@ -96,6 +96,10 @@ export const TEMAS = {
 		nombre: 'Seguridad y protestas',
 		descripcion: 'Criminalidad, Guardia Civil, ley de seguridad ciudadana, manifestaciones y escraches.',
 	},
+	'servicios-sociales': {
+		nombre: 'Servicios sociales y dependencia',
+		descripcion: 'Dependencia, discapacidad, rentas mínimas, ayudas sociales y leyes de servicios sociales.',
+	},
 	'transporte': {
 		nombre: 'Transporte y energía',
 		descripcion: 'Ferrocarril, alta velocidad, Rodalies, accidentes, energía y apagón.',
