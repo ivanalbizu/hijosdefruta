@@ -27,3 +27,6 @@ tramos:
       - { t: 3.1, texto: 'que cualquier otro país de la eurozona.', destacado: true }
 portada:
   despues: 'Y ahora tenemos una España que crece más del doble que cualquier otro país de la eurozona'
+publicaciones:
+  - { fecha: 2026-12-25, cuenta: hijoputismo_com, url: https://x.com/hijoputismo_com/status/2136557702717542434 }
+  - { fecha: 2026-12-25, cuenta: hijoputismo_com, url: https://www.instagram.com/p/DhYn8n2so77/ }
