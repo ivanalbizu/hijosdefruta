@@ -14,9 +14,9 @@ cum-28, cum-30 y cum-64 (24-12-2026) y cum-05, 12, 16, 37 y tres derivados, cum-
 
 ## Para retomar (25-12-2026)
 
-Los prometedores están todos publicados; cum-02 pasó a débil.
+Los prometedores de los 64 están todos publicados; cum-02 pasó a débil.
 
-- **Siguientes:** cum-70 (los doce meses del plan de 2025), cum-66, cum-69 y los hitos del final.
+- **Siguientes:** cum-70 (los doce meses del plan de 2025), cum-69 y los hitos del final.
 
 Todo lo descargado está en `investigacion/material/investidura-2020/` (fuera de git): `texto/`, `pdf/` y `herramientas/` (`pag.py` da la
 página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `citas.py` comprueba las citas de este registro).
@@ -117,19 +117,17 @@ página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `cita
 
 ## Derivados
 
-### cum-66 · Las plazas públicas de 0 a 3 años: de «más de 65 000» a 45 611
-- **Estado:** por investigar
-- **Origen:** sale de cum-20. Relacionado con tw-06 (las 106 000 plazas del tuit de 2018)
-- **Persona / tipo propuesto:** Pilar Alegría / falsedad, solo si dijo de viva voz que ya estaban creadas
-- **Lo que hay:** 16-11-2021, Consejo de Ministros: «65.382 nuevas plazas gratuitas de titularidad pública a crear hasta el 15 de septiembre
-  de 2024» (<https://www.lamoncloa.gob.es/consejodeministros/Paginas/enlaces/161121-enlace-infantil.aspx>). 09-09-2025, balance de la
-  ministra, nota del Ministerio (copia `20250910153229`): los 670 millones «han hecho posible la creación de más de 60.000 plazas de 0 a 3
-  años». El mismo día, Alegría en el Senado (DS_P_15_90, pág. 53), con otro verbo: «para que pusieran en marcha más de 60 000 nuevas plazas».
-  03-02-2026, Milagros Tolón, Senado (DS_P_15_111, pág. 20): «que han supuesto la creación de 45 000 plazas». 07-2026, «Cumpliendo»: «45.611
-  nuevas plazas públicas».
-- **Falta:** el vídeo del balance del 09-09-2025, para ver si lo dijo ella y cómo, y el acuerdo que rebajó el objetivo europeo.
-- **Notas / veredicto:** la senadora Romero García sí lo dio por hecho (28-05-2025, DS_P_15_83, págs. 38-39: «creamos más de 65 000 nuevas
-  plazas públicas de Educación Infantil»). Si no sale nada, sirve como hito de cum-20.
+### cum-72 · «45 000 plazas» de 0 a 3 años ya creadas (Milagros Tolón)
+- **Estado:** débil
+- **Origen:** sale de cum-66 (25-12-2026)
+- **Persona / tipo propuesto:** Milagros Tolón (PSOE) / falsedad con cifra
+- **Dijo:** 03-02-2026 · Senado, DS_P_15_111, pág. 20: «nosotros hemos invertido ya 670 millones, que han supuesto la creación de 45 000 plazas» (copia
+  `20260215164845`, sin comparar; SHA-256 del original 0f3ad8f8d81cd4ccb94f396d02181061e1100377698f1fbac4aedcc774694d38).
+- **Lo repite:** 25-03-2026 (DSCD-15-CO-526, pág. 4, «se han creado más de 45 000 plazas públicas», y pág. 32, «hemos creado 45 000 plazas públicas») y 29-04-2026
+  (pleno del Congreso, acta taquigráfica, págs. 42-43, «hemos creado más de 45 000 plazas públicas y gratuitas»), las dos antes del 31-05-2026.
+- **Hecho:** 45 611 era la meta, con plazo hasta el segundo trimestre de 2026. El 27-02-2026 su Ministerio amplió la ejecución al 31-05-2026 para que las
+  comunidades pudieran «crear nuevas plazas» (`…/2026/02/20260227-sectorialmrr.html`, copia `20260312020558`). Euskadi llevaba 252 de 663 a 31-01-2026 (elDiario.es, solo pista).
+- **Falta:** cuántas plazas había creadas en toda España a principios de febrero de 2026. Sin ese dato no se puede decir que la cifra fuera falsa.
 
 ### cum-67 · El 7 % del PIB en sanidad que el Gobierno dio por «Cumplido»
 - **Estado:** ya existe, en `/promesas`: `2019-12-30-psoe-unidas-podemos-sanidad-7-por-ciento-pib` (d4-14)

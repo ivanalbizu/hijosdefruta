@@ -383,6 +383,8 @@ async function procesarHito(slug, yamlDoc, nodo, etiqueta) {
 		standardFontDataUrl: path.join(PDFJS, 'standard_fonts/'),
 		cMapUrl: path.join(PDFJS, 'cmaps/'),
 		cMapPacked: true,
+		// Sin esto, las imágenes JPEG 2000 de algunos escaneados (Consejo de la UE) salen en blanco.
+		wasmUrl: path.join(PDFJS, 'wasm/'),
 		verbosity: 0,
 	}).promise;
 	let zona, png;

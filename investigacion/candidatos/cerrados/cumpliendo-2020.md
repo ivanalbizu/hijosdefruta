@@ -551,3 +551,50 @@ Candidatos cerrados de [cumpliendo-2020.md](../cumpliendo-2020.md), en el orden 
 - **Notas / veredicto:** contradicción limpia, «media verdad dicha como absoluto» (ras-08). En contra: es una frase suelta de una senadora poco
   conocida, y cabe leer «tenemos» como «el Gobierno ha aprobado». Al ser otra persona, caso propio enlazado con
   `diaz-aprobar-por-fin-el-estatuto-del-becario`. No confundir con María Somalo San Juan.
+
+### cum-66 · Las plazas públicas de 0 a 3 años: de 65 382 a 42 000 (Pilar Alegría)
+- **Estado:** publicado (25-12-2026): `alegria-65382-plazas-publicas-de-0-a-3-anos`
+- **Origen:** sale de cum-20. Relacionado con tw-06 (las 106 000 plazas del tuit de 2018)
+- **Persona / tipo propuesto:** Pilar Alegría (PSOE) / promesa incumplida con plazo. La falsedad se descarta: nunca dijo que las 60 000 estuvieran
+  creadas (ver «Búsquedas»)
+- **Antes:** 16-11-2021 · rueda de prensa del Consejo de Ministros, ministra de Educación: «una distribución de fondos de 670 millones de
+  euros, de 670 millones de euros, para la puesta en marcha de 65382 nuevas plazas de educación infantil destinada a esos niños de 0 a 3 años
+  que desde luego serán plazas de titularidad pública»; más adelante, «plazas que se van a crear en centros de máxima calidad educativa»
+  (<https://www.lamoncloa.gob.es/consejodeministros/Paginas/EnlacesTranscripciones_RPCMin_2021/161121-alegria.aspx>, copia `20250423090402`).
+  - **El plazo:** ella lo dice al hablar de la Comunidad Valenciana, «hasta septiembre del año 2024». Para el total, la nota del Consejo de
+    Ministros («a crear hasta el 15 de septiembre de 2024», fuente en cum-20) y el BOE del 29-12-2021, pág. 166419 (10 del PDF): «El indicador
+    es la creación de 65.382 plazas de titularidad pública hasta el 15 de septiembre de 2024» (BOE-A-2021-21761, copia `20261201104431`,
+    SHA-256 42006efaeddf1c155a54330f9b624f3fff31f800fbb6dc14275bce76d32715da).
+- **Después:** 25-11-2025 · Senado, catorce meses después de vencer el plazo, aún ministra: «hemos invertido más de 670 millones de euros para que
+  42 000 nuevas plazas de educación infantil públicas y gratuitas se estén poniendo a disposición, en este momento, en todas las comunidades
+  autónomas» (DS_P_15_104, pág. 45, copia `20260410115400`, SHA-256 d6951089325fe2cb01f51450f2f4d6720deee2f59c826bc93b49bcb2441b8701).
+- **Hitos:**
+  - 19-12-2023 (DS_P_15_11, pág. 48, «más de 60 000») y 08-10-2024 (DS_P_15_49, pág. 88, «más de 65 000», tres semanas después de vencer el
+    plazo): Alegría en el Senado, siempre «para poner en marcha».
+  - 10-09-2024, cinco días antes del plazo, nota del Ministerio: las comunidades «van a poder crear más de 65.000 plazas»; Andalucía, «de las
+    12.069 plazas para las que recibió financiación solo tiene previsto crear 1.040» (`…/2024/09/20240910-fondos03anos.html`, copia `20241007133242`).
+  - 09-09-2025: Alegría, rueda de prensa: «más de 670 millones de euros para poner en marcha más de 60.000 nuevas plazas»
+    (<https://www.lamoncloa.gob.es/consejodeministros/ruedas/Paginas/2025/20250909-transcripcion-rueda-de-prensa-ministros.aspx>, copia
+    `20260511055813`). La nota del Ministerio del mismo día lo da por hecho: «han hecho posible la creación de más de 60.000 plazas».
+  - 17-09-2025: Sánchez en Getafe, con Alegría delante, en los subtítulos oficiales del vídeo (04:58-05:05): «llevamos 42 000 plazas. Ya... en
+    construcción, en habilitación, y por tanto creo que vamos a llegar a ese objetivo de las 60 000 plazas» (copia del .vtt `20261225102145`). **La nota
+    de La Moncloa pone entre comillas otra frase**, «Ya hemos habilitado 42.000 plazas y vamos a llegar a las 60.000 en 2027»: no citarla.
+    Audio confirmado por el usuario (25-12-2026): «yo creo que vamos a llegar».
+  - 29-11-2025: España pide a la Comisión cambiar el plan (considerando 2 de ST 17031/25). La medida, C21.I1, está entre las «parcialmente
+    inviables por falta de demanda» (considerando 4). El objetivo europeo 309 baja de «al menos 60.000» (BOE-A-2024-26575) a **45 611**, para el
+    segundo trimestre de 2026 (ST 17031/25 ADD 1, pág. 244, copia `20260622023646`, SHA-256
+    648a583d739f2b2a1a87becc2a003b0293a01bc6a3b2d429fadac1f2b541d74c). Sigue en 45 611 en la modificación de 08-2026 (ST 12355/26 ADD 1, pág. 257).
+    La decisión es del 20-01-2026 (ST 9518/26 y ST 12355/26, considerando 1); el 17-12-2025 que cita el BOE (BOE-A-2026-5296) es la fecha de la propuesta de
+    la Comisión, COM(2025) 794.
+  - 21-08-2025: el BOE amplía el plazo de todo el programa al 28-02-2026 (BOE-A-2025-17069, pág. 113962). En 11-2025, por tanto, el plazo ampliado seguía abierto.
+  - 25-03-2026: Milagros Tolón, sobre el programa siguiente: «El objetivo no será crear más plazas» (nota del Ministerio).
+- **Ojo, 45 611 no es un recuento:** es la meta rebajada. Así lo dice la nota del 27-02-2026 («contempla la creación de 45.611 nuevas plazas») y así hay
+  que leer «Cumpliendo» de 07-2026. Que se hayan creado solo lo dice La Moncloa el 11-09-2026 («ha creado más de 45.000»).
+- **En contra / matiz:** las plazas las crean las comunidades. Andalucía devolvió 112 millones (11 029 plazas menos) y Galicia 22 (más de 3000, según
+  Alegría): aun descontándolas quedarían unas 51 000. Parte del dinero se volvió a repartir. El plazo europeo ya se había movido a finales de 2025
+  con la adenda de 10-2023. La escolarización de 0 a 2 años subió (cum-20).
+- **Búsquedas:** los plenos del Senado de la XV por turnos de los ministros de Educación, ruedas de prensa de 09-2025, notas de La Moncloa y del Ministerio, BOE, Consejo
+  de la UE. No hay un recuento oficial de plazas creadas en toda España. Los boletines autonómicos publican las suyas (Madrid, BOCM 30-03-2026; Extremadura, 2052;
+  Asturias, 1890; Baleares). En el Congreso y en la comisión del Senado, igual: Alegría, 14-03-2024 (DS_C_15_63, pág. 24), «que se estén creando más de 60 000». Sin mirar: el
+  DSCD-15-CO-40 (26-01-2024, sin copia en Web Archive) y las respuestas escritas.
+- **Notas / veredicto:** misma persona, cifra exacta, plazo vencido siendo ella ministra y las dos frases en fuente oficial. Se enlaza con cum-20.
