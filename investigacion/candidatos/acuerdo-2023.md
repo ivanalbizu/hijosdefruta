@@ -5,7 +5,7 @@ en su investidura (15-11-2023). Sale de la pista 1 de [cumpliendo-2020.md](cumpl
 de una legislatura cerrada (gem-12, tor-06, chv-09); la XV acabó con la disolución del 05-10-2026 (Real Decreto 806/2026,
 BOE-A-2026-20742).
 
-**Resultado:** 13 prometedores (acu-01 ya publicado), 2 a medio investigar, 5 débiles y el resto no sigue (lista al final). Donde Sánchez lo dijo en la
+**Resultado:** 13 prometedores (acu-01, acu-02 y acu-03, ya publicados), 2 a medio investigar, 5 débiles y el resto no sigue (lista al final). Donde Sánchez lo dijo en la
 investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE y Sumar.
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/acuerdo-2023.md](cerrados/acuerdo-2023.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
@@ -23,26 +23,6 @@ investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE 
 - Material descargado: `material/acuerdo-2023/` y `material/investidura-2020/` (fuera de git).
 
 ## Prometedores, por orden
-
-### acu-02 · Los servicios básicos a menos de 30 minutos, «por ley, por ley»
-- **Estado:** prometedor
-- **Origen:** acuerdo, pág. 20
-- **Persona / tipo propuesto:** Pedro Sánchez / promesa incumplida
-- **Antes:** 15-11-2023 · «vamos a garantizar por ley, por ley, el acceso a servicios públicos básicos de todos los municipios en un radio de menos de treinta minutos para que nadie, en definitiva, tenga que abandonar su pueblo porque no hay un cajero o un centro de salud cerca» (PL-7, págs. 16-17). Acuerdo, pág. 20: «Aprobaremos la cartera de servicios básicos de calidad a menos de 30 minutos del lugar de residencia»
-- **Después:** ningún proyecto de ley en la XV. El 14-07-2026 el Consejo de Ministros aprobó la II Estrategia Nacional para la Equidad Territorial y el Reto Demográfico, que deja para más adelante un plan estatal del «País de los 30 minutos» (pág. 157). Programa 2026, medida 275 (pág. 70): «avanzando hacia el “País de los 30 minutos”»
-- **Justificación del político:** pendiente; buscar en las comparecencias de reto demográfico
-- **Búsquedas:** volcado de proyectos, estrategia (`material/acuerdo-2023/pdf/estrategia-equidad.pdf`), nota del MITECO de 07-2026, programas de 2023 y 2026. Pista de prensa, sin usar: El Español, 05-11-2026 (municipios sin acceso bancario presencial)
-- **Notas / veredicto:** cita rotunda y clara para cualquiera. Falta: descartar que otra ley (servicios de atención a la clientela, movilidad sostenible) recoja la garantía y la dirección con copia de la estrategia
-
-### acu-03 · El transporte público gratuito para jóvenes y desempleados desde el 1 de enero de 2024
-- **Estado:** prometedor
-- **Origen:** investidura de 2023 (no está en el acuerdo)
-- **Persona / tipo propuesto:** Pedro Sánchez / promesa incumplida
-- **Antes:** 15-11-2023 · «a partir del 1 de enero del próximo año el transporte público será gratuito para todos los menores y jóvenes y también para las personas desempleadas» (PL-7, pág. 13)
-- **Después:** 27-12-2023 · el Real Decreto-ley 8/2023 (BOE-A-2023-26452, arts. 64-70) mantiene para 2024 las ayudas a la rebaja del 50 % en el transporte urbano y autonómico, sin gratuidad por ser joven o estar en paro. En 2025, 2026 y 2027, gratis para los niños y rebajas para los jóvenes: 50 % en urbanos, 10 euros en Cercanías (RDL 1/2025, BOE-A-2025-1560; RDL 17/2025, BOE-A-2025-26459; RDL 45/2026, BOE-A-2026-24703). Ninguno de esos tres nombra a los desempleados
-- **Justificación del político:** en la misma intervención, «en coordinación con las comunidades autónomas y con los ayuntamientos»
-- **Búsquedas:** texto completo de los cuatro decretos en el BOE; La Moncloa, 07-07-2025. Pista, no fuente: Maldita, 28-12-2023
-- **Notas / veredicto:** promesa con fecha. Matiz obligado: los abonos de Renfe siguieron siendo gratuitos para todos los viajeros habituales, jóvenes y parados incluidos, hasta el 30-06-2025 (RDL 8/2023, art. 73, prorrogado por el RDL 1/2025), y algunas comunidades lo dieron gratis a los jóvenes. Falta: qué dijeron Sánchez o Puente al aprobar el decreto de 12-2023 y copia en Web Archive del RDL 45/2026
 
 ### acu-04 · La ley de agricultura familiar
 - **Estado:** prometedor
