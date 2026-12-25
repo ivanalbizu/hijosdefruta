@@ -16,7 +16,7 @@ cum-28, cum-30 y cum-64 (24-12-2026) y cum-05, 12, 16, 37 y seis derivados, cum-
 
 Los prometedores de los 64 están todos publicados; cum-02 pasó a débil.
 
-- **Siguientes:** los hitos del final.
+- **Siguientes:** nada de esta criba; los hitos del final están puestos (25-12-2026). Quedan las «Pistas para otra criba».
 
 Todo lo descargado está en `investigacion/material/investidura-2020/` (fuera de git): `texto/`, `pdf/` y `herramientas/` (`pag.py` da la
 página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `citas.py` comprueba las citas de este registro).
@@ -172,7 +172,7 @@ página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `cita
 
 ## Posibles hitos para casos publicados (programa del PSOE de 2026)
 
-Los cuatro vuelven a prometer lo que el caso da por incumplido y aún no lo citan:
+**Puestos el 25-12-2026.** Los cuatro vuelven a prometer lo que el caso da por incumplido (en la promesa de los lobbies, en su contexto):
 
 - `sanchez-derogar-ley-mordaza`: medida 431, pág. 99, «Aprobar una nueva Ley de Seguridad Ciudadana que sustituya a la Ley Orgánica 4/2015».
 - `redondo-ley-de-trata-segunda-lectura-en-este-ano`: medida 342, pág. 83, «Aprobar una Ley Orgánica contra la Trata de Seres Humanos».
@@ -184,9 +184,10 @@ Los cuatro vuelven a prometer lo que el caso da por incumplido y aún no lo cita
 de 04-01-2020 (pág. 20), la resolución del 41.º Congreso (12-2024, pág. 143), que lo repite para las pensiones y para la sanidad, y Sánchez, ya
 presidente, el 06-12-2024 (transcripción de La Moncloa, pág. 3): «debemos blindar en la Constitución para que nadie pueda tocarlos en el futuro».
 
-Y uno de cum-30, que no sale del programa: en `bolanos-en-esos-tres-anos-implementaremos-la-totalidad-de-las-medidas`, la medida 1.1.1 del
-Plan de Acción por la Democracia (pág. 12), la Ley de Administración Abierta, que tampoco llegó a las Cortes. Para `/promesas`, sin
-crear: «Culminaremos la reforma de la Ley de Transparencia» (programa del PSOE de 2023, pág. 245), incumplida.
+**Puesto el 25-12-2026**, uno de cum-30 en `bolanos-en-esos-tres-anos-implementaremos-la-totalidad-de-las-medidas`: la medida 1.1.1 del Plan
+de Acción por la Democracia (pág. 12), la Ley de Administración Abierta, que se quedó en anteproyecto (07-10-2025). Y en `/promesas`,
+`2023-07-07-psoe-reforma-de-la-ley-de-transparencia`: «Culminaremos la reforma de la Ley de Transparencia» (programa del PSOE de 2023,
+pág. 245), incumplida.
 
 **Puestos el 24-12-2026**, dos de cum-28 para el mismo caso de Bolaños: la medida 1.3.1 (pág. 14), la estrategia contra la corrupción «en los próximos seis
 meses», que tardó once (26-08-2025); y la contestación del Gobierno a 184/26605, de 22-09-2025
