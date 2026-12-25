@@ -6,19 +6,17 @@ Criba de los 64 compromisos del discurso de investidura de Pedro Sánchez (04-01
 cum-65 en adelante, lo que ha salido por el camino. Modelo: `sanchez-la-legislatura-de-la-financiacion-autonomica`
 (bal-02). Criterio: promesa sin plazo de una legislatura cerrada (gem-12, tor-06, chv-09).
 
-**Resultado:** 11 prometedores (en 10 fichas), 8 débiles y 45 que no siguen: 14 cumplidos después de 12-2022, 10 que ya
+**Resultado:** 10 prometedores (en 9 fichas), 9 débiles y 45 que no siguen: 14 cumplidos después de 12-2022, 10 que ya
 tienen caso o promesa, 9 sin frase de Sánchez y 12 con frase vaga o cumplidos a medias. Publicados, cum-09, cum-20,
-cum-28, cum-30 y cum-64 (24-12-2026).
+cum-28, cum-30 y cum-64 (24-12-2026) y cum-05, 12, 16, 37 y dos derivados, cum-68 y cum-71 (25-12-2026).
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/cumpliendo-2020.md](cerrados/cumpliendo-2020.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
-## Para retomar (24-12-2026)
+## Para retomar (25-12-2026)
 
-Criba y registro terminados; cum-09, cum-20, cum-28, cum-30 y cum-64, publicados (24-12-2026). Siguientes: cum-71 (recomendado: tiene cifra y
-plazo) y cum-16. En espera o reserva: cum-12, 02, 37 y 05.
+Los prometedores están todos publicados; cum-02 pasó a débil.
 
-- **Después:** cum-65 (Somalo), cum-68 (listas de espera: revisar los proyectos 121/000029 y 121/000094), cum-70 (los doce meses del plan
-  de 2025) y los hitos del final.
+- **Siguientes:** cum-65 (Somalo), cum-70 (los doce meses del plan de 2025), cum-66, cum-69 y los hitos del final.
 
 Todo lo descargado está en `investigacion/material/investidura-2020/` (fuera de git): `texto/`, `pdf/` y `herramientas/` (`pag.py` da la
 página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `citas.py` comprueba las citas de este registro).
@@ -51,46 +49,10 @@ página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `cita
 
 ## Prometedores, por orden de recomendación
 
-### cum-16 · El acuerdo y la ley para racionalizar los horarios
-- **Estado:** prometedor
-- **Origen:** n.º 16 (ACP 1.10, 2.5.2 y 7.1), «En proceso CON avances»
-- **Persona / tipo propuesto:** Pedro Sánchez / promesa incumplida
-- **Antes:** 04-01-2020 · pág. 18: «vamos a impulsar y a aprobar un acuerdo social para la racionalización de los horarios, que queremos
-  acordar con los agentes sociales y también con todos los actores políticos»; pág. 20: «vamos a adoptar medidas para la
-  racionalización de horarios». Acuerdos: 2019, pág. 37, «impulsaremos la Ley de usos del tiempo y racionalización de los
-  horarios»; 2023, pág. 11, «Aprobaremos una Ley de usos del tiempo».
-- **Después:**
-  - 12-2022 · «Cumpliendo»: «Se sigue trabajando en la redacción del borrador de la futura Ley de Usos del Tiempo».
-  - 15-10-2024 · respuesta del Gobierno 684/7791 (<https://www.senado.es/web/expedientdocblobservlet?legis=15&id=211683>, SHA-256
-    534ecb9dc8d00f79aa48d766d8108e03ad1b9a1ad73a9eb200cbca7462261fcd, sin copia en Web Archive): «El Gobierno de España contempla el
-    compromiso de aprobar una Ley de usos del tiempo».
-  - Ningún proyecto en las dos legislaturas.
-  - 11-2026 · programa, medida 319, pág. 80: «Aprobar una Ley de Usos del Tiempo de Trabajo, promoviendo horarios racionales».
-- **Justificación del político:** ninguna localizada.
-- **Búsquedas:** sin leer todavía, una nota de La Moncloa sobre Carmen Calvo del 13-12-2018
-  (`…/mpresidencia/Paginas/2018/131218calvo-igualdad.aspx`), posible primer hito.
-- **Notas / veredicto:** en contra, que hubo ley de trabajo a distancia (RDL 28/2020 y Ley 10/2021) y que la condición que se puso el
-  Gobierno era solo «Realizar, al menos, una medida relevante en materia de tiempos de trabajo»; aun así, no lo dio por cumplido.
-  Fácil de entender y sin discusión de datos.
-
-### cum-12 · El Estatuto del Becario
-- **Estado:** prometedor (con reservas: el proyecto llegó a las Cortes)
-- **Origen:** n.º 12 (ACP 1.5.1), «En proceso CON avances»
-- **Persona / tipo propuesto:** Pedro Sánchez / promesa incumplida; o Yolanda Díaz, ministra del ramo, anclado en 2023
-- **Antes:** 04-01-2020 · pág. 14, entre las tareas del diálogo social: «así como la revisión de los contratos formativos, incluyendo la
-  aprobación y el desarrollo del estatuto del becario». 24-10-2023, acuerdo PSOE-Sumar, pág. 11: «Aprobaremos el estatuto del
-  becario.» 15-11-2023, Díaz, PL-7, pág. 52: «Vamos, también, señor Sánchez —hemos tenido diferencias—, a aprobar por fin el estatuto
-  del becario en nuestro país.»
-- **Después:** el proyecto (121/000087, «personas en formación práctica no laboral») se presenta el 05-03-2026 (BOCG A-87-1, copia
-  `20260313121411`) y caduca el 06-10-2026. 11-2026, programa, medida 377, pág. 91: «aprobando el Estatuto del Becario». El Tribunal
-  Constitucional anuló el mandato que se había dado el Gobierno en el RDL 32/2021 (STC 40/2026, BOE-A-2026-13752).
-- **Justificación del político:** las «diferencias» entre los socios, que reconoce Díaz.
-- **Búsquedas:** dos debates, acuerdos, programa, «Cumpliendo» (07-2026, compromiso 18), BOE.
-- **Notas / veredicto:** en contra, que en 2020 lo enuncia como tarea del diálogo social y que el proyecto llegó, aunque dos años y
-  cuatro meses después de prometerlo. Ver cum-65, que dice que ya existía.
+## Débiles
 
 ### cum-02 · Las empleadas del hogar, «plena integración […] a lo largo de la legislatura»
-- **Estado:** prometedor (el único de 2020 con plazo; técnico)
+- **Estado:** débil (25-12-2026)
 - **Origen:** n.º 2 (ACP 1.11), «Decaído»: el Gobierno alega que la integración ya se produjo en 2012
 - **Persona / tipo propuesto:** Pedro Sánchez / promesa incumplida
 - **Antes:** 04-01-2020 · pág. 14: «Abordaremos también cuestiones que están pendientes desde hace mucho tiempo, como es la plena
@@ -105,33 +67,9 @@ página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `cita
   poniendo fin a una discriminación histórica».
 - **Notas / veredicto:** en contra, que el RDL 16/2022 les dio paro, FOGASA y protección en el despido: el lector puede ver una promesa
   cumplida en lo principal. «Abordaremos» no es «aprobaremos». Solo es limpio con la condición del propio Gobierno.
-
-### cum-37 · La estrategia nacional contra la desinformación (reserva)
-- **Estado:** prometedor (en reserva)
-- **Origen:** n.º 37 (ACP 5.9), «En proceso CON avances»
-- **Persona / tipo propuesto:** Pedro Sánchez / promesa incumplida
-- **Antes:** 04-01-2020 · pág. 22: «vamos a impulsar una estrategia nacional de lucha contra la desinformación». Programa de 2023, pág.
-  246: «Culminaremos la aprobación de la Estrategia Nacional de Lucha contra las Campañas de Desinformación».
-- **Después:** 28-01-2025, el Consejo de Seguridad Nacional aprueba el procedimiento para elaborarla (Orden PJC/248/2025,
-  BOE-A-2025-5151). Informe Anual de Seguridad Nacional 2025 (21-04-2026,
-  <https://www.dsn.gob.es/sites/default/files/2026-05/Informe%20Anual%20de%20Seguridad%20Nacional%202025%20-%20Accesible.pdf>, SHA-256
-  7e307e4960eb873a431c98222171154cfecfe0d57f450669f0e4311d23023697), pág. 111: «España avanza en el desarrollo de una Estrategia
-  Nacional». Programa de 2026, medida 411, pág. 96: «Aprobar una Estrategia integral frente a la desinformación.»
-- **Notas / veredicto:** toda la cadena es oficial, pero «impulsar» es débil, hubo un procedimiento de actuación en 2020 (Orden
-  PCM/1030/2020) y el tema interesa menos.
-
-### cum-05 · El bono social general (reserva)
-- **Estado:** prometedor (en reserva)
-- **Origen:** n.º 5 (ACP 3.7), «En proceso SIN avances»
-- **Persona / tipo propuesto:** Pedro Sánchez / promesa incumplida
-- **Antes:** 04-01-2020 · pág. 17: «el Gobierno reformará el bono social eléctrico creando un bono general que incluirá también un bono más
-  gasístico».
-- **Después:** el eléctrico y el térmico siguen separados (Estrategia contra la Pobreza Energética, 17-02-2026, nota del MITECO). Programa
-  de 2026, medida 93, pág. 38: «Crear un bono social único y automático. Integrar el bono social eléctrico, el térmico, las
-  bonificaciones de transporte».
-- **Notas / veredicto:** en contra, que los descuentos subieron mucho (hasta el 80 % en la crisis energética). La frase oral es confusa.
-
-## Débiles
+- **25-12-2026, por qué pasa a débil:** con la escala de 2026 (Orden PJC/297/2026, art. 15), quien cobra desde 1424,41 € ya cotiza por la
+  retribución real y por debajo las diferencias son pequeñas; con el paro, el FOGASA y el despido del RDL 16/2022, la promesa está cumplida en lo
+  principal. Dejaría de ser débil con una frase de un político que prometiera expresamente cotizar por el salario real.
 
 ### cum-04 · La estrategia frente a la soledad no deseada
 - **Estado:** débil (cumplida, seis años tarde)
@@ -213,22 +151,6 @@ página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `cita
   escenario 1». La estadística del Ministerio de Sanidad da 6,7 % en 2022 y 6,5 % en 2023.
 - **Notas / veredicto:** la previsión usa otra clasificación (COFOG). Añadir la frase al contexto de la promesa, si el usuario quiere.
 
-### cum-68 · «Acabaremos con las listas de espera […] estableciendo por ley unos tiempos máximos» (2023)
-- **Estado:** por investigar (fuera de los 64, pero de lo mejor que ha salido)
-- **Origen:** acuerdo PSOE-Sumar de 24-10-2023, al buscar los hitos de 2023
-- **Persona / tipo propuesto:** PSOE (o Pedro Sánchez y Yolanda Díaz, que lo firman) / promesa incumplida
-- **Antes:** 24-10-2023 · acuerdo, pág. 25: «Acabaremos con las listas de espera en la sanidad pública, estableciendo por ley unos tiempos
-  máximos de espera en el SNS: 120 días para para intervenciones quirúrgicas, 60 días para consultas externas especializadas y 30 días para
-  pruebas complementarias, con independencia del lugar de residencia.» 16-11-2023 · Patxi López, PL-8, pág. 37: «que va a fijar por ley los
-  tiempos máximos de las listas de espera».
-- **Después:** 07-2026 · «Cumpliendo», compromiso 200: solo la consulta previa de un real decreto para el «tratamiento homogéneo de la
-  información sobre las listas de espera». 11-2026 · programa del PSOE, pág. 45, «las listas de espera siguen creciendo», y medida 136, pág.
-  49, «Acabar con las listas de espera».
-- **Falta:** comprobar que ningún proyecto de ley de sanidad de la XV fijaba esos plazos (121/000029 y 121/000094, caducados) y los datos
-  del Ministerio de Sanidad al firmar y al cerrar.
-- **Notas / veredicto:** en contra, la competencia autonómica. En la investidura, Sánchez lo rebaja a «un plan para lograr una reducción
-  drástica de las listas de espera» (PL-7, pág. 13).
-
 ### cum-69 · La comisión de expertos del Estatuto, «en las próximas semanas» (Yolanda Díaz)
 - **Estado:** por investigar
 - **Origen:** sale de cum-09 (24-12-2026)
@@ -258,24 +180,6 @@ página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `cita
   disolvieron antes de tiempo.
 - **Falta:** cuáles son los tres proyectos y cómo acabaron; el estado de las quince medidas, una a una; la evaluación intermedia de la OCDE,
   prevista para 07-2026 y sin localizar.
-
-### cum-71 · Las listas de espera de la dependencia, «al menos un 75%» menos
-- **Estado:** por investigar (de lo mejor que ha salido: cifra, plazo y el Gobierno lo dio por «Cumplido»)
-- **Origen:** sale de cum-64 (24-12-2026). Fuera de los 64: en 12-2022 figura como «Cumplido»
-- **Persona / tipo propuesto:** Pedro Sánchez, que firma el acuerdo (o PSOE y Unidas Podemos) / promesa incumplida
-- **Antes:** 30-12-2019 · acuerdo de coalición, 2.3.2, pág. 15: «Impulsaremos la reducción drástica de las listas de espera en todo el territorio
-  nacional con el objetivo de conseguir una disminución a largo de la legislatura de al menos un 75%.» Programa del 10-N, pág. 29: «reduciremos
-  en al menos un 75% las listas de espera de los beneficiarios del Sistema de Atención a la Dependencia». 04-01-2020 · investidura, pág. 20, sin
-  la cifra: «Es fundamental abordar una de sus principales tareas: la reducción de listas de espera».
-- **Después:**
-  - 12-2022 · «Cumpliendo» (tabla de cum-64, fila 163): «Mejorar la financiación del sistema de atención a la dependencia para disminuir las
-    listas de espera un 75%», «Cumplido», con esta condición: «Incrementar la financiación económica del sistema de dependencia».
-  - Imserso, lista de espera total: 311 445 (12-2020), 242 358 (12-2021), 224 693 (12-2022: −27,9 %), 204 755 (12-2023), 187 162 (12-2024),
-    152 693 (12-2025: −51 %) y 152 088 (04-2026). `estsisaad_evolucion_20251231.pdf`, SHA-256 7cca3c13…, y `…20260430.pdf`, 9604289b… (en
-    `material/investidura-2020/pdf/`).
-- **Falta:** el dato de 12-2019 o 01-2020 (la serie del Imserso empieza en 12-2020), y si antes se medía igual: ahora solo cuenta a quien lleva
-  más de seis meses «sin motivo». La explicación del Gobierno y la nota de La Moncloa de 24-04-2025 («baja un 9,4%»).
-- **Notas / veredicto:** en contra, «con el objetivo de», la gestión es autonómica, la pandemia y que la lista ha bajado a la mitad.
 
 ## Los 45 que no siguen
 

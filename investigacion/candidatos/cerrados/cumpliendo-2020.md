@@ -407,3 +407,119 @@ Candidatos cerrados de [cumpliendo-2020.md](../cumpliendo-2020.md), en el orden 
   `investigacion/material/cum-64/` (fuera de git).
 - **Copias guardadas al publicar (24-12-2026):** BOE-A-2026-14002, `20261224212604`, y la transcripción del 06-12-2024, `20261224212540`; las dos,
   iguales al original.
+
+### cum-16 · El acuerdo y la ley para racionalizar los horarios
+- **Estado:** publicado (25-12-2026): `sanchez-acuerdo-social-para-la-racionalizacion-de-los-horarios`
+- **Origen:** n.º 16 (ACP 1.10, 2.5.2 y 7.1), «En proceso CON avances»
+- **Persona / tipo propuesto:** Pedro Sánchez / promesa incumplida
+- **Antes:** 04-01-2020 · pág. 18: «vamos a impulsar y a aprobar un acuerdo social para la racionalización de los horarios, que queremos
+  acordar con los agentes sociales y también con todos los actores políticos»; pág. 20: «vamos a adoptar medidas para la
+  racionalización de horarios». Acuerdos: 2019, pág. 37, «impulsaremos la Ley de usos del tiempo y racionalización de los
+  horarios»; 2023, pág. 11, «Aprobaremos una Ley de usos del tiempo».
+- **Después:**
+  - 12-2022 · «Cumpliendo»: «Se sigue trabajando en la redacción del borrador de la futura Ley de Usos del Tiempo».
+  - 15-10-2024 · respuesta del Gobierno 684/7791 (<https://www.senado.es/web/expedientdocblobservlet?legis=15&id=211683>, SHA-256
+    534ecb9dc8d00f79aa48d766d8108e03ad1b9a1ad73a9eb200cbca7462261fcd, copia `20261225084135`): «El Gobierno de España contempla el
+    compromiso de aprobar una Ley de usos del tiempo».
+  - Ningún proyecto en las dos legislaturas.
+  - 11-2026 · programa, medida 319, pág. 80: «Aprobar una Ley de Usos del Tiempo de Trabajo, promoviendo horarios racionales».
+- **Justificación del político:** ninguna localizada.
+- **Búsquedas:** leída la nota de Carmen Calvo del 13-12-2018, primer hito; la investidura fallida de 22-07-2019 (PL-2 de la XIII), que también lo
+  promete; otra respuesta al Senado, 684/59170 (`legis=14&id=161938`, SHA-256 0adae0d2…); el buscador de iniciativas del Congreso (XV, «usos del
+  tiempo»: solo una comparecencia, caducada; XIV: ninguna) y los datos abiertos de proyectos de ley de la XV (115, ninguno de horarios).
+- **Notas / veredicto:** en contra, que hubo ley de trabajo a distancia (RDL 28/2020 y Ley 10/2021) y que la condición que se puso el
+  Gobierno era solo «Realizar, al menos, una medida relevante en materia de tiempos de trabajo»; aun así, no lo dio por cumplido.
+  Fácil de entender y sin discusión de datos.
+- **25-12-2026:** «Cumpliendo» de 07-2026 mete el punto 2.7 (la ley de usos del tiempo) en el compromiso 131 sin mencionarla. Sin explicación
+  localizada del Gobierno.
+
+### cum-12 · El Estatuto del Becario
+- **Estado:** publicado (25-12-2026): `diaz-aprobar-por-fin-el-estatuto-del-becario`
+- **Origen:** n.º 12 (ACP 1.5.1), «En proceso CON avances»
+- **Persona / tipo propuesto:** Yolanda Díaz, ministra del ramo, anclado en la investidura de 2023 / promesa incumplida; Sánchez, en la
+  cronología (2019 y 2020)
+- **Antes:** 04-01-2020 · pág. 14, entre las tareas del diálogo social: «así como la revisión de los contratos formativos, incluyendo la
+  aprobación y el desarrollo del estatuto del becario». 24-10-2023, acuerdo PSOE-Sumar, pág. 11: «Aprobaremos el estatuto del
+  becario.» 15-11-2023, Díaz, PL-7, pág. 52: «Vamos, también, señor Sánchez —hemos tenido diferencias—, a aprobar por fin el estatuto
+  del becario en nuestro país.»
+- **Después:** el proyecto (121/000087, «personas en formación práctica no laboral») se presenta el 05-03-2026 (BOCG A-87-1, copia
+  `20260313121411`) y caduca el 06-10-2026. 11-2026, programa, medida 377, pág. 91: «aprobando el Estatuto del Becario». El Tribunal
+  Constitucional anuló el mandato que se había dado el Gobierno en el RDL 32/2021 (STC 40/2026, BOE-A-2026-13752).
+- **Justificación del político:** las «diferencias» entre los socios, que reconoce Díaz.
+- **Búsquedas:** dos debates, acuerdos, programa, «Cumpliendo» (07-2026, compromiso 18), BOE.
+- **Notas / veredicto:** en contra, que en 2020 lo enuncia como tarea del diálogo social y que el proyecto llegó, aunque dos años y
+  cuatro meses después de prometerlo. Ver cum-65, que dice que ya existía.
+- **25-12-2026:** la frase más clara de Sánchez es de la investidura fallida, 22-07-2019, PL-2 de la XIII, pág. 11: «sobre todo lo que vamos a hacer es
+  aprobar un estatuto del becario». El proyecto seguía en plazo de enmiendas, ampliado 18 veces, al caducar (BOCG-15-D-610, pág. 47). Otra
+  opción, si el usuario lo prefiere: anclar en esa frase de Sánchez.
+
+### cum-37 · La estrategia nacional contra la desinformación (reserva)
+- **Estado:** publicado (25-12-2026): `psoe-culminaremos-la-estrategia-contra-la-desinformacion`
+- **Origen:** n.º 37 (ACP 5.9), «En proceso CON avances»
+- **Persona / tipo propuesto:** PSOE, programa de 2023 («Culminaremos la aprobación», más firme que el «impulsar» de 2020) / promesa
+  incumplida; Sánchez, en la cronología
+- **Antes:** 04-01-2020 · pág. 22: «vamos a impulsar una estrategia nacional de lucha contra la desinformación». Programa de 2023, pág.
+  246: «Culminaremos la aprobación de la Estrategia Nacional de Lucha contra las Campañas de Desinformación».
+- **Después:** 28-01-2025, el Consejo de Seguridad Nacional aprueba el procedimiento para elaborarla (Orden PJC/248/2025,
+  BOE-A-2025-5151). Informe Anual de Seguridad Nacional 2025 (21-04-2026,
+  <https://www.dsn.gob.es/sites/default/files/2026-05/Informe%20Anual%20de%20Seguridad%20Nacional%202025%20-%20Accesible.pdf>, SHA-256
+  7e307e4960eb873a431c98222171154cfecfe0d57f450669f0e4311d23023697), pág. 111: «España avanza en el desarrollo de una Estrategia
+  Nacional». Programa de 2026, medida 411, pág. 96: «Aprobar una Estrategia integral frente a la desinformación.»
+- **Notas / veredicto:** toda la cadena es oficial, pero «impulsar» es débil, hubo un procedimiento de actuación en 2020 (Orden
+  PCM/1030/2020) y el tema interesa menos.
+- **25-12-2026:** también es la medida 2.4.1 del Plan de Acción por la Democracia (17-09-2024). El Informe Anual de Seguridad Nacional 2025 lo dice
+  mejor en la pág. 8: «está en curso […] la elaboración de una nueva Estrategia Nacional contra las Campañas de Desinformación». Comprobado que no
+  se ha aprobado: búsqueda por título en el BOE hasta hoy (las estrategias que aprueba el Consejo de Seguridad Nacional se publican: la de armas de
+  destrucción masiva, Orden PJC/89/2026), sala de prensa y web del Departamento de Seguridad Nacional («actualmente en elaboración»). Un informe de
+  ANIS de 07-2026 la da por «Aprobada»: es un error.
+
+### cum-05 · El bono social general (reserva)
+- **Estado:** publicado (25-12-2026): `sanchez-bono-social-general-de-luz-y-gas`
+- **Origen:** n.º 5 (ACP 3.7), «En proceso SIN avances»
+- **Persona / tipo propuesto:** Pedro Sánchez / promesa incumplida
+- **Antes:** 04-01-2020 · pág. 17: «el Gobierno reformará el bono social eléctrico creando un bono general que incluirá también un bono más
+  gasístico».
+- **Después:** el eléctrico y el térmico siguen separados (Estrategia contra la Pobreza Energética, 17-02-2026, nota del MITECO). Programa
+  de 2026, medida 93, pág. 38: «Crear un bono social único y automático. Integrar el bono social eléctrico, el térmico, las
+  bonificaciones de transporte».
+- **Notas / veredicto:** en contra, que los descuentos subieron mucho (hasta el 80 % en la crisis energética). La frase oral es confusa.
+- **25-12-2026:** nota del ministerio de 18-12-2020: «un nuevo bono social energético único para todos los consumos, que el Gobierno está ultimando».
+  En contra, el Tribunal Constitucional había anulado en 09-2020 la gestión estatal del bono térmico (STC 134/2020, BOE-A-2020-13463; el
+  ministerio la cita por error como 134/2021). Sin explicación localizada del Gobierno.
+
+## Derivados
+
+### cum-68 · «Acabaremos con las listas de espera […] estableciendo por ley unos tiempos máximos» (2023)
+- **Estado:** publicado (25-12-2026): `psoe-sumar-listas-de-espera-tiempos-maximos-por-ley`
+- **Origen:** acuerdo PSOE-Sumar de 24-10-2023, al buscar los hitos de 2023
+- **Persona / tipo propuesto:** PSOE (o Pedro Sánchez y Yolanda Díaz, que lo firman) / promesa incumplida
+- **Antes:** 24-10-2023 · acuerdo, pág. 25: «Acabaremos con las listas de espera en la sanidad pública, estableciendo por ley unos tiempos
+  máximos de espera en el SNS: 120 días para para intervenciones quirúrgicas, 60 días para consultas externas especializadas y 30 días para
+  pruebas complementarias, con independencia del lugar de residencia.» 16-11-2023 · Patxi López, PL-8, pág. 37: «que va a fijar por ley los
+  tiempos máximos de las listas de espera».
+- **Después:** 07-2026 · «Cumpliendo», compromiso 200: solo la consulta previa de un real decreto para el «tratamiento homogéneo de la
+  información sobre las listas de espera». 11-2026 · programa del PSOE, pág. 45, «las listas de espera siguen creciendo», y medida 136, pág.
+  49, «Acabar con las listas de espera».
+- **Notas / veredicto:** en contra, la competencia autonómica. En la investidura, Sánchez lo rebaja a «un plan para lograr una reducción
+  drástica de las listas de espera» (PL-7, pág. 13).
+- **25-12-2026:** ninguno de los 115 proyectos de ley de la XV fija esos plazos (datos abiertos del Congreso, copia `20261020142254`; incluidos el
+  121/000029 y el 121/000094). Tabla con los datos del Ministerio de Sanidad en el borrador. Sin explicación localizada del Gobierno.
+
+### cum-71 · Las listas de espera de la dependencia, «al menos un 75%» menos
+- **Estado:** publicado (25-12-2026): `iglesias-reducir-la-lista-de-espera-de-la-dependencia-un-75-por-ciento`
+- **Origen:** sale de cum-64 (24-12-2026). Fuera de los 64: en 12-2022 figura como «Cumplido»
+- **Persona / tipo propuesto:** Pablo Iglesias, que lo dijo en el Congreso el 13-02-2020 (DSCD-14-CO-24, pág. 5) / promesa
+  incumplida; Sánchez, que firma el acuerdo, en la cronología y las etiquetas
+- **Antes:** 30-12-2019 · acuerdo de coalición, 2.3.2, pág. 15: «Impulsaremos la reducción drástica de las listas de espera en todo el territorio
+  nacional con el objetivo de conseguir una disminución a largo de la legislatura de al menos un 75%.» Programa del 10-N, pág. 29: «reduciremos
+  en al menos un 75% las listas de espera de los beneficiarios del Sistema de Atención a la Dependencia». 04-01-2020 · investidura, pág. 20, sin
+  la cifra: «Es fundamental abordar una de sus principales tareas: la reducción de listas de espera».
+- **Después:**
+  - 12-2022 · «Cumpliendo» (tabla de cum-64, fila 163): «Mejorar la financiación del sistema de atención a la dependencia para disminuir las
+    listas de espera un 75%», «Cumplido», con esta condición: «Incrementar la financiación económica del sistema de dependencia».
+  - Imserso, lista de espera total: 311 445 (12-2020), 242 358 (12-2021), 224 693 (12-2022: −27,9 %), 204 755 (12-2023), 187 162 (12-2024),
+    152 693 (12-2025: −51 %) y 152 088 (04-2026). `estsisaad_evolucion_20251231.pdf`, SHA-256 7cca3c13…, y `…20260430.pdf`, 9604289b… (en
+    `material/investidura-2020/pdf/`).
+- **Notas / veredicto:** en contra, «con el objetivo de», la gestión es autonómica, la pandemia y que la lista ha bajado a la mitad.
+- **25-12-2026:** el dato de partida está en el informe del Imserso de 05-2023, que da la serie anterior: de finales de 2019 a mayo de 2023 la lista
+  baja un 32,5 %. El Gobierno lo daba por «Cumplido» desde 07-2021.
