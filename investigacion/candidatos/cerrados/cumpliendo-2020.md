@@ -602,3 +602,54 @@ Candidatos cerrados de [cumpliendo-2020.md](../cumpliendo-2020.md), en el orden 
   Asturias, 1890; Baleares). En el Congreso y en la comisión del Senado, igual: Alegría, 14-03-2024 (DS_C_15_63, pág. 24), «que se estén creando más de 60 000». Sin mirar: el
   DSCD-15-CO-40 (26-01-2024, sin copia en Web Archive) y las respuestas escritas.
 - **Notas / veredicto:** misma persona, cifra exacta, plazo vencido siendo ella ministra y las dos frases en fuente oficial. Se enlaza con cum-20.
+
+### cum-69 · La comisión de expertos del Estatuto, «con carácter inmediato» (2022) y «en las próximas semanas» (2024) (Yolanda Díaz)
+- **Estado:** publicado (25-12-2026): `diaz-comision-de-expertos-del-estatuto-con-caracter-inmediato`. El «antes» es de 2022, y lo de 2024 pasa a ser el «después»
+- **Origen:** sale de cum-09 (24-12-2026)
+- **Persona / tipo propuesto:** Yolanda Díaz / promesa incumplida con plazo
+- **Antes:** 02-06-2022 · Congreso, Comisión de Trabajo, DSCD-14-CO-696, pág. 33 (copia `20240301004131`, completa, SHA-256
+  b0d5a44a8b6bb8c258faa3eb7e715b5241a8846d80cc201806f3c3b675ecccf4), en su réplica (toma la palabra en la pág. 29): «Respecto del estatuto del
+  trabajo, vamos a constituir una comisión de expertos y de expertas absolutamente plural, como todas las comisiones que tiene el Ministerio de
+  Trabajo; […] Vamos a plantear la comisión con carácter inmediato, y no les voy a decir que los trabajos van a ser extensos, pero, sin lugar a
+  dudas, convendrán conmigo en que es una norma de máxima importancia y va a requerir del tiempo que sea menester.»
+- **Después:** 22-01-2024 · DSCD-15-CO-33, pág. 9 (copia `20240424102359`, SHA-256 677cc74c…): «Por eso les anuncio también que en las próximas
+  semanas constituiremos una comisión de personas expertas para iniciar estos trabajos.» Diecinueve meses después la anuncia otra vez, y los
+  trabajos siguen sin empezar.
+- **Cronología:**
+  - 01-05-2022 · antes de la manifestación en Madrid: la comisión se constituirá en «estos días» (Europa Press, en deia.eus, El Español y The
+    Objective; el entrecomillado son solo esas dos palabras). **Sin primaria:** falta el vídeo; no hace falta para el caso.
+  - 12-05-2022 · Senado, DS_C_14_363, pág. 25 (copia `20220620172234`, SHA-256 435931d2e6c56668c551cfa67bdd64be38fe6c9e945b0a898cda297b40cccbae):
+    «los grupos parlamentarios que deseen tener un representante en esa comisión lo van a tener. Soy clarísima.» La nota del Ministerio de ese día
+    (n.º 4105, texto del Ministerio, no cita de Díaz) dice que «abordará con carácter inmediato el Estatuto del Trabajo del siglo XXI, que comenzará
+    su andadura con la convocatoria de una comisión de personas expertas».
+  - 02-06-2022 · nota del Ministerio: «en breve se constituirá una comisión de expertos» (copia `20220602180805`).
+  - 26-09-2022 · Congreso, DSCD-14-CO-747, pág. 35 (copia `20231004162440`, SHA-256
+    c75884de16b9e3669751fad3b14070444880d4fc973a46030e83fca35a84f640): «No me atrevo a decirles fechas, ya saben que no es mi estilo, pero en cuanto
+    acabemos con las negociaciones que tenemos pendientes. […] Creo que cuando acabemos este año nos podemos poner a esto.»
+  - 12-2022 · «Cumpliendo»: «Se continúa trabajando para constituir el grupo de trabajo» (ya en cum-09). **Es la fuente oficial que faltaba para
+    2022:** siete meses después del anuncio no estaba constituida.
+  - 12-04-2024 · Senado, DS_C_15_85, pág. 4 (ya con copia, `20261224131337`, misma SHA-256 f16b5235… que el original): «aunque no será para estos
+    meses, como saben, en los siguientes se propiciará la reforma del Estatuto del Trabajo». No nombra la comisión.
+  - 07-2026 · «Cumpliendo», compromiso 60, «Culminar un nuevo Estatuto del Trabajo»: la única comisión que cita es la de la democracia en las
+    empresas (02-2025, art. 129.2 de la Constitución), que es otra. 05-10-2026 · disolución.
+- **Justificación del político:** la del 26-09-2022: antes había que cerrar las negociaciones abiertas (prácticas, formación, directivas, SMI). En
+  06-2022 (pág. 37) avisó de «tiempos largos», pero para la norma, no para la comisión. Las elecciones se adelantaron al 23-07-2023, más de un año
+  después del «inmediato». Ninguna localizada sobre por qué tampoco se constituyó desde 2024.
+- **En contra:** El Español (30-05-2023, pista) escribe, citando fuentes del Ministerio, que «los resultados de esta comisión de expertos ya no se
+  publicarán», como si hubiera existido. Lo desmienten el «Cumpliendo» de 12-2022 y ella misma en 01-2024 («constituiremos», «para iniciar estos
+  trabajos»); eldiario.es (22-01-2024, pista) dice que «no llegó a arrancar».
+- **Búsquedas (25-12-2026):**
+  - Notas del Ministerio de Trabajo, con su buscador (`prensa.mites.gob.es/webPrensa/api/noticia/filtro?tituloFilter=…&tipoSearch=0&publicadoFilter=true&records=200&first=0`,
+    que busca también en el texto; con `ano` y `mes` se trocea): 160 con «expertas» o «expertos». Hay nota de las comisiones que sí se
+    crearon (algoritmos, salud mental, democracia en la empresa, responsabilidad social, evaluación de la reforma laboral) y **ninguna de la del
+    Estatuto**. La última que la nombra es la del 22-01-2024.
+  - Congreso, iniciativas por título, XIV y XV («expertos Estatuto», «nuevo Estatuto Trabajadores»…): ninguna pregunta sobre ella. En la XIII, la
+    184/002602 (Ciudadanos, 05-09-2019, sobre el grupo de expertos del RDL 8/2019) caducó sin contestación. El formulario solo busca si se teclea:
+    rellenado por script da siempre «0 resultados».
+  - Comparecencia del 06-03-2025 (DSCD-15-CO-283): no menciona la comisión ni el nuevo Estatuto. Plenos del Senado de la XV: nada de Díaz.
+  - Eduardo Rojo, catedrático de Derecho del Trabajo, 05-2024 (blog, pista): «sigue sin ser realidad la constitución del grupo de personas expertas».
+- **Falta:** una fuente oficial que diga que tampoco se constituyó entre 01-2024 y 10-2026. **El caso no depende de ella** si se ancla en 2022: en
+  el texto, «no consta» y qué se ha buscado, sin afirmar que no existió.
+- **Notas / veredicto:** caso propio, no hito: cum-09 es la ley y Sánchez; esto es la comisión, con plazo, y Díaz. Enlazarlos entre sí (el hito del
+  22-01-2024 se repite en los dos). Etiqueta: Unidas Podemos, la de la fecha de la promesa (decisión del usuario, 25-12-2026). Enlaces de
+  vuelta en cum-09 y en los casos de Díaz del becario y de la jornada.

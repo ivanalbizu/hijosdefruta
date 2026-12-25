@@ -8,7 +8,7 @@ cum-65 en adelante, lo que ha salido por el camino. Modelo: `sanchez-la-legislat
 
 **Resultado:** 10 prometedores (en 9 fichas), 9 débiles y 45 que no siguen: 14 cumplidos después de 12-2022, 10 que ya
 tienen caso o promesa, 9 sin frase de Sánchez y 12 con frase vaga o cumplidos a medias. Publicados, cum-09, cum-20,
-cum-28, cum-30 y cum-64 (24-12-2026) y cum-05, 12, 16, 37 y tres derivados, cum-65, cum-68 y cum-71 (25-12-2026).
+cum-28, cum-30 y cum-64 (24-12-2026) y cum-05, 12, 16, 37 y cinco derivados, cum-65, cum-66, cum-68, cum-69 y cum-71 (25-12-2026).
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/cumpliendo-2020.md](cerrados/cumpliendo-2020.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
@@ -16,7 +16,7 @@ cum-28, cum-30 y cum-64 (24-12-2026) y cum-05, 12, 16, 37 y tres derivados, cum-
 
 Los prometedores de los 64 están todos publicados; cum-02 pasó a débil.
 
-- **Siguientes:** cum-70 (los doce meses del plan de 2025), cum-69 y los hitos del final.
+- **Siguientes:** cum-70 (los doce meses del plan de 2025) y los hitos del final.
 
 Todo lo descargado está en `investigacion/material/investidura-2020/` (fuera de git): `texto/`, `pdf/` y `herramientas/` (`pag.py` da la
 página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `citas.py` comprueba las citas de este registro).
@@ -136,18 +136,6 @@ página de una cita, `quien.py` el orador, `disc.py` busca en el discurso, `cita
   horizonte del 7 % del PIB en el año 2023», y que el Gobierno lo dio por «Cumplido» con una previsión: «7,0% del PIB en 2022 y en 2023, según el
   escenario 1». La estadística del Ministerio de Sanidad da 6,7 % en 2022 y 6,5 % en 2023.
 - **Notas / veredicto:** la previsión usa otra clasificación (COFOG). Añadir la frase al contexto de la promesa, si el usuario quiere.
-
-### cum-69 · La comisión de expertos del Estatuto, «en las próximas semanas» (Yolanda Díaz)
-- **Estado:** por investigar
-- **Origen:** sale de cum-09 (24-12-2026)
-- **Persona / tipo propuesto:** Yolanda Díaz (Sumar) / promesa incumplida con plazo
-- **Antes:** 22-01-2024 · DSCD-15-CO-33, pág. 9: «les anuncio también que en las próximas semanas constituiremos una comisión de personas
-  expertas para iniciar estos trabajos». Antes, 02-06-2022, nota del Ministerio: «en breve se constituirá una comisión de expertos».
-- **Después:** 12-04-2024 · Senado, DS_C_15_85, pág. 4 (SHA-256 f16b5235…, sin copia en Web Archive: 520): «no será para estos meses, como
-  saben, en los siguientes se propiciará la reforma». No consta que se constituyera. No confundir con la «Comisión internacional de personas
-  expertas» de 02-2025, que es de democracia en la empresa (art. 129.2 de la Constitución).
-- **Falta:** una fuente oficial que diga que no llegó a constituirse.
-- **Notas / veredicto:** ya es un hito de cum-09; solo daría caso propio con esa fuente.
 
 ### cum-70 · El plan contra la corrupción de 2025: doce meses para «toda la infraestructura legal y operativa»
 - **Estado:** por investigar
