@@ -5,7 +5,7 @@ en su investidura (15-11-2023). Sale de la pista 1 de [cumpliendo-2020.md](cumpl
 de una legislatura cerrada (gem-12, tor-06, chv-09); la XV acabó con la disolución del 05-10-2026 (Real Decreto 806/2026,
 BOE-A-2026-20742).
 
-**Resultado:** 13 prometedores (acu-01 a acu-04, ya publicados), 2 a medio investigar, 5 débiles y el resto no sigue (lista al final). Donde Sánchez lo dijo en la
+**Resultado:** 12 prometedores (acu-01 a acu-04 y acu-07, ya publicados), 1 descartado al investigarlo (acu-05), 2 a medio investigar, 5 débiles y el resto no sigue (lista al final). Donde Sánchez lo dijo en la
 investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE y Sumar.
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/acuerdo-2023.md](cerrados/acuerdo-2023.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
@@ -18,21 +18,15 @@ investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE 
   `20261026204057`, SHA-256 be4e58a0… (entera en cumpliendo-2020.md). Se cita como «PL-7, pág. N».
 - **Proyectos de ley de la XV:** volcado del Congreso del 20-10-2026 (115 proyectos),
   `material/cum-16/ProyectosDeLey__20261020050029.json`. «Ningún proyecto» quiere decir que no está ahí.
+- **Decretos leyes posteriores a la disolución (28/2026 a 49/2026, hasta el BOE del 24-12-2026):** el volcado del Congreso no los trae, y acu-05
+  cayó por uno. Buscados por palabras clave en el texto de los 22: aparte de acu-05 (35/2026) y de los ya recogidos en acu-01 (36/2026) y acu-03
+  (45/2026), ninguno cumple otro compromiso de la tanda. El 49/2026 solo prorroga los descuentos del bono social hasta el 31-01-2027 (acu-06) y el
+  31/2026 no cambia la cuantía del IPREM (acu-08). Antes de publicar, mirar los que salgan después.
 - **«Cumpliendo» de 07-2026:** `material/cumpliendo/`, 203 compromisos con sus iniciativas, sin estado.
 - **Programa del PSOE para el 29-N-2026:** dirección, copias y huella en cumpliendo-2020.md. Se cita como «programa 2026».
 - Material descargado: `material/acuerdo-2023/` y `material/investidura-2020/` (fuera de git).
 
 ## Prometedores, por orden
-
-### acu-05 · Las familias monoparentales con dos hijos, como las numerosas
-- **Estado:** prometedor
-- **Origen:** acuerdo, págs. 23 y 35
-- **Persona / tipo propuesto:** Pedro Sánchez / promesa incumplida
-- **Antes:** 15-11-2023 · «vamos a darle a las familias monoparentales con dos hijos» […] «el mismo nivel de protección que disfrutan las familias numerosas» (PL-7, pág. 16; en el inciso, «encabezadas mayoritariamente por las mujeres, como bien saben ellas»). Acuerdo, pág. 35: «garantizaremos para las familias monoparentales con 2 o más hijos/as el mismo nivel de protección social del que hoy gozan las familias numerosas»; pág. 23: «Aprobaremos una Ley de Familias»
-- **Después:** el Proyecto de Ley de Familias (121/000011) entró en el Congreso el 29-02-2024, estuvo en plazo de enmiendas desde el 08-03-2024 hasta la disolución, con 95 ampliaciones, y caducó el 06-10-2026
-- **Justificación del político:** Pablo Bustinduy, Senado, 16-12-2025 (DS_P_15_108, pág. 93): la protección de las monoparentales «es prácticamente inexistente» y enumera otras medidas
-- **Búsquedas:** volcado de proyectos, plenos del Senado (DS_P_15_21, 25 y 108), programa 2026
-- **Notas / veredicto:** el Gobierno envió la ley y no consiguió aprobarla: el texto debe decirlo. Programa 2026, medida 199 (pág. 57), la promete otra vez. Falta: comprobar si alguna norma de 2026 equiparó a las monoparentales (la medida 199 habla de una «nueva normativa de reconocimiento») y quién pidió las ampliaciones
 
 ### acu-06 · Duplicar los hogares con bono social eléctrico
 - **Estado:** prometedor
@@ -42,17 +36,7 @@ investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE 
 - **Después:** 17-02-2026 · «1,72 millones de hogares en la actualidad» (el mismo Ministerio, Estrategia Nacional contra la Pobreza Energética, <https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/febrero/el-gobierno-aprueba-la-estrategia-nacional-contra-la-pobreza-ene.html>, copia `20261208133203`): en torno a un 15 % más, no el doble
 - **Justificación del político:** la misma nota compara con 2018 («ha crecido un 60%») y admite que «no todos los hogares con derecho o necesidad del bono acceden a él»
 - **Búsquedas:** notas del MITECO; la página de datos de beneficiarios no deja leer las cifras. Pista, no fuente: Selectra, 1 734 098 en junio de 2026
-- **Notas / veredicto:** las dos cifras son del mismo Ministerio. En el acuerdo es un «objetivo» y el sujeto son los planes, no un resultado garantizado: hay que decirlo. Falta: la serie oficial con la cifra exacta de 10-2023 y de 09-2026, y copia de la nota de 2023
-
-### acu-07 · La ley de derechos culturales
-- **Estado:** prometedor
-- **Origen:** acuerdo, pág. 45
-- **Persona / tipo propuesto:** Pedro Sánchez / promesa incumplida (Yolanda Díaz prometió lo mismo: PL-7, pág. 53)
-- **Antes:** 15-11-2023 · «Y vamos a aprobar, señorías, una ley de derechos culturales que garantice el acceso de todas las personas y todos los territorios a la cultura» (PL-7, pág. 13). Acuerdo, pág. 45: el derecho a la cultura «a través de una Ley de Derechos Culturales»
-- **Después:** ningún proyecto en la XV ni rastro de anteproyecto; hubo un Plan de Derechos Culturales (07-2025). Programa 2026, medida 449 (pág. 103): «Aprobar una Ley General de Cultura que garantice los derechos culturales»
-- **Justificación del político:** pendiente
-- **Búsquedas:** volcado de proyectos, La Moncloa (22-01-2024: Urtasun anuncia el plan y la dirección general, no la ley), una búsqueda web. DSCD-15-CO-594 (23-06-2026) no tiene copia en Web Archive y no se ha podido leer
-- **Notas / veredicto:** limpio. Falta leer qué dijo Urtasun de la ley en la Comisión de Cultura (CO-32, CO-180, CO-451 y CO-594)
+- **Notas / veredicto:** las dos cifras son del mismo Ministerio. En el acuerdo es un «objetivo» y el sujeto son los planes, no un resultado garantizado: hay que decirlo. Falta: la serie oficial con la cifra exacta de 10-2023 y de 09-2026, y copia de la nota de 2023. Bajado por detrás de acu-07 (25-12-2026, decisión del usuario): la cifra sube y, leído deprisa, parece una mejora; el Ministerio puede responder con el 60 % desde 2018. Si se publica, meta y resultado juntos en el título (duplicar, más de 3 millones; en torno a un 15 % más, 1,72 millones)
 
 ### acu-08 · Subir el IPREM «a lo largo de la legislatura»
 - **Estado:** prometedor (falta la fuente oficial de 2026)
