@@ -5,7 +5,7 @@ en su investidura (15-11-2023). Sale de la pista 1 de [cumpliendo-2020.md](cumpl
 de una legislatura cerrada (gem-12, tor-06, chv-09); la XV acabó con la disolución del 05-10-2026 (Real Decreto 806/2026,
 BOE-A-2026-20742).
 
-**Resultado:** 12 prometedores (acu-01 a acu-04 y acu-07, ya publicados), 1 descartado al investigarlo (acu-05), 2 a medio investigar, 5 débiles y el resto no sigue (lista al final). Donde Sánchez lo dijo en la
+**Resultado:** 12 prometedores (acu-01 a acu-04, acu-07 y acu-08, ya publicados), 1 descartado al investigarlo (acu-05), 2 a medio investigar, 5 débiles y el resto no sigue (lista al final). Donde Sánchez lo dijo en la
 investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE y Sumar.
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/acuerdo-2023.md](cerrados/acuerdo-2023.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
@@ -37,16 +37,6 @@ investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE 
 - **Justificación del político:** la misma nota compara con 2018 («ha crecido un 60%») y admite que «no todos los hogares con derecho o necesidad del bono acceden a él»
 - **Búsquedas:** notas del MITECO; la página de datos de beneficiarios no deja leer las cifras. Pista, no fuente: Selectra, 1 734 098 en junio de 2026
 - **Notas / veredicto:** las dos cifras son del mismo Ministerio. En el acuerdo es un «objetivo» y el sujeto son los planes, no un resultado garantizado: hay que decirlo. Falta: la serie oficial con la cifra exacta de 10-2023 y de 09-2026, y copia de la nota de 2023. Bajado por detrás de acu-07 (25-12-2026, decisión del usuario): la cifra sube y, leído deprisa, parece una mejora; el Ministerio puede responder con el 60 % desde 2018. Si se publica, meta y resultado juntos en el título (duplicar, más de 3 millones; en torno a un 15 % más, 1,72 millones)
-
-### acu-08 · Subir el IPREM «a lo largo de la legislatura»
-- **Estado:** prometedor (falta la fuente oficial de 2026)
-- **Origen:** acuerdo, pág. 24; estaba como pista en cumpliendo-2020
-- **Persona / tipo propuesto:** PSOE y Sumar / promesa incumplida
-- **Antes:** 24-10-2023 · «Seguiremos incrementando progresivamente el IPREM a lo largo de la legislatura para facilitar el acceso de las familias más vulnerables a las distintas ayudas y subvenciones» (acuerdo, pág. 24)
-- **Después:** 600 euros al mes desde el 01-01-2023 (Ley 31/2022, disposición adicional nonagésima, BOE-A-2022-22128) y sin subida en 2024, 2025 y 2026
-- **Justificación del político:** se fija cada año en los Presupuestos (Real Decreto-ley 3/2004, art. 2.2, BOE-A-2004-12010) y no los hubo. Un decreto ley podía hacerlo; confirmar si hay precedente
-- **Búsquedas:** «Cumpliendo» no alega ninguna subida; la página del SEPE no da el IPREM. La cuantía de 2026 sale solo de fuentes secundarias (OCU, Bankinter)
-- **Notas / veredicto:** contradicción exacta, cifra contra cifra. Falta un documento oficial de 2026 con los 600 euros (convocatoria de ayudas o de vivienda en el BOE)
 
 ### acu-09 · La ley de «bebés robados»
 - **Estado:** prometedor
