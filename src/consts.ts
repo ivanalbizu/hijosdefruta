@@ -66,7 +66,7 @@ export const TEMAS = {
 	},
 	'igualdad': {
 		nombre: 'Igualdad',
-		descripcion: 'Violencia de género, trata, prostitución y libertad sexual.',
+		descripcion: 'Violencia de género, trata, prostitución, libertad sexual, racismo y discriminación.',
 	},
 	'justicia': {
 		nombre: 'Justicia e instituciones',

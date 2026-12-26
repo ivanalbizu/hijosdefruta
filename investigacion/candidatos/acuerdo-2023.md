@@ -5,7 +5,7 @@ en su investidura (15-11-2023). Sale de la pista 1 de [cumpliendo-2020.md](cumpl
 de una legislatura cerrada (gem-12, tor-06, chv-09); la XV acabó con la disolución del 05-10-2026 (Real Decreto 806/2026,
 BOE-A-2026-20742).
 
-**Resultado:** 12 prometedores (acu-01 a acu-04, acu-07, acu-08 y acu-09, ya publicados), 1 descartado al investigarlo (acu-05), 2 a medio investigar, 5 débiles y el resto no sigue (lista al final). Donde Sánchez lo dijo en la
+**Resultado:** 12 prometedores (acu-01 a acu-04, acu-07 a acu-10, ya publicados), 1 descartado al investigarlo (acu-05), 2 a medio investigar, 5 débiles y el resto no sigue (lista al final). Donde Sánchez lo dijo en la
 investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE y Sumar.
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/acuerdo-2023.md](cerrados/acuerdo-2023.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
@@ -38,16 +38,6 @@ investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE 
 - **Búsquedas:** notas del MITECO; la página de datos de beneficiarios no deja leer las cifras. Pista, no fuente: Selectra, 1 734 098 en junio de 2026
 - **Notas / veredicto:** las dos cifras son del mismo Ministerio. En el acuerdo es un «objetivo» y el sujeto son los planes, no un resultado garantizado: hay que decirlo. Falta: la serie oficial con la cifra exacta de 10-2023 y de 09-2026, y copia de la nota de 2023. Bajado por detrás de acu-07 (25-12-2026, decisión del usuario): la cifra sube y, leído deprisa, parece una mejora; el Ministerio puede responder con el 60 % desde 2018. Si se publica, meta y resultado juntos en el título (duplicar, más de 3 millones; en torno a un 15 % más, 1,72 millones)
 
-### acu-10 · La ley contra el racismo
-- **Estado:** prometedor
-- **Origen:** acuerdo, pág. 36
-- **Persona / tipo propuesto:** PSOE y Sumar / promesa incumplida
-- **Antes:** 24-10-2023 · «Aprobaremos una Ley contra el Racismo, en sintonía con el Plan de Acción de la Unión Europea Antirracismo 2020-2025» (acuerdo, pág. 36)
-- **Después:** ningún proyecto en la XV; «Cumpliendo» (n.º 7) no cita ninguna ley; el programa de 2026 no la incluye
-- **Justificación del político:** pendiente. Hay una ley general anterior, la 15/2022, de igualdad de trato
-- **Búsquedas:** volcado de proyectos, «Cumpliendo», programa 2026; una búsqueda web sin frase de Ana Redondo sobre la ley. Consulta pública de 02-2022 y proposición del Grupo Mixto (BOCG-15-B-79-1)
-- **Notas / veredicto:** «Aprobaremos», sin matices. Gana mucho con una frase de Redondo: buscarla en DSCD-15-CO-370 y en el Senado
-
 ### acu-11 · La reforma de la «ley Montoro» de los ayuntamientos
 - **Estado:** prometedor
 - **Origen:** acuerdo, pág. 40
@@ -56,7 +46,7 @@ investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE 
 - **Después:** ningún proyecto. Ángel Víctor Torres, Senado, 18-11-2025: «hubo una ley absolutamente injusta en el año 2012, la Ley de Racionalización y Sostenibilidad de la Administración Local» (DS_P_15_102, pág. 31), que sigue en vigor. Programa 2026, medida 386 (pág. 91): «Actualizaremos la Ley Reguladora de las Bases del Régimen Local»
 - **Justificación del político:** pendiente
 - **Búsquedas:** volcado de proyectos, plenos del Senado, BOE (sin reformas de fondo de 2025-2026)
-- **Notas / veredicto:** el RDL 6/2023 ya había tocado la Ley de Bases en 12-2023: leer cuánto antes de publicar
+- **Notas / veredicto:** el RDL 6/2023 ya había tocado la Ley de Bases en 12-2023: leer cuánto antes de publicar. «Cumpliendo» de 07-2026 lo presenta como «Se ha aprobado la reforma de la Ley Reguladora de las Bases de Régimen Local» (visto el 26-12-2026): es la respuesta que daría el Gobierno
 
 ### acu-12 · La ley de infraestructuras «mallar»
 - **Estado:** prometedor (interés bajo)

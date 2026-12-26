@@ -168,3 +168,9 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
   - https://web.archive.org/web/20261224130012/https://www.lamoncloa.gob.es/consejodeministros/paginas/enlacetranscripciones2019/080319-trabajo.aspx (sanchez-la-legislatura-del-nuevo-estatuto-de-los-trabajadores)
   - https://web.archive.org/web/20261224132943/https://www.lamoncloa.gob.es/presidente/actividades/paginas/2026/110926-sanchez-plataforma-escuelas-infantiles.aspx (sanchez-la-legislatura-de-la-universalizacion-de-0-a-3-anos y alegria-65382-plazas-publicas-de-0-a-3-anos; el 25-12-2026 sigue en 404)
   - https://web.archive.org/web/20261224135509/https://consejodetransparencia.es/content/dam/ctransparencia/portal-ctbg/nosotros/memorias-y-plan-estrategico/Plan-estrategico-2022-2025/Informe-Final-Seguimiento-PO-2025.pdf (sanchez-reformar-la-ley-de-transparencia-y-aprobar-su-reglamento)
+- [ ] https://www.senado.es/web/expedientdocblobservlet?legis=15&id=212481
+  - casos: psoe-sumar-aprobaremos-una-ley-contra-el-racismo (hito del 23-10-2024, fuente y recorte); publicado el 26-12-2026
+  - el guardado con curl da 520 (26-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 26-12-2026: 56b2a45756504f1ec6a85981f97cf1e7183420c4e54f16315984b891ef97c295 (copia local en investigacion/material/acuerdo-2023/racismo/senado-respuesta-684-8362.pdf).
+- [ ] https://www.congreso.es/entradap/l15p/e11/e_0119335_n_000.pdf
+  - casos: psoe-sumar-aprobaremos-una-ley-contra-el-racismo (enlace del cuerpo: respuesta del Gobierno del 17-06-2026); publicado el 26-12-2026
+  - sin copias y el guardado con curl no responde (26-12-2026). Probar desde el navegador, en incógnito. Sin copia local: congreso.es no deja bajarla con curl.
