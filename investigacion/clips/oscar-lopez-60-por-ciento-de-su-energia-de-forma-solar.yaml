@@ -1,0 +1,31 @@
+# Clip de X para /casos/oscar-lopez-60-por-ciento-de-su-energia-de-forma-solar/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper y energía del audio, 26-12-2026).
+# El balance de Red Eléctrica no tiene recorte: tramo de texto con el hecho literal.
+tramos:
+  - hito: antes
+    texto: 'La solar fotovoltaica aportó 173 094 MWh y la solar térmica, 19 162 MWh: un 26,3 % entre las dos. El conjunto de las renovables sumó 459 861 MWh, el 62,9 %'
+    duracion: 10
+    lugar: Balance eléctrico nacional
+    credito: Red Eléctrica, REData, balance del 17 de marzo de 2026
+    nota: 'Porcentajes sobre la electricidad generada ese día en España.'
+    subtitulos:
+      - { t: 0.4, texto: 'El 17 de marzo de 2026,' }
+      - { t: 2.2, texto: 'la solar generó el 26,3 % de la electricidad de España.', destacado: true }
+      - { t: 6.4, texto: 'Todas las renovables juntas, el 62,9 %.' }
+  - hito: despues
+    desde: 2217.9
+    hasta: 2234.2
+    congelar: 1
+    lugar: Acto de su ministerio
+    credito: Canal del Ministerio para la Transformación Digital en YouTube
+    nota: '«Ayer» es el 17 de marzo de 2026.'
+    subtitulos:
+      - { t: 0.05, texto: 'Lo quiero decir hoy,' }
+      - { t: 0.8, texto: 'ahora que estamos todos preocupados con la guerra,' }
+      - { t: 2.4, texto: 'y con lo que está pasando en Irán,' }
+      - { t: 4.8, texto: 'y las consecuencias, primero, las humanitarias,' }
+      - { t: 7.3, texto: 'pero, segundo, las económicas que pueda tener,' }
+      - { t: 10.4, texto: 'pues resulta que ayer, para quien no lo sepa,', destacado: true }
+      - { t: 12.9, texto: 'España produjo el 60% de su energía de forma solar.', destacado: true }
+portada:
+  despues: 'ayer, para quien no lo sepa, España produjo el 60% de su energía de forma solar'

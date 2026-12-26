@@ -1,0 +1,36 @@
+# Clip de X para /casos/sanchez-transporte-publico-gratuito-para-jovenes-y-desempleados/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper y energía del audio, 26-12-2026).
+# El caso no lleva vídeos: `video` va en el tramo. Tras «desempleadas» vienen aplausos: el tramo acaba en ellos.
+tramos:
+  - hito: antes
+    video: UtjkfKtSnhM
+    desde: 3878.15
+    hasta: 3888.2
+    lugar: Discurso de investidura en el Congreso
+    credito: Canal Parlamento
+    nota: 'Añadió que se haría en coordinación con las comunidades autónomas y los ayuntamientos.'
+    subtitulos:
+      - { t: 0.05, texto: 'A partir del 1 de enero del próximo año', destacado: true }
+      - { t: 2.6, texto: 'el transporte público será gratuito', destacado: true }
+      - { t: 4.8, texto: 'para todos los menores y jóvenes', destacado: true }
+      - { t: 6.7, texto: 'y también para las personas desempleadas.', destacado: true }
+  - hito: despues
+    documento: true
+    duracion: 12
+    lugar: Ayudas al transporte para 2024
+    credito: BOE, Real Decreto-ley 8/2023, artículo 65
+    nota: 'Cercanías y Media Distancia siguieron gratis para todos los viajeros habituales hasta junio de 2025.'
+    subtitulos:
+      - { t: 0.4, texto: 'En el transporte urbano e interurbano,' }
+      - { t: 2.6, texto: 'un descuento mínimo del 50 %, igual para todos los viajeros.', destacado: true }
+      - { t: 6.6, texto: 'No prevé que sea gratis para los jóvenes ni para los desempleados.', destacado: true }
+  - hito: cronologia.2
+    etiqueta: contexto
+    documento: true
+    duracion: 9
+    lugar: Ayudas desde julio de 2025
+    credito: BOE, Real Decreto-ley 1/2025, artículo 7
+    subtitulos:
+      - { t: 0.4, texto: 'Gratis hasta los catorce años' }
+      - { t: 2.6, texto: 'y descuento del 50 % para los jóvenes.' }
+      - { t: 5.2, texto: 'Para los desempleados no hay ninguna tarifa propia.', destacado: true }

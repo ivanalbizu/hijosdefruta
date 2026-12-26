@@ -22,6 +22,8 @@
  *     - hito: antes                 # antes, despues o cronologia.N (índice desde 0)
  *       etiqueta: despues           # opcional: antes, despues, justificacion (gris) o contexto (amarillo); la cronología
  *                                   # sale como «ANTES» si no se indica
+ *       video: UtjkfKtSnhM          # opcional: id de YouTube si el hito del caso no lleva vídeo (el mismo
+ *                                   # acto y la misma frase, en un canal institucional o de un partido)
  *       desde: 3166.8               # segundos del vídeo de YouTube del hito (video.id)
  *       hasta: 3184.0
  *       lugar: Consell Nacional del PSC
@@ -527,11 +529,12 @@ async function main() {
     const esTexto = typeof tramo.texto === "string";
     const esDocumento = Boolean(tramo.documento);
     const imagenDoc = hito.documento?.imagen ?? hito.tuit?.imagen;
+    const idVideo = tramo.video ?? hito.video?.id;
     if (esTexto) {
       const fragmento = comparable(tramo.texto);
       if (!fragmento || ![hito.hecho, hito.cita].some(t => t && comparable(t).includes(fragmento)))
         throw new Error(`texto del tramo ${tramo.hito}: no está literal en el hecho ni en la cita del hito`);
-    } else if (esDocumento ? !imagenDoc : !hito.video?.id)
+    } else if (esDocumento ? !imagenDoc : !idVideo)
       throw new Error(`${tramo.hito} no tiene ${esDocumento ? "documento.imagen ni tuit.imagen" : "video.id"}`);
     if ((esDocumento || esTexto) && !tramo.duracion) throw new Error(`falta «duracion» en el tramo ${tramo.hito}`);
     const { etiqueta, color } = claseDe(tramo);
@@ -539,7 +542,7 @@ async function main() {
     const credito = tramo.credito;
 
     const fijo = esDocumento || esTexto;
-    const video = fijo ? null : await descargar(hito.video.id, tramo.desde, tramo.hasta);
+    const video = fijo ? null : await descargar(idVideo, tramo.desde, tramo.hasta);
     const dur = fijo ? tramo.duracion : (await duracion(video)) + (tramo.congelar ?? 0);
     const prefijo = esTexto ? "Fuente" : !esDocumento ? "Vídeo" : hito.documento?.imagen ? "Documento" : "Tuit";
     const fondo = await png(fondoTramo({ caso, etiqueta, color, hito, lugar: tramo.lugar, credito, prefijo, nota: tramo.nota, texto: esTexto ? tramo.texto : null }), W, H, path.join(tmp, `fondo-${n}.png`));

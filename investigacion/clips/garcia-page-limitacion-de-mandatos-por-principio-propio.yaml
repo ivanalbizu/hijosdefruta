@@ -1,0 +1,43 @@
+# Clip de X para /casos/garcia-page-limitacion-de-mandatos-por-principio-propio/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper y energía del audio, 26-12-2026).
+# El caso no lleva vídeos: `video` va en el tramo. La investidura de 2015 no está en el canal de las Cortes;
+# el debate de 2022 es la sesión de tarde del 4 de octubre.
+tramos:
+  - hito: antes
+    documento: true
+    duracion: 10
+    lugar: Discurso de investidura
+    credito: Diario de Sesiones de las Cortes de Castilla-La Mancha, núm. 2, pág. 23
+    subtitulos:
+      - { t: 0.4, texto: 'Cuando yo deje de ser presidente y como mucho sería en ocho años,', destacado: true }
+      - { t: 4.0, texto: 'porque ya saben que tenemos limitación de mandatos,' }
+      - { t: 6.8, texto: 'y yo por principio propio además creo en ello', destacado: true }
+  - hito: cronologia.2
+    etiqueta: contexto
+    documento: true
+    duracion: 9
+    lugar: Pleno
+    credito: Diario de Sesiones de las Cortes de Castilla-La Mancha, núm. 3, pág. 10
+    nota: 'El PSOE defendió en ese pleno que la limitación regional era inconstitucional.'
+    subtitulos:
+      - { t: 0.4, texto: 'El PSOE y el PP suprimen la limitación de ocho años', destacado: true }
+      - { t: 4.0, texto: 'con 29 votos a favor, ninguno en contra y 4 abstenciones.' }
+  - hito: despues
+    video: lUuLIGhSIK4
+    desde: 8459.5
+    hasta: 8476.45
+    congelar: 1.2
+    lugar: Debate sobre el estado de la región
+    credito: Canal de las Cortes de Castilla-La Mancha en YouTube
+    nota: 'Responde a Francisco Núñez, presidente del PP regional. En 2023, las Cortes eligieron a García-Page para un tercer mandato.'
+    subtitulos:
+      - { t: 0.1, texto: 'Pero si a mí el tiempo se me había agotado' }
+      - { t: 1.5, texto: 'cuando empezó la legislatura.' }
+      - { t: 3.5, texto: 'Si yo solo tenía la posibilidad de estar ocho años.', destacado: true }
+      - { t: 6.9, texto: '¿Quiere usted decir quién es el que tiene más responsabilidad' }
+      - { t: 10.4, texto: 'en eliminar la limitación de mandatos,' }
+      - { t: 13.2, texto: 'y que yo pueda ser candidato?' }
+      - { t: 14.6, texto: 'Si es usted.', destacado: true }
+      - { t: 15.3, texto: 'Si se lo agradezco, señor Núñez.', destacado: true }
+portada:
+  despues: '¿Quiere usted decir quién es el que tiene más responsabilidad en eliminar la limitación de mandatos, y que yo pueda ser candidato? Si es usted. Si se lo agradezco, señor Núñez.'

@@ -1,0 +1,55 @@
+# Clip de X para /casos/monica-garcia-huelga-de-medicos-de-quien-es-la-culpa/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper y energía del audio, 26-12-2026).
+# El caso no lleva vídeos: `video` va en el tramo. El de 2022 es la señal de la Asamblea de Madrid, publicada
+# entera en el canal de Izquierda Unida Madrid. Subtítulos con el texto de los Diarios de Sesiones.
+tramos:
+  - hito: antes
+    video: tUAlpkwlC9M
+    desde: 3153.25
+    hasta: 3166.2
+    congelar: 1
+    lugar: Pleno de la Asamblea de Madrid
+    credito: Asamblea de Madrid, en el canal de Izquierda Unida Madrid en YouTube
+    nota: 'Pregunta a la presidenta Isabel Díaz Ayuso, con huelgas de médicos convocadas.'
+    subtitulos:
+      - { t: 0.05, texto: 'Lo que ha hecho: ha dejado la sanidad patas arriba,' }
+      - { t: 3.6, texto: 'que le han convocado una huelga' }
+      - { t: 5.6, texto: 'y ha puesto en contra y en pie de guerra' }
+      - { t: 7.3, texto: 'a profesionales, sociedades científicas y ciudadanos,' }
+      - { t: 9.8, texto: 'y ¿de quién es la culpa?', destacado: true }
+      - { t: 11.0, texto: 'Vaya, de la líder de la oposición.', destacado: true }
+  - hito: despues
+    video: 7-tUR1pW84Y
+    desde: 5561.2
+    hasta: 5576.66
+    congelar: 0.8
+    lugar: Pleno del Congreso
+    credito: Canal Parlamento
+    nota: 'Responde a la diputada del PP Carmen Fúnez, con los médicos en huelga por el Estatuto Marco.'
+    subtitulos:
+      - { t: 0.05, texto: 'Si usted quiere saber cuánto tiempo' }
+      - { t: 2.2, texto: 'se va a alargar la situación de la huelga,' }
+      - { t: 4.5, texto: 'se lo puede preguntar a los consejeros,' }
+      - { t: 6.3, texto: 'a algunos consejeros del Partido Popular', destacado: true }
+      - { t: 7.8, texto: 'que no solamente están animando', destacado: true }
+      - { t: 9.7, texto: 'y echando más gasolina a la huelga,', destacado: true }
+      - { t: 11.5, texto: 'sino que además no ejercen' }
+      - { t: 13.1, texto: 'sus propias competencias para alimentarla.' }
+  - hito: despues
+    etiqueta: justificacion
+    video: 7-tUR1pW84Y
+    desde: 5577.35
+    hasta: 5590.0
+    congelar: 0.8
+    lugar: Pleno del Congreso
+    credito: Canal Parlamento
+    nota: 'En la misma respuesta.'
+    subtitulos:
+      - { t: 0.1, texto: 'Esto no lo digo yo,' }
+      - { t: 1.1, texto: 'lo dice un sindicato del comité de huelga:' }
+      - { t: 4.5, texto: 'Una parte sustancial de las mejoras laborales', destacado: true }
+      - { t: 6.5, texto: 'reclamadas por los facultativos', destacado: true }
+      - { t: 8.3, texto: 'son competencia directa', destacado: true }
+      - { t: 10.4, texto: 'de la Consejería de Sanidad.', destacado: true }
+portada:
+  antes: 'que le han convocado una huelga […] y ¿de quién es la culpa? Vaya, de la líder de la oposición'
