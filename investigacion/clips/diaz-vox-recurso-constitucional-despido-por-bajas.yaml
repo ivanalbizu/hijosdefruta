@@ -46,3 +46,6 @@ tramos:
       - { t: 15.4, texto: 'cuando estaban enfermos.' }
 portada:
   despues: 'fueron el grupo que interpuso un recurso ante el Tribunal Constitucional para impedir que se derogase el artículo 52.d'
+publicaciones:
+  - { fecha: 2026-12-26, cuenta: hijoputismo_com, url: 'https://x.com/hijoputismo_com/status/2136808303154098361' }
+  - { fecha: 2026-12-26, cuenta: hijoputismo_com, url: 'https://www.instagram.com/p/DhaapHCMqNd/' }
