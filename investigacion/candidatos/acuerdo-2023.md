@@ -5,7 +5,7 @@ en su investidura (15-11-2023). Sale de la pista 1 de [cumpliendo-2020.md](cumpl
 de una legislatura cerrada (gem-12, tor-06, chv-09); la XV acabó con la disolución del 05-10-2026 (Real Decreto 806/2026,
 BOE-A-2026-20742).
 
-**Resultado:** 12 prometedores (acu-01 a acu-04, acu-07 y acu-08, ya publicados), 1 descartado al investigarlo (acu-05), 2 a medio investigar, 5 débiles y el resto no sigue (lista al final). Donde Sánchez lo dijo en la
+**Resultado:** 12 prometedores (acu-01 a acu-04, acu-07, acu-08 y acu-09, ya publicados), 1 descartado al investigarlo (acu-05), 2 a medio investigar, 5 débiles y el resto no sigue (lista al final). Donde Sánchez lo dijo en la
 investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE y Sumar.
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/acuerdo-2023.md](cerrados/acuerdo-2023.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
@@ -37,16 +37,6 @@ investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE 
 - **Justificación del político:** la misma nota compara con 2018 («ha crecido un 60%») y admite que «no todos los hogares con derecho o necesidad del bono acceden a él»
 - **Búsquedas:** notas del MITECO; la página de datos de beneficiarios no deja leer las cifras. Pista, no fuente: Selectra, 1 734 098 en junio de 2026
 - **Notas / veredicto:** las dos cifras son del mismo Ministerio. En el acuerdo es un «objetivo» y el sujeto son los planes, no un resultado garantizado: hay que decirlo. Falta: la serie oficial con la cifra exacta de 10-2023 y de 09-2026, y copia de la nota de 2023. Bajado por detrás de acu-07 (25-12-2026, decisión del usuario): la cifra sube y, leído deprisa, parece una mejora; el Ministerio puede responder con el 60 % desde 2018. Si se publica, meta y resultado juntos en el título (duplicar, más de 3 millones; en torno a un 15 % más, 1,72 millones)
-
-### acu-09 · La ley de «bebés robados»
-- **Estado:** prometedor
-- **Origen:** acuerdo, pág. 43
-- **Persona / tipo propuesto:** PSOE y Sumar / promesa incumplida
-- **Antes:** 24-10-2023 · «Impulsaremos una ley de “bebés robados” que garantice verdad, justicia y reparación para todas las víctimas y familias» (acuerdo, pág. 43)
-- **Después:** ningún proyecto. En «Cumpliendo» de 07-2026 es el único de los 203 compromisos (n.º 129) sin ninguna iniciativa. La proposición 122/000113 la firmaron Sumar, el Grupo Mixto, Junts, EH Bildu y ERC (BOCG-15-B-127-1), sin el PSOE; ERC y Junts retiraron la firma en septiembre y octubre de 2024 (BOCG-15-B-127-2 y 127-4)
-- **Justificación del político:** el PSOE propuso una ponencia en el Senado (El Salto; falta la fuente oficial)
-- **Búsquedas:** boletines del Congreso en Web Archive, «Cumpliendo», programa 2026 (no la menciona)
-- **Notas / veredicto:** el compromiso es de los dos, pero Sumar sí registró una proposición: valorar que el caso sea solo del PSOE. Falta la tramitación final de 122/000113 y la ponencia del Senado
 
 ### acu-10 · La ley contra el racismo
 - **Estado:** prometedor
