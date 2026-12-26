@@ -5,7 +5,7 @@ en su investidura (15-11-2023). Sale de la pista 1 de [cumpliendo-2020.md](cumpl
 de una legislatura cerrada (gem-12, tor-06, chv-09); la XV acabó con la disolución del 05-10-2026 (Real Decreto 806/2026,
 BOE-A-2026-20742).
 
-**Resultado:** 12 prometedores (acu-01 a acu-04, acu-07 a acu-11, ya publicados), 1 descartado al investigarlo (acu-05), 2 a medio investigar, 5 débiles y el resto no sigue (lista al final). Donde Sánchez lo dijo en la
+**Resultado:** 13 prometedores (acu-01 a acu-04, acu-07 a acu-11 y acu-15, ya publicados), 1 descartado al investigarlo (acu-05), 3 a medio investigar, 1 por investigar (acu-23), 5 débiles y el resto no sigue (lista al final). Donde Sánchez lo dijo en la
 investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE y Sumar.
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/acuerdo-2023.md](cerrados/acuerdo-2023.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
@@ -22,9 +22,13 @@ investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE 
   cayó por uno. Buscados por palabras clave en el texto de los 22: aparte de acu-05 (35/2026) y de los ya recogidos en acu-01 (36/2026) y acu-03
   (45/2026), ninguno cumple otro compromiso de la tanda. El 49/2026 solo prorroga los descuentos del bono social hasta el 31-01-2027 (acu-06) y el
   31/2026 no cambia la cuantía del IPREM (acu-08). Antes de publicar, mirar los que salgan después.
+- **BOE de toda la legislatura (16-11-2023 a 26-12-2026):** `material/acu-15/web/boe/`, con los títulos de cada día (`dias/`) y el texto de las normas con rango de ley (`leyes/`). Sirve
+  para comprobar que algo no se aprobó sin repetir la descarga.
 - **«Cumpliendo» de 07-2026:** `material/cumpliendo/`, 203 compromisos con sus iniciativas, sin estado.
 - **Programa del PSOE para el 29-N-2026:** dirección, copias y huella en cumpliendo-2020.md. Se cita como «programa 2026».
-- Material descargado: `material/acuerdo-2023/` y `material/investidura-2020/` (fuera de git).
+- Material descargado: `material/acuerdo-2023/` y `material/investidura-2020/` (fuera de git). Para acu-21, acu-22 y acu-23, `material/acu-15/`: el informe
+  del Defensor del Pueblo, el plan de 2024, las dos ruedas de prensa de Bolaños, el BOCG D-258, los Diarios de Sesiones (PL-82 y CM-50), las notas de
+  La Moncloa sobre la reforma de la LO 8/2021 y los textos del BOE.
 
 ## Prometedores, por orden
 
@@ -70,15 +74,51 @@ investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE 
 - **Búsquedas:** BOE, dos búsquedas web. El 07-05-2025 Sánchez ya se abrió a otro calendario si lo pedían las empresas (prensa)
 - **Notas / veredicto:** el año final no cambia y la justificación es sólida: solo con el acuerdo queda débil. Sube con una frase propia de Aagesen, Ribera o Sánchez que defienda la fecha de 2027 (buscar en DSCD-15-CO-135 y CO-336). Relacionado: cot-01, descartado. Falta copia de la orden en Web Archive
 
-### acu-15 · El «fondo estatal» para las víctimas de abusos
-- **Estado:** investigando
+### acu-21 · Que «la responsabilidad civil no prescriba» en los abusos a menores
+- **Estado:** investigando (derivado de acu-15; falta ver el recorrido parlamentario)
 - **Origen:** investidura de 2023 (no está en el acuerdo)
 - **Persona / tipo propuesto:** Pedro Sánchez / promesa incumplida
-- **Antes:** 15-11-2023 · «Vamos a crear un fondo estatal para el pago de ayudas y compensaciones a las víctimas que se ajuste a los estándares europeos» (PL-7, pág. 16)
-- **Después:** 08-01-2026 · el Gobierno acuerda con la Iglesia un sistema de reparación que paga la Iglesia (<https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/presidencia-justicia-relaciones-cortes/Paginas/2026/080126-acuerdo-iglesia-victimas-abusos.aspx>); protocolo del 30-03-2026
-- **Justificación del político:** el Gobierno sostiene que «Con este acuerdo se cumple con las recomendaciones del Defensor del Pueblo y con el compromiso de reconocimiento y reparación del Gobierno con las víctimas» (nota del 08-01-2026). En la misma frase de 2023 dijo que instaría a la Iglesia a reparar
-- **Búsquedas:** una búsqueda web y la nota de La Moncloa del 08-01-2026 (no nombra ningún fondo estatal); la del 30-03-2026, sin leer
-- **Notas / veredicto:** puede ser bueno. Falta leer el acuerdo y el plan de 04-2024 sobre el informe del Defensor del Pueblo, y comprobar si el fondo estatal existe para víctimas de fuera de la Iglesia. Tema delicado: tono neutro y ningún caso particular
+- **Antes:** 15-11-2023 · «vamos a reforzar el marco jurídico para que los delitos de agresión y abusos sexuales a menores no estén limitados a un momento concreto y la responsabilidad civil no prescriba» (PL-7, pág. 16, justo antes del fondo estatal)
+- **Después:** 05-10-2026 · la legislatura acaba sin la reforma. Los arts. 1968 y 1969 del Código Civil conservan su redacción original y el 132 del Código Penal no cambia desde la LO 4/2023 (BOE-A-2023-10213), anterior a la promesa. Ningún proyecto entre los 115 de la XV
+- **Cronología:**
+  - 27-10-2023 · informe del Defensor, recomendación 3.c: una ley que «pueda reformar el régimen de prescripción de la acción de responsabilidad civil derivada de los delitos de agresión y abuso sexuales de menores», de modo que quepan indemnizaciones por casos anteriores (pág. 671)
+  - 23-04-2024 · plan del Gobierno, medida 1.2.2: «Analizar e impulsar las modificaciones legales oportunas» para que la prescripción del delito no limite la reclamación civil (págs. 12 y 13). El mismo día, la SER le dice a Bolaños que Sánchez «se comprometió a eliminar los plazos de la prescripción civil» y que él habla «de ampliarlo»; responde que «la ampliación de la responsabilidad civil se llevará hasta los 35 años», que «algunos delitos se van a considerar imprescriptibles» y que «ninguna víctima de un abuso sexual quedará fuera de una reparación y de una indemnización que sea adecuada» (rueda de prensa, págs. 14 y 15; dirección y huella en acu-15)
+  - 15-10-2024 · Comisión Mixta de Relaciones con el Defensor del Pueblo: el portavoz socialista, Herminio Sancho, habla de medidas para que no empiece «el cómputo del plazo de prescripción de la responsabilidad civil hasta que la víctima no hubiera cumplido 35 años» y de considerar «imprescriptibles otros delitos» (DSCG-15-CM-50, pág. 14, copia `20241116103916`)
+  - 12-11-2024 · el Congreso toma en consideración una proposición del Parlament de Catalunya sobre el asunto (125/000007, presentada el 22-03-2024, BOCG B-95-1). Plazo de enmiendas ampliado hasta el 26-02-2026 e informe hasta el 06-10-2026: caduca con la disolución
+  - 10-12-2025 · Sira Rego, ministra de Juventud e Infancia, en el Congreso: la reforma de la LO 8/2021 «amplía en diez años la prescripción de los delitos sexuales contra la infancia», que empezaría a contar cuando la víctima cumpla 45 años y no 35. Es el plazo penal, y ampliado, no suprimido (nota de La Moncloa, <https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/juventud-e-infancia/Paginas/2025/101225-rego-ampliacion-lopivi.aspx>, copia `20260809102417`)
+  - 05-05-2026 · primera vuelta del anteproyecto que reforma la LO 8/2021 de protección de la infancia (La Moncloa, referencia del Consejo de Ministros). Su resumen no nombra la prescripción y no llegó a las Cortes
+  - 06-2026 · cuatro peticiones de comparecencia de Bolaños (213/001210, 001219, 001221 y 001227)
+- **Justificación del político:** ninguna encontrada. Lo más cercano es la respuesta de Bolaños de 2024
+- **Búsquedas:** API de legislación consolidada del BOE (Código Civil, Código Penal y LO 8/2021), BOE de la legislatura (el de acu-15), 115 proyectos de ley, iniciativas del Congreso por título («prescripción menores»: 5)
+- **Falta:** leer la proposición catalana (¿suprime el plazo civil o lo alarga? ERC pide en el Pleno «imprescriptibilidad retroactiva de las acciones civiles y judiciales de abusos a menores», PL-82, pág. 25), los votos del 12-11-2024 y quién pidió las prórrogas; ver si el texto del anteproyecto mantiene los 45 años y si toca el plazo civil
+- **Notas / veredicto:** apunta a contradicción limpia (gem-12). Es el mismo párrafo del discurso que acu-15: puede ser un caso propio o un hito de aquel. Tono neutro y ningún caso particular
+
+### acu-22 · «Cumplimiento íntegro» de las recomendaciones del Defensor del Pueblo
+- **Estado:** investigando (derivado de acu-15; falta repasar el informe entero)
+- **Origen:** rueda de prensa del 13-01-2026, encontrada al investigar acu-15
+- **Persona / tipo propuesto:** Félix Bolaños / falsedad
+- **Antes (el dato):** 27-10-2023 · el informe pide, solo en reparación, un fondo estatal (3.b), una ley que reforme la prescripción civil (3.c) y reformar la Ley 35/1995 para que las cuantías «se ajusten a los estándares de la Unión Europea» (3.d) (pág. 671)
+- **Después (lo que dijo):** 13-01-2026 · «Como saben, hemos dado cumplimiento íntegro a las recomendaciones del Defensor del Pueblo» (La Moncloa, rueda de prensa posterior al Consejo de Ministros, pág. 9, <https://www.lamoncloa.gob.es/consejodeministros/ruedas/Documents/2026/20260113TranscripcionRdPConsejoMinistros.pdf>, copia `20260307051650`). Ese día no había fondo ni ley sobre la prescripción, y la reforma de la Ley 35/1995 de 2024 (LO 2/2024, disp. final 7.ª) no toca las cuantías
+- **Lo que lo debilita:** en la misma página lo limita: «con el modelo que hemos acordado con la Iglesia católica se cumplen íntegramente las recomendaciones del Defensor del Pueblo», y dice que el plan de 2024 «tenía distintos hitos, distintas medidas». El título del acuerdo habla de «la recomendación del Defensor del Pueblo relativa a la reparación», en singular
+- **A favor:** PSOE y Sumar citaron el fondo y la prescripción civil entre las recomendaciones (BOCG D-258, págs. 41 y 42)
+- **Otras frases, en vídeo y sin confirmar:** 08-01-2026 (El País, `-nCXJgCgp0s`, 12:05-12:14) y 09-01-2026 (SER, `4lgu4wzOs4I`, 2:05-2:36)
+- **Búsquedas:** las de acu-15
+- **Falta:** repasar una a una las demás recomendaciones (reconocimiento, prevención y apoyo a las víctimas); buscar si lo repitió en las Cortes sin limitarlo al acuerdo, y si el Defensor ha valorado el cumplimiento
+- **Notas / veredicto:** la frase es rotunda, pero el contexto permite leerla como referida solo a la reparación en la Iglesia. Sin una versión más clara, mejor como hito de acu-15 que como falsedad
+
+## Por investigar
+
+### acu-23 · El fondo de bienes decomisados para las víctimas de violencia sexual
+- **Estado:** por investigar (derivado de acu-15; el usuario pidió el 26-12-2026 dejarlo anotado para más adelante)
+- **Origen:** Ley Orgánica 10/2022, de garantía integral de la libertad sexual, leída al investigar acu-15 (no está en el acuerdo ni en la investidura)
+- **Persona / tipo propuesto:** por decidir / promesa incumplida. De momento es un encargo de la ley al Gobierno, no la promesa de un político
+- **Antes:** 07-09-2022 · disposición final vigesimosegunda: «En el plazo de un año desde la entrada en vigor de la presente ley orgánica, el Gobierno remitirá a las Cortes Generales un proyecto de ley por la que se cree y se regule un fondo de bienes decomisados por delitos contra la libertad sexual destinado a financiar las medidas de reparación a las víctimas previstas en el Título VII de esta ley» (BOE-A-2022-14630, <https://www.boe.es/buscar/act.php?id=BOE-A-2022-14630>, copias `20261221000247` y `20261222192955`). Lo repite el preámbulo, y el art. 56 dice que las administraciones «recibirán fondos» de esos decomisos
+- **Después:** el plazo venció el 07-10-2023 (la ley entró en vigor el 07-10-2022). A 26-12-2026 ninguna norma lo crea
+- **Lo que lo debilita:** las Cortes se disolvieron el 30-05-2023 y, cuando venció el plazo, el Gobierno estaba en funciones desde las elecciones del 23-07-2023: no podía presentar proyectos de ley (Ley 50/1997, art. 21.5.b). Después tuvo toda la XV
+- **Justificación del político:** sin buscar
+- **Búsquedas:** solo las de acu-15: buscador de legislación del BOE (el fondo no sale más que en la propia ley; el del amianto sí aparece), análisis de la ley en el BOE (como desarrollo, solo el Real Decreto 664/2024, del art. 41.3), BOE de toda la XV y sus 115 proyectos de ley
+- **Falta:** una frase de un político que lo prometa o lo dé por hecho (debates de la ley en 2021 y 2022; Igualdad, Justicia y Hacienda después); los planes normativos de 2022 a 2026; preguntas y respuestas parlamentarias; los proyectos de ley de la XIV. De paso, si se adaptó en seis meses el reglamento de ayudas a las víctimas (Real Decreto 738/1997), como mandaba la disposición final vigesimotercera
+- **Notas / veredicto:** el caso `sanchez-fondo-estatal-para-las-victimas-de-abusos` ya lo cuenta en un párrafo. Si no aparece una declaración de un político, se queda ahí
 
 ## Débiles
 
