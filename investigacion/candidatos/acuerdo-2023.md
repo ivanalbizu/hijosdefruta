@@ -56,6 +56,14 @@ investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE 
 - **Búsquedas:** La Moncloa, MITECO y una búsqueda web
 - **Notas / veredicto:** promesa con fecha y retraso probado; candidata a `/promesas`
 
+### acu-27 · Rego y los menores en las corridas de toros
+- **Estado:** investigando (sale de acu-26, 27-12-2026)
+- **Persona / tipo propuesto:** Sira Rego / promesa incumplida
+- **Antes:** 27-01-2026 · Bluesky: «Niñas, niños y adolescentes no podrán participar ni asistir a eventos donde se ejerza violencia contra los animales, como las corridas de toros. Así lo contempla la ampliación de la LOPIVI que proponemos» (`3mdfatr2e6c2h`); «lo incluimos en la ampliación de la LOPIVI que pronto llegará al Consejo de Ministros» (`3mdgiz6edvc2o`). Antes, en el Congreso, 10-12-2025, a una pregunta de Sumar sobre la tauromaquia: la ley «va a recoger este tipo de aspectos» (CO-475, pág. 24)
+- **Después:** el anteproyecto no nombra toros, espectáculos ni animales; la memoria responde «No», sin motivo, a la Fundación Franz Weber, que pedía esa prohibición (pág. 94)
+- **Falta:** si alguien explicó por qué salió; qué dijo Rego ante el Comité de Derechos del Niño (21 y 22-01-2026, vídeo de la ONU)
+- **Notas / veredicto:** mismas fuentes que acu-26. Caso propio, más adelante (decisión del usuario, 27-12-2026)
+
 ## A medio investigar
 
 ### acu-14 · Almaraz y el cierre nuclear «entre 2027 y 2035»
@@ -105,14 +113,6 @@ investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE 
 - **Notas / veredicto:** el caso `sanchez-fondo-estatal-para-las-victimas-de-abusos` ya lo cuenta en un párrafo. Si no aparece una declaración de un político, se queda ahí
 
 ## Débiles
-
-### acu-26 · Rego y la prescripción a los 45 años en la reforma de la LOPIVI
-- **Estado:** investigando (sale de acu-21, 27-12-2026)
-- **Persona / tipo propuesto:** Sira Rego / por decidir (promesa incumplida)
-- **Antes:** 10-12-2025 · comisión del Congreso, con el texto «listo»: «se amplía en diez años la prescripción de los delitos sexuales contra la infancia, de modo que el plazo de prescripción, que a día de hoy empieza a contar cuando la víctima cumple 35 años, no lo hará hasta que se cumpla 45» (nota de La Moncloa; dirección y copia en acu-21)
-- **Después:** 28-05-2026 · el anteproyecto en audiencia pública no modifica el Código Penal (fuentes en acu-21)
-- **Dato:** la memoria se contradice: a una entidad le responde que sí al «aumento del plazo de prescripción» («Se incorpora la modificación pertinente», pág. 103) y a otra que no («Excede el ámbito material y competencial del proyecto normativo», pág. 114)
-- **Falta:** la cita en el Diario de Sesiones de la Comisión de Juventud e Infancia; si Rego o el ministerio explicaron por qué salió (esperaban «las aportaciones finales» de Justicia; la proposición catalana ya llevaba los 45 años)
 
 ### acu-16 · La Comisión Nacional de la Energía
 - **Estado:** débil
