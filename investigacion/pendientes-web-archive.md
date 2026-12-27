@@ -186,6 +186,3 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://x.com/SimancasRafael/status/2089255070999171082
   - casos: simancas-decretos-ley-fraude-y-leyes-aprobadas-en-2026 (hito del 17-08-2026); publicado el 27-12-2026
   - sin copia; igual que el anterior.
-- [ ] https://www.congreso.es/public_oficiales/L12/CONG/DS/CO/DSCD-12-CO-586.PDF
-  - casos: sanchez-nucleares-posicion-no-ha-cambiado-en-siete-anos (el «antes», 06-09-2018); publicado el 27-12-2026
-  - sin copia; el guardado con curl da 520 (27-12-2026). Probar desde el navegador. SHA-256: ce53bb021739663c83c56d5f5731161d8226581836323a55f88ff77183189e3c.
