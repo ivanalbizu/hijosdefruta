@@ -5,7 +5,7 @@ en su investidura (15-11-2023). Sale de la pista 1 de [cumpliendo-2020.md](cumpl
 de una legislatura cerrada (gem-12, tor-06, chv-09); la XV acabó con la disolución del 05-10-2026 (Real Decreto 806/2026,
 BOE-A-2026-20742).
 
-**Resultado:** 13 prometedores (acu-01 a acu-04, acu-06 a acu-11 y acu-15, ya publicados), 1 descartado al investigarlo (acu-05), 2 a medio investigar (acu-21 y acu-22), 1 más publicado (acu-24, derivado de acu-14), 1 por investigar (acu-23), 6 débiles y el resto no sigue (lista al final). Donde Sánchez lo dijo en la
+**Resultado:** 13 prometedores (acu-01 a acu-04, acu-06 a acu-11 y acu-15, ya publicados), 1 descartado al investigarlo (acu-05), 3 más publicados (acu-21 y acu-22, derivados de acu-15, y acu-24, de acu-14), 1 por investigar (acu-23), 6 débiles y el resto no sigue (lista al final). Donde Sánchez lo dijo en la
 investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE y Sumar.
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/acuerdo-2023.md](cerrados/acuerdo-2023.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
@@ -30,7 +30,7 @@ investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE 
   SHA-256 f0534f92cd10f13846268fb73769bee78418c6a67590aac7de3b279b83e6aa61. Cuatro versiones entre el 16 y el 25-11-2026; esta es la última. Vuelve a prometer cosas de casos ya publicados de este
   acuerdo: la ley contra el racismo (pág. 133, acu-10), la de bebés robados (pág. 154, acu-09) y 100 euros más de IPREM (pág. 21, acu-08). Es también el original de la copia de prensa que cita
   `monica-garcia-farmaceutica-publica-hagamoslo-ya` (pág. 29).
-- Material descargado: `material/acuerdo-2023/` y `material/investidura-2020/` (fuera de git). Para acu-21, acu-22 y acu-23, `material/acu-15/`: el informe
+- Material descargado: `material/acuerdo-2023/` y `material/investidura-2020/` (fuera de git). Para acu-23, `material/acu-15/`: el informe
   del Defensor del Pueblo, el plan de 2024, las dos ruedas de prensa de Bolaños, el BOCG D-258, los Diarios de Sesiones (PL-82 y CM-50), las notas de
   La Moncloa sobre la reforma de la LO 8/2021 y los textos del BOE.
 
@@ -76,19 +76,6 @@ investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE 
 - **Justificación del político:** la orden: «no alterándose el resto del calendario ni la fecha de cese definitivo del conjunto del parque nuclear a 2035», y la crisis en Oriente Medio. Aagesen, Pleno, 09-09-2026: «no establece ningún precedente, no altera el resto del calendario» (pág. 79) y «la realidad ha cambiado y […] este Gobierno es pragmático, no es ideológico» (pág. 118; DSCD-15-PL-202, copia `20261013140428`, SHA-256 f3797334e9e83dc795d9b543bf9bf0cf706477cd65655d997da1054f0a83ce11). El 16-09-2026: «entendemos que es necesaria una extensión limitada» (DSCD-15-PL-205, pág. 22)
 - **Búsquedas:** Senado XV entero (texto local), DSCD-15-CO-135 (20-06-2024, Aagesen como secretaria de Estado: describe el calendario, sin promesa sobre Almaraz), CO-336, PL-94, 95, 111, 112, 115, 123, 202 a 206, 208 y 209, y programas de 2008 a 2026. La frase «cerrada y punto» que Mariscal (PP) atribuye a Aagesen no aparece.
 - **Notas / veredicto:** no hay promesa incumplida de Sánchez ni de Aagesen: desde el 07-05-2025 los dos dicen que estudiarían una prórroga con tres condiciones (seguridad, sin coste para el contribuyente, suministro), la solicitud llegó después y 2035 sigue en pie. Solo quedaría el PSOE con las fechas «máximas» de 2019. Relacionado: cot-01, descartado
-
-### acu-22 · «Cumplimiento íntegro» de las recomendaciones del Defensor del Pueblo
-- **Estado:** investigando (derivado de acu-15; falta repasar el informe entero)
-- **Origen:** rueda de prensa del 13-01-2026, encontrada al investigar acu-15
-- **Persona / tipo propuesto:** Félix Bolaños / falsedad
-- **Antes (el dato):** 27-10-2023 · el informe pide, solo en reparación, un fondo estatal (3.b), una ley que reforme la prescripción civil (3.c) y reformar la Ley 35/1995 para que las cuantías «se ajusten a los estándares de la Unión Europea» (3.d) (pág. 671)
-- **Después (lo que dijo):** 13-01-2026 · «Como saben, hemos dado cumplimiento íntegro a las recomendaciones del Defensor del Pueblo» (La Moncloa, rueda de prensa posterior al Consejo de Ministros, pág. 9, <https://www.lamoncloa.gob.es/consejodeministros/ruedas/Documents/2026/20260113TranscripcionRdPConsejoMinistros.pdf>, copia `20260307051650`). Ese día no había fondo ni ley sobre la prescripción, y la reforma de la Ley 35/1995 de 2024 (LO 2/2024, disp. final 7.ª) no toca las cuantías
-- **Lo que lo debilita:** en la misma página lo limita: «con el modelo que hemos acordado con la Iglesia católica se cumplen íntegramente las recomendaciones del Defensor del Pueblo», y dice que el plan de 2024 «tenía distintos hitos, distintas medidas». El título del acuerdo habla de «la recomendación del Defensor del Pueblo relativa a la reparación», en singular
-- **A favor:** PSOE y Sumar citaron el fondo y la prescripción civil entre las recomendaciones (BOCG D-258, págs. 41 y 42)
-- **Otras frases, en vídeo y sin confirmar:** 08-01-2026 (El País, `-nCXJgCgp0s`, 12:05-12:14) y 09-01-2026 (SER, `4lgu4wzOs4I`, 2:05-2:36)
-- **Búsquedas:** las de acu-15
-- **Falta:** repasar una a una las demás recomendaciones (reconocimiento, prevención y apoyo a las víctimas); buscar si lo repitió en las Cortes sin limitarlo al acuerdo, y si el Defensor ha valorado el cumplimiento
-- **Notas / veredicto:** la frase es rotunda, pero el contexto permite leerla como referida solo a la reparación en la Iglesia. Sin una versión más clara, mejor como hito de acu-15 que como falsedad
 
 ## Por investigar
 
