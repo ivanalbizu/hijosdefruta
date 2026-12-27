@@ -56,14 +56,6 @@ investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE 
 - **Búsquedas:** La Moncloa, MITECO y una búsqueda web
 - **Notas / veredicto:** promesa con fecha y retraso probado; candidata a `/promesas`
 
-### acu-27 · Rego y los menores en las corridas de toros
-- **Estado:** investigando (sale de acu-26, 27-12-2026)
-- **Persona / tipo propuesto:** Sira Rego / promesa incumplida
-- **Antes:** 27-01-2026 · Bluesky: «Niñas, niños y adolescentes no podrán participar ni asistir a eventos donde se ejerza violencia contra los animales, como las corridas de toros. Así lo contempla la ampliación de la LOPIVI que proponemos» (`3mdfatr2e6c2h`); «lo incluimos en la ampliación de la LOPIVI que pronto llegará al Consejo de Ministros» (`3mdgiz6edvc2o`). Antes, en el Congreso, 10-12-2025, a una pregunta de Sumar sobre la tauromaquia: la ley «va a recoger este tipo de aspectos» (CO-475, pág. 24)
-- **Después:** el anteproyecto no nombra toros, espectáculos ni animales; la memoria responde «No», sin motivo, a la Fundación Franz Weber, que pedía esa prohibición (pág. 94)
-- **Falta:** si alguien explicó por qué salió; qué dijo Rego ante el Comité de Derechos del Niño (21 y 22-01-2026, vídeo de la ONU)
-- **Notas / veredicto:** mismas fuentes que acu-26. Caso propio, más adelante (decisión del usuario, 27-12-2026)
-
 ## A medio investigar
 
 ### acu-14 · Almaraz y el cierre nuclear «entre 2027 y 2035»
