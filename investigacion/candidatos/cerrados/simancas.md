@@ -139,3 +139,68 @@ Candidatos cerrados de [simancas.md](../simancas.md), en el orden original. Se c
   (23-12-2022, 1606255962855047173; 23-07-2024, 1815664335340933151; 02-11-2024, 1852668173511794988; 30-07-2025; 10-08-2025,
   1954463157604307088, «42 normas con rango de ley […] (24PL/18RDL)»; 17-08-2026) y que en 2017 la proporción era peor (cinco
   decretos por ley). Afín: `sanchez-limitar-decretos-ley`.
+
+### sim-02 · Gobernar sin presupuestos: «incapacidades» de Ayuso (2021); con Sánchez, los prorrogados son «eficaces» (2026)
+- **Estado:** publicado (27-12-2026) · `simancas-presupuestos-prorrogados-ayuso-y-sanchez`
+- **Origen:** sus columnas (26-12-2026)
+- **Persona / tipo propuesto:** Rafael Simancas / doble-rasero
+- **Antes:** 12-03-2021 · columna «Ayuso, un peligro para Madrid», sobre «la necesidad de camuflar sus incapacidades al
+  frente del Gobierno»: «Casi dos años después tomar posesión, no ha logrado aprobar unos presupuestos y solo ha
+  promovido dos leyes» (así, sin «de»). https://fundacionsistema.com/ayuso-un-peligro-para-madrid/ (copia
+  https://web.archive.org/web/20261226180732/https://fundacionsistema.com/ayuso-un-peligro-para-madrid/)
+  - El reproche era exacto: hasta la Ley 4/2021, de 23 de diciembre (BOE-A-2022-1194), Madrid no tuvo presupuestos con
+    Ayuso, y en 2020 solo se aprobaron las leyes 1/2020 y 2/2020.
+- **Después:** 29-05-2026 · columna «Razones para terminar esta legislatura, y otra más»: «Y no es verdad que España
+  carezca de Presupuestos, porque los Presupuestos prorrogados cuentan con habilitación constitucional y se han
+  demostrado eficaces para posibilitar crecimiento económico, empleo y un Estado de Bienestar vigoroso.»
+  https://fundacionsistema.com/razones-para-terminar-esta-legislatura-y-otra-mas/ (blog, 31-05-2026; copia
+  https://web.archive.org/web/20261226180951/https://fundacionsistema.com/razones-para-terminar-esta-legislatura-y-otra-mas/)
+  - En la XV legislatura el Gobierno no presentó ningún proyecto de Presupuestos y se prorrogaron los de 2023 (Ley
+    31/2022) en 2024, 2025 y 2026. Ya está verificado en `sanchez-sin-presupuestos-no-se-gobierna`,
+    `saiz-presupuestos-antes-de-que-acabe-el-primer-trimestre` y `patxi-lopez-presupuestos-en-tiempo-y-forma-epoca-de-rajoy`.
+- **Cronología posible:**
+  - 29-10-2010, blog: «España no puede permitirse iniciar el ejercicio 2011 sin presupuestos».
+  - 06-02-2018, Pleno, convalidación del RDL 20/2017 (DSCD-12-PL-100, págs. 15-17, copia 20261013135249, SHA-256
+    5027ab7d8f1bd11d2394c90b9f1d5ae638dbdd988e1e6ebc49c616cfff5c7816; vídeo en su canal, YouTube `WiR9LRphJ54`): vota a
+    favor, pero ve en las condiciones de la prórroga de Montoro la «estrategia de financiar crecimiento económico con
+    recortes sociales». Critica las condiciones, no la prórroga en sí.
+  - **31-07-2019**, «Gobierno ya»: «¿Quieren que tengamos que prorrogar para 2020 los presupuestos obsoletos ya
+    prorrogados en 2019?» https://fundacionsistema.com/gobierno-ya/ (copia 20230127121204; también
+    serviría de «antes», como cambio de postura).
+  - 01-12-2023, «Bajemos el diapasón»: «Hay que aprobar unos nuevos presupuestos generales», entre las «tareas muy
+    relevantes e inaplazables».
+  - **14-06-2024**, «Gobierno y Congreso en marcha, a pesar del PP» (fundacionsistema.com/gobierno-y-congreso-en-marcha-a-pesar-del-pp/,
+    copia 20240615104538): «en todo caso, tendremos presupuestos para 2015
+    [errata por 2025], y aún falta mucho para llegar al récord de las tres prórrogas del “presupuesto Montoro”». Los de
+    2023 se han prorrogado tres veces. Ojo: los de 2018 se prorrogaron en 2019 y 2020; el «récord de las tres» es suyo.
+- **Justificación del político:** 29-11-2025, «Fastidiar a los españoles…»: reclamarlos «en principio, es una reclamación
+  legítima», pero la idea del PP «es forzar al Gobierno a presentar un proyecto para tumbárselo». Lo mismo en X: 20-10-2025
+  (1980178117290500456), 26-11-2025 (1993599326551978244) y 06-07-2026 (2074107525071307223).
+- **Comprobado el 27-12-2026 (lo que faltaba):**
+  - Las dos columnas, leídas enteras. La de 2026 presenta «la ausencia de Presupuestos Generales del Estado» como el «mejor
+    ejemplo» que dan otros de que «el proyecto político de Sánchez está agotado» y de que «el poder legislativo está
+    paralizado», y responde: «Todo es falso». Es la misma inferencia que él hace con Ayuso en 2021 («incapacidades»).
+  - Ayuso: Real Decreto 495/2019, de 16 de agosto (BOE-A-2019-12165; copia 20250605043420); toma de posesión el 19-08-2019, nota de la
+    Comunidad: https://www.comunidad.madrid/noticias/2019/08/19/diaz-ayuso-tengo-obligacion-hacer-cosas-bien-gobernar-todos
+    (copia 20250717091817). Hasta la columna, menos de 19 meses: su «casi dos años» redondea al alza.
+  - Prórrogas de Madrid (los de 2019, Ley 9/2018): Decreto 315/2019, de 27 de diciembre (BOCM-20191230-1, pág. 11, SHA-256
+    c6c717752788ae2758f6991c72be395f9e5764ce8cf151a988e4700162d8744c) y Decreto 122/2020, de 29 de diciembre
+    (BOCM-20201230-3, pág. 30, copia 20250523081405, SHA-256 del original
+    05da304a2018fffce54bbc1f79b99852e98eeaf4bb5e405e24ac41526bd9ec55). También automáticas y previstas por ley (artículo 21.2 de la Ley
+    Orgánica 8/1980): lo que alega para los de Sánchez valía para los de Ayuso.
+  - Justificación de Madrid, para el matiz: en 2019, «la prolongada ausencia de un Gobierno de la Nación en pleno ejercicio de sus
+    funciones» y no conocer las entregas a cuenta («el 77 por 100 del presupuesto de ingresos»); en 2020, el retraso del Estado en
+    comunicarlas. El 25-01-2021 anunció un «principio de acuerdo» sobre los de 2021 (comunidad.madrid/node/59033).
+  - Cuarta prórroga estatal: acuerdo del Consejo de Ministros del 21-12-2026 («PRÓRROGA DE LOS PRESUPUESTOS GENERALES DEL ESTADO PARA
+    2027»), https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261221-referencia-rueda-de-prensa-ministros.aspx
+    (copia 20261223191938). Supera «el récord de las tres prórrogas del “presupuesto Montoro”» del que en 2024 decía que faltaba mucho.
+- **Notas / veredicto:** listo para proponer. Corrección: Ayuso **no** tenía mayoría. PP (30) y Ciudadanos (26) sumaban 56 de 132
+  escaños y dependían de Vox (escaños: revista de la Asamblea de Madrid y STC 35/2022, BOE-A-2022-5805; confirmado en la sentencia, que cita el BOCM núm. 134, de 07-06-2019), así que la minoría parlamentaria no distingue un caso del otro. Para el matiz: en 2021 no dice que prorrogar sea ilegítimo; el 29-11-2025 admite que «mejor
+  unos presupuestos actualizados»; la prórroga de 2027 la acuerda un Gobierno en funciones, que no puede aprobar el proyecto (artículo
+  21.5.a de la Ley 50/1997), aunque el plazo del 134.3 venció antes de la disolución del 05-10-2026. El «después» es la columna de 05-2026:
+  sobre la cuarta prórroga no hay declaración suya en el blog, en Fundación Sistema (desde el 01-10-2026) ni en una búsqueda web; X, sin mirar.
+  La columna se reeditó en la revista Temas (Europa Press, 26-07-2026): no es un hito nuevo.
+- **Falta:** nada que bloquee. Sin copia en Web Archive, el Decreto 315/2019 (el guardado da 520, 27-12-2026: probar desde el
+  navegador). Al crearlo, enlazar con los tres casos de Presupuestos y con los otros dos de Simancas.
+- **Enlaces de vuelta** puestos en `sanchez-sin-presupuestos-no-se-gobierna`, `saiz-presupuestos-antes-de-que-acabe-el-primer-trimestre` y
+  `simancas-decretos-ley-fraude-y-leyes-aprobadas-en-2026`.

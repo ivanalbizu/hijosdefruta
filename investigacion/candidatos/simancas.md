@@ -28,47 +28,6 @@ Como caso del PSOE: sim-08.
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/simancas.md](cerrados/simancas.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
-### sim-02 · Gobernar sin presupuestos: «incapacidades» de Ayuso (2021); con Sánchez, los prorrogados son «eficaces» (2026)
-- **Estado:** prometedor
-- **Origen:** sus columnas (26-12-2026)
-- **Persona / tipo propuesto:** Rafael Simancas / doble-rasero
-- **Antes:** 12-03-2021 · columna «Ayuso, un peligro para Madrid», sobre «la necesidad de camuflar sus incapacidades al
-  frente del Gobierno»: «Casi dos años después tomar posesión, no ha logrado aprobar unos presupuestos y solo ha
-  promovido dos leyes» (así, sin «de»). https://fundacionsistema.com/ayuso-un-peligro-para-madrid/ (copia
-  https://web.archive.org/web/20261226180732/https://fundacionsistema.com/ayuso-un-peligro-para-madrid/)
-  - El reproche era exacto: hasta la Ley 4/2021, de 23 de diciembre (BOE-A-2022-1194), Madrid no tuvo presupuestos con
-    Ayuso, y en 2020 solo se aprobaron las leyes 1/2020 y 2/2020.
-- **Después:** 29-05-2026 · columna «Razones para terminar esta legislatura, y otra más»: «Y no es verdad que España
-  carezca de Presupuestos, porque los Presupuestos prorrogados cuentan con habilitación constitucional y se han
-  demostrado eficaces para posibilitar crecimiento económico, empleo y un Estado de Bienestar vigoroso.»
-  https://fundacionsistema.com/razones-para-terminar-esta-legislatura-y-otra-mas/ (blog, 31-05-2026; copia
-  https://web.archive.org/web/20261226180951/https://fundacionsistema.com/razones-para-terminar-esta-legislatura-y-otra-mas/)
-  - En la XV legislatura el Gobierno no presentó ningún proyecto de Presupuestos y se prorrogaron los de 2023 (Ley
-    31/2022) en 2024, 2025 y 2026. Ya está verificado en `sanchez-sin-presupuestos-no-se-gobierna`,
-    `saiz-presupuestos-antes-de-que-acabe-el-primer-trimestre` y `patxi-lopez-presupuestos-en-tiempo-y-forma-epoca-de-rajoy`.
-- **Cronología posible:**
-  - 29-10-2010, blog: «España no puede permitirse iniciar el ejercicio 2011 sin presupuestos».
-  - 06-02-2018, Pleno, convalidación del RDL 20/2017 (DSCD-12-PL-100, págs. 15-17, copia 20261013135249, SHA-256
-    5027ab7d8f1bd11d2394c90b9f1d5ae638dbdd988e1e6ebc49c616cfff5c7816; vídeo en su canal, YouTube `WiR9LRphJ54`): vota a
-    favor, pero ve en las condiciones de la prórroga de Montoro la «estrategia de financiar crecimiento económico con
-    recortes sociales». Critica las condiciones, no la prórroga en sí.
-  - **31-07-2019**, «Gobierno ya»: «¿Quieren que tengamos que prorrogar para 2020 los presupuestos obsoletos ya
-    prorrogados en 2019?» https://fundacionsistema.com/gobierno-ya/ (copia 20230127121204; también
-    serviría de «antes», como cambio de postura).
-  - 01-12-2023, «Bajemos el diapasón»: «Hay que aprobar unos nuevos presupuestos generales», entre las «tareas muy
-    relevantes e inaplazables».
-  - **14-06-2024**, «Gobierno y Congreso en marcha, a pesar del PP» (fundacionsistema.com/gobierno-y-congreso-en-marcha-a-pesar-del-pp/,
-    copia 20240615104538): «en todo caso, tendremos presupuestos para 2015
-    [errata por 2025], y aún falta mucho para llegar al récord de las tres prórrogas del “presupuesto Montoro”». Los de
-    2023 se han prorrogado tres veces. Ojo: los de 2018 se prorrogaron en 2019 y 2020; el «récord de las tres» es suyo.
-- **Justificación del político:** 29-11-2025, «Fastidiar a los españoles…»: reclamarlos «en principio, es una reclamación
-  legítima», pero la idea del PP «es forzar al Gobierno a presentar un proyecto para tumbárselo». Lo mismo en X: 20-10-2025
-  (1980178117290500456), 26-11-2025 (1993599326551978244) y 06-07-2026 (2074107525071307223).
-- **Notas / veredicto:** muy limpio y de actualidad (el 01-01-2027 empieza la cuarta prórroga; comprobar el acuerdo del
-  Consejo de Ministros). La diferencia que alegaría: Ayuso gobernaba en coalición con mayoría y él habla de un Gobierno
-  en minoría. El artículo 134.4 de la Constitución prevé la prórroga; el 134.3 obliga a presentar el proyecto.
-- **Falta:** la toma de posesión de Ayuso (08-2019) en fuente oficial y, si se usa, la prórroga de los de Madrid.
-
 ### sim-04 · Amnistía: «Ni independencia, ni amnistía, ni tripartito, ni otras falacias» (2021) y «Yo he votado sí a la amnistía» (2024)
 - **Estado:** prometedor
 - **Origen:** X y su blog (26-12-2026). No está en `amnistia-socialistas.md`
