@@ -61,7 +61,10 @@ Candidatos cerrados de [amnistia-socialistas.md](../amnistia-socialistas.md), en
     16:05, «no és una amnistia». Cinco meses antes del 23J: **en la cronología del caso**
   - 29-01-2024 (id 15938315): en 14:19 le preguntan por los votantes socialistas que no entienden la amnistía; responde que «ens hem
     d'explicar», que con los indultos les decían lo mismo y que «la gent té ganes de passar pàgina». No explica su cambio
-  - 16-06-2023 (id 6915187): no se habla de la amnistía. 26-10-2021 (6157245) y 05-03-2021 (5810493): sin transcribir
+  - 16-06-2023 (id 6915187): no se habla de la amnistía. 05-03-2021 (5810493): tampoco
+  - 26-10-2021 (6157245): no habla de la amnistía. En 17:41–18:18, sobre Puigdemont, la salida es «presentar-se a la justícia» y «fer front davant de la
+    justícia a les seves responsabilitats» (sin confirmar por el usuario). No da para caso propio: es la misma contradicción, el tuit de 2021 ya dice que
+    quedan excluidos «los que se han fugado de la justicia» y toca una causa sin cerrar
 - **Para el matiz:** en 2021 hablaba de la ley de entonces y de la amnistía que pedían los independentistas; la de 2024 la presentó el Grupo
   Socialista. La STC 137/2025 la avaló en lo esencial. El tuit no dice «Constitución»: dice «la ley»
 - **Búsquedas (27-12-2026):** X, `from:J_Zaragoza_`: «amnistía»/«amnistia» del 01-10-2017 al 23-07-2023, 0 tuits (escribe «amnistias»); «amnistias» y
