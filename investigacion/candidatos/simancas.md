@@ -24,22 +24,9 @@ tuits tienen una automática del minuto en que se publicaron: CDX con `twitter.c
 después, en JSON, con el texto íntegro y los enlaces a las imágenes). Las localizadas, en la tabla «Copias de los tuits».
 
 **Orden propuesto:** sim-01, sim-03, sim-02, sim-04, sim-05, sim-06. Como hitos de casos que ya existen: sim-09 y sim-10.
-Como caso del PSOE: sim-08.
+Como caso de Pedro Sánchez: sim-08.
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/simancas.md](cerrados/simancas.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
-
-### sim-08 · Prisión permanente revisable: «cuando volvamos a gobernar, derogaremos esta pena» (2015)
-- **Estado:** prometedor (mejor como caso del PSOE, con él en la cronología)
-- **Origen:** su blog (26-12-2026)
-- **Persona / tipo propuesto:** PSOE / promesa-incumplida
-- **Antes:** 05-02-2015 · blog, «A mí no me podemizan»: «…será con nuestro voto en contra y con nuestro recurso al Tribunal
-  Constitucional. Y cuando volvamos a gobernar, derogaremos esta pena…» (copia
-  https://web.archive.org/web/20261226174838/https://rafaelsimancas.wordpress.com/2015/02/05/a-mi-no-me-podemizan/). Programas del
-  PSOE de 2015 (pág. 107) y 2016 (pág. 106): «Derogar de forma inmediata la prisión permanente revisable».
-- **Después:** sigue en el Código Penal (artículo 140.1, texto consolidado BOE-A-1995-25444, actualizado el 09-04-2026). Los
-  programas de 04-2019 y 2023 ya no la mencionan. La STC 169/2021 la avaló (BOE-A-2021-18372, SHA-256
-  0fc166582868b432ee1de6e1f82a85abb955f5a723c6bd08d18c43149b1543dc).
-- **Notas / veredicto:** falta saber qué pasó con la proposición de derogación de 2018 y si el PSOE se ha pronunciado después.
 
 ### sim-09 · RTVE: contra la «simple mayoría» de Rajoy (2018); a favor del decreto de 2024
 - **Estado:** prometedor (hito de `psoe-rtve-mayoria-absoluta-por-decreto` o caso propio)

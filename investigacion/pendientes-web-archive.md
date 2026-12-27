@@ -206,3 +206,6 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://x.com/SimancasRafael/status/2016436400950825080
   - casos: simancas-decretos-omnibus-falta-de-respeto-y-de-toda-la-vida (segundo hito del 28-01-2026; el caso lleva la captura); publicado el 27-12-2026
   - sin copia (CDX, 27-12-2026); Web Archive no llega a X (error 523). Probar desde el navegador, también con `twitter.com`.
+- [ ] https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XII&_iniciativas_id=122%2F000020
+  - casos: sanchez-derogar-la-prision-permanente-revisable (hito del 05-03-2019); publicado el 27-12-2026
+  - sin copia; `save` da 520 (27-12-2026).

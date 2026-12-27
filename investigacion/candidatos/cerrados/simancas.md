@@ -426,3 +426,66 @@ Candidatos cerrados de [simancas.md](../simancas.md), en el orden original. Se c
 - **Notas / veredicto:** el RDL 1/2025 no fue un troceo sino una versión reducida: siguen juntos pensiones, transporte,
   desahucios y DANA. El que sí se dividió fue el de 2026. No usar como falsedad su «Falso» del 24-01-2025 (que el PP votaría las
   pensiones por separado): el voto del PP en 2026 es de otro decreto, un año después.
+
+### sim-08 · Prisión permanente revisable: «nos comprometemos, señorías; nos comprometemos— a derogar» (Sánchez, 2016)
+- **Estado:** publicado (27-12-2026), `sanchez-derogar-la-prision-permanente-revisable`. El usuario elige la investidura de 2016 como «antes» y
+  la respuesta de Llop como «después»
+- **Origen:** blog de Simancas (26-12-2026)
+- **Persona / tipo propuesto:** Pedro Sánchez / promesa-incumplida. Etiquetas: PSOE y Pedro Sánchez; tema, justicia. Mismo
+  esquema que `sanchez-derogar-ley-mordaza`
+- **Antes (ancla):** 01-03-2016 · discurso de investidura, DSCD-11-PL-2, pág. 15: «Nos comprometemos, señorías —nos
+  comprometemos, señorías; nos comprometemos—, a derogar la prisión permanente revisable, a derogar el artículo 315.3 del Código
+  Penal, sobre el ejercicio al derecho de la huelga, y la reforma de la Ley de Enjuiciamiento Criminal, en lo referido al recorte
+  en los plazos de instrucción […]. Y todo esto lo podemos hacer, señorías, a partir de la próxima semana». SHA-256
+  efc609eb438b25b87c9d831f642cae9f6baa96eaf17646ededaccdbb8794794f (copia 20211027043945)
+- **Antes (cronología):**
+  - 02-02-2015 · Sánchez en La Moncloa, firma del acuerdo antiterrorista con Rajoy, pág. 6 del PDF: «nos oponemos firmemente, a la
+    prisión permanente revisable, y nos comprometemos a eliminarla en cuanto dispongamos de una mayoría suficiente»
+    (https://www.lamoncloa.gob.es/presidente/intervenciones/Documents/2015/020215PalabrasRajoyySanchez.pdf, copia
+    https://web.archive.org/web/20261227205310/ con la misma SHA-256, f8fcf67f7dc39d3ff5abe67fc8e714ae0950453c579d9a9b093ac07b3d6a07b1)
+  - 05-02-2015 · Simancas, «A mí no me podemizan»: «cuando volvamos a gobernar, derogaremos esta pena» (copia
+    https://web.archive.org/web/20261226174838/https://rafaelsimancas.wordpress.com/2015/02/05/a-mi-no-me-podemizan/)
+  - 30-06-2015 · recurso de inconstitucionalidad 3866-2015, de diputados socialistas y de otros grupos (consta en la STC)
+  - Programas del PSOE de 2015 (pág. 107) y 2016 (pág. 106): «Derogar de forma inmediata la prisión permanente revisable»
+  - 24-02-2016 · acuerdo PSOE-Ciudadanos, pág. 56: «Derogación inmediata de la prisión permanente revisable incluida hoy en el
+    Código Penal» (copia 20160226150517 de psoe.es/media-content/2016/02/acuerdo-gobierno-reformista-y-de-progreso-2016.pdf)
+  - 10-10-2017 · toma en consideración de la proposición del PNV para derogarla (122/000020, XII), 162-129-31, con 83 síes
+    socialistas (DSCD-12-PL-80, págs. 18 y 23: Campo, «Quiero adelantar ya el voto favorable de nuestro grupo»)
+  - 15-03-2018 · rechazadas las enmiendas a la totalidad de PP y Ciudadanos, 167-178-1 (DSCD-12-PL-110)
+- **Después (ancla):** 02-11-2021 · Pilar Llop, ministra de Justicia, al PNV en el Senado, que pregunta si piensan suprimirla
+  (DS_P_14_68, págs. 28-29, SHA-256 d2d9a7c3364fdaa5dc4d22d8958f0fc0856b7bb8c4b38f76b84c206a770d420a, copias de 2022): «la sociedad no
+  merece que el Gobierno reabra ahora este debate, que genera incertidumbre en cuestiones de gran sensibilidad, ni que lo haga justo
+  cuando el Tribunal Constitucional ya se ha pronunciado». Alternativa: la disolución de las Cortes (BOE-A-2026-20742), con el
+  artículo 140 en su redacción de 2015
+- **Después (cronología):**
+  - 19-06-2018 · Dolores Delgado en el Senado (DS_P_12_76, págs. 140-142): «es una pena inhumana, que choca frontalmente con el
+    artículo 15 de nuestra Constitución»; no contesta si la derogará y remite al recurso
+  - 05-03-2019 · caduca la proposición del PNV: en fase de enmiendas desde el 20-10-2017 (ficha del Congreso)
+  - Programas de 04-2019, 11-2019, 2023 y 2026 y acuerdos de coalición de 2019 y 2023: no la mencionan
+  - 06-10-2021 · STC 169/2021 (BOE-A-2021-18372, SHA-256 0fc166582868b432ee1de6e1f82a85abb955f5a723c6bd08d18c43149b1543dc):
+    constitucional, con interpretación conforme del 92.3 y 92.4; votos particulares
+  - 14-11-2022 · el PNV retira su segunda proposición (122/000005, XIV), que nunca llegó a votarse (BOCG-14-B-30-2)
+  - 17-03-2026 · el PSOE vota contra ampliarla (PP, 122/000226, 172-174; DSCD-15-PL-171, pág. 33). Serrada: «es constitucional,
+    precisamente porque es una pena excepcional, revisable y limitada a supuestos muy concretos». No pide derogarla
+  - Hoy: artículos 33, 35, 36.1, 76, 78 bis, 92, 140, 485, 605, 607 y 607 bis. Desde junio de 2018, 21 leyes han modificado el Código
+    Penal (análisis del BOE); la LO 10/2022 cambió el propio artículo 36 (apartados 2, 3 y 4) sin tocar el 1
+- **Justificación del político:** esperar al Constitucional (Delgado, 2018) y, tras la sentencia, no reabrir el debate (Llop, 2021).
+- **Lo que lo debilita (va en el matiz):**
+  - La investidura de 2016 fracasó. Por eso hacen falta la frase de 2015 («en cuanto dispongamos de una mayoría suficiente») y el
+    programa de 2016, que no dependen de ella
+  - El 15-03-2018, antes de gobernar, Campo ya dice que no tocarla hasta que decida el Constitucional «es la postura del Partido
+    Socialista» (DSCD-12-PL-110, pág. 25). Las promesas de 2015 y 2016 no ponían esa condición, con el recurso ya anunciado o
+    presentado; y la sentencia dice que la pena cabe en la Constitución, no que no se pueda derogar
+  - La promesa desaparece de los programas desde 2019: se incumple la de 2015-2016, no una renovada
+  - Las otras dos de la misma frase sí se hicieron con él de presidente: el 315.3 se derogó (LO 5/2021, BOE-A-2021-6462) y los plazos
+    de instrucción del artículo 324 pasaron de seis a doce meses, con prórrogas (Ley 2/2020, BOE-A-2020-8633)
+  - La proposición de 2017 dependía de las prórrogas de la Mesa del Congreso (artículo 91 del Reglamento), con cinco de nueve puestos de
+    PP y Ciudadanos (elección, DSCD-12-PL-1)
+- **Búsquedas:** Congreso, título «prisión permanente» en la XV: solo la ampliación del PP (un título genérico, como el del PNV, no
+  saldría). Enmiendas a la LO 14/2022 (BOCG-14-B-295-4): PP pide ampliarla; ninguna, derogarla. Senador Landa (02-11-2021): dice que la
+  proposición de 2020 estaba tomada en consideración; **es un error**, la ficha la da a la espera de ese trámite hasta su retirada. No se
+  ha encontrado a Sánchez hablando de ella como presidente. Solo en prensa: *Vozpópuli*, 13-03-2018, que el PSOE la derogaría dijera lo
+  que dijera el TC (fuentes sin nombre; Lastra, en rueda de prensa del 12-03-2018, vídeo sin localizar); *Público*, 15-02-2018, que el
+  PSOE se sumó a pedir prórrogas de enmiendas; *elDiario.es*, 16-10-2018, que el Gobierno espera al TC (fuentes sin nombre).
+- **Notas / veredicto:** contradicción limpia y con fuente primaria en todos los pasos. Precedentes: «el cambio que alega no cumple su
+  propia condición» (mor-08) y el caso de la ley mordaza.
