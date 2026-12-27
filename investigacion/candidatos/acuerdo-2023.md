@@ -5,7 +5,7 @@ en su investidura (15-11-2023). Sale de la pista 1 de [cumpliendo-2020.md](cumpl
 de una legislatura cerrada (gem-12, tor-06, chv-09); la XV acabó con la disolución del 05-10-2026 (Real Decreto 806/2026,
 BOE-A-2026-20742).
 
-**Resultado:** 13 prometedores (acu-01 a acu-04, acu-06 a acu-11 y acu-15, ya publicados), 1 descartado al investigarlo (acu-05), 3 más publicados (acu-21 y acu-22, derivados de acu-15, y acu-24, de acu-14), 1 por investigar (acu-23), 6 débiles y el resto no sigue (lista al final). Donde Sánchez lo dijo en la
+**Resultado:** 13 prometedores (acu-01 a acu-04, acu-06 a acu-11 y acu-15, ya publicados), 1 descartado al investigarlo (acu-05), 4 más publicados (acu-21, acu-22 y acu-23, derivados de acu-15, y acu-24, de acu-14), 6 débiles y el resto no sigue (lista al final). Donde Sánchez lo dijo en la
 investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE y Sumar.
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/acuerdo-2023.md](cerrados/acuerdo-2023.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
@@ -30,7 +30,7 @@ investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE 
   SHA-256 f0534f92cd10f13846268fb73769bee78418c6a67590aac7de3b279b83e6aa61. Cuatro versiones entre el 16 y el 25-11-2026; esta es la última. Vuelve a prometer cosas de casos ya publicados de este
   acuerdo: la ley contra el racismo (pág. 133, acu-10), la de bebés robados (pág. 154, acu-09) y 100 euros más de IPREM (pág. 21, acu-08). Es también el original de la copia de prensa que cita
   `monica-garcia-farmaceutica-publica-hagamoslo-ya` (pág. 29).
-- Material descargado: `material/acuerdo-2023/` y `material/investidura-2020/` (fuera de git). Para acu-23, `material/acu-15/`: el informe
+- Material descargado: `material/acuerdo-2023/` y `material/investidura-2020/` (fuera de git). De acu-15 y acu-23 se conserva `material/acu-15/`: el informe
   del Defensor del Pueblo, el plan de 2024, las dos ruedas de prensa de Bolaños, el BOCG D-258, los Diarios de Sesiones (PL-82 y CM-50), las notas de
   La Moncloa sobre la reforma de la LO 8/2021 y los textos del BOE.
 
@@ -76,20 +76,6 @@ investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE 
 - **Justificación del político:** la orden: «no alterándose el resto del calendario ni la fecha de cese definitivo del conjunto del parque nuclear a 2035», y la crisis en Oriente Medio. Aagesen, Pleno, 09-09-2026: «no establece ningún precedente, no altera el resto del calendario» (pág. 79) y «la realidad ha cambiado y […] este Gobierno es pragmático, no es ideológico» (pág. 118; DSCD-15-PL-202, copia `20261013140428`, SHA-256 f3797334e9e83dc795d9b543bf9bf0cf706477cd65655d997da1054f0a83ce11). El 16-09-2026: «entendemos que es necesaria una extensión limitada» (DSCD-15-PL-205, pág. 22)
 - **Búsquedas:** Senado XV entero (texto local), DSCD-15-CO-135 (20-06-2024, Aagesen como secretaria de Estado: describe el calendario, sin promesa sobre Almaraz), CO-336, PL-94, 95, 111, 112, 115, 123, 202 a 206, 208 y 209, y programas de 2008 a 2026. La frase «cerrada y punto» que Mariscal (PP) atribuye a Aagesen no aparece.
 - **Notas / veredicto:** no hay promesa incumplida de Sánchez ni de Aagesen: desde el 07-05-2025 los dos dicen que estudiarían una prórroga con tres condiciones (seguridad, sin coste para el contribuyente, suministro), la solicitud llegó después y 2035 sigue en pie. Solo quedaría el PSOE con las fechas «máximas» de 2019. Relacionado: cot-01, descartado
-
-## Por investigar
-
-### acu-23 · El fondo de bienes decomisados para las víctimas de violencia sexual
-- **Estado:** por investigar (derivado de acu-15; el usuario pidió el 26-12-2026 dejarlo anotado para más adelante)
-- **Origen:** Ley Orgánica 10/2022, de garantía integral de la libertad sexual, leída al investigar acu-15 (no está en el acuerdo ni en la investidura)
-- **Persona / tipo propuesto:** por decidir / promesa incumplida. De momento es un encargo de la ley al Gobierno, no la promesa de un político
-- **Antes:** 07-09-2022 · disposición final vigesimosegunda: «En el plazo de un año desde la entrada en vigor de la presente ley orgánica, el Gobierno remitirá a las Cortes Generales un proyecto de ley por la que se cree y se regule un fondo de bienes decomisados por delitos contra la libertad sexual destinado a financiar las medidas de reparación a las víctimas previstas en el Título VII de esta ley» (BOE-A-2022-14630, <https://www.boe.es/buscar/act.php?id=BOE-A-2022-14630>, copias `20261221000247` y `20261222192955`). Lo repite el preámbulo, y el art. 56 dice que las administraciones «recibirán fondos» de esos decomisos
-- **Después:** el plazo venció el 07-10-2023 (la ley entró en vigor el 07-10-2022). A 26-12-2026 ninguna norma lo crea
-- **Lo que lo debilita:** las Cortes se disolvieron el 30-05-2023 y, cuando venció el plazo, el Gobierno estaba en funciones desde las elecciones del 23-07-2023: no podía presentar proyectos de ley (Ley 50/1997, art. 21.5.b). Después tuvo toda la XV
-- **Justificación del político:** sin buscar
-- **Búsquedas:** solo las de acu-15: buscador de legislación del BOE (el fondo no sale más que en la propia ley; el del amianto sí aparece), análisis de la ley en el BOE (como desarrollo, solo el Real Decreto 664/2024, del art. 41.3), BOE de toda la XV y sus 115 proyectos de ley
-- **Falta:** una frase de un político que lo prometa o lo dé por hecho (debates de la ley en 2021 y 2022; Igualdad, Justicia y Hacienda después); los planes normativos de 2022 a 2026; preguntas y respuestas parlamentarias; los proyectos de ley de la XIV. De paso, si se adaptó en seis meses el reglamento de ayudas a las víctimas (Real Decreto 738/1997), como mandaba la disposición final vigesimotercera
-- **Notas / veredicto:** el caso `sanchez-fondo-estatal-para-las-victimas-de-abusos` ya lo cuenta en un párrafo. Si no aparece una declaración de un político, se queda ahí
 
 ## Débiles
 

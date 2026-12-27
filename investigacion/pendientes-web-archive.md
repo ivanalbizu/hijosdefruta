@@ -209,3 +209,6 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XII&_iniciativas_id=122%2F000020
   - casos: sanchez-derogar-la-prision-permanente-revisable (hito del 05-03-2019); publicado el 27-12-2026
   - sin copia; `save` da 520 (27-12-2026).
+- [ ] https://www.congreso.es/entradap/l15p/e5/e_0052113_n_000.pdf
+  - casos: gobierno-fondo-de-bienes-decomisados-para-victimas-de-violencia-sexual (el «antes», fuente y recorte; publicado el 27-12-2026)
+  - sin copia; el guardado con curl da 520 (27-12-2026). Probar desde el navegador. PDF guardado en `investigacion/material/acu-23/`, SHA-256: 509ea0c7f99d402fffddb46a19533290b737bf4dc7c7e52a6135b6dd33597d0a
