@@ -186,3 +186,9 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://x.com/SimancasRafael/status/2089255070999171082
   - casos: simancas-decretos-ley-fraude-y-leyes-aprobadas-en-2026 (hito del 17-08-2026); publicado el 27-12-2026
   - sin copia; igual que el anterior.
+- [ ] https://www.senado.es/legis15/publicaciones/pdf/senado/ds/DS_P_15_107.PDF
+  - casos: psoe-derogaremos-la-reforma-local-del-pp
+  - la copia 20261226164237 que enlaza el caso da 404 (27-12-2026, dos intentos), como otras guardadas el 26-12-2026. Volver a comprobarla; si sigue así, guardarla otra vez y cambiar `archivo`.
+- [ ] https://www.senado.es/legis15/votaciones/ses_65.xml
+  - casos: psoe-derogaremos-la-reforma-local-del-pp
+  - igual que el anterior: la copia 20261226164159 da 404 (27-12-2026).

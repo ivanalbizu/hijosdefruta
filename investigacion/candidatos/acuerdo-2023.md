@@ -77,25 +77,6 @@ investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE 
 - **Búsquedas:** Senado XV entero (texto local), DSCD-15-CO-135 (20-06-2024, Aagesen como secretaria de Estado: describe el calendario, sin promesa sobre Almaraz), CO-336, PL-94, 95, 111, 112, 115, 123, 202 a 206, 208 y 209, y programas de 2008 a 2026. La frase «cerrada y punto» que Mariscal (PP) atribuye a Aagesen no aparece.
 - **Notas / veredicto:** no hay promesa incumplida de Sánchez ni de Aagesen: desde el 07-05-2025 los dos dicen que estudiarían una prórroga con tres condiciones (seguridad, sin coste para el contribuyente, suministro), la solicitud llegó después y 2035 sigue en pie. Solo quedaría el PSOE con las fechas «máximas» de 2019. Relacionado: cot-01, descartado
 
-### acu-21 · Que «la responsabilidad civil no prescriba» en los abusos a menores
-- **Estado:** investigando (derivado de acu-15; falta ver el recorrido parlamentario)
-- **Origen:** investidura de 2023 (no está en el acuerdo)
-- **Persona / tipo propuesto:** Pedro Sánchez / promesa incumplida
-- **Antes:** 15-11-2023 · «vamos a reforzar el marco jurídico para que los delitos de agresión y abusos sexuales a menores no estén limitados a un momento concreto y la responsabilidad civil no prescriba» (PL-7, pág. 16, justo antes del fondo estatal)
-- **Después:** 05-10-2026 · la legislatura acaba sin la reforma. Los arts. 1968 y 1969 del Código Civil conservan su redacción original y el 132 del Código Penal no cambia desde la LO 4/2023 (BOE-A-2023-10213), anterior a la promesa. Ningún proyecto entre los 115 de la XV
-- **Cronología:**
-  - 27-10-2023 · informe del Defensor, recomendación 3.c: una ley que «pueda reformar el régimen de prescripción de la acción de responsabilidad civil derivada de los delitos de agresión y abuso sexuales de menores», de modo que quepan indemnizaciones por casos anteriores (pág. 671)
-  - 23-04-2024 · plan del Gobierno, medida 1.2.2: «Analizar e impulsar las modificaciones legales oportunas» para que la prescripción del delito no limite la reclamación civil (págs. 12 y 13). El mismo día, la SER le dice a Bolaños que Sánchez «se comprometió a eliminar los plazos de la prescripción civil» y que él habla «de ampliarlo»; responde que «la ampliación de la responsabilidad civil se llevará hasta los 35 años», que «algunos delitos se van a considerar imprescriptibles» y que «ninguna víctima de un abuso sexual quedará fuera de una reparación y de una indemnización que sea adecuada» (rueda de prensa, págs. 14 y 15; dirección y huella en acu-15)
-  - 15-10-2024 · Comisión Mixta de Relaciones con el Defensor del Pueblo: el portavoz socialista, Herminio Sancho, habla de medidas para que no empiece «el cómputo del plazo de prescripción de la responsabilidad civil hasta que la víctima no hubiera cumplido 35 años» y de considerar «imprescriptibles otros delitos» (DSCG-15-CM-50, pág. 14, copia `20241116103916`)
-  - 12-11-2024 · el Congreso toma en consideración una proposición del Parlament de Catalunya sobre el asunto (125/000007, presentada el 22-03-2024, BOCG B-95-1). Plazo de enmiendas ampliado hasta el 26-02-2026 e informe hasta el 06-10-2026: caduca con la disolución
-  - 10-12-2025 · Sira Rego, ministra de Juventud e Infancia, en el Congreso: la reforma de la LO 8/2021 «amplía en diez años la prescripción de los delitos sexuales contra la infancia», que empezaría a contar cuando la víctima cumpla 45 años y no 35. Es el plazo penal, y ampliado, no suprimido (nota de La Moncloa, <https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/juventud-e-infancia/Paginas/2025/101225-rego-ampliacion-lopivi.aspx>, copia `20260809102417`)
-  - 05-05-2026 · primera vuelta del anteproyecto que reforma la LO 8/2021 de protección de la infancia (La Moncloa, referencia del Consejo de Ministros). Su resumen no nombra la prescripción y no llegó a las Cortes
-  - 06-2026 · cuatro peticiones de comparecencia de Bolaños (213/001210, 001219, 001221 y 001227)
-- **Justificación del político:** ninguna encontrada. Lo más cercano es la respuesta de Bolaños de 2024
-- **Búsquedas:** API de legislación consolidada del BOE (Código Civil, Código Penal y LO 8/2021), BOE de la legislatura (el de acu-15), 115 proyectos de ley, iniciativas del Congreso por título («prescripción menores»: 5)
-- **Falta:** leer la proposición catalana (¿suprime el plazo civil o lo alarga? ERC pide en el Pleno «imprescriptibilidad retroactiva de las acciones civiles y judiciales de abusos a menores», PL-82, pág. 25), los votos del 12-11-2024 y quién pidió las prórrogas; ver si el texto del anteproyecto mantiene los 45 años y si toca el plazo civil
-- **Notas / veredicto:** apunta a contradicción limpia (gem-12). Es el mismo párrafo del discurso que acu-15: puede ser un caso propio o un hito de aquel. Tono neutro y ningún caso particular
-
 ### acu-22 · «Cumplimiento íntegro» de las recomendaciones del Defensor del Pueblo
 - **Estado:** investigando (derivado de acu-15; falta repasar el informe entero)
 - **Origen:** rueda de prensa del 13-01-2026, encontrada al investigar acu-15
@@ -124,6 +105,24 @@ investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE 
 - **Notas / veredicto:** el caso `sanchez-fondo-estatal-para-las-victimas-de-abusos` ya lo cuenta en un párrafo. Si no aparece una declaración de un político, se queda ahí
 
 ## Débiles
+
+### acu-25 · El PSOE y desde qué pena no prescriben los abusos a menores
+- **Estado:** prometedor (sale de acu-21, 27-12-2026)
+- **Persona / tipo propuesto:** PSOE (Soldevilla Novials en el Pleno) / cambio de postura
+- **Antes:** 12-11-2024 · Soldevilla, por el Grupo Socialista, en la toma en consideración de la proposición del Parlament: «lo que estamos pidiendo hoy es que no prescriban los delitos contra la libertad sexual que se cometen contra menores y que se consideran graves: más de cinco años de cárcel» (DSCD-15-PL-77, pág. 33, copia `20261013140121`). También: «para que ningún pederasta que agreda sexualmente a un menor no se enfrente a la justicia porque su delito haya prescrito» (pág. 34)
+- **Después:** 25-02-2026 · enmienda 16 del Grupo Socialista: imprescriptibles solo si «la pena máxima señalada fuere de prisión de más de diez años» (BOCG B-95-4, pág. 21, copia `20260306103849`)
+- **Justificación del político:** en la propia enmienda: el umbral de cinco años «puede plantear problemas de proporcionalidad al no aplicarse a otros delitos de la misma naturaleza y gravedad cometidos contra otras víctimas vulnerables, en particular contra personas con discapacidad»
+- **Qué cambia:** con el art. 181 del Código Penal, el texto catalán incluye los actos sexuales con menores de 16 años sin acceso carnal (de dos a seis años, y de cinco a diez con violencia o intimidación); la enmienda los deja fuera
+- **Lo que lo debilita:** el PSOE sigue a favor de que no prescriban los más graves; tomar en consideración un texto ajeno no impide enmendarlo; la enmienda no llegó a votarse
+- **Falta:** ver si el PSOE anunció ya en 2024 que lo enmendaría
+
+### acu-26 · Rego y la prescripción a los 45 años en la reforma de la LOPIVI
+- **Estado:** investigando (sale de acu-21, 27-12-2026)
+- **Persona / tipo propuesto:** Sira Rego / por decidir (promesa incumplida)
+- **Antes:** 10-12-2025 · comisión del Congreso, con el texto «listo»: «se amplía en diez años la prescripción de los delitos sexuales contra la infancia, de modo que el plazo de prescripción, que a día de hoy empieza a contar cuando la víctima cumple 35 años, no lo hará hasta que se cumpla 45» (nota de La Moncloa; dirección y copia en acu-21)
+- **Después:** 28-05-2026 · el anteproyecto en audiencia pública no modifica el Código Penal (fuentes en acu-21)
+- **Dato:** la memoria se contradice: a una entidad le responde que sí al «aumento del plazo de prescripción» («Se incorpora la modificación pertinente», pág. 103) y a otra que no («Excede el ámbito material y competencial del proyecto normativo», pág. 114)
+- **Falta:** la cita en el Diario de Sesiones de la Comisión de Juventud e Infancia; si Rego o el ministerio explicaron por qué salió (esperaban «las aportaciones finales» de Justicia; la proposición catalana ya llevaba los 45 años)
 
 ### acu-16 · La Comisión Nacional de la Energía
 - **Estado:** débil
