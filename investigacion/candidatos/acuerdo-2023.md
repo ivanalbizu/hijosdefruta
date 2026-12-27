@@ -106,16 +106,6 @@ investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE 
 
 ## Débiles
 
-### acu-25 · El PSOE y desde qué pena no prescriben los abusos a menores
-- **Estado:** prometedor (sale de acu-21, 27-12-2026)
-- **Persona / tipo propuesto:** PSOE (Soldevilla Novials en el Pleno) / cambio de postura
-- **Antes:** 12-11-2024 · Soldevilla, por el Grupo Socialista, en la toma en consideración de la proposición del Parlament: «lo que estamos pidiendo hoy es que no prescriban los delitos contra la libertad sexual que se cometen contra menores y que se consideran graves: más de cinco años de cárcel» (DSCD-15-PL-77, pág. 33, copia `20261013140121`). También: «para que ningún pederasta que agreda sexualmente a un menor no se enfrente a la justicia porque su delito haya prescrito» (pág. 34)
-- **Después:** 25-02-2026 · enmienda 16 del Grupo Socialista: imprescriptibles solo si «la pena máxima señalada fuere de prisión de más de diez años» (BOCG B-95-4, pág. 21, copia `20260306103849`)
-- **Justificación del político:** en la propia enmienda: el umbral de cinco años «puede plantear problemas de proporcionalidad al no aplicarse a otros delitos de la misma naturaleza y gravedad cometidos contra otras víctimas vulnerables, en particular contra personas con discapacidad»
-- **Qué cambia:** con el art. 181 del Código Penal, el texto catalán incluye los actos sexuales con menores de 16 años sin acceso carnal (de dos a seis años, y de cinco a diez con violencia o intimidación); la enmienda los deja fuera
-- **Lo que lo debilita:** el PSOE sigue a favor de que no prescriban los más graves; tomar en consideración un texto ajeno no impide enmendarlo; la enmienda no llegó a votarse
-- **Falta:** ver si el PSOE anunció ya en 2024 que lo enmendaría
-
 ### acu-26 · Rego y la prescripción a los 45 años en la reforma de la LOPIVI
 - **Estado:** investigando (sale de acu-21, 27-12-2026)
 - **Persona / tipo propuesto:** Sira Rego / por decidir (promesa incumplida)
