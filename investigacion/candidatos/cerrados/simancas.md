@@ -204,3 +204,68 @@ Candidatos cerrados de [simancas.md](../simancas.md), en el orden original. Se c
   navegador). Al crearlo, enlazar con los tres casos de Presupuestos y con los otros dos de Simancas.
 - **Enlaces de vuelta** puestos en `sanchez-sin-presupuestos-no-se-gobierna`, `saiz-presupuestos-antes-de-que-acabe-el-primer-trimestre` y
   `simancas-decretos-ley-fraude-y-leyes-aprobadas-en-2026`.
+
+### sim-04 · Amnistía: «Mintieron y engañaron» (Rajoy, 2012) y «No había engaño en nuestra posición» (la amnistía, 2024)
+- **Estado:** publicado (27-12-2026): `simancas-no-habia-engano-en-nuestra-posicion-amnistia`. Doble rasero, no cambio de postura
+  (decisión del usuario, 27-12-2026: caso propio). Enlaces de vuelta puestos en los casos de Sánchez, Illa y Lastra
+- **Origen:** X y su blog (26-12-2026). No está en `amnistia-socialistas.md`
+- **Persona / tipo propuesto:** Rafael Simancas / doble-rasero
+- **Antes:** 13-07-2012 · blog, «No son reformas económicas, son ajustes ideológicos»: «Ni una sola de las promesas electorales del
+  PP se está cumpliendo. Ni uno solo de los recortes ejecutados fue anunciado en campaña electoral. El “paquete de Rajoy” se
+  apoya en la mentira y en el engaño. Mintieron y engañaron negando la subida de impuestos, negando agresiones a los
+  pensionistas, negando recortes en los salarios públicos.»
+  https://rafaelsimancas.wordpress.com/2012/07/13/no-son-reformas-economicas-son-ajustes-ideologicos/ (copia 20140602061249,
+  leída)
+  - Una semana después, 20-07-2012, «¿Para qué sirven los programas electorales?»: «Ninguna de estas medidas impopulares fue tratada
+    en la campaña electoral. Es más, algunas de ellas fueron literalmente negadas por escrito y en el debate celebrado entre los
+    candidatos a la presidencia del Gobierno. Muchos ciudadanos se sienten engañados. Les mintieron.» Los compromisos son los del
+    programa y también «las solemnes promesas que los políticos formulan en debates y discursos». Y «los programas electorales
+    debieran ser sagrados […]. Y cuando las circunstancias obliguen a un cambio, el Gobierno obligado a renunciar a sus
+    compromisos ha de buscar la forma de refrendar su mandato representativo»: referéndum, cuestión de confianza o elecciones.
+    https://rafaelsimancas.wordpress.com/2012/07/20/para-que-sirven-los-programas-electorales/ (copia 20140603070228, leída)
+- **Después:** 15-03-2024 · «Yo he votado sí a la amnistía»: «La amnistía no figuraba en nuestro programa electoral ante el 23J. Es
+  cierto. Pero también lo es que siempre figuró en nuestros programas y en nuestros discursos el objetivo de restituir al ámbito de
+  la política un conflicto que nunca debió salir de ahí. […] No había engaño en nuestra posición.»
+  https://fundacionsistema.com/yo-he-votado-si-a-la-amnistia/ (copia 20261226174744, leída). No menciona que el candidato la había negado.
+- **Cronología posible:**
+  - (No incluido: sin copia en Web Archive, que da 523, y ambiguo) 05-07-2023, en precampaña · tuit 1676589062805659648 (sin copia) en respuesta a Elías Bendodo («¿El próximo paso de Puigdemont
+    será pedirle a Pedro Sánchez la amnistía?», 1676505103438577666): «Vamos a ver: Puigdemont montó el referéndum ilegal con
+    gobierno PP. […] Si Puigdemont no ha sido juzgado en España es por culpa del PP. Lo demás son insidias y bulos». Leído en X
+    con la pregunta (27-12-2026); sin imágenes. «Lo demás» no tiene por qué ser la amnistía: solo con la pregunta entera.
+  - 21-07-2023 · Sánchez, TVE: «[¿Les daría a cambio un referéndum o una amnistía?] No. […]» (La Moncloa; ya en
+    `no-aministia-para-politicos-e-independentistas-catalanes`). **Es el hecho que sostiene el caso.**
+  - Programa del PSOE de 2023: sin «amnist» en sus 272 páginas. Sobre Cataluña (p. 229): «se ha superado la situación de ruptura».
+  - 28-10-2023 y 15-11-2023 · Sánchez la anuncia antes de la investidura (ya en ese caso).
+  - 14-03-2024 · Simancas vota «Sí», 178-172-0 (`Leg15/Sesion030/20240314/Votacion001/VOT_20240314135323.json`). 30-05-2024 ·
+    levantamiento del veto del Senado, por llamamiento, 177-172: entre los que «dijeron “sí”», DSCD-15-PL-45, p. 27 (SHA-256
+    8a7fa3b5…78e951; copias 20250518025721 y posteriores).
+- **Justificación del político:** la del propio artículo: ayuda a superar el conflicto y a la gobernabilidad; la pedía la mayoría de los
+  grupos y 40 de los 48 diputados catalanes; «siempre anticipamos […] que la línea emprendida con los indultos inspiraría nuestros
+  pasos subsiguientes». También 03-11-2023, «Una investidura legítima» (copia 20231203083327).
+- **Para el matiz (lo que lo debilita):**
+  1. En 2012 admite que «en ocasiones resulta justificado alterar un compromiso» si cambian las circunstancias, y que el reproche
+     vale también para los socialistas de 2010. Al PP se lo niega porque incumplió «desde el primer minuto de gobierno».
+  2. La amnistía se anunció antes de la investidura y el Congreso votó sabiéndolo: se parece a la cuestión de confianza que pedía en
+     2012. Por eso el caso debe apoyarse en «engaño», no en que no se refrendara.
+  3. Quien la negó en campaña fue Sánchez, no Simancas. Él habla de «nuestra posición» y «nuestros discursos».
+- **Descartado como «antes»: el tuit del 03-02-2021** (1356889557007011840; «Ni independencia, ni amnistía, ni tripartito, ni otras
+  falacias»; copia 20210203085749). No es una postura contra la amnistía, sino un desmentido sobre una moción, y era exacto:
+  - La moción (ERC, 173/000045, BOCG-14-D-218, pp. 21-23) solo pide reunir la mesa de diálogo; su exposición de motivos dice que «tanto la
+    Amnistía como el Derecho de Autodeterminación no deben ser propuestas de un Grupo Parlamentario en una Moción». Aprobada el 04-02-2021, 187-155-8 (DSCD-14-PL-77,
+    pp. 58-59); Simancas, «Sí». Debate: DSCD-14-PL-75, pp. 33-43.
+  - Al día siguiente repite la fórmula con otro asunto: «Más desmentidos […] Ni ocupaciones, ni expropiaciones, ni otras
+    falacias» (1357285584792879104, 04-02-2021; copia 20210204111134).
+  - Igual la columna del 25-09-2020, «La mentira como arma política»: llama mentira a que «el Gobierno negocia la amnistía de
+    estos presos a cambio del apoyo a los presupuestos». Niega un hecho de 2020, no rechaza la amnistía.
+- **Alternativa floja (cambio de postura por votos):** 27-05-2021, vota «No» a la moción de la CUP con la enmienda de Unidas Podemos («no se
+  excluirá, entre otras, la del referéndum de autodeterminación y la amnistía»; 173/000075, BOCG-14-D-285, pp. 7-8; 71-272-1,
+  DSCD-14-PL-107, p. 3; `Leg14/Sesion103/20210527/Votacion003/VOT_20210527101246.json`, copia 20220122060254). Mezcla amnistía y referéndum, y es el voto de
+  todo el grupo (119 noes). En ese debate, José Zaragoza por el PSOE: «no habrá ni independencia ni referéndum de
+  autodeterminación ni amnistía ni embate» (25-05-2021, DSCD-14-PL-105, p. 61): votó «sí» en 2024: candidato propio,
+  amn-06 en `amnistia-socialistas.md`.
+- **Búsquedas (27-12-2026):** los 1370 textos con «amnist», «indult» y promesas electorales; X, tabla del final (antes del 23J solo habla de
+  esta amnistía en el tuit de 2021); Diarios de Sesiones y boletines citados, en `material/simancas/ds/`.
+- **Notas / veredicto:** contradicción limpia con dos textos firmados por él: a medidas no anunciadas o negadas en campaña las llama
+  mentira y engaño si las toma Rajoy; con la amnistía, que no estaba en el programa y que su candidato negó dos días antes de votar,
+  «no había engaño». Caso propio, enlazado con los tres de la amnistía (Sánchez, Illa y Lastra). Si se prefiere no sumar otro,
+  «No había engaño en nuestra posición» sirve de hito en el de Sánchez.

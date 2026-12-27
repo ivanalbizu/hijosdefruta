@@ -28,39 +28,6 @@ Como caso del PSOE: sim-08.
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/simancas.md](cerrados/simancas.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
-### sim-04 · Amnistía: «Ni independencia, ni amnistía, ni tripartito, ni otras falacias» (2021) y «Yo he votado sí a la amnistía» (2024)
-- **Estado:** prometedor
-- **Origen:** X y su blog (26-12-2026). No está en `amnistia-socialistas.md`
-- **Persona / tipo propuesto:** Rafael Simancas / cambio-de-postura
-- **Antes:** 03-02-2021 · tuit 1356889557007011840, entonces secretario general del Grupo Socialista (por confirmar), leído
-  entero en su copia:
-  «Por si queda algún ingenuo que crea las manipulaciones de la derecha mediática. El @gpscongreso votará una moción que habla de
-  “diálogo” para dejar atrás los “conflictos” sobre Cataluña, como defiende @salvadorilla. Ni independencia, ni amnistía, ni
-  tripartito, ni otras falacias» (en el original, tres párrafos sin punto final). Copia
-  https://web.archive.org/web/20210203085749/https://twitter.com/SimancasRafael/status/1356889557007011840
-  - Habla de una moción concreta: decirlo en el contexto y leerla (Pleno de los primeros días de febrero de 2021).
-  - 05-07-2023, 18 días antes de las generales, tuit 1676589062805659648 (sin copia en el CDX), en respuesta a Elías Bendodo
-    (1676505103438577666: «¿El próximo paso de Puigdemont será pedirle a Pedro Sánchez la amnistía?»): «Vamos a ver: Puigdemont
-    montó el referéndum ilegal con gobierno PP. […] Si Puigdemont no ha sido juzgado en España es por culpa del PP. Lo demás son
-    insidias y bulos».
-  - 20-07-2012, blog, «¿Para qué sirven los programas electorales?»: «Los programas electorales debieran ser sagrados […]
-    Y cuando las circunstancias obliguen a un cambio, el Gobierno obligado a renunciar a sus compromisos ha de buscar la
-    forma de refrendar su mandato representativo. Hay métodos. Se puede convocar un referéndum, o se puede convocar una
-    Cuestión de Confianza en las Cortes Generales. Incluso se pueden volver a convocar elecciones, si es preciso.»
-    https://rafaelsimancas.wordpress.com/2012/07/20/para-que-sirven-los-programas-electorales/ (copia 20140603070228)
-- **Después:** 15-03-2024 · artículo «Yo he votado sí a la amnistía» (https://fundacionsistema.com/yo-he-votado-si-a-la-amnistia/,
-  copia https://web.archive.org/web/20261226174744/https://fundacionsistema.com/yo-he-votado-si-a-la-amnistia/). Votó «Sí» el
-  14-03-2024, 178-172-0 (`Leg15/Sesion030/20240314/Votacion001/VOT_20240314135323.json`).
-- **Justificación del político:** en ese artículo: «La amnistía no figuraba en nuestro programa electoral ante el 23J. Es
-  cierto. Pero también lo es que siempre figuró en nuestros programas y en nuestros discursos el objetivo de restituir al
-  ámbito de la política un conflicto que nunca debió salir de ahí. […] No había engaño en nuestra posición». También
-  03-11-2023, «Una investidura legítima».
-- **Notas / veredicto:** muy limpio con el tuit de 2021 y la frase de 2012. En el tuit de 2023, «lo demás» puede no referirse
-  solo a la amnistía: poner la pregunta de Bendodo entera. El programa del PSOE de 2023 no la menciona (comprobado). El
-  voto definitivo (30-05-2024) fue por llamamiento y no está en los datos abiertos: está en el Diario de Sesiones
-  (DSCD-15-PL-44 o 45, sin descargar). Afines: `illa-ni-habra-amnistia`,
-  `lastra-una-amnistia-no-tiene-cabida-en-nuestra-constitucion`, `no-aministia-para-politicos-e-independentistas-catalanes`.
-
 ### sim-05 · Elecciones en pandemia: suspender las catalanas, «traición a España»; convocar las de Madrid, «un peligro»
 - **Estado:** prometedor
 - **Origen:** sus columnas y X (26-12-2026)
@@ -264,6 +231,9 @@ X limita las búsquedas seguidas (devuelve cero) y en rangos largos se deja tuit
 | elecciones, 14F, aplazar, aplazamiento, urnas | 01-01-2021 – 05-05-2021 | 15-01-2021 – 01-05-2021 | 19 |
 | amnistía, indulto(s), autodeterminación, sedición, rebelión, Puigdemont | 01-01-2012 – 20-11-2023 | 30-03-2012 – 13-11-2023 | 94 |
 | amnistía, Puigdemont, Junts, referéndum | 01-05-2023 – 20-11-2023 | 05-07-2023 – 13-11-2023 | 11 |
+| amnistía(s), amnistiar | 01-01-2019 – 23-07-2023 | 03-02-2021 – 25-03-2023 | 5 |
+| (sin palabras) | 01-02-2021 – 06-02-2021 | 28-01-2021 – 07-02-2021 | 25 |
+| amnistía(s) | 01-07-2023 – 29-06-2024 | 28-08-2023 – 14-06-2024 | 44 |
 | reprobación y derivados | 01-01-2012 – 27-12-2026 | 29-02-2024 – 19-08-2026 | 6 |
 | Catalá, Moix, Maza, reprobar, dimisión, dimitir, cese | 01-09-2016 – 02-06-2018 | 31-05-2017 – 31-05-2018 | 20 |
 | veto(s) y derivados, (dis)conformidad | 01-06-2016 – 27-12-2026 | 22-09-2016 – 23-09-2026 | 52 |
