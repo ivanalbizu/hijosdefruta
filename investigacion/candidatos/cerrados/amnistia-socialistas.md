@@ -24,3 +24,50 @@ Candidatos cerrados de [amnistia-socialistas.md](../amnistia-socialistas.md), en
 - **Justificación del político:** no se ha encontrado una propia. La del PSOE es la del caso general (Sánchez ante el Comité Federal, 28-10-2023: la amnistía, condición de los 56 diputados para la investidura y «en defensa de la convivencia»)
 - **Búsquedas:** (24-11-2026) vídeo de The Objective descargado y transcrito; fotogramas para identificar a cada político (Lastra, en la sala de prensa del Congreso). Web: El Nacional (09-12-2020, «no tiene cabida» en la Constitución, respuesta a una resolución de JxCat, ERC y la CUP en el Parlament), Catalunya Press («votaremos en contra», marzo de 2021). YouTube: canal del PSOE (6665 vídeos listados; sin la rueda de prensa del 09-12-2020; la del 16-03-2021, transcrita entera), canal PSOE Congreso (sin ruedas de prensa de Lastra). Votaciones del Congreso de la XV en Web Archive (CDX): 14-03-2024, sesión 30, votación 1 (la ley); 12-12-2023 y 30-05-2024, sin la votación de la amnistía archivada (la del levantamiento del veto del Senado, 30-05-2024, no está en la copia). Delegación del Gobierno y prensa asturiana (lne.es, rtpa.es): nada suyo defendiendo la ley con palabras. TPA, entrevista como cabeza de lista (18-11-2026, 20 min, transcrita entera): no habla de la amnistía; de Junts dice que «primaba más la defensa de los privilegiados que de la mayoría social de los catalanes» (12:23). Debates del 23J en Asturias (El Comercio, 12-07-2023; RTPA, 18-07-2023): sin vídeo localizado; la crónica de Periodista Digital del de RTPA no habla de la amnistía
 - **Notas / veredicto:** contradicción limpia por hechos (precedente sup-19 y amn-05, que ya proponía el voto como «después»): en 2021 dice, como portavoz del PSOE, que «una amnistía no tiene cabida en nuestra Constitución»; en 2024 vota a favor de la ley de amnistía. La ley de 2021 (de ERC, JxCat, la CUP y el PDeCAT, no admitida por la Mesa) no es la de 2024 (del Grupo Socialista), pero su frase es general («una amnistía»). Matiz para el caso: la STC 137/2025 avaló casi toda la ley (está en el caso general). Propuesta: **caso propio** (otra persona con su propio acto, criterio «caso propio o hito»), enlazado con `no-aministia-para-politicos-e-independentistas-catalanes`; alternativa, un hito de 2021 en ese caso. Actualidad: es cabeza de lista del PSOE por Asturias el 29N
+
+### amn-06 · José Zaragoza: «La ley […] no permite ni amnistias» y «no habrá […] ni amnistía» (2021); vota sí a la ley y la defiende (2023-2024)
+- **Estado:** publicado (27-12-2026): `zaragoza-no-habra-ni-independencia-ni-amnistia`, con la etiqueta PSC (decisión del usuario).
+  Audios de RTVE (17-02-2023, 16:14–16:16) y de Vozpópuli (7:31–7:41) confirmados por el usuario. Enlaces de vuelta en los casos de Sánchez,
+  Illa, Lastra y Simancas
+- **Origen:** aparece al analizar sim-04 (27-12-2026)
+- **Persona / tipo propuesto:** José Zaragoza Alonso / cambio-de-postura. Ficha del Congreso (`codParlamentario=35&idLegislatura=XV`, leída el
+  27-12-2026): diputado por Barcelona, Grupo Socialista, formación PSC-PSOE, de la X a la XVI legislaturas; **presidente de la Comisión
+  Constitucional del 04-12-2023 al 06-10-2026**
+- **Antes:**
+  - 25-05-2021 · Pleno del Congreso, turno del Grupo Socialista en la moción de la CUP sobre el conflicto político y la mesa de diálogo
+    (173/000075): «Nosotros siempre hemos sido y vamos a ser claros: no habrá ni independencia ni referéndum de autodeterminación ni
+    amnistía ni embate.» DSCD-14-PL-105, p. 61 (62 p., SHA-256 65fa2200…1ac9bc7, copia 20240223052640). Empieza con «Muy bien lo que
+    hizo la Mesa» (p. 60): Unidas Podemos acababa de criticar que hubiera «prohibido este debate», el de la ley de amnistía de 2021.
+    Vídeo oficial: YouTube `o-oMzJkoEh8` (Canal Parlamento), 5:38:27–5:38:35 (`start` 20302, `end` 20318; whisper coincide
+    con el Diario de Sesiones, salvo un «Y miren,» inicial)
+  - 24-06-2021 · tuit 1407959825833672704, dos días después de los indultos: «La ley permite los indultos, pero no permite ni amnistias, ni
+    referéndums de autodeterminación. Solo pueden ser indultados aquellos que se han sometido a la ley española. Quedan excluidos los que
+    se han fugado de la justicia.» («amnistias», sin tilde, en el original). Sin imágenes; no es respuesta a nadie. Copias
+    20210624071253 (del minuto en que se publicó), 20211206155904 y 20220719125035, con el texto comprobado
+  - 27-05-2021 · vota «No» a esa moción (PDF nominal, p. 6: `VOT_20210527101243.pdf`, copia 20220122060504), que pedía no excluir de la mesa «la del referéndum de autodeterminación y la amnistía», 71-272-1
+    (`Leg14/Sesion103/20210527/Votacion003/VOT_20210527101246.json`, copia 20220122060254)
+- **Después:**
+  - 14-03-2024 · vota «Sí» a la ley, 178-172: votación nominal, p. 4 (VOT_20240314135322.pdf, la del caso de Lastra; SHA-256 4ba34d51…8780e93)
+  - 30-05-2024 · levantamiento del veto del Senado: vota telemáticamente «sí» (DSCD-15-PL-45, p. 31, SHA-256 8a7fa3b5…78e951)
+  - También «sí» el 30-01-2024 (DSCD-15-PL-20, p. 23), cuando la ley no salió; ese día tuitea «La ley de amnistía rechazada por 179
+    votos de PP, VOX y JUNTS. Sin comentarios» (1752380216914350374)
+- **Justificación del político:** 23-12-2023 · «Cara a cara con Gabi Sanz», Vozpópuli, ya como presidente de la Comisión Constitucional
+  (YouTube `4GJ6Rfb_o5I`, copia 20261227135041; cita de 7:31–7:41 confirmada por el usuario). 6:04–6:14: «una de las reformas que nos hemos planteado para recuperar la
+  convivencia en Cataluña». 7:31–7:41: «los mismos que decían que el indulto nos iba a perjudicar son los que dicen que la amnistía nos va a
+  perjudicar. Pero la pregunta no es si perjudica o no [a] un partido político; la pregunta es: ¿sirve para recuperar la convivencia en
+  Cataluña?». El entrevistador no le recuerda lo que dijo en 2021 y él no explica el cambio
+- **Entrevistas en «Cafè d'idees» (La 2 y Ràdio 4, en catalán), RTVE Play** (whisper; confirmada por el usuario solo la cita del 17-02-2023):
+  - 17-02-2023 (id 6813131), 16:14–16:16: «Nosaltres sempre hem dit que amnistia no n'hi hauria.» Habla de la reforma del Código Penal; en
+    16:05, «no és una amnistia». Cinco meses antes del 23J: **en la cronología del caso**
+  - 29-01-2024 (id 15938315): en 14:19 le preguntan por los votantes socialistas que no entienden la amnistía; responde que «ens hem
+    d'explicar», que con los indultos les decían lo mismo y que «la gent té ganes de passar pàgina». No explica su cambio
+  - 16-06-2023 (id 6915187): no se habla de la amnistía. 26-10-2021 (6157245) y 05-03-2021 (5810493): sin transcribir
+- **Para el matiz:** en 2021 hablaba de la ley de entonces y de la amnistía que pedían los independentistas; la de 2024 la presentó el Grupo
+  Socialista. La STC 137/2025 la avaló en lo esencial. El tuit no dice «Constitución»: dice «la ley»
+- **Búsquedas (27-12-2026):** X, `from:J_Zaragoza_`: «amnistía»/«amnistia» del 01-10-2017 al 23-07-2023, 0 tuits (escribe «amnistias»); «amnistias» y
+  derivados, mismo rango, 4 (tres, de la amnistía fiscal); «amnistía» del 24-07-2023 al 29-06-2024, 3. Onda Vasca, 29-01-2024: resume
+  la entrevista de «Cafè d'idees», sin explicación del cambio. Votaciones y Diarios de Sesiones citados, en
+  `investigacion/material/simancas/ds/`; audios y transcripciones, en `investigacion/material/amn-06/`
+- **Notas / veredicto:** más limpio que Lastra (amn-04): dos frases propias, una en la tribuna y otra escrita, sobre la amnistía en general; tres votos a
+  favor y una defensa pública presidiendo la Comisión Constitucional. Caso propio, enlazado con los de Sánchez, Illa,
+  Lastra y Simancas. Perfil creado (`jose-zaragoza`). Etiqueta de partido: PSC (como Illa)
