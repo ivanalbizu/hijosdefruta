@@ -203,3 +203,6 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://www.boe.es/boe/dias/2023/12/21/pdfs/BOE-A-2023-25988.pdf
   - casos: simancas-veto-presupuestario-presupuestos-futuros (recorte del hito del 22-11-2023; publicado el 27-12-2026)
   - las dos copias del CDX (20250926090802 y 20250926100546) dan 404. El hito enlaza la copia del texto en HTML, que funciona.
+- [ ] https://x.com/SimancasRafael/status/2016436400950825080
+  - casos: simancas-decretos-omnibus-falta-de-respeto-y-de-toda-la-vida (segundo hito del 28-01-2026; el caso lleva la captura); publicado el 27-12-2026
+  - sin copia (CDX, 27-12-2026); Web Archive no llega a X (error 523). Probar desde el navegador, también con `twitter.com`.

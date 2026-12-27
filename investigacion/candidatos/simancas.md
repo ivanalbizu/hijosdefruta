@@ -28,25 +28,6 @@ Como caso del PSOE: sim-08.
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/simancas.md](cerrados/simancas.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
-### sim-07 · Decretos «ómnibus»: «una falta de respeto» (2013) y «trocear el RDLey es recortar ayudas» (2025)
-- **Estado:** prometedor (se solapa con sim-03: decidir cuál)
-- **Origen:** Diario de Sesiones y X (26-12-2026)
-- **Persona / tipo propuesto:** Rafael Simancas / doble-rasero
-- **Antes:** 12-09-2013 · Pleno, RDL 11/2013 (DSCD-10-PL-136, pág. 10, copia 20240706033155, SHA-256
-  1337ec4c108a5198c18869c74245e2d2c7c119bf7890cf3b94d70460f106c889): «Nos obliga a votar en conjunto disposiciones que no
-  tienen nada que ver, que no son homogéneas. Es una falta de respeto a la noble función de esta Cámara en su protección a
-  las víctimas de un trágico accidente y una falta de respeto en definitiva a las propias víctimas del accidente de
-  Santiago». Se abstuvo (191-15-111). Tuit 378070446815846401, el mismo día. Firmó el recurso contra el RDL 8/2014: «La
-  Constitución, en su artículo 86, no habilita al Gobierno para hacer "decretos-leyes ómnibus"» (pág. 29).
-- **Después:** 24-01-2025 · tuit 1882718567764041756 («¡Ojo! Trocear el RDLey es recortar ayudas…») y columna «El PP castiga a
-  pensionistas y usuarios del transporte público»: «Plantean la falsa alternativa de "trocear" el decreto». Votó «Sí» al RDL
-  9/2024 el 22-01-2025, derogado 171-177-1. También 28-01-2026, 2016430099587875280 y 2016436400950825080 («Hacer una ley o
-  un RDL distinto para cada artículo sería inviable»), y 27-02-2026, 2027346652697149537.
-- **Justificación del político:** 12-01-2024: el contenido heterogéneo venía «obligado por las condiciones establecidas por
-  la Comisión Europea».
-- **Notas / veredicto:** la STC 199/2015 (resolvió ese recurso) no prohíbe los decretos heterogéneos por serlo. Falta
-  comprobar que el RDL 1/2025 fue una versión troceada del 9/2024. El hito de 2013 (Santiago) es muy fuerte.
-
 ### sim-08 · Prisión permanente revisable: «cuando volvamos a gobernar, derogaremos esta pena» (2015)
 - **Estado:** prometedor (mejor como caso del PSOE, con él en la cronología)
 - **Origen:** su blog (26-12-2026)
@@ -123,6 +104,9 @@ Como caso del PSOE: sim-08.
   cuenta (La Moncloa, ver sim-03). Sin desglose ni excepción: 26-12-2024, «25 leyes […], más que cualquier CCAA» (1872371998787293378; el BOE
   publica 13 de las Cortes y 20 de Navarra), y 30-07-2026, «74 leyes, más que cualquier parlamento autonómico»
   (2082723334714687672). Con su forma de contar, las dos se sostienen; solo con leyes, no.
+- **Félix Bolaños** y el ómnibus de 2025: «si se hubiera troceado, lo que hubiese pasado es que no hubiese salido ninguno» (La
+  Noche en 24 Horas, 23-01-2025; tuit 1882542232106070271 de RTVE, sin ver el vídeo). El 12-02-2025 salió la versión reducida,
+  315-33-1. Floja: es una hipótesis y no se troceó. Relacionada con ind-01, descartado.
 - **Isabel Rodríguez**, que en 2017 pedía cesar a Catalá porque «al señor presidente del Gobierno no le queda más remedio que
   cesarle» (DSCD-12-PL-53, pág. 42), reprobada como ministra por el Senado hacia el 18-02-2026 (solo prensa). Ya tiene perfil.
 - **Margarita Robles**: Montoro «está reprobado y no puede seguir como ministro» (29-06-2017), y las reprobaciones desde 2023.

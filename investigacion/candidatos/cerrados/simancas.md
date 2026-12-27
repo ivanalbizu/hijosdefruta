@@ -386,3 +386,43 @@ Candidatos cerrados de [simancas.md](../simancas.md), en el orden original. Se c
 - **Notas / veredicto:** contradicción limpia. En 2017 y 2018 rechaza vetar por presupuestos futuros, y en 2023 firma un veto por
   presupuestos futuros que el Constitucional declara excesivo. Precedente: doble rasero por hechos (sup-19). Actualidad: desde el
   23-12-2026 es vicepresidente tercero del Congreso, en la Mesa que decide si acepta estos vetos.
+
+### sim-07 · Decretos «ómnibus»: «una falta de respeto» (2013) y «de toda la vida» (2026)
+- **Estado:** publicado `simancas-decretos-omnibus-falta-de-respeto-y-de-toda-la-vida` (27-12-2026), con enlaces de vuelta en los casos de los decretos-ley de Simancas y de Sánchez
+- **Origen:** Diario de Sesiones y X (26-12-2026)
+- **Persona / tipo propuesto:** Rafael Simancas / doble-rasero
+- **Antes:** 12-09-2013 · Pleno, RDL 11/2013, trabajo a tiempo parcial y ayudas a las víctimas del tren de Santiago (art. 4;
+  BOE-A-2013-8556) (DSCD-10-PL-136, pág. 10, copia 20240706033155, SHA-256
+  1337ec4c108a5198c18869c74245e2d2c7c119bf7890cf3b94d70460f106c889): «Nos obliga a votar en conjunto disposiciones que no
+  tienen nada que ver, que no son homogéneas. Es una falta de respeto a la noble función de esta Cámara en su protección a
+  las víctimas de un trágico accidente y una falta de respeto en definitiva a las propias víctimas del accidente de
+  Santiago que no merecen que sus ayudas, sus legítimas ayudas, sean aprobadas de esta manera». Respaldaba las ayudas y pedía
+  «una norma específica»; las tasas aeroportuarias del mismo decreto «hubieran merecido en otro contexto nuestro respaldo».
+  Se abstuvo: 191-15-111 (pág. 90; acta `Leg10/Sesion127/20130912/Votacion003/VOT_20201204190228.json`, GS 101 abstenciones). Tuit
+  378070446815846401, el mismo día, sin copia: «denunciando que el Gobierno obliga a votar las ayudas a víctimas del
+  accidente de Santiago en un Decreto de recortes laborales». Firmó el recurso contra el RDL 8/2014: «La Constitución, en
+  su artículo 86, no habilita al Gobierno para hacer "decretos-leyes ómnibus"» (pág. 29).
+  Escrito registrado: https://nuevatribuna.publico.es/media/nuevatribuna/files/2014/07/31/registro_recurso_tc_contra_rd_ley_8-2014_de_4_de_julio.pdf
+  (copia 20210514092740; firmantes, pág. 2; SHA-256 81bae810011970a25ab9a9307e606a25fff8969c8f82b345ebfbbed706674043).
+- **Después (propuesto):** 28-01-2026 · tuit 2016430099587875280 (copia 20260128083613, JSON), al día siguiente de caer el RDL
+  16/2025: «Cada Ley y cada RDL contiene cuestiones diversas en artículos distintos y los Grupos Parlamentarios tienen que
+  decidir su voto, ponderando ventajas e inconvenientes. De toda la vida. Si solo pudiéramos hacer leyes y RDL de un solo
+  artículo, legislar sería inviable». Ese día también 2016436400950825080 (sin copia): «Las derechas votaron ayer contra la
+  subida de las #pensiones porque quisieron. Las leyes y RDL tienen siempre contenidos diversos…».
+- **Cronología:** 12-01-2024, columna «¿Y cuál es la alternativa a pactar?» (justificación). 24-01-2025, tuit
+  1882718567764041756 (copia 20250124091420): «¡Ojo! Trocear el RDLey es recortar ayudas. ¿Qué se quita? […] ¿Ayudas a víctimas
+  de la DANA?», y columna «El PP castiga a pensionistas…» (copia 20250125122234): «Plantean la falsa alternativa de "trocear"
+  el decreto». 27-02-2026, tuit 2027346652697149537 (copia 20260227113442) y columna «Las mentiras de las derechas…» (copia
+  20260228111400): «Exigían que "se trocearan" los decretos […]. Como si se pudieran trocear las medidas…».
+- **Votaciones (open data del Congreso; él, «Sí» en todas):** RDL 9/2024, 22-01-2025, 171-177-1, derogado. RDL 1/2025,
+  12-02-2025, 315-33-1 (PP, sí). RDL 16/2025, 27-01-2026, 171-178-0, derogado. El 03-02-2026 el Gobierno lo divide en dos: RDL
+  2/2026, escudo social, 172-177-1, derogado, y RDL 3/2026, pensiones, 317-33-0 (PP, sí), los dos el 26-02-2026.
+- **Justificación del político:** 12-01-2024: el contenido «viene obligado por las condiciones establecidas por la Comisión
+  Europea», y «son heterogéneas también las medidas a prorrogar para seguir protegiendo a las familias más vulnerables».
+- **Para el matiz:** la STC 199/2015 (BOE-A-2015-11713), que resolvió ese recurso, admite los decretos heterogéneos aunque sean
+  «técnicamente mejorable[s]»; las ayudas principales de la DANA fueron en decretos propios (RDL 6, 7 y 8/2024), y en el 9/2024
+  iban ampliaciones; las de Adamuz y Gélida fueron en uno específico, el RDL 1/2026 (349-1-0), como pedía él en 2013; en 2013 la
+  mezcla era con recortes laborales que rechazaba, y en 2025 y 2026, según él, eran todas medidas sociales.
+- **Notas / veredicto:** el RDL 1/2025 no fue un troceo sino una versión reducida: siguen juntos pensiones, transporte,
+  desahucios y DANA. El que sí se dividió fue el de 2026. No usar como falsedad su «Falso» del 24-01-2025 (que el PP votaría las
+  pensiones por separado): el voto del PP en 2026 es de otro decreto, un año después.
