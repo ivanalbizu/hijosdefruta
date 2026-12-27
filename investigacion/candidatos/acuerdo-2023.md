@@ -5,7 +5,7 @@ en su investidura (15-11-2023). Sale de la pista 1 de [cumpliendo-2020.md](cumpl
 de una legislatura cerrada (gem-12, tor-06, chv-09); la XV acabó con la disolución del 05-10-2026 (Real Decreto 806/2026,
 BOE-A-2026-20742).
 
-**Resultado:** 13 prometedores (acu-01 a acu-04, acu-06 a acu-11 y acu-15, ya publicados), 1 descartado al investigarlo (acu-05), 3 a medio investigar, 1 por investigar (acu-23), 5 débiles y el resto no sigue (lista al final). Donde Sánchez lo dijo en la
+**Resultado:** 13 prometedores (acu-01 a acu-04, acu-06 a acu-11 y acu-15, ya publicados), 1 descartado al investigarlo (acu-05), 2 a medio investigar (acu-21 y acu-22), 1 más publicado (acu-24, derivado de acu-14), 1 por investigar (acu-23), 6 débiles y el resto no sigue (lista al final). Donde Sánchez lo dijo en la
 investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE y Sumar.
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/acuerdo-2023.md](cerrados/acuerdo-2023.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
@@ -59,14 +59,23 @@ investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE 
 ## A medio investigar
 
 ### acu-14 · Almaraz y el cierre nuclear «entre 2027 y 2035»
-- **Estado:** investigando
+- **Estado:** débil como cambio de postura del PSOE (investigado el 27-12-2026); lo mejor de la pista ha pasado a acu-24, donde la prórroga sería un hito
 - **Origen:** acuerdo, págs. 16-17
-- **Persona / tipo propuesto:** PSOE (o Sara Aagesen) / cambio de postura
-- **Antes:** 24-10-2023 · «Haremos un cierre de las nucleares planificado, seguro, ordenado y justo socialmente, escalonando el cese de operación de todas las centrales españolas entre 2027 y 2035» (acuerdo, págs. 16-17)
-- **Después:** 12-08-2026 · la Orden TED/864/2026 renueva Almaraz I y II «hasta el 8 de junio de 2030» (BOE-A-2026-17756, <https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-17756>); vencían el 01-11-2027 y el 31-10-2028
-- **Justificación del político:** la propia orden: «no alterándose el resto del calendario ni la fecha de cese definitivo del conjunto del parque nuclear a 2035», y la crisis en Oriente Medio, que «ha supuesto una disrupción en el contexto energético global». Aagesen, Congreso, 09-09-2026 (prensa, falta el diario): «una extensión limitada»
-- **Búsquedas:** BOE, dos búsquedas web. El 07-05-2025 Sánchez ya se abrió a otro calendario si lo pedían las empresas (prensa)
-- **Notas / veredicto:** el año final no cambia y la justificación es sólida: solo con el acuerdo queda débil. Sube con una frase propia de Aagesen, Ribera o Sánchez que defienda la fecha de 2027 (buscar en DSCD-15-CO-135 y CO-336). Relacionado: cot-01, descartado. Falta copia de la orden en Web Archive
+- **Persona / tipo propuesto:** PSOE / cambio de postura
+- **Antes:**
+  - 20-12-2015 y 26-06-2016 · programas: «implantaremos un calendario de cierre de las centrales nucleares con 40 años de vida, […] que culminará en la fecha límite del 2028» (2015, pág. 189; 2016, pág. 188)
+  - 28-04-2019 · programa, ya firmado el protocolo: «Calendario con fechas –que deben considerarse máximas– de cierre gradual de las centrales térmicas y de las centrales de energía nuclear» (pág. 44, entre los «principales compromisos para la próxima legislatura»). SHA-256 5390374900e5766ada663553e504b313961cadb1258be5722e2a1e79e239d1c7. Es el mejor «antes»
+  - 24-10-2023 · «Haremos un cierre de las nucleares planificado, seguro, ordenado y justo socialmente, escalonando el cese de operación de todas las centrales españolas entre 2027 y 2035» (acuerdo, págs. 16-17)
+- **Después:** 12-08-2026 · la Orden TED/864/2026 renueva Almaraz I y II «hasta el 8 de junio de 2030» (BOE-A-2026-17756, <https://www.boe.es/boe/dias/2026/08/14/pdfs/BOE-A-2026-17756.pdf>, copia `20261119194518` comprobada, SHA-256 7a4b75c0f61c9c459fff955f6fe7de10a7ddeee25de392b9e1d4c5b1157f1eb6); vencían el 01-11-2027 y el 31-10-2028
+- **Cronología posible:**
+  - 11 y 12-02-2025 · el Congreso aprueba una PNL del PP contra el cierre (171 a favor, 164 en contra, 14 abstenciones; DSCD-15-PL-95, copia `20261124053627`). En el debate, la socialista Pérez Ortiz: «cierre ordenado y acordado» (DSCD-15-PL-94, págs. 44 y 45, copia `20261013140144`). Falta el voto por diputado (VOT_*.json, en Chrome)
+  - 11-02-2025 · Aagesen, Senado: «nosotros ni abrimos ni cerramos centrales nucleares […] Son las empresas de este país las que deciden» (DS_P_15_66, pág. 50)
+  - 27-05-2025 · Aagesen, Senado: «Hay un calendario, pactado y presentado por las empresas, que comienza, como bien sabe, en el año 2027 y acaba en 2035» (DS_P_15_82)
+  - 30-10-2025 · las propietarias piden la prórroga; 16-07-2026, informe favorable del CSN (la orden)
+  - 2026 · programa del PSOE, medida 240: «Mantener el calendario de cierre de las centrales nucleares hasta 2035»; el de Sumar: «Almaraz I y II cerrarán en los plazos previstos (2027-2028)»
+- **Justificación del político:** la orden: «no alterándose el resto del calendario ni la fecha de cese definitivo del conjunto del parque nuclear a 2035», y la crisis en Oriente Medio. Aagesen, Pleno, 09-09-2026: «no establece ningún precedente, no altera el resto del calendario» (pág. 79) y «la realidad ha cambiado y […] este Gobierno es pragmático, no es ideológico» (pág. 118; DSCD-15-PL-202, copia `20261013140428`, SHA-256 f3797334e9e83dc795d9b543bf9bf0cf706477cd65655d997da1054f0a83ce11). El 16-09-2026: «entendemos que es necesaria una extensión limitada» (DSCD-15-PL-205, pág. 22)
+- **Búsquedas:** Senado XV entero (texto local), DSCD-15-CO-135 (20-06-2024, Aagesen como secretaria de Estado: describe el calendario, sin promesa sobre Almaraz), CO-336, PL-94, 95, 111, 112, 115, 123, 202 a 206, 208 y 209, y programas de 2008 a 2026. La frase «cerrada y punto» que Mariscal (PP) atribuye a Aagesen no aparece.
+- **Notas / veredicto:** no hay promesa incumplida de Sánchez ni de Aagesen: desde el 07-05-2025 los dos dicen que estudiarían una prórroga con tres condiciones (seguridad, sin coste para el contribuyente, suministro), la solicitud llegó después y 2035 sigue en pie. Solo quedaría el PSOE con las fechas «máximas» de 2019. Relacionado: cot-01, descartado
 
 ### acu-21 · Que «la responsabilidad civil no prescriba» en los abusos a menores
 - **Estado:** investigando (derivado de acu-15; falta ver el recorrido parlamentario)
