@@ -174,6 +174,9 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://www.congreso.es/entradap/l15p/e11/e_0119335_n_000.pdf
   - casos: psoe-sumar-aprobaremos-una-ley-contra-el-racismo (enlace del cuerpo: respuesta del Gobierno del 17-06-2026); publicado el 26-12-2026
   - sin copias y el guardado con curl no responde (26-12-2026). Probar desde el navegador, en incógnito. Sin copia local: congreso.es no deja bajarla con curl.
+- [ ] https://www.miteco.gob.es/content/dam/miteco/es/prensa/20261221_NdP_El_Gobierno_prolonga_las_medidas_del_escudo_social.pdf
+  - casos: diaz-duplicar-el-bono-social-electrico-a-tres-millones-de-hogares (después: recorte); publicado el 26-12-2026
+  - solo volver a comprobarla: la copia 20261226191436 era idéntica el 26-12-2026, pero el 27-12-2026 daba 404 con Web Archive caído. Si sigue sin abrirse, guardarla otra vez y cambiar `archivo`. SHA-256: c4be6a26910460b68328e91d602312045c9991461ad2f070decaa7074477aaf4 (copia local en investigacion/material/acu-06/pdf/).
 - [ ] https://www.senado.es/legis15/publicaciones/pdf/senado/ds/DS_P_15_114.PDF
   - casos: simancas-la-reprobacion-de-ministros-no-existe (hito del 18-02-2026); publicado el 27-12-2026
   - sin copia; el guardado con curl da 520 (27-12-2026). Probar desde el navegador. SHA-256: feb9c12e837e6c4c1b37573276b9cd8ea03a3af8b6f1e5cf914c85974096569e (copia local en `investigacion/material/senado-plenos-xv/`).

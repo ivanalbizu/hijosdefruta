@@ -5,7 +5,7 @@ en su investidura (15-11-2023). Sale de la pista 1 de [cumpliendo-2020.md](cumpl
 de una legislatura cerrada (gem-12, tor-06, chv-09); la XV acabó con la disolución del 05-10-2026 (Real Decreto 806/2026,
 BOE-A-2026-20742).
 
-**Resultado:** 13 prometedores (acu-01 a acu-04, acu-07 a acu-11 y acu-15, ya publicados), 1 descartado al investigarlo (acu-05), 3 a medio investigar, 1 por investigar (acu-23), 5 débiles y el resto no sigue (lista al final). Donde Sánchez lo dijo en la
+**Resultado:** 13 prometedores (acu-01 a acu-04, acu-06 a acu-11 y acu-15, ya publicados), 1 descartado al investigarlo (acu-05), 3 a medio investigar, 1 por investigar (acu-23), 5 débiles y el resto no sigue (lista al final). Donde Sánchez lo dijo en la
 investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE y Sumar.
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/acuerdo-2023.md](cerrados/acuerdo-2023.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
@@ -26,21 +26,15 @@ investidura, el caso puede ser suyo; donde solo está en el acuerdo, es de PSOE 
   para comprobar que algo no se aprobó sin repetir la descarga.
 - **«Cumpliendo» de 07-2026:** `material/cumpliendo/`, 203 compromisos con sus iniciativas, sin estado.
 - **Programa del PSOE para el 29-N-2026:** dirección, copias y huella en cumpliendo-2020.md. Se cita como «programa 2026».
+- **Programa del Frente Amplio para el 29-N-2026** (la coalición en la que fue Sumar): <https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf>, copia del día de las elecciones `20261129060931`,
+  SHA-256 f0534f92cd10f13846268fb73769bee78418c6a67590aac7de3b279b83e6aa61. Cuatro versiones entre el 16 y el 25-11-2026; esta es la última. Vuelve a prometer cosas de casos ya publicados de este
+  acuerdo: la ley contra el racismo (pág. 133, acu-10), la de bebés robados (pág. 154, acu-09) y 100 euros más de IPREM (pág. 21, acu-08). Es también el original de la copia de prensa que cita
+  `monica-garcia-farmaceutica-publica-hagamoslo-ya` (pág. 29).
 - Material descargado: `material/acuerdo-2023/` y `material/investidura-2020/` (fuera de git). Para acu-21, acu-22 y acu-23, `material/acu-15/`: el informe
   del Defensor del Pueblo, el plan de 2024, las dos ruedas de prensa de Bolaños, el BOCG D-258, los Diarios de Sesiones (PL-82 y CM-50), las notas de
   La Moncloa sobre la reforma de la LO 8/2021 y los textos del BOE.
 
 ## Prometedores, por orden
-
-### acu-06 · Duplicar los hogares con bono social eléctrico
-- **Estado:** prometedor
-- **Origen:** acuerdo, pág. 16
-- **Persona / tipo propuesto:** PSOE y Sumar / promesa incumplida
-- **Antes:** 24-10-2023 · planes «con el objetivo de, al menos, duplicar el número de hogares acogidos al bono social eléctrico» (acuerdo, pág. 16). Punto de partida: «más de 1,5 millones de hogares» (Ministerio para la Transición Ecológica, 29-12-2023, <https://www.miteco.gob.es/content/dam/miteco/es/prensa/23_12_29_NdP_Entra_en_vigor_la_nueva_metodolog%C3%ADa_de_c%C3%A1lculo_de_la.pdf>, pág. 2, SHA-256 ffeba6bc48cc753c0cad63ac958aaddeb215a5cb8de1bf80f27eb81813a76f07)
-- **Después:** 17-02-2026 · «1,72 millones de hogares en la actualidad» (el mismo Ministerio, Estrategia Nacional contra la Pobreza Energética, <https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/febrero/el-gobierno-aprueba-la-estrategia-nacional-contra-la-pobreza-ene.html>, copia `20261208133203`): en torno a un 15 % más, no el doble
-- **Justificación del político:** la misma nota compara con 2018 («ha crecido un 60%») y admite que «no todos los hogares con derecho o necesidad del bono acceden a él»
-- **Búsquedas:** notas del MITECO; la página de datos de beneficiarios no deja leer las cifras. Pista, no fuente: Selectra, 1 734 098 en junio de 2026
-- **Notas / veredicto:** las dos cifras son del mismo Ministerio. En el acuerdo es un «objetivo» y el sujeto son los planes, no un resultado garantizado: hay que decirlo. Falta: la serie oficial con la cifra exacta de 10-2023 y de 09-2026, y copia de la nota de 2023. Bajado por detrás de acu-07 (25-12-2026, decisión del usuario): la cifra sube y, leído deprisa, parece una mejora; el Ministerio puede responder con el 60 % desde 2018. Si se publica, meta y resultado juntos en el título (duplicar, más de 3 millones; en torno a un 15 % más, 1,72 millones)
 
 ### acu-12 · La ley de infraestructuras «mallar»
 - **Estado:** prometedor (interés bajo)
