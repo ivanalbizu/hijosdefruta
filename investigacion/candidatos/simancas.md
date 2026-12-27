@@ -28,30 +28,6 @@ Como caso del PSOE: sim-08.
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/simancas.md](cerrados/simancas.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
-### sim-05 · Elecciones en pandemia: suspender las catalanas, «traición a España»; convocar las de Madrid, «un peligro»
-- **Estado:** prometedor
-- **Origen:** sus columnas y X (26-12-2026)
-- **Persona / tipo propuesto:** Rafael Simancas / doble-rasero
-- **Antes:** 29-01-2021 · columna «La derecha contra España»: la derecha «también ha respaldado a la Generalidad
-  independentista para suspender indefinidamente unas elecciones democráticas que temían perder en Cataluña […]. Su nombre
-  también: se trata de una traición a España y a los españoles.» https://fundacionsistema.com/la-derecha-contra-espana/
-  (copia 20230923142504).
-  Tuits: 15-01-2021, 1350018518159388674 (cita a José Zaragoza: «Con la excusa de la pandemia, quieren suspender las
-  elecciones…»); 30-01-2021, 1355461900272885761 (enlaza la columna).
-- **Después:** 12-03-2021 · columna «Ayuso, un peligro para Madrid» (la de sim-02): «Es un peligro para Madrid convocar
-  elecciones en plena pandemia, cuando aún queda media legislatura por delante. Lo es especialmente cuando esta comunidad
-  es la que presenta la peor incidencia de toda España en cuanto a la propagación del virus».
-- **Datos (Ministerio de Sanidad, casos por 100 000 habitantes en 14 días):** Cataluña, 573,47 el 28-01-2021 (Actualización
-  núm. 300, copia 20210128182402, SHA-256 b40f04fb0df04462ce869b4ccb8d44960db0628b9ad550cf226c9a45dfbcba06); Madrid, 225,73
-  el 11-03-2021 (núm. 330, copia 20210311174254, SHA-256 b3703a48051985e939b494584a57569734120618d4168e4a0f8a231e9e6d554f).
-- **Justificación del político:** en Madrid el adelanto era voluntario («cálculo partidista», «media legislatura por
-  delante»); en Cataluña las elecciones ya estaban convocadas por ley y los tribunales anularon la suspensión.
-- **Notas / veredicto:** seis semanas entre una y otra. La diferencia que alega es real y debe ir en el matiz, pero el
-  argumento sanitario lo usa solo contra Madrid, con menos de la mitad de incidencia. En la columna de enero dice además
-  que era «una medida sin precedentes en nuestra historia democrática»: las vascas y gallegas se aplazaron en marzo de
-  2020 (de memoria, por comprobar en el BOPV y el DOG).
-- **Falta:** el decreto de la Generalitat, la resolución del TSJC y los decretos vasco y gallego de 2020.
-
 ### sim-06 · Veto presupuestario (artículo 134.6) y «separación de poderes»
 - **Estado:** prometedor (muy sólido, más técnico)
 - **Origen:** su blog y X (26-12-2026)
@@ -205,6 +181,8 @@ La dirección es `https://web.archive.org/web/<copia>/https://twitter.com/<cuent
 | 1356889557007011840, 03-02-2021 | sim-04 | 20210203085749 (HTML) |
 | 1355461900272885761, 30-01-2021 | sim-05 | 20210130102444 (HTML) |
 | 1350018518159388674, 15-01-2021 | sim-05 | 20210115095446 (HTML) |
+| 1281561982043389952, 10-07-2020 | sim-05 | 20200710131855 (HTML) |
+| 1281563629729591297, 10-07-2020 | sim-05 | 20200710134842 (HTML) |
 | 1408711903745122309, 26-06-2021 | sim-06 | 20210626090116 (HTML) |
 | 1171380527171035141, 10-09-2019 | sim-06 | 20190926024023 (HTML) |
 | 1333737565887860740, 01-12-2020 | sim-10 | 20201201114018 (HTML) |
@@ -229,6 +207,8 @@ X limita las búsquedas seguidas (devuelve cero) y en rangos largos se deja tuit
 | presupuestos | 02-06-2018 – 15-11-2023 | 26-11-2021 – 20-12-2022 | 20 |
 | presupuesto(s), PGE, prórroga y derivados | 15-11-2023 – 27-12-2026 | 19-12-2023 – 21-12-2026 | 18 |
 | elecciones, 14F, aplazar, aplazamiento, urnas | 01-01-2021 – 05-05-2021 | 15-01-2021 – 01-05-2021 | 19 |
+| elecciones, electoral, 14F, aplazar, suspender, urnas, convocar, convocatoria, pandemia | 01-01-2021 – 05-05-2021 | 15-01-2021 – 01-05-2021 | 36 |
+| elecciones, electoral, aplazar, suspender, Euskadi, vascas, Galicia, gallegas, Mariña, urnas | 01-03-2020 – 19-07-2020 | 04-03-2020 – 13-07-2020 | 17 |
 | amnistía, indulto(s), autodeterminación, sedición, rebelión, Puigdemont | 01-01-2012 – 20-11-2023 | 30-03-2012 – 13-11-2023 | 94 |
 | amnistía, Puigdemont, Junts, referéndum | 01-05-2023 – 20-11-2023 | 05-07-2023 – 13-11-2023 | 11 |
 | amnistía(s), amnistiar | 01-01-2019 – 23-07-2023 | 03-02-2021 – 25-03-2023 | 5 |

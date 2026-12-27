@@ -269,3 +269,56 @@ Candidatos cerrados de [simancas.md](../simancas.md), en el orden original. Se c
   mentira y engaño si las toma Rajoy; con la amnistía, que no estaba en el programa y que su candidato negó dos días antes de votar,
   «no había engaño». Caso propio, enlazado con los tres de la amnistía (Sánchez, Illa y Lastra). Si se prefiere no sumar otro,
   «No había engaño en nuestra posición» sirve de hito en el de Sánchez.
+
+### sim-05 · Suspender las elecciones catalanas por la pandemia, «una medida sin precedentes en nuestra historia democrática»
+- **Estado:** publicado (27-12-2026) · `simancas-suspender-elecciones-catalanas-medida-sin-precedentes`. El usuario elige la falsedad, con Madrid como último hito y sin A Mariña
+- **Origen:** sus columnas y X (26-12-2026)
+- **Persona / tipo propuesto:** Rafael Simancas / falsedad (antes, doble rasero entre Cataluña y Madrid: ver «Enfoque descartado»)
+- **Afirmación:** 29-01-2021 · columna «La derecha contra España»: «PP y Ciudadanos no dudaron en apoyar expresamente al Gobierno
+  independentista catalán en una medida sin precedentes en nuestra historia democrática, que los tribunales de Justicia se han
+  visto obligados a anular. ERC y JxC, con el respaldo de PP y Ciudadanos, intentaron suspender unas elecciones convocadas, con un
+  Parlamento disuelto, a pocos días de la votación.» https://fundacionsistema.com/la-derecha-contra-espana/ (copia
+  20230923142504). Tuit que la enlaza: 1355461900272885761 (30-01-2021).
+- **Hecho:** diez meses antes se habían suspendido dos, convocadas y con el Parlamento disuelto, para el 05-04-2020:
+  - País Vasco: Decreto 7/2020, de 17-03-2020 (BOPV núm. 55, 18-03-2020, 2020/1627), «deja sin efecto la celebración de las
+    elecciones», a 19 días de la votación y sin fecha nueva («se activará una vez levantada la declaración de emergencia
+    sanitaria»). https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2020/03/2001627a.pdf (copia 20200715203425, misma SHA-256:
+    5229a6041427c68548b6428f67954d5a4795e3f23a6473821e9b6bf0e627c4dc).
+  - Galicia: Decreto 45/2020, de 18-03-2020 (DOG núm. 54-Bis), a 18 días. En parlamentodegalicia.es («Access Denied» con curl);
+    copia 20210729144927, SHA-256 89ffd4c677750480558625133f05806c1a170e01feada93ddfb753f55f9b6ce6. La web sirve
+    ahora el mismo texto recomprimido (32088d9b…): en el caso va la huella de la copia; reponerla si se regenera el recorte.
+  - Cataluña: Decreto 1/2021, de 15-01-2021 (BOE-A-2021-674), a 30 días y con fecha nueva, 30-05-2021, «previo análisis de las
+    circunstancias epidemiológicas» (la columna dice «suspender indefinidamente»). El decreto cita a «los respectivos
+    presidentes de los gobiernos vasco y gallego» (pág. 4186). Copia 20210116073121, misma SHA-256:
+    b3627debdf63c7a6e68076fe8cbf29459fad88480f10269d315346ff2fc54741.
+- **Lo sabía:** su columna del 04-07-2020 («Reconstruyendo, sin el PP») habla de las «elecciones gallegas, vascas», y el 10-07-2020
+  pidió el voto en X para las del 12 de julio, las que sustituían a las suspendidas: 1281561982043389952 (Caballero, copia
+  20200710131855) y 1281563629729591297 (Mendia, copia 20200710134842).
+- **Los socialistas y los aplazamientos (hitos o matiz):**
+  - 16-03-2020: todos los partidos vascos, con Mendia (PSE-EE) en la reunión, acuerdan suspender las del 5 de abril (orain.eus, EITB).
+  - 09-07-2020: Gonzalo Caballero (PSdeG) pide suspender en A Mariña (Lugo) las del 12 de julio, a tres días de votar (EFE en El
+    Independiente). Sin fuente primaria: psdeg-psoe.com no devolvió nada. Fuera del caso (decisión del usuario).
+  - 15-01-2021: acta de la mesa de partidos, con Iceta y Escarp: «S'acorda ajornar les eleccions»; sin acuerdo en la fecha (14 o 21
+    de marzo, 9 o 16 de mayo, 30 de mayo). El acta no dice quién propone cada una; TV3 cuenta que el PSC llevaba la propuesta de «ajornar les eleccions, però fer-les al març» (ccma.cat, noticia 3071459, copia 20210330135513).
+    https://gencat.cat/eleccions/parlament2021/web/resources/parlament_content/0_covid_19/taula_partits/dgpc_eleccions_covid19_taula-de-partits_acta_20210115_v1.0.pdf
+    (copia 20220117185442, misma SHA-256: 631c7183b63a64fd8e735c524afbae58d856b81b1bdadd3fad1d5fec152a8d5e).
+- **Lo que lo debilita (obligatorio en el matiz):** la sentencia del TSJC que anula el decreto (fallo adelantado el 29-01-2021) habla de
+  «los precedentes gallego y vasco», pero ve «sustanciales diferencias»: confinamiento domiciliario, vacío legal y fuerza mayor en
+  marzo de 2020; en 2021 el estado de alarma permitía votar. Concluye que «no puede tomarse como precedente para determinar la
+  competencia de la autoridad que convoca las elecciones» (págs. 16-18). El PSC alegaba lo mismo. La columna no lo dice: presenta la
+  medida como inédita por tres rasgos que ya se dieron en 2020. PDF enlazado en la nota del CGPJ (copias 20210206224223, con la misma huella, y 20261227175102 la nota),
+  SHA-256 daef462ceebc04bfca1444a0946f72a8f96b978f11404e15ffa602081b273f7b. Tiene voto particular.
+- **Enfoque descartado como eje: doble rasero con Madrid.** 12-03-2021 · «Ayuso, un peligro para Madrid» (la de sim-02): «Es un
+  peligro para Madrid convocar elecciones en plena pandemia, cuando aún queda media legislatura por delante. Lo es especialmente
+  cuando esta comunidad es la que presenta la peor incidencia de toda España». No suspender unas elecciones ya convocadas y no
+  adelantar otras son posturas compatibles, y la sentencia hace la misma distinción (págs. 16-17: «decisión política» frente a «acto
+  debido o reglado»). Además, «traición a España» resume tres conductas (fondos europeos, elecciones y Estado de Derecho), no solo la
+  suspensión: no se puede titular con ella. «Con la excusa de la pandemia…» (15-01-2021, 1350018518159388674) es una cita de José
+  Zaragoza. Puede ir como último hito, con su razón entera.
+- **Datos (Sanidad, casos por 100 000 habitantes en 14 días):** Cataluña, 624,43 (núm. 293) y 573,47 el 28-01-2021 (núm. 300, copia
+  20210128182402, SHA-256 b40f04fb0df04462ce869b4ccb8d44960db0628b9ad550cf226c9a45dfbcba06); Madrid, 225,73 el 11-03-2021 (núm. 330,
+  copia 20210311174254, SHA-256 b3703a48051985e939b494584a57569734120618d4168e4a0f8a231e9e6d554f): la más alta de las comunidades,
+  por detrás de Melilla (409,31) y Ceuta (292,53).
+- **Búsquedas (27-12-2026):** X, tabla del final; sus textos de 03-2020 a 06-2021 (nada sobre la suspensión de las vascas y
+  gallegas); Diario de Sesiones, plenos 78 y 86 de la XIV: nada.
+- **Enlace de vuelta:** en `simancas-presupuestos-prorrogados-ayuso-y-sanchez`.

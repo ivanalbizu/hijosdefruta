@@ -180,15 +180,20 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://www.senado.es/legis15/publicaciones/pdf/senado/ds/DS_P_15_114.PDF
   - casos: simancas-la-reprobacion-de-ministros-no-existe (hito del 18-02-2026); publicado el 27-12-2026
   - sin copia; el guardado con curl da 520 (27-12-2026). Probar desde el navegador. SHA-256: feb9c12e837e6c4c1b37573276b9cd8ea03a3af8b6f1e5cf914c85974096569e (copia local en `investigacion/material/senado-plenos-xv/`).
+  - 27-12-2026: el usuario lo intenta desde el navegador y también falla. Probar otro día.
 - [ ] https://x.com/SimancasRafael/status/1763175775417618460
   - casos: simancas-la-reprobacion-de-ministros-no-existe (hito del 29-02-2024; el caso lleva la captura); publicado el 27-12-2026
   - sin copia; Web Archive no llega a X (error 523). Probar desde el navegador, también con `twitter.com`.
+  - 27-12-2026: el usuario lo intenta desde el navegador y también falla. Probar otro día.
 - [ ] https://x.com/SimancasRafael/status/2089255070999171082
   - casos: simancas-decretos-ley-fraude-y-leyes-aprobadas-en-2026 (hito del 17-08-2026); publicado el 27-12-2026
   - sin copia; igual que el anterior.
+  - 27-12-2026: el usuario lo intenta desde el navegador y también falla. Probar otro día.
 - [ ] https://www.senado.es/legis15/publicaciones/pdf/senado/ds/DS_P_15_107.PDF
   - casos: psoe-derogaremos-la-reforma-local-del-pp
   - la copia 20261226164237 que enlaza el caso da 404 (27-12-2026, dos intentos), como otras guardadas el 26-12-2026. Volver a comprobarla; si sigue así, guardarla otra vez y cambiar `archivo`.
+  - 27-12-2026: el usuario lo intenta desde el navegador y también falla. Probar otro día.
 - [ ] https://www.senado.es/legis15/votaciones/ses_65.xml
   - casos: psoe-derogaremos-la-reforma-local-del-pp
   - igual que el anterior: la copia 20261226164159 da 404 (27-12-2026).
+  - 27-12-2026: el usuario lo intenta desde el navegador y también falla. Probar otro día.
