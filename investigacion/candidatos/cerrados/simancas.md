@@ -381,7 +381,7 @@ Candidatos cerrados de [simancas.md](../simancas.md), en el orden original. Se c
   el escrito traslada «el criterio del Gobierno»; el amparo de 2018 se ganó porque el gasto era hipotético, no por la anualidad; el
   Gobierno alegaba también que los presupuestos de 2023 se prorrogarían; la Mesa del Senado sí aceptó el veto a una ley igual que
   entraba en vigor de inmediato (622/000007).
-- **Pendiente:** copias en Web Archive (en `pendientes-web-archive.md`). Los 22 sellos, vistos uno a uno.
+- **Pendiente:** copias en Web Archive del veto del 10-10-2023 (id=185829) y del PDF de la STC 167/2023 (en `pendientes-web-archive.md`). La del escrito principal (id=187418), guardada por el usuario el 27-12-2026 y comprobada con la SHA-256. Los 22 sellos, vistos uno a uno.
 - **Material:** `investigacion/material/simancas/senado/` (los 22 escritos y el requerimiento) y `boe/`.
 - **Notas / veredicto:** contradicción limpia. En 2017 y 2018 rechaza vetar por presupuestos futuros, y en 2023 firma un veto por
   presupuestos futuros que el Constitucional declara excesivo. Precedente: doble rasero por hechos (sup-19). Actualidad: desde el

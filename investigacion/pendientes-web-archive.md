@@ -197,9 +197,6 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
   - casos: psoe-derogaremos-la-reforma-local-del-pp
   - igual que el anterior: la copia 20261226164159 da 404 (27-12-2026).
   - 27-12-2026: el usuario lo intenta desde el navegador y también falla. Probar otro día.
-- [ ] https://www.senado.es/web/expedientdocblobservlet?legis=15&id=187418
-  - casos: simancas-veto-presupuestario-presupuestos-futuros (después; publicado el 27-12-2026)
-  - sin copia; `save` da 520 (27-12-2026). Es la prueba principal: probar primero esta. SHA-256 e6b964190443047b2a36d85a5242e752401319ab1eaeb1b686b04085a949176a
 - [ ] https://www.senado.es/web/expedientdocblobservlet?legis=15&id=185829
   - casos: simancas-veto-presupuestario-presupuestos-futuros (hito del 10-10-2023; publicado el 27-12-2026)
   - sin copia; `save` no responde (27-12-2026).
