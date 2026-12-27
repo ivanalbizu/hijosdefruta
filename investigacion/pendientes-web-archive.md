@@ -174,3 +174,12 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://www.congreso.es/entradap/l15p/e11/e_0119335_n_000.pdf
   - casos: psoe-sumar-aprobaremos-una-ley-contra-el-racismo (enlace del cuerpo: respuesta del Gobierno del 17-06-2026); publicado el 26-12-2026
   - sin copias y el guardado con curl no responde (26-12-2026). Probar desde el navegador, en incógnito. Sin copia local: congreso.es no deja bajarla con curl.
+- [ ] https://www.senado.es/legis15/publicaciones/pdf/senado/ds/DS_P_15_114.PDF
+  - casos: simancas-la-reprobacion-de-ministros-no-existe (hito del 18-02-2026); publicado el 27-12-2026
+  - sin copia; el guardado con curl da 520 (27-12-2026). Probar desde el navegador. SHA-256: feb9c12e837e6c4c1b37573276b9cd8ea03a3af8b6f1e5cf914c85974096569e (copia local en `investigacion/material/senado-plenos-xv/`).
+- [ ] https://x.com/SimancasRafael/status/1763175775417618460
+  - casos: simancas-la-reprobacion-de-ministros-no-existe (hito del 29-02-2024; el caso lleva la captura); publicado el 27-12-2026
+  - sin copia; Web Archive no llega a X (error 523). Probar desde el navegador, también con `twitter.com`.
+- [ ] https://x.com/SimancasRafael/status/2089255070999171082
+  - casos: simancas-decretos-ley-fraude-y-leyes-aprobadas-en-2026 (hito del 17-08-2026); publicado el 27-12-2026
+  - sin copia; igual que el anterior.
