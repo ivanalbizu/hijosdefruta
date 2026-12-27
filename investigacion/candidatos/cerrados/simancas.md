@@ -322,3 +322,67 @@ Candidatos cerrados de [simancas.md](../simancas.md), en el orden original. Se c
 - **Búsquedas (27-12-2026):** X, tabla del final; sus textos de 03-2020 a 06-2021 (nada sobre la suspensión de las vascas y
   gallegas); Diario de Sesiones, plenos 78 y 86 de la XIV: nada.
 - **Enlace de vuelta:** en `simancas-presupuestos-prorrogados-ayuso-y-sanchez`.
+
+### sim-06 · Veto presupuestario (artículo 134.6): lo recurrió ante el Constitucional y después lo firmó
+- **Estado:** publicado (27-12-2026) · `simancas-veto-presupuestario-presupuestos-futuros`
+- **Origen:** su blog y X (26-12-2026); Senado y BOE (27-12-2026)
+- **Persona / tipo propuesto:** Rafael Simancas / doble-rasero (por hechos: el «después» es un escrito que firma él)
+- **Qué es el 134.6:** «Toda proposición o enmienda que suponga aumento de los créditos o disminución de los ingresos
+  presupuestarios requerirá la conformidad del Gobierno para su tramitación». Lo que se discute no es el veto, sino si sirve
+  contra leyes que solo afectan a presupuestos **futuros**.
+- **Antes:** 23-07-2017 · infoLibre (copia del mismo día, 20170723065645, con el mismo texto que hoy; en su blog, 25-07-2017), «El Gobierno quiebra el principio de separación de poderes»:
+  «El Gobierno está vetando iniciativas considerando sus implicaciones de gastos o de ingresos en presupuestos de ejercicios
+  posteriores, que aún no se han presentado, ni debatido, ni aprobado»; PP y Ciudadanos, con mayoría en la Mesa, «han
+  renunciado a rechazar los vetos abusivos». Copia
+  https://web.archive.org/web/20261226174645/https://rafaelsimancas.wordpress.com/2017/07/25/el-gobierno-quiebra-el-principio-de-separacion-de-poderes/
+- **Antes (2), hito:** 08-02-2018 · **recurso de amparo de 81 diputados socialistas, Simancas entre ellos** (nombre en la pág. 2),
+  contra un veto de Rajoy de 10-2017. STC 139/2018, de 17-12-2018, estimado (BOE-A-2019-956, SHA-256
+  3087db2a1e0f1c7f3bf8e5207159ca0d56fa18a7a352f2950951bd9bc772c21a, copia 20230630174911, idéntica). Lo que alegaban, según lo resume el Tribunal
+  (pág. 5 del PDF, 7018 del BOE): aplicar el 134.6 «a un ámbito temporal más amplio del que deriva de los presupuestos generales
+  aprobados, supone una limitación de la facultad de iniciativa legislativa que no cuenta con base constitucional, ni legal».
+  Es un resumen de la sentencia, no palabras suyas: por eso no va de «antes» principal.
+  - Tuits: 788071768019853312 (17-10-2016), 986195878435282944 (17-04-2018, «El TC rechaza el abuso del Gobierno y su socio
+    Ciudadanos en los vetos a leyes de la oposición…»), 989051962040647680 (25-04-2018), 997120078201094144 (17-05-2018),
+    1171380527171035141 (10-09-2019, «Hasta el Tribunal Constitucional les condenó»).
+- **Después:** 16-11-2023 · **escrito al presidente del Senado (registro 3893), con el sello «Fdo. electrónicamente por: Rafael
+  Simancas Simancas, secretario de Estado de Relaciones con las Cortes y Asuntos Constitucionales»** (pág. 12). Veta la proposición
+  del PP que derogaba el impuesto de sucesiones desde el 01-01-2024 (622/000014).
+  https://www.senado.es/web/expedientdocblobservlet?legis=15&id=187418 (12 págs., SHA-256
+  e6b964190443047b2a36d85a5242e752401319ab1eaeb1b686b04085a949176a). Pág. 4: reconoce que la ley difiere «la entrada en vigor de las
+  modificaciones al inicio del próximo ejercicio presupuestario, excluyendo cualquier efecto sobre el ejercicio actual» y sostiene
+  «que el principio de anualidad quede diluido, de modo que el ejercicio de la facultad de veto del Gobierno no puede venir solo
+  referido a la Ley de Presupuestos Generales del Estado en vigor». El acuerdo del Consejo de Ministros de 19-12-2023 (registro 5446,
+  anexo 2, pág. 2) confirma que el oficio lo suscribió el secretario de Estado.
+- **Después (2), hito:** 16-12-2023 · su columna «La derecha quiebra la separación de poderes en el Senado» defiende lo mismo en
+  nombre propio: «El argumento de la anualidad presupuestaria convencional resulta anacrónico en el tiempo de la "presupuestación en
+  dos fases"». Copia
+  https://web.archive.org/web/20261226174713/https://fundacionsistema.com/la-derecha-quiebra-la-separacion-de-poderes-en-el-senad/
+  - Tuits: 26-06-2021, 1408711903745122309 (a Javier Maroto, por las peluquerías: «¿Consecuencias? ¿Qué consecuencias? Leed
+    el art.134.6 de la Constitución…»); 1736343540458790990 (17-12-2023); 1737097125471625679 (19-12-2023);
+    2040831704877662406 (05-04-2026).
+- **El Tribunal Constitucional, sobre ese mismo escrito:** STC 135/2025, de 11-06-2025, sin votos particulares (BOE-A-2025-14588,
+  SHA-256 6a42d1bf47538ee3a9309037dfa215f8a944988702a328dd02cd603a1d050874): el 16-11-2023 lo remitió «el secretario de Estado de
+  Relaciones con las Cortes y Asuntos Constitucionales» (pág. 94220) y «ha de concluirse que el Gobierno se ha excedido en el uso
+  de la prerrogativa del artículo 134.6 CE» (pág. 94234).
+  - STC 167/2023, de 22-11-2023 (BOE-A-2023-25988, SHA-256 143c6cc3a9e533e79689d2af25371b6d091498180297d12c19ea3721f7855a01, pág.
+    169515), mismo criterio, pero **el veto es de junio de 2021, antes de que Simancas fuera secretario de Estado**: no atribuírselo.
+    Sí es suyo el tuit del 26-06-2021 que lo defiende. Se publicó en el BOE el 21-12-2023, después de la columna.
+- **No fue aislado:** 22 vetos a proposiciones de ley del Senado en la XV legislatura (expedientes 622/000001 a 622/000111, uno a uno en
+  senado.es, 27-12-2026), del 10-10-2023 al 23-09-2025, todos con su sello. En **11** se repite el párrafo de «dos fases» y de no
+  referirse solo al presupuesto en vigor: 622/6 (dos escritos), 14, 15, 18, 39, 41, 60, 63, 67 y 71; siete, posteriores a la STC 167/2023.
+  Los dos que siguen a la STC 135/2025 (622/77 y 78) ya no lo usan. No cuenta las enmiendas ni el Congreso.
+- **Otras cifras:** 68 vetos en la XII legislatura, 67 con Rajoy; Sánchez levantó 36; 20 en el Senado en la XIV, todos aceptados
+  (Cuadernos Manuel Giménez Abad núm. 28, 12-2024, págs. 108-109, Dialnet 10038598, SHA-256
+  d0f256e613cf45a671f6f84fdebc07c7daab049468ceaa867f6651abdc432410).
+- **Justificación del político:** las reglas fiscales europeas y las leyes de estabilidad han dejado atrás la anualidad. Las normas que
+  el escrito cita con fecha son de 2011 y 2012, anteriores a su columna de 2017, y el Gobierno de Rajoy ya alegaba lo mismo
+  («un escenario presupuestario plurianual con vigencia para tres ejercicios», STC 94/2018, BOE-A-2018-13992, pág. 3 del PDF).
+- **Lo que hay que decir en el matiz:** en 2017 no rechazaba el veto en sí («están puestos en razón»), solo su extensión y su número;
+  el escrito traslada «el criterio del Gobierno»; el amparo de 2018 se ganó porque el gasto era hipotético, no por la anualidad; el
+  Gobierno alegaba también que los presupuestos de 2023 se prorrogarían; la Mesa del Senado sí aceptó el veto a una ley igual que
+  entraba en vigor de inmediato (622/000007).
+- **Pendiente:** copias en Web Archive (en `pendientes-web-archive.md`). Los 22 sellos, vistos uno a uno.
+- **Material:** `investigacion/material/simancas/senado/` (los 22 escritos y el requerimiento) y `boe/`.
+- **Notas / veredicto:** contradicción limpia. En 2017 y 2018 rechaza vetar por presupuestos futuros, y en 2023 firma un veto por
+  presupuestos futuros que el Constitucional declara excesivo. Precedente: doble rasero por hechos (sup-19). Actualidad: desde el
+  23-12-2026 es vicepresidente tercero del Congreso, en la Mesa que decide si acepta estos vetos.

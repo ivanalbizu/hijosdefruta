@@ -28,39 +28,6 @@ Como caso del PSOE: sim-08.
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/simancas.md](cerrados/simancas.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
-### sim-06 · Veto presupuestario (artículo 134.6) y «separación de poderes»
-- **Estado:** prometedor (muy sólido, más técnico)
-- **Origen:** su blog y X (26-12-2026)
-- **Persona / tipo propuesto:** Rafael Simancas / doble-rasero
-- **Antes:** 25-07-2017 · blog (en infoLibre, 23-07-2017), «El Gobierno quiebra el principio de separación de poderes»:
-  «tales principios se quiebran cuando el Gobierno hace uso espurio de los mecanismos de veto y de bloqueo»; «El Gobierno
-  está vetando iniciativas considerando sus implicaciones de gastos o de ingresos en presupuestos de ejercicios
-  posteriores, que aún no se han presentado, ni debatido, ni aprobado»; PP y Ciudadanos, con mayoría en la Mesa, «han
-  renunciado a rechazar los vetos abusivos». Copia
-  https://web.archive.org/web/20261226174645/https://rafaelsimancas.wordpress.com/2017/07/25/el-gobierno-quiebra-el-principio-de-separacion-de-poderes/
-  - Tuits: 788071768019853312 (17-10-2016), 986195878435282944 (17-04-2018, «El TC rechaza el abuso del Gobierno y su socio
-    Ciudadanos en los vetos a leyes de la oposición…»), 989051962040647680 (25-04-2018), 997120078201094144 (17-05-2018),
-    1171380527171035141 (10-09-2019, «Hasta el Tribunal Constitucional les condenó»).
-- **Después:** 16-12-2023 · columna «La derecha quiebra la separación de poderes en el Senado»: «La mayoría del PP en el
-  Senado socava la separación de poderes cuando no respeta la prerrogativa constitucional del Gobierno a la hora de prestar
-  conformidad o disconformidad […] El argumento de la anualidad presupuestaria convencional resulta anacrónico». Copia
-  https://web.archive.org/web/20261226174713/https://fundacionsistema.com/la-derecha-quiebra-la-separacion-de-poderes-en-el-senad/
-  - Tuits: 26-06-2021, 1408711903745122309 (a Javier Maroto, por las peluquerías: «¿Consecuencias? ¿Qué consecuencias? Leed
-    el art.134.6 de la Constitución…»); 1736343540458790990 (17-12-2023); 1737097125471625679 (19-12-2023);
-    2040831704877662406 (05-04-2026).
-- **El Tribunal Constitucional:** STC 167/2023, de 22-11-2023 (BOE-A-2023-25988, SHA-256
-  143c6cc3a9e533e79689d2af25371b6d091498180297d12c19ea3721f7855a01), amparo de Maroto y Pradas: el veto «no respetaba, en este
-  caso, la regla de la anualidad del presupuesto» (pág. 169515). STC 135/2025, de 11-06-2025 (BOE-A-2025-14588, SHA-256
-  6a42d1bf47538ee3a9309037dfa215f8a944988702a328dd02cd603a1d050874): «ha de concluirse que el Gobierno se ha excedido en el uso
-  de la prerrogativa del artículo 134.6 CE» (pág. 94234).
-- **Cifras:** 68 vetos en la XII legislatura, 67 con Rajoy; Sánchez levantó 36; 20 en el Senado en la XIV, todos aceptados
-  (Cuadernos Manuel Giménez Abad núm. 28, 12-2024, págs. 108-109, Dialnet 10038598, SHA-256
-  d0f256e613cf45a671f6f84fdebc07c7daab049468ceaa867f6651abdc432410).
-- **Justificación del político:** el veto es una prerrogativa del Gobierno y el precepto está «puesto en razón» (ya lo decía
-  en 2017); la presupuestación en dos fases dejaría atrás la anualidad.
-- **Notas / veredicto:** el mismo argumento (la anualidad), al revés, y el Constitucional dando la razón al de 2017.
-  Necesita explicar qué es el 134.6. Falta el recuento de vetos en el Congreso en la XIV y la XV.
-
 ### sim-07 · Decretos «ómnibus»: «una falta de respeto» (2013) y «trocear el RDLey es recortar ayudas» (2025)
 - **Estado:** prometedor (se solapa con sim-03: decidir cuál)
 - **Origen:** Diario de Sesiones y X (26-12-2026)
