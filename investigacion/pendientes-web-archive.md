@@ -134,7 +134,7 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
   - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (enlace del cuerpo: debate y votación del 25-09-2026); publicado el 23-12-2026
   - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: 550c74128c9add2877f5da3c7d53e4109013886edfad9abb6973cd9b6aa6941a (copia local en investigacion/material/chivite-servicios-sociales/Plen11113.pdf).
 - [ ] https://parlamentodenavarra.es/sites/default/files/noticias-archivos-adjuntos/Preacuerdo%20de%20Pacto%20de%20Legislatura%202019-23.pdf
-  - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (enlace del cuerpo: preacuerdo de 2019); publicado el 23-12-2026
+  - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (enlace del cuerpo: preacuerdo de 2019); publicado el 23-12-2026; chivite-cooperacion-al-menos-el-0-4-por-ciento-en-2020 (hito del 05-07-2019: fuente y recorte)
   - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: 80a2d5162d06b86d204a2311391203aff60b7ef041231f917ee969bfa80dfe2b (copia local en investigacion/material/chivite-servicios-sociales/Preacuerdo-2019-parlamento.pdf).
 - [ ] https://gobiernoabierto.navarra.es/sites/default/files/assets/files/planes-programas/Plan_Anual_Normativo_2027.pdf
   - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (después, fuente y recorte); publicado el 23-12-2026; chivite-reforma-de-la-renta-garantizada-en-el-actual-periodo-de-sesiones (hito del 23-12-2026, fuente y recorte), publicado el 28-12-2026
@@ -272,3 +272,12 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://compromis.net/36438/compromis-aconsegueix-que-lestat-aporte-el-50-del-financament-per-a-dependencia-en-2027/
   - casos: psoe-pagar-el-50-por-ciento-de-la-dependencia (enlace del cuerpo); publicado el 28-12-2026
   - sin copia; el guardado con curl da 520 (28-12-2026). Probar desde el navegador.
+- [ ] https://www.navarra.es/documents/48192/4949442/Memoria++de+gestion+2024.pdf/033cdbd5-be6b-6ec9-f9d5-4714ac15a17b
+  - casos: chivite-cooperacion-al-menos-el-0-4-por-ciento-en-2020 (hito de 04-2025: fuente y recorte)
+  - sin copia; el guardado con curl da 520 (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: ed0279f993b3526453c26c5311ee9cf50ea88d98ab69c58f4c023c1b2bad23d4.
+- [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/DERE11050.pdf
+  - casos: chivite-cooperacion-al-menos-el-0-4-por-ciento-en-2020 (hito del 16-06-2026: fuente y recorte)
+  - sin copia; el guardado con curl da 520 (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: 5e591dbd6d578d4b9237c17a381be353e4dc125a9a9083abbf96cd4dafcc5e61.
+- [ ] https://www.navarra.es/documents/48192/4949442/Memoria+cooperacion+navarra_2025.pdf/dcf58ec8-43a1-0a14-0119-407f6b67acec
+  - casos: chivite-cooperacion-al-menos-el-0-4-por-ciento-en-2020 (nota de la tabla)
+  - sin copia; el guardado no se ha probado; los otros de navarra.es dan 520 con curl (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: 229e0d4b5d869d2b114f1a1ed7ef21e9416a640673922b455939fd8f613c70cf.

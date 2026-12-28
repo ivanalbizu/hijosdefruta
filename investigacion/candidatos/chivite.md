@@ -22,26 +22,6 @@ Discurso del 01-08-2019 (DS del Parlamento de Navarra, X, núm. 2,
 «ley foral», «primer año», «esta legislatura», «aprobaremos» y cifras. «Estudiaremos» (agencia de cooperación, ley de
 discapacidad…) no se cuenta como promesa.
 
-### chv-06 · La ayuda al desarrollo: «al menos el 0,4 por ciento para el año próximo» (2019)
-- **Estado:** por investigar
-- **Origen:** discurso de investidura de 2019
-- **Persona / tipo propuesto:** María Chivite / promesa incumplida
-- **Antes:** 01-08-2019 · DS X, núm. 2, **pág. 8**: «En materia de cooperación nuestro compromiso es aumentar el
-  presupuesto de la ayuda oficial al desarrollo, estableciendo al menos el 0,4 por ciento para el año próximo, con el
-  objetivo en el horizonte de llegar al 0,7 en cuanto sea posible; en todo caso, antes del 2030.» El portavoz de
-  Podemos, en el mismo debate: el acuerdo fija «compromisos concretos de financiación año a año» que los sitúan «en un
-  horizonte cercano al cumplimiento del 0,7 a finales de legislatura».
-- **Después:** pendiente. El III Plan Director de la Cooperación Navarra 2021-2024 (PDF del Gobierno de Navarra en la
-  web del Parlamento, SHA-256 6e4eb316…, pág. 49) recoge la senda del Acuerdo Programático en porcentaje de AOD sobre
-  el presupuesto: 0,45 % en 2021, 0,50 % en 2022, 0,60 % en 2023 y 0,70 % en 2024, y que en 2021 y 2022, «dado el
-  impacto directo de la pandemia», la cuantía absoluta será de un mínimo de 13 636 682 y 16 000 000 euros. Prensa
-  (Noticias de Navarra): presupuesto de 2020 «cercano al 0,4 %» según el Gobierno; ejecutado, alrededor del 0,3 %
-  según las ONGD (prensa; fuente secundaria).
-- **Notas / veredicto:** puede ser caso si el presupuesto de 2020 quedó por debajo del 0,4 % o si la senda del Acuerdo
-  Programático (0,70 % en 2024) no se cumplió. Faltan los datos oficiales: la partida de cooperación y el total de los
-  Presupuestos Generales de Navarra de 2020 a 2024 (leyes forales de presupuestos y liquidaciones), medidos igual que
-  el Acuerdo. El 0,7 «antes del 2030» aún no se puede medir.
-
 ### Hito para el caso publicado de la ley foral de salud (chv-03): añadido el 14-12-2026
 01-08-2019 · DS X, núm. 2, **pág. 7**: «Navarra necesita una nueva ley foral de salud que modernice el Servicio Navarro
 de Salud y el Instituto de Salud Pública y Laboral […]. Una ley que deberá incluir la educación sanitaria y la salud

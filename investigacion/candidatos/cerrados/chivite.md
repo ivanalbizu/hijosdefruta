@@ -312,3 +312,70 @@ Candidatos cerrados de [chivite.md](../chivite.md), en el orden original. Se con
   de 2027), que dará el motivo oficial y puede ser un hito.
 - **Veredicto:** caso propio, enlazado con `chivite-actualizar-la-ley-foral-de-servicios-sociales` y con `barkos-renta-basica-en-los-seis-primeros-meses` (la misma ley).
   Más limpio que chv-09: plazo concreto, vencido, y ella misma reconoce que «fue un compromiso del Gobierno».
+
+## Investidura de 2019: compromisos de una legislatura cerrada (14-12-2026)
+
+### chv-06 · La ayuda al desarrollo: «al menos el 0,4 por ciento para el año próximo» (2019)
+- **Estado:** publicado (28-12-2026): `chivite-cooperacion-al-menos-el-0-4-por-ciento-en-2020`
+- **Origen:** discurso de investidura de 2019
+- **Persona / tipo propuesto:** María Chivite / promesa incumplida
+- **Antes:** 01-08-2019 · DS X, núm. 2, **pág. 8**: «En materia de cooperación nuestro compromiso es aumentar el
+  presupuesto de la ayuda oficial al desarrollo, estableciendo al menos el 0,4 por ciento para el año próximo, con el
+  objetivo en el horizonte de llegar al 0,7 en cuanto sea posible; en todo caso, antes del 2030.» (copia:
+  web.archive.org/web/20220320191456/…/Plen10002.pdf). Preacuerdo de programa del 05-07-2019 (web del Parlamento,
+  SHA-256 80a2d516…, **pág. 27, punto 84**): «estableciendo al menos el 0.4% para 2020, el 0,45% para 2021, el 0,5 para
+  2022 y el 0,6% para el 2023». Es el texto «pendiente de rúbrica»; el acuerdo definitivo no se ha encontrado, pero el
+  III Plan Director (pág. 49) le atribuye los mismos porcentajes de 2021 a 2023.
+- **Después:** Ley Foral 5/2020, de Presupuestos para 2020, del 04-03-2020 (BOE-A-2020-3785, promulgada por Chivite;
+  **anterior al estado de alarma**): cooperación, 13 575 302 € (servicio 900004); ejecutado, 13 234 922 €. Cálculo propio con
+  los CSV de partidas de datosabiertos.navarra.es (presupuesto y «gasto consolidado definitivo») y el método oficial del
+  III Plan Director (**pág. 16**: total de gastos menos la aportación al Estado y las transferencias a entidades locales;
+  los gastos financieros no se descuentan):
+
+  | Año | Compromiso | Presupuesto | Ejecutado |
+  | --- | --- | --- | --- |
+  | 2019 | – | 9,41 M€ · 0,28 % | 9,38 M€ · 0,27 % |
+  | 2020 | 0,40 % | 13,58 M€ · 0,38 % (0,376) | 13,23 M€ · 0,36 % (0,364) |
+  | 2021 | 0,45 % | 13,67 M€ · 0,35 % | 13,62 M€ · 0,33 % |
+  | 2022 | 0,50 % | 16,01 M€ · 0,38 % | 15,46 M€ · 0,36 % |
+  | 2023 | 0,60 % | 18,02 M€ · 0,39 % | 17,85 M€ · 0,41 % |
+  | 2024 | 0,70 % (Plan) | 19,95 M€ · 0,40 % | 19,65 M€ · 0,43 % |
+  | 2025 | – | 20,17 M€ · 0,40 % | 19,92 M€ · 0,41 % |
+
+  Para llegar al 0,4 % en 2020 hacían falta unos 14,4 M€; para el 0,6 % en 2023, unos 27,6. Descontando también los gastos
+  financieros, 2020 queda en 0,383 % y 0,370 %; sobre el presupuesto total, en 0,30 % y 0,29 %: con ningún método llega.
+- **Lo admite su propio partido:** Medina Santos (PSN), 13-02-2020, Comisión de Economía y Hacienda (DS X, núm. 5.4,
+  **pág. 20**, `ECON10005.4.pdf`, SHA-256 500bcaea…, copia de Web Archive 20220705191130): «Es verdad que no hemos llegado al
+  0,4 pero también es verdad que la apuesta es y lo dijeron las propias entidades de la Coordinadora, la apuesta es
+  significativa.»
+- **Lo que decía el Gobierno:** nota del 18-12-2019 sobre el anteproyecto (navarra.es, copia de 2023): «dando cumplimiento al
+  compromiso de destinar el 0,4% del presupuesto en 2020 a esta materia»; nota del 03-01-2020: «llegando hasta el 0,4% del
+  presupuesto neto de gastos» (sin copia en Web Archive).
+- **Justificación:** consejera Maeztu, 17-02-2021 (Comisión de Derechos Sociales, DS X, núm. 23, **pág. 7**): «el cumplimiento de
+  este objetivo solo será posible si la situación económica, tras el periodo de recuperación de la crisis derivada de la
+  pandemia lo hace posible»; a cambio, el Plan fija cuantías mínimas (13,64 M€, 16, 18 y 20), presupuestadas de 2021 a 2023
+  y casi en 2024 (19,95), ejecutadas algo por debajo. Vale para 2021-2023, no para el presupuesto de 2020. A favor: la
+  cooperación casi se duplicó entre 2019 y 2023.
+- **Comprobación del cálculo:** 2019 reproduce la tabla del Plan (aportación 545/548, entidades locales 306/303 y 74/77). Maeztu,
+  16-06-2026 (Comisión de Derechos Sociales, DS XI, núm. 50, págs. 23 y 26): «hemos rebajado, señora García Malo, el 0,43 al
+  0,41 %» (coincide con lo ejecutado en 2024 y 2025) y «es verdad que no hemos llegado a ese objetivo del 0,7 %, pero hemos
+  pasado del 0,26 % en 2019 al 0,41 %» (para 2019 el Plan da 0,28). Álvarez Alonso (UPN), 17-02-2021, pág. 8: «en 2020
+  destinaron ustedes el 0,37 por ciento». Navarra Suma ya lo denunció en el pleno (DS X, núm. 24).
+- **Dato oficial (28-12-2026):** las memorias de gestión de cooperación del Gobierno de Navarra (navarra.es, «Marco normativo y
+  documentos de interés» de Cooperación Internacional) dan el porcentaje ejecutado: **0,26 % en 2019, 0,36 % en 2020, 0,33 % en
+  2021, 0,36 % en 2022, 0,41 % en 2023** (0,37 % en la memoria de ese año, corregido en la de 2024), 0,43 % en 2024 y 0,41 % en
+  2025. Memoria 2011-2020, pág. 8 (SHA-256 53fbb838…, copia 20240227131013 completa); memoria de 2024, pág. 7 (ed0279f9…, sin
+  copia). Coinciden con el cálculo propio de la tabla, que en el caso solo se usa para el 0,38 % presupuestado en 2020.
+- **Búsquedas:** textos de los plenos de la X y la XI y de la Comisión de Derechos Sociales; ninguna otra frase de Chivite sobre el
+  porcentaje. No encontrado: el acuerdo de cálculo del Consejo Navarro de Cooperación del 31-01-2020 (nota 16 del Plan) ni el
+  acuerdo programático definitivo de 2019. Prensa: 406, no leída. En
+  `investigacion/material/chivite-cooperacion/` quedan solo los PDF sin copia en Web Archive.
+- **Al publicar:** enlace de vuelta en `zapatero-ayuda-al-desarrollo-0-7-en-2012`; fuentes sin copia, en
+  `pendientes-web-archive.md`.
+- **Notas / veredicto:** el fallo de 2020 es pequeño (0,02-0,04 puntos), pero la frase fijaba un mínimo («al menos»), el PSN lo
+  admitió y la pandemia no lo explica; lo que le da peso es 2023, con 0,41 % frente a 0,60 %. El 0,6 % es del acuerdo, no
+  de la frase de investidura: va en la cronología. Precedente: zap-11. El
+  0,7 % «antes del 2030» aún no se puede medir. El acuerdo de 2023 (pág. 17) vuelve a recoger «0,7 % financiación en materia de
+  cooperación» y el balance de 2025 (pág. 60) lo da «En proceso (>25%-50%)».
+- **Pista aparte, sin investigar:** la nota del Gobierno del 29-01-2026 da para 2026 «el 0,45% del presupuesto […] con 20,5
+  millones»; con el presupuesto de 2026 (20,77 M€) y el mismo método sale 0,40 %. Faltaría saber sobre qué total lo calculan.
