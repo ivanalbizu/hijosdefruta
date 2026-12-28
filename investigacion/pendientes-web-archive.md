@@ -335,3 +335,9 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://www.apba.es/uploads/files/docs/Memorias-anuales/Memoria-Anual-2025.pdf
   - casos: jose-ignacio-garcia-puerto-de-algeciras-sin-conexion-ferroviaria (nota de la tabla); publicado el 28-12-2026
   - sin copia; el guardado con curl falla (28-12-2026). SHA-256 del PDF descargado el 28-12-2026: c9cda84c7fe559ba4e3f30bfdf75b87baf0f66655cab6f0a9b5b255b06da5fc7.
+- [ ] https://www.senado.es/legis15/publicaciones/pdf/senado/ds/DS_P_15_44.PDF
+  - casos: saiz-amianto-todos-los-afectados-podran-solicitar-la-compensacion (antes: fuente y recorte); publicado el 28-12-2026
+  - sin copia; el guardado con curl da 520 (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado: 89ae5c680edcd410715ed1b3e7c3a71665ef0b70f9da1d6a27282a8e8e687536.
+- [ ] https://www.senado.es/legis15/publicaciones/pdf/senado/ds/DS_P_15_78.PDF
+  - casos: saiz-amianto-todos-los-afectados-podran-solicitar-la-compensacion (matiz); publicado el 28-12-2026
+  - sin copia; el guardado con curl da 520 (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado: c97c7cb50c239505240b12224e967d585e946f491840aa9dc0beb090b344a6ba.

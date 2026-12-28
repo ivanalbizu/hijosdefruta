@@ -99,11 +99,3 @@ Europa»): cierto, ILGA-Europe, Rainbow Map 2026 (12-05-2026), España primera c
 - **Después:** presentado el 30-06-2026 como Plan de Integración y Ciudadanía 2026-2030 (La Moncloa, acto de Sánchez;
   nota de Inclusión).
 - **Notas / veredicto:** un año de retraso, pero se cumplió: débil.
-
-### sai-14 · El reglamento del fondo de víctimas del amianto, «en el primer semestre del año» (2025)
-- **Estado:** por investigar
-- **Antes:** 06-05-2025 · Senado, DS_P_15_78: «se ha remitido al Consejo de Estado para que […] en el primer semestre
-  del año pueda estar listo para atender a los primeros afectados».
-- **Después:** pendiente: fecha del real decreto en el BOE.
-- **Notas / veredicto:** «pueda estar listo» suaviza el compromiso; si salió en el segundo semestre, es un retraso
-  (débil). Solo merece la pena si nunca llegó a aprobarse.

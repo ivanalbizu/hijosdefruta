@@ -84,3 +84,84 @@ Candidatos cerrados de [saiz.md](../saiz.md), en el orden original. Se consultan
 - **Estado:** descartado (decisión del usuario, 11-12-2026: pedir la expulsión de extranjeros con delitos no choca con una regularización que exige no tener antecedentes penales)
 - **Origen:** Esdiario (21-04-2026), que recoge un vídeo antiguo difundido por Ayuso.
 - **Notas / veredicto:** pedir expulsiones de extranjeros con delitos no choca con una regularización que, según la prensa, exige no tener antecedentes penales. Premisa dudosa y enfoque de opinión; no se ha visto el vídeo.
+
+## Segunda pasada (búsqueda del usuario, 15-12-2026: «indagar muy fuerte», ruedas de prensa y redes)
+
+### sai-14 · El reglamento del fondo de víctimas del amianto, «en el primer semestre del año» (2025)
+- **Estado:** descartado (el plazo se cumplió; comprobado en el BOE el 28-12-2026)
+- **Persona / tipo propuesto:** Elma Saiz / promesa-incumplida
+- **Antes:** 06-05-2025 · Senado, DS_P_15_78, pág. 35: «un reglamento que va a estar, como dijo el presidente Sánchez,
+  listo en el primer semestre de este año»; pág. 36: «en el primer semestre del año pueda estar listo para atender a los
+  primeros afectados». Sánchez, 26-03-2025 (sesión de control, transcripción de La Moncloa, pág. 4): «yo espero que antes
+  de que termine este primer semestre del año podamos tener ya el reglamento aprobado».
+- **Después:** Real Decreto 483/2025, aprobado el 17-06-2025 y publicado el 18-06-2025 (BOE-A-2025-12312).
+- **Notas / veredicto:** ni siquiera llegó tarde respecto a lo que prometió. Entró en vigor el 18-09-2025 («a los tres
+  meses de su publicación», disposición final cuarta), pero lo prometido era tenerlo listo. El retraso es respecto a la
+  ley: la Ley 21/2022 (BOE-A-2022-17100) daba tres meses, hasta enero de 2023. El plazo incumplido era de Escrivá
+  («antes de finales del mes de junio» de 2023, según la senadora Ahedo, DS_P_15_44, pág. 73; sin comprobar en su DS):
+  llegó dos años tarde, débil por el mismo criterio. Lo que sí queda abierto es a quién alcanza el decreto: sai-15.
+
+### sai-15 · El amianto: «Todos los afectados y afectadas podrán solicitar la compensación», y un decreto que solo surte efecto para un grupo
+- **Estado:** publicado (28-12-2026) `saiz-amianto-todos-los-afectados-podran-solicitar-la-compensacion`
+- **Origen:** lectura del Real Decreto 483/2025 al comprobar sai-14 (28-12-2026)
+- **Persona / tipo propuesto:** Elma Saiz (PSOE) / promesa-incumplida. Alternativa: falsedad, con la frase del 17-06-2025
+  como «antes» (media verdad dicha como absoluto, precedente ras-08), pero «reparamos» admite leerse como «vamos a reparar».
+- **Antes:** 10-09-2024 · Senado, DS_P_15_44, pág. 74, respuesta a Nerea Ahedo (PNV): «desde la aprobación de la ley se
+  generó el derecho. Todos los afectados y afectadas podrán solicitar la compensación que se contempla. La publicación del
+  reglamento no retrasa el derecho que la ley otorga, señoría. Es un mensaje de tranquilidad.»
+  <https://www.senado.es/legis15/publicaciones/pdf/senado/ds/DS_P_15_44.PDF> (sin copia en Web Archive; el guardado da 520.
+  SHA-256 89ae5c680edcd410715ed1b3e7c3a71665ef0b70f9da1d6a27282a8e8e687536)
+- **Después:** 17-06-2025 · Real Decreto 483/2025, a propuesta, entre otras, de la propia ministra; disposición final cuarta
+  (BOE-A-2025-12312, págs. 10 y 11 del PDF): «Únicamente desplegará efectos a partir de esa fecha para aquellas personas
+  beneficiarias a las que se refiere el artículo 3.1.a). Para el resto de los supuestos regulados en el artículo 3, los
+  efectos se producirán en función de las previsiones que establezcan las sucesivas leyes de presupuestos generales del
+  Estado.» Web Archive `20250703144107`. El 3.1.a) son quienes tienen una pensión de incapacidad permanente firme por
+  contingencia profesional. Quedan pendientes: indemnización por sentencia que no se pudo ejecutar (b), trabajadores sin esa
+  pensión y víctimas ambientales y domésticas (c), y familiares de fallecidos (d).
+- **Cronología posible:**
+  - 31-01-2024 · Congreso, comisión, DSCD-15-CO-49, pág. 42: «tiene una finalidad, que es reparar íntegramente a las
+    víctimas o a los causahabientes de los daños y perjuicios que la exposición al amianto les haya podido causar, y no
+    solamente en su ámbito laboral, sino doméstico y ambiental». Web Archive `20240424054613`.
+  - 07-02-2024 · Congreso, pleno, DSCD-15-PL-22, pág. 30: «la demora que estamos teniendo en la aprobación del reglamento
+    que desarrolla esa ley no perjudica a las víctimas; es más, sabe que hay una dotación presupuestaria de 25 millones para
+    este fin». Web Archive `20240603023519`.
+  - 29-01-2025 · respuesta del Gobierno 184/18303: la prórroga presupuestaria «supone que se mantiene en el mismo importe la
+    aportación del Estado […] que asciende a 25 millones de euros». `congreso.es/entradap/l15p/e5/e_0054736_n_000.pdf`,
+    Web Archive `20250314145210`. Lo mismo el 16-05-2024 (184/6963).
+  - 17-06-2025 · nota del ministerio, pág. 2: «reparamos los daños y perjuicios causados sobre miles de víctimas, que llevan
+    mucho tiempo esperando esta respuesta, tras sufrir una exposición al amianto en el ámbito laboral, doméstico o ambiental.
+    Es una cuestión de justicia para estos ciudadanos y sus familiares». No menciona el límite.
+    <https://www.inclusion.gob.es/w/el-gobierno-activa-las-compensaciones-para-las-victimas-del-amianto-un-paso-historico-para-su-reparacion>
+    (Web Archive `20250625163853`, comprobada).
+  - 12-11-2025 · Sanidad: «Los demás colectivos de futuros beneficiarios se incorporarán progresivamente, conforme a lo que
+    dispongan las futuras Leyes de Presupuestos Generales del Estado.» `notasPrensa.do?id=6785` (Web Archive
+    `20251115120238`, comprobada).
+  - **17-12-2025 · respuesta del Gobierno 184/30583** (la mejor prueba): hasta el 24-11-2025, «un total de 89 solicitudes
+    […] de las cuales se han admitido a trámite 18»; el 3.1.a) es el «único colectivo para el que la norma despliega efectos
+    conforme a la disposición final cuarta». `congreso.es/entradap/l15p/e9/e_0093474_n_000.pdf`, Web Archive `20260131001802`,
+    SHA-256 07cc9c85e7de42de4b7b8d2c77bbf8e80fa9530249cf54d25d33e293f6dd3cb7.
+  - 09-09-2026 · Senado, DS_P_15_135, pág. 97, Nerea Ahedo (PNV): «solo hay 106 víctimas resarcidas y que se han utilizado
+    6,3 millones de euros, cuando estaban presupuestados 25 millones de euros en cada ejercicio».
+  - 23-09-2026 · respuesta del Gobierno 184/41643: para los demás supuestos «la producción de efectos queda condicionada a
+    las previsiones que establezcan las sucesivas leyes de presupuestos generales del Estado»; las denegadas en Cataluña «lo
+    son por no corresponder al colectivo de beneficiarios actualmente vigente».
+    `congreso.es/entradap/l15p/e12/e_0128284_n_000.pdf`, Web Archive `20261008222154`.
+- **Sigue igual a 28-12-2026:** no hay ley de Presupuestos posterior a la de 2023 y la XV legislatura ha terminado; ninguna de
+  las 135 disposiciones de Jefatura del Estado y Cortes Generales publicadas desde el 18-06-2025 (lista de sim-03, hasta el
+  26-12-2026) menciona el amianto, tampoco el Real Decreto-ley 31/2026; el BOE no recoge modificaciones del real decreto.
+- **Justificación del político:** de Saiz, ninguna encontrada. Del Gobierno, en la 184/30583: «su aplicación gradual derivada
+  de las limitaciones presupuestarias».
+- **Matiz obligado:** el decreto reconoce como beneficiarios a todos los grupos (aplaza los efectos, no los excluye) y permite
+  compensar a familiares de fallecidos desde cinco años antes de la ley; el 10-09-2024, en la misma respuesta, Saiz ligó la
+  «adecuada dotación presupuestaria» a «la aprobación de los próximos presupuestos generales del Estado»; el 06-05-2025 habló
+  de atender «a los primeros afectados». «Que se contempla» remite a la ley, que deja la compensación al reglamento (art. 3).
+- **Búsquedas:** rueda de prensa del 17-06-2025 (comparecen la vicepresidenta tercera y la portavoz, no Saiz; pág. 3, sin
+  mención del límite); ruedas del 10 y el 24-06-2025, nada; los 45 Diarios de Sesiones del Congreso con intervenciones de
+  Saiz en la XV: no se menciona el amianto después de 06-2025; plenos del Senado 1 a 138; las 23 iniciativas del Congreso con
+  «amianto» en el título; X: ningún tuit propio de Saiz sobre el amianto desde 2024 (solo un retuit del ministerio, 04-02-2026).
+  Borrador y memoria de 06-2023: retirados de la web del ministerio (404) y la copia de Web Archive no se abre. Dictamen del
+  Consejo de Estado: no localizado. Sin mirar: comisiones y preguntas escritas del Senado, entrevistas.
+- **Solo como pista (fuente sindical):** UGT, 16-06-2026: el secretario de Estado informó el 10-06-2026 de 181 solicitudes
+  inadmitidas de los grupos aplazados, 91 indemnizaciones y de que el real decreto no se va a modificar. CCOO (02-2026): cartas
+  a la ministra desde el 05-11-2025 sin respuesta.
+- **Notas / veredicto:** contradicción limpia y con documentos oficiales en los dos lados.
