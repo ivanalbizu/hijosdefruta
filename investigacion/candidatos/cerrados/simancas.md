@@ -532,3 +532,19 @@ Candidatos cerrados de [simancas.md](../simancas.md), en el orden original. Se c
   enlaza la columna, 1317389724726722560). No interviene en los plenos de RTVE de 2017 y 2018. Votaciones: 116 leídas, sin errores.
 - **Notas / veredicto:** no se queda en repetir lop-01: lo nuevo es el texto de 2020 y sus propios votos de 2017. Enlazar con
   `psoe-rtve-mayoria-absoluta-por-decreto` y `oscar-lopez-rtve-excusa-de-un-bloqueo-que-no-existe`.
+
+### sim-10 · Bildu: «No hemos pactado ni vamos a pactar con Bildu» (02-06-2019)
+- **Estado:** hito añadido (28-12-2026) en `psoe-no-pactara-con-bildu`, y otro más: el tuit de @PSOE del 02-06-2019, con su
+  captura (audio de laSexta confirmado por el usuario), y la columna de Simancas del 10-12-2020
+- **Origen:** X (26-12-2026)
+- **Persona / tipo propuesto:** PSOE / cambio-de-postura (hito)
+- **Antes:** 02-06-2019 · tuit de @PSOE 1135283795870068739 (*El Objetivo*, laSexta): «📺 @SimancasRafael: Es muy grave que
+  el PP pretenda marginar a Ángel Gabilondo. No hemos pactado ni vamos a pactar con Bildu. El PP SÍ quiere un pacto
+  vergonzante con la ultraderecha». Es un resumen del partido: en el vídeo de laSexta (lasexta.com, «Tenso rifirrafe entre
+  González Terol (PP) y Simancas (PSOE)», 2:04–2:21) dice «No hemos pactado con Bildu […] No hemos negociado con Bildu,
+  déjame terminar. No nos hemos sentado, ni vamos a negociar, ni vamos a pactar con Bildu». 06-03-2016,
+  706596369809674240 (@ObjetivoLaSexta) y 706596491603869696 (@PSOE): «No vamos a abrir la puerta a la secesión ni que la
+  gobernabilidad del país descanse en Bildu o ERC».
+- **Después:** el acuerdo del 20-05-2020 ya está en ese caso; 01-12-2020, 1333737565887860740 («nuestro apoyo a 8 enmiendas»).
+  Añadida: su columna del 10-12-2020 («También Bildu los ha respaldado, después de transaccionar medidas […]»,
+  fundacionsistema.com/el-psoe-de-los-mayores-de-ahora-y-de-siempre/), con su justificación.

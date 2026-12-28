@@ -29,16 +29,6 @@ Como caso de Pedro Sánchez: sim-08.
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/simancas.md](cerrados/simancas.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
-### sim-10 · Bildu: «No hemos pactado ni vamos a pactar con Bildu» (02-06-2019)
-- **Estado:** prometedor (hito de `psoe-no-pactara-con-bildu`)
-- **Origen:** X (26-12-2026)
-- **Persona / tipo propuesto:** PSOE / cambio-de-postura (hito)
-- **Antes:** 02-06-2019 · tuit de @PSOE 1135283795870068739 (*El Objetivo*, laSexta): «📺 @SimancasRafael: Es muy grave que
-  el PP pretenda marginar a Ángel Gabilondo. No hemos pactado ni vamos a pactar con Bildu…». 06-03-2016,
-  706596369809674240 (@ObjetivoLaSexta) y 706596491603869696 (@PSOE): «No vamos a abrir la puerta a la secesión ni que la
-  gobernabilidad del país descanse en Bildu o ERC».
-- **Después:** el acuerdo del 20-05-2020 ya está en ese caso; 01-12-2020, 1333737565887860740 («nuestro apoyo a 8 enmiendas»).
-
 ### sim-11 · «101 leyes, 90 decretos… Y TODAS se han discutido, votado y aprobado en el Congreso»
 - **Estado:** débil
 - **Origen:** X (26-12-2026)
@@ -114,7 +104,7 @@ La dirección es `https://web.archive.org/web/<copia>/https://twitter.com/<cuent
 | 1408711903745122309, 26-06-2021 | sim-06 | 20210626090116 (HTML) |
 | 1171380527171035141, 10-09-2019 | sim-06 | 20190926024023 (HTML) |
 | 1333737565887860740, 01-12-2020 | sim-10 | 20201201114018 (HTML) |
-| 1135283795870068739 (@PSOE), 02-06-2019 | sim-10 | 20220826223537 (HTML) |
+| 1135283795870068739 (@PSOE), 02-06-2019 | sim-10 | 20190603040709 (HTML, copia del perfil `twitter.com/PSOE`, con el texto íntegro; la del tuit, 20220826223537, está vacía) |
 
 Sin copia: 1763175775417618460 y 1775495329422454861 (sim-01), 1606255962855047173 y 2089255070999171082 (sim-03),
 1676589062805659648 (sim-04), 986195878435282944 (sim-06) y 1009390158335143937. El resto, sin mirar.
