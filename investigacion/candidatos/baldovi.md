@@ -82,14 +82,3 @@ congreso.es da 403 a curl: los Diarios de Sesiones, por la copia `id_` de Web Ar
   Con el «antes» de 2019 ya no depende de la prensa, pero la contradicción no es limpia: «exigir» lo cumplió en la investidura (le
   arrancó al PSOE un compromiso con plazo) y lo que cambió después fue seguir votando los presupuestos sin la reforma ni la
   cláusula. Lo que sale de aquí con más fuerza es la promesa que se incumplió: bal-02.
-
-### bal-03 · El Estado, el 50 % de la dependencia «al final de la legislatura» (pacto PSOE-Compromís, 2020)
-- **Estado:** por investigar (pista del 23-12-2026)
-- **Origen:** sale de bal-01
-- **Persona / tipo propuesto:** PSOE / promesa incumplida
-- **Antes:** 03-01-2020 · el mismo acuerdo, pág. 2: «El Gobierno adquiere el compromiso de cumplir de forma paulatina a lo largo de esta
-  legislatura con la financiación del 50% que debe aportar la Administración General del Estado». Baldoví, en el pleno del 04-01-2020
-  (PL-2, pág. 68): «al final de la legislatura, el Estado asuma el 50 % de la dependencia, como marca la ley».
-- **Después:** pendiente: el dato oficial de lo que aportó el Estado en 2023 (Imserso, Tribunal de Cuentas o AIReF).
-- **Notas / veredicto:** el documento está en la web de Compromís (ver bal-02, en `cerrados/`); copia local en
-  `material/baldovi-financiacion/acord.pdf`.

@@ -161,8 +161,8 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
   - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (hito de 08-2025, fuente, sin recorte); publicado el 23-12-2026
   - la copia del 20-09-2025 da 404 y el guardado con curl, 520 (23-12-2026). Los enlaces a sus PDF caducan en una semana: guardar la página y, el mismo día, los dos borradores. SHA-256: el de junio, a925cb8936c6effe601cdefba13255f375112d6f683aa12b1d5374fd640c2f52; el de agosto, c17932cad2e2e971782baee4d3b9950f29fee31313f9a1f5e84fc88d0f8f1b65 (copias locales en investigacion/material/chivite-servicios-sociales/pess/).
 - [ ] https://compromis.net/wp-content/uploads/2020/01/acord.pdf
-  - casos: sanchez-la-legislatura-de-la-financiacion-autonomica (hito del 03-01-2020, fuente y recorte); publicado el 23-12-2026
-  - sin copias (23-12-2026) y el guardado con curl da 520. Probar desde el navegador. SHA-256 del PDF descargado el 23-12-2026: 49fac52d543a7bb0f3597b3315d594f07d947847ac740fc5d558752c2b67a728 (copia local en investigacion/material/baldovi-financiacion/acord.pdf).
+  - casos: sanchez-la-legislatura-de-la-financiacion-autonomica (hito del 03-01-2020, fuente y recorte); publicado el 23-12-2026; psoe-pagar-el-50-por-ciento-de-la-dependencia (antes, fuente y recorte); publicado el 28-12-2026
+  - sin copia válida: el guardado con curl da 520 y la captura `20261228102749` es un 403 de compromis.net. Probar desde el navegador. SHA-256 del PDF descargado el 23-12-2026: 49fac52d543a7bb0f3597b3315d594f07d947847ac740fc5d558752c2b67a728 (copia local en investigacion/material/baldovi-financiacion/acord.pdf).
 - [ ] Volver a comprobar cuatro copias guardadas el 24-12-2026 entre las 11:34 y las 13:55 (UTC): esa misma noche daban 404 o no respondían (la primera se había comprobado completa al guardarla). Las de los días anteriores y las de esa tarde sí funcionan: parece un retraso del índice. Si en unos días siguen igual, guardarlas otra vez y cambiar la fecha en los casos. Mirar también las dos guardadas a las 21:25 y 21:26: `20261224212540` (sanchez-blindar-las-pensiones-en-nuestra-constitucion, hito del 06-12-2024) y `20261224212604` (BOE-A-2026-14002, en el caso de los servicios sociales). Comprobado el 25-12-2026: la del Consejo de Transparencia ya responde completa; la de `080319-trabajo.aspx` dio 200 y después 503 (Web Archive saturado); siguen en 404 el anexo II y la de las escuelas infantiles.
   - https://web.archive.org/web/20261224113457/https://www.lamoncloa.gob.es/Documents/2026/anexo-II-mapa-compromisos-cumpliendo-julio.pdf (sanchez-la-legislatura-del-nuevo-estatuto-de-los-trabajadores y sanchez-blindaje-constitucional-de-los-servicios-sociales)
   - https://web.archive.org/web/20261224130012/https://www.lamoncloa.gob.es/consejodeministros/paginas/enlacetranscripciones2019/080319-trabajo.aspx (sanchez-la-legislatura-del-nuevo-estatuto-de-los-trabajadores)
@@ -260,3 +260,15 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://parlamentodenavarra.es/sites/default/files/boletines/B2026102.pdf
   - casos: chivite-reforma-de-la-renta-garantizada-en-el-actual-periodo-de-sesiones (enlace del cuerpo); publicado el 28-12-2026
   - igual que el anterior. SHA-256 del PDF descargado el 28-12-2026: 7ccaf9e01fc903378f010862534c6820397bd2746f745484ac2c8c2b487ab375 (copia local en investigacion/material/chivite-renta/B2026102.pdf).
+- [ ] https://senat.compromis.net/files/2020/04/depend%C3%A8ncia-r.pdf
+  - casos: psoe-pagar-el-50-por-ciento-de-la-dependencia (hito del 15-04-2020, fuente y recorte); publicado el 28-12-2026
+  - sin copia; el guardado con curl da 520 (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: 7385babbeafafa12a1400682f9aae56320caa2536a13520c753e0156aadfbd6a (copia local en investigacion/material/bal-03/senado-respuesta-684-7198.pdf)
+- [ ] https://www.senado.es/legis15/publicaciones/pdf/senado/ds/DS_C_15_143.PDF
+  - casos: psoe-pagar-el-50-por-ciento-de-la-dependencia (enlace del cuerpo); publicado el 28-12-2026
+  - sin copia; el guardado con curl da 520 (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: aefb858e30c78de0617dbf575f9ca8e2d39367496fcea368fda0c6aba1829066 (copia local en investigacion/material/bal-03/DS_C_15_143.PDF)
+- [ ] https://imserso.es/documents/d/global/f_general_202606
+  - casos: psoe-pagar-el-50-por-ciento-de-la-dependencia (dato de 2025 de la tabla); publicado el 28-12-2026
+  - sin copia; el guardado con curl da 520 (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: f8b631998f2b997fff9ef5851a94d9fb143e60f777399202365079e661f6e84a (copia local en investigacion/material/bal-03/imserso-financiacion-saad-202606.pdf)
+- [ ] https://compromis.net/36438/compromis-aconsegueix-que-lestat-aporte-el-50-del-financament-per-a-dependencia-en-2027/
+  - casos: psoe-pagar-el-50-por-ciento-de-la-dependencia (enlace del cuerpo); publicado el 28-12-2026
+  - sin copia; el guardado con curl da 520 (28-12-2026). Probar desde el navegador.

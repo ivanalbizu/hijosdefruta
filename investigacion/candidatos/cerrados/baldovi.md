@@ -75,3 +75,77 @@ Candidatos cerrados de [baldovi.md](../baldovi.md), en el orden original. Se con
   (rp-14). La diferencia es que allí el Gobierno aprobó su proyecto y aquí no consta que llegara a presentar un modelo completo en
   esa legislatura. No escribir «no presentó nada»: hubo propuesta de población ajustada, y en 07-2022 el conseller valenciano
   hablaba de «un primer borrador de trabajo».
+
+### bal-03 · El Estado, el 50 % de la dependencia «al final de la legislatura» (pacto PSOE-Compromís, 2020)
+- **Estado:** publicado (28-12-2026) `psoe-pagar-el-50-por-ciento-de-la-dependencia`, con enlaces de vuelta en los casos de la financiación autonómica (Sánchez), la
+  lista de espera de la dependencia (Iglesias) y las prestaciones en treinta días (Sánchez)
+- **Origen:** sale de bal-01
+- **Persona / tipo propuesto:** PSOE / promesa incumplida (legislatura cerrada, como gem-12 y bal-02). Sánchez, en las etiquetas: no se le
+  atribuye el 50 %, porque no lo dijo en el pleno
+- **Antes:** 03-01-2020 · el mismo acuerdo, pág. 2: «El Gobierno adquiere el compromiso de cumplir de forma paulatina a lo largo de esta
+  legislatura con la financiación del 50% que debe aportar la Administración General del Estado a las comunidades autónomas para la
+  financiación de la Ley 39/2006». Baldoví, en el pleno del 04-01-2020 (PL-2, pág. 68): «un pacto para que progresivamente, al final de la
+  legislatura, el Estado asuma el 50 % de la dependencia, como marca la ley». Sánchez le contesta (pág. 75) sin repetir la cifra ni corregirla:
+  «también al Sistema Nacional de Dependencia, que tenemos que revitalizar».
+- **Después:** 31-12-2023 · Imserso, «Financiación del SAAD», pág. 2, columna «% sobre el gasto dependencia» (nivel mínimo + nivel acordado,
+  sobre el gasto que certifican las comunidades). Edición de 12-2025: <https://imserso.es/documents/d/global/f_general_202512>, copia
+  `20260313053127` idéntica al original, SHA-256 11982caa52fc793c244fc9b7d331001e716a50af64a49946a12cf811f077b7d5.
+
+  | Año | Estado (millones) | Gasto certificado | % |
+  | --- | --- | --- | --- |
+  | 2019 | 1382,2 | 8606,7 | 16,06 |
+  | 2020 | 1384,1 | 8907,5 | 15,54 |
+  | 2021 | 1992,4 | 9704,6 | 20,53 |
+  | 2022 | 2661,3 | 10 253,8 | 25,95 |
+  | **2023** | **3292,4** | **11 521,8** | **28,57** |
+  | 2024 | 3478,2 | 12 901,6 | 26,96 |
+  | 2025 (edición de 11-2026) | 3757,7 | 13 991,5 | 26,86 |
+
+  Comunidad Valenciana (edición de 06-2026, pág. 12): 11,28 en 2019 y 22,29 en 2023. La edición de 12-2024 daba 28,58 para 2023.
+- **Cronología posible:**
+  - 15-04-2020, respuesta del Gobierno a Mulet (Compromís), 684/7198: no menciona el 50 % y dice que «considera prioritario el análisis de las
+    vías que puedan suponer una mejora en la financiación» (<https://senat.compromis.net/files/2020/04/dependència-r.pdf>, SHA-256 7385babb…).
+    La pregunta (28-02-2020) cita el compromiso del 50 % y pide «en qué estado de tramitación está el cumplimento de este acuerdo»
+    (<https://senat.compromis.net/files/2020/04/dependència.pdf>, SHA-256 4bcd348f…).
+  - 22-09-2021, Mulet en el Senado, DS_P_14_63, pág. 71: «no han cumplido absolutamente ninguno de los puntos: […] ni se ha cumplido con el objetivo de
+    aportar el 50 % de la parte del Estado para financiar la dependencia» (SHA-256 249fcc93…, copia `20210930224808`).
+  - 31-01-2023, Feijóo reprocha en el Senado que no se transfiera el 50 % (DS_P_14_118, pág. 13); Sánchez, en la réplica (pág. 17): «hemos aumentado
+    los recursos en dependencia un 151 %» (SHA-256 42c68fc7…, copia `20230202190527`).
+  - 2020-2022, «Cumpliendo»: las hojas de 12-2020, 06-2021, 12-2021, 07-2022 y 12-2022 siguen el «Acuerdo con Compromís», pero no recogen el 50 %.
+    Del mismo punto 2 sí recogen los fondos sanitarios («1.2»). Lo más parecido es del acuerdo de coalición (2.3.2), «Cumplido» con solo
+    «incrementar la financiación».
+  - 24-10-2023, acuerdo PSOE-Sumar, pág. 22: «Continuaremos la senda de crecimiento de la financiación de la dependencia hasta que la financiación
+    de la AGE alcance el 50% del total». Vuelve a prometerlo, luego no se había alcanzado. SHA-256 9728b674…, copia `20261123062734`.
+  - 06-02-2024, María Jesús Montero en el Senado, DS_P_15_14, pág. 13: «el compromiso firmado del acuerdo de Gobierno establece que, durante la
+    legislatura, el Estado, el Gobierno de España contribuirá con el 50 % a la financiación de la dependencia»; pág. 14: «En el año 2023 hemos
+    alcanzado ya el 31 % de esa financiación» (SHA-256 70ea3bc3…).
+  - 19-06-2024, Comisión de Derechos Sociales del Senado, DS_C_15_143: la senadora socialista Nuria Medina Santos (pág. 8), «la financiación de
+    la Administración General del Estado es del 39,6 %»; pág. 10, «el escenario actual, desde luego, no es el escenario al que aspiramos los
+    socialistas». La moción del PP para pagar el 50 % en los siguientes presupuestos se aprueba por 17 a 10 (pág. 23); el PSOE pedía «afianzar esta
+    senda de crecimiento hasta llegar al 50 %». El DS no da el voto por grupos.
+    El 39,6 % lo repite Arocha Correa (pág. 21), que lo atribuye al «Observatorio Nacional de Políticas Sociales»: sin localizar.
+  - 23-06-2026, Real Decreto-ley 17/2026 (BOE-A-2026-13643) y nota del Ministerio: el Estado llegará al 50 % «en 2027»
+    (<https://www.dsca.gob.es/es/comunicacion/notas-prensa/gobierno-invierte-6200-millones-euros-refundar-sistema-dependencia>). 26-06-2026, Compromís
+    lo celebra: «s’ha complit un punt més de l’acord de govern entre el Partit Socialista i Compromís» (<https://compromis.net/36438/>…).
+  - 01-10-2026, Ley 4/2026 (BOE-A-2026-20528), nuevo art. 32.2 de la Ley 39/2006: el Estado «garantizará, en todo caso, una financiación equivalente al
+    cincuenta por ciento del gasto total certificado […] en el ejercicio precedente, en el que no se incluirá la aportación de las personas
+    beneficiarias».
+- **En contra / matiz:**
+  - La aportación pasó de 1382 millones en 2019 a 3292 en 2023 (sin adjetivos: decisión del usuario, 28-12-2026). Y el 50 % acabó en la ley, con efecto previsto en 2027.
+  - El gasto certificado incluye lo que pagan los usuarios (RDL 17/2026, pág. 2, dato de 2016). Sin el copago el porcentaje sube, y de ahí pueden salir el 31 %
+    y el 39,6 %. **No cambia la conclusión:** para llegar al 50 % en 2023 el copago tendría que ser el 42,9 % del gasto (cálculo propio).
+  - Tampoco cuenta las cotizaciones de los cuidadores no profesionales ni lo que llega por la financiación autonómica: falta el dato de las primeras. Ni los más de
+    2730 millones del Plan de Recuperación transferidos entre 2021 y 2024 (RDL 17/2026, pág. 3).
+  - En 2020 la ley no decía «50 %», sino que cada comunidad aporte al menos lo mismo que el Estado (art. 32.3). La cita de Baldoví va tal cual.
+  - La legislatura acabó antes de tiempo (disolución, 30-05-2023); 2023 completo favorece al PSOE frente a 2022.
+  - En el texto del acuerdo no constan firmas y el PDF no tiene copia en Web Archive (en `pendientes-web-archive.md`).
+- **Búsquedas (28-12-2026):** plenos del Senado de la XV (1 a 138) por «50 %» y dependencia; programas del PSOE de 2015 a 2026 (ninguno da el
+  50 %); acuerdo de coalición de 2019 (habla de mejorar la financiación, sin cifra); acuerdo con el BNG de 2023 (sin resultados en el PDF); cuatro búsquedas web. No
+  se ha encontrado que el Gobierno explicara entre 2020 y 2023 por qué no llegaba al 50 %. Mirados también los 135 primeros plenos del Senado de la XIV por «50 %» y dependencia. Sin mirar: el Congreso de la XIV y
+  el acuerdo con el PNV de 2023. Un senador del PP dice que el PSOE votó contra el 50 % «este mismo marzo» (DS_P_15_135, pág. 109): sin comprobar.
+- **Fuentes sin copia en Web Archive** (28-12-2026, en `pendientes-web-archive.md`): el acuerdo, la respuesta 684/7198, DS_C_15_143, la nota de Compromís de 2026 y
+  `f_general_202606`.
+- **Decisiones del usuario (28-12-2026):** firma el PSOE, con Sánchez en las etiquetas; el «después» es el dato de 2023; Montero, como hito y no como caso propio; se deja en el matiz el cálculo propio del 42,9 %.
+- **Notas / veredicto:** promesa con cifra y plazo, y dato oficial que la desmiente; tampoco llegan al 50 % las cifras que daban los propios socialistas. Sale de aquí una pista aparte, Montero
+  y el 50 % «durante la legislatura» (2024): la XV se cerró con el 26,86 % de 2025, pero el dato de 2026 no estará hasta 2027 y, con la cuenta
+  de la ley nueva, podría acercarse al 50 %; de momento, solo como hito. PDF en `material/bal-03/` y `material/baldovi-financiacion/acord.pdf`.
