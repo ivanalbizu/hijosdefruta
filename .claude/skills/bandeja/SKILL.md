@@ -13,6 +13,9 @@ todo.
 
 - Solo la bandeja más reciente de `investigacion/rastreo/` y, dentro de ella, las pasadas («## Pasada de
   las HH:MM») que no tengan la línea «Revisada».
+- **Avisos de vigilancia:** van primero. Son cosas de un caso publicado que pueden haber cambiado (lista `vigilar`
+  de `investigacion/rastreo/config.yaml`). Haz lo que dice el aviso y cuenta el resultado al usuario; el caso solo se
+  cambia con su visto bueno. Después, pon en `revisar` la fecha siguiente o borra la entrada si ya no hace falta.
 - **Verificadores:** se decide por el título y el extracto. El artículo solo se abre cuando es una
   declaración de alguien del alcance con una afirmación comprobable (una cifra, «nunca», «más que nunca»,
   «el primero», «mínimos históricos»…) que no esté ya en casos ni en candidatos

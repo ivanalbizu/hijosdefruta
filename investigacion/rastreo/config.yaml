@@ -122,3 +122,25 @@ apellidos:
 
 # Coincidencia débil: se lista aparte, al final de los verificadores.
 genericos: [Gobierno, Moncloa, ministra, ministro, vicepresidenta, vicepresidente]
+
+# Vigilancia: cosas de casos publicados que pueden cambiar. En cada pasada sale un aviso al principio de la bandeja
+# si una página trae lo que se busca (`aparece`: expresión regular, sin distinguir mayúsculas) o si ha llegado la
+# fecha de `revisar`. El aviso se repite hasta que se resuelve: al revisarlo a mano, se pone la fecha siguiente; si
+# ya no hace falta, se borra la entrada.
+vigilar:
+  - nombre: ¿Ha publicado Adelante Andalucía sus cuentas?
+    caso: adelante-andalucia-cuentas-sin-publicar-ley-de-transparencia
+    # Después, 2027-08-02: las cuentas se presentan al Tribunal hasta el 30 de junio y se publican en el mes siguiente.
+    revisar: 2027-02-01
+    hacer: >-
+      Mirar adelanteandalucia.org (portada, pie y Documentos). Si están las cuentas, guardar la página en Web Archive,
+      añadir un hito con la fecha y actualizar la descripción y `revisado`. Si no, poner la fecha siguiente en `revisar`.
+    paginas:
+      # Cualquier PDF que no estuviera el 28-12-2026.
+      - url: https://adelanteandalucia.org/documentos/
+        aparece: 'uploads/(?!2022/04/AA-|2024/04/DOC|2026/05/PROTOCOLO_VM)[^"]*\.pdf|cuentas anuales|transparencia|estatutos'
+      - { url: https://adelanteandalucia.org/, aparece: 'cuentas anuales|portal de transparencia|estatutos' }
+      - { url: https://adelanteandalucia.org/transparencia/, aparece: 'cuentas|balance' }
+      # PDF subidos después del 28-12-2026 con un nombre que lo sugiera.
+      - url: https://adelanteandalucia.org/wp-json/wp/v2/media?mime_type=application/pdf&after=2026-12-28T00:00:00&per_page=100&_fields=source_url
+        aparece: '[^/"]*(cuenta|balance|transparen|estatuto|financi|auditor)[^/"]*\.pdf'

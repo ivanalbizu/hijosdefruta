@@ -194,5 +194,10 @@ La bandeja son pistas, no fuentes: se criban con la skill `/bandeja`.
 Opciones: `--dias 7` amplía la ventana, `--simular` imprime la bandeja sin escribir nada y `--shorts`
 lista también los shorts de YouTube. Las fuentes y los nombres se cambian en `config.yaml`.
 
+**Vigilancia:** la lista `vigilar` de `config.yaml` guarda lo que puede cambiar en un caso ya publicado (por
+ejemplo, si un partido publica las cuentas que no publicaba). Cada pasada mira sus páginas y avisa al principio de
+la bandeja si aparece lo que se busca (`aparece`) o si ha llegado la fecha de `revisar`. El aviso se repite hasta que
+se cambia la fecha o se borra la entrada.
+
 Criterios de clasificación y de fuentes: página [/metodologia](src/pages/metodologia.astro).
 

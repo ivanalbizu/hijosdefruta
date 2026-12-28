@@ -24,11 +24,13 @@ Cómo se consigue un Diario de Sesiones: POST a
 - **El hecho:** padrón de 2025: Las Palmas de Gran Canaria 381 868, Santa Cruz de Tenerife 211 957, La Laguna 161 108, Marbella 159 786. Con Canarias, Baleares, Ceuta y Melilla salen 13 ciudades más sin ferrocarril.
 - **Notas / veredicto:** la cuenta vale para la Península, que es como la entenderá casi todo el mundo; Santa Cruz y La Laguna tienen tranvía. Las 12 andaluzas son correctas. Serviría como hito de jig-03, no como caso.
 
-### jig-05 · Sueldos y dietas de los diputados
-- **Estado:** por investigar
-- **Antes:** critica «este Parlamento, que sube el sueldo a los políticos» (11-02-2026, XII núm. 147) y pide «Limitar los salarios. Justificar las dietas» (26-06-2025, núm. 124).
-- **Después:** la Mesa, con todos los grupos representados, acordó subir un 4,5 % sueldos y dietas para 2027 (eldiario.es y El Debate, 23-12-2026). No consta qué votó Adelante.
-- **Falta:** el acta de la Mesa y qué hacen él y sus diputados con las dietas. Moreno se lo preguntó el 10-12-2026 (XIII núm. 17, pág. 108).
+### jig-11 · «El resto lo donamos»: ¿a ONG o al partido?
+- **Estado:** débil
+- **Persona / tipo propuesto:** Mari García, portavoz adjunta de Adelante Andalucía / falsedad
+- **Lo que dijo:** 30-09-2026: «nuestro salario lo hemos puesto en 2.000 euros y el resto lo donamos», «ya sea a ONG, ya sea a movimientos sociales» (Andalucía Información y Última Hora; solo prensa).
+- **El hecho:** el documento organizativo de 2024 (pág. 45) dice que el excedente se ingresa «directamente en la cuenta centralizada de Adelante».
+- **García:** dice que «el resto» lo dona, sin decir a quién (jig-05).
+- **Notas / veredicto:** el partido puede donarlo después o haber cambiado la norma. Falta el vídeo de la rueda de prensa y las cuentas del partido.
 
 ### jig-06 · Debates electorales del 4 y el 11 de mayo de 2026
 - **Estado:** por investigar (solo el primero)

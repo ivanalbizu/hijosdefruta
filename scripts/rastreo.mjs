@@ -14,6 +14,8 @@
  *                                    # son fragmentos de actos que ya salen completos)
  *
  * Fuentes y nombres: investigacion/rastreo/config.yaml. Lo ya visto: investigacion/rastreo/visto.json.
+ * En cada pasada mira también la lista `vigilar` del config (cosas de casos publicados que pueden cambiar) y
+ * pone los avisos al principio, hasta que se resuelvan.
  */
 import fs from "node:fs/promises";
 import path from "node:path";
@@ -200,6 +202,31 @@ function seccion(titulo, pistas, largo) {
   return `### ${titulo} (${pistas.length})\n\n${pistas.map(p => lineaPista(p, largo)).join("\n")}\n`;
 }
 
+/* ---------- Vigilancia ---------- */
+
+/** Avisos de la lista `vigilar`: lo que ha aparecido en una página y las revisiones a mano que ya tocan. */
+async function vigilar(entradas, errores) {
+  const avisos = await Promise.all(
+    entradas.map(async v => {
+      const motivos = await Promise.all(
+        (v.paginas ?? []).map(async p => {
+          try {
+            const hallado = (await descargar(p.url)).match(new RegExp(p.aparece, "i"))?.[0];
+            return hallado && `ha aparecido «${limpiar(hallado).slice(0, 120)}» en <${p.url}>`;
+          } catch (e) {
+            // Una página que aún no existe es lo esperado; el resto de errores se cuenta en el pie.
+            if (e.message !== "HTTP 404") errores.push(`vigilancia de ${p.url} (${e.cause?.code ?? e.message})`);
+          }
+        }),
+      );
+      if (v.revisar && v.revisar <= hoy) motivos.push(`toca revisarlo a mano desde el ${v.revisar}`);
+      const lista = motivos.filter(Boolean);
+      return lista.length ? `- [ ] **${v.nombre}** · /casos/${v.caso}/: ${lista.join("; ")}.\n  > ${v.hacer}` : "";
+    }),
+  );
+  return avisos.filter(Boolean);
+}
+
 /* ---------- Principal ---------- */
 
 const config = YAML.parse(await fs.readFile(CONFIG, "utf8"));
@@ -228,6 +255,7 @@ const resultados = await Promise.all(
 );
 
 const errores = [];
+const avisos = await vigilar(config.vigilar ?? [], errores);
 const nuevas = { verificadores: [], genericos: [], bulos: [], moncloa: [], youtube: [] };
 const cuenta = { fuera: 0, registradas: 0, shorts: 0 };
 const vistasAhora = new Set();
@@ -296,6 +324,7 @@ const pie = [
 const pasada = [
   `## Pasada de las ${fmtHora.format(ahora)} · ${total} ${total === 1 ? "pista nueva" : "pistas nuevas"}`,
   "",
+  avisos.length ? `### Avisos de vigilancia (${avisos.length})\n\n${avisos.join("\n")}\n` : "",
   total ? "" : "Sin novedades.\n",
   seccion("Verificadores", nuevas.verificadores, true),
   seccion("Verificadores, coincidencia débil (solo en el resumen o genérica)", nuevas.genericos, false),
@@ -332,6 +361,7 @@ if (SIMULAR) {
   await fs.writeFile(VISTO, JSON.stringify(ordenado, null, 1) + "\n");
 
   console.log(`${total} pistas nuevas en ${path.relative(process.cwd(), BANDEJA)}`);
+  if (avisos.length) console.log(`\n⚠ Avisos de vigilancia:\n${avisos.join("\n")}\n`);
   console.log(
     `  verificadores ${nuevas.verificadores.length} (+${nuevas.genericos.length} genéricas, ${nuevas.bulos.length} bulos)` +
       ` · Moncloa ${nuevas.moncloa.length} · vídeos ${nuevas.youtube.length}`,
