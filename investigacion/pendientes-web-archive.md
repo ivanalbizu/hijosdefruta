@@ -343,3 +343,7 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
   - casos: puente-crecimiento-4-veces-superior-a-la-media-europea (hito del 26-03-2024); publicado el 28-12-2026
   - sin copia; el guardado con curl da 523 (28-12-2026). Capturado el 28-12-2026.
   - guardar: https://web.archive.org/save/https://x.com/oscar_puente_/status/1772537385219129560
+- [ ] https://x.com/joseigs_/status/1640676165315592193
+  - casos: jose-ignacio-garcia-comision-de-la-faffe-votamos-que-si (hito del 28-03-2023); publicado el 28-12-2026
+  - sin copia; el guardado con curl da 523 (28-12-2026). Capturado el 28-12-2026.
+  - guardar: https://web.archive.org/save/https://x.com/joseigs_/status/1640676165315592193

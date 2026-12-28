@@ -10,7 +10,7 @@ escisión de las muchas habidas de Podemos»; no estuvo en la investidura de 202
 **Búsquedas (28-12-2026):** 277 Diarios de Sesiones del Pleno del Parlamento de Andalucía (XI, XII desde el núm. 20 y
 XIII hasta el núm. 18): 681 intervenciones suyas extraídas y buscadas por términos, no leídas enteras. Entrevista de
 Canal Sur del 06-05-2026, transcrita con whisper. Prensa solo como pista. newtral.es da 403: no se ha leído. Sin mirar:
-su cuenta de X, las comisiones y los dos debates de mayo. Material en `investigacion/material/jig/`.
+su cuenta de X (salvo lo del sueldo, jig-05) y las comisiones. (Los debates de mayo, en jig-06.) Material en `investigacion/material/jig/`.
 
 Cómo se consigue un Diario de Sesiones: POST a
 `parlamentodeandalucia.es/webdinamica/portal-web-parlamento/recursosdeinformacion/diariosdesesiones/plenos.do` con
@@ -32,10 +32,12 @@ Cómo se consigue un Diario de Sesiones: POST a
 - **García:** dice que «el resto» lo dona, sin decir a quién (jig-05).
 - **Notas / veredicto:** el partido puede donarlo después o haber cambiado la norma. Falta el vídeo de la rueda de prensa y las cuentas del partido.
 
-### jig-06 · Debates electorales del 4 y el 11 de mayo de 2026
-- **Estado:** por investigar (solo el primero)
-- **Segundo debate (Canal Sur, 11-05-2026):** leída la verificación de Newtral que pegó el usuario (28-12-2026). No sale caso: da por correcta su cifra de accidentes laborales, no encuentra falsa ninguna otra frase suya y no trata las 640 000 viviendas. Sobre la FP privada dice que los datos de la Junta no permiten conocer la evolución exacta de las plazas ofertadas: tenerlo en cuenta en jig-02.
-- **Falta:** repasar el primer debate (vídeo completo: `C5uRNsFKCPk`, canal de RTVE Noticias, con subtítulos automáticos; `newtral.es/primer-debate-andalucia-rtve/20260505/` y `newtral.es/fp-privada-andalucia-factcheck/20260509/`); newtral.es da 403: que el usuario pegue el texto o transcribir el debate.
+### jig-14 · El peso de Andalucía en el paro: «el 24%» al llegar Moreno y «hoy el 25»
+- **Estado:** débil
+- **Persona / tipo propuesto:** José Ignacio García / falsedad
+- **Lo que dijo:** 04-05-2026, debate de RTVE (`C5uRNsFKCPk`), hacia 17:15: «cuando usted llegó el 24% de los desempleados del Estado eran andaluces, hoy el 25» (subtítulos automáticos).
+- **El hecho:** EPA, INE, tabla 65332 (porcentajes, cálculo propio). Moreno llegó en enero de 2019: 25,2 % en el cuarto trimestre de 2018 y 24,7 % en el primero de 2019. Último dato antes del debate (publicado el 28-04-2026): 23,0 % en el primero de 2026 (621 700 de 2 708 600). En el cuarto de 2025, 25,1 %. Paro registrado de abril de 2026: 23,6 % (UGT Andalucía; publicado después del debate).
+- **Notas / veredicto:** con el último dato el peso baja en vez de subir, pero oscila varios puntos de un trimestre a otro y con el anterior la cifra le cuadra (criterio de la diferencia mínima, gem-32). Falta el paro registrado de enero de 2019.
 
 ### jig-07 · Pactos, Rey y grupo con el BNG
 - **Estado:** débil
