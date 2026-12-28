@@ -61,19 +61,58 @@ Circular (7/2019), Tercer Sector (1/2020), I+D+i (4/2020), Atención Temprana (2
   climática del Consejo de Gobierno (09-2019, DOCM), que según la prensa incluía el compromiso de aprobarla, y el
   estado oficial del anteproyecto.
 
-### gp-06 · «Tenemos que actualizar la Ley del Deporte» (2019) y la nueva ley de 2023
-- **Estado:** investigando
-- **Origen:** discursos de investidura de 2019 y 2023
-- **Persona / tipo propuesto:** Emiliano García-Page / promesa incumplida
-- **Antes:** 02-07-2019 · DS X, núm. 2, **pág. 23**: «Pero, en deportes, tenemos que actualizar la Ley del Deporte.»
-  05-07-2023 · DS XI, núm. 2, **pág. 15**: «También vamos a plantear una nueva ley del deporte, porque la anterior es muy
-  antigua».
-- **Después:** sigue vigente la Ley 5/2015. 16-01-2025, DS XI, núm. 35: un diputado de la oposición pide que «la nueva
-  Ley del Deporte, que acaba de salir a información pública, entre en vigor en 2025, como así ha anunciado» (falta el
-  anuncio oficial). 15-10-2024, DS XI, núm. 30: Page, «¿Le parece mal que pongamos en marcha la Ley del Deporte…?».
-  30-04-2026: Page anuncia el borrador para mayo (El Español; falta la nota oficial).
-- **Notas / veredicto:** «tenemos que actualizar» (2019) es flojo como promesa. Solo sería caso si hay un anuncio
-  oficial con plazo (la entrada en vigor «en 2025»): buscar la nota de la JCCM de la información pública (01-2025).
+### gp-06 · «Actualizaremos la Ley del Deporte» (2019), «queremos que entre en vigor el año que viene» (2024)
+- **Estado:** prometedor (el usuario decide esperar a 01-2027, 28-12-2026; revisar con gp-09, gp-10 y gp-11)
+- **Origen:** discursos de investidura de 2019 y 2023; ampliado el 28-12-2026
+- **Persona / tipo propuesto:** Emiliano García-Page / promesa incumplida (en plazo)
+- **Antes:** Programa de Gobierno 2019-2023, **pág. 80, compromiso 854**: «Actualizaremos la Ley del Deporte de
+  Castilla-La Mancha, adecuándola a los tiempos presentes» (`compromisos.castillalamancha.es/estaticos/documentos/programa-gobierno-2019-2023.pdf`,
+  SHA-256 ec3b185e0b420f15e90119a7fb80f905ab681d1153275474c26a78ce8df019b4; sin copia en Web Archive).
+  02-07-2019 · investidura, DS X, núm. 2, **pág. 23**: «Pero, en deportes, tenemos que actualizar la Ley del Deporte.»
+- **Después:**
+  - La X legislatura termina sin ley: la 5/2015 no tiene ninguna modificación (BOE consolidado: solo «Texto inicial
+    publicado el 08/04/2015»).
+  - Portal de compromisos de la Junta, ficha del 854 (`/legislatura/2/area/3/subarea/5042/compromiso/5962`), grado de
+    cumplimiento que se da ella misma (`data-percentage`): 15 % (copia 20201127023306), 20 % (20250428014323 y
+    20260208131537), 25 % (28-12-2026). En `/metodologia`, los pasos de una ley y su peso.
+  - 05-07-2023 · investidura, DS XI, núm. 2, **pág. 15**: «También vamos a plantear una nueva ley del deporte, porque
+    la anterior es muy antigua». Programa de Gobierno 2023-2027, pág. 32, compromiso 423.
+  - 17-12-2024 · Acuerdo del Consejo de Gobierno, Plan Anual Normativo para 2025, **pág. 3**: «Proyecto de ley de la
+    Actividad Física y el Deporte»; son iniciativas «con previsión de ser elevadas para su aprobación en el año
+    siguiente» (pág. 1). Copia 20250314031548, SHA-256 39deddf909a5b22e4efc696dff401c87eeb603959f07c5f015c7548e7a9d39ca.
+  - **27-12-2024 · nota oficial (el anuncio con plazo que faltaba)**: «acaba de salir a información pública la Ley del
+    Deporte y la Actividad Física, que queremos que entre en vigor el año que viene»; ladillo «Una nueva Ley del
+    Deporte y la Actividad Física para Castilla-La Mancha en 2025»
+    (`deportes.castillalamancha.es/noticias/el-presidente-garcia-page-anuncia-un-nuevo-programa-de-becas-para-los-deportistas-de`,
+    copia 20250122013217, comprobada).
+  - Memoria anual de participación de 2025 de la Junta, pág. 49: la ley, «No ejecutado» (pasa al programa de 2026; copia
+    20260410001645).
+  - 29-04-2026 · García-Page: en mayo «verá la luz el primer borrador» (clmpress; falta la nota oficial).
+    Texto a participación, 24-09 a 22-10-2026.
+  - 17-12-2026 · nota oficial: los «anteproyectos» de Deporte y Universidades, al Consejo de Gobierno del 22-12. Ese día
+    se aprobó el proyecto (clm24; la nota oficial del 22-12 leída solo confirma el de Universidades). Sin comprobar su
+    entrada en las Cortes.
+- **Justificación:** el portal: en 10-2021 se paró el reglamento de la Ley 5/2015 para ajustarse a la ley estatal, que
+  se aprobó en 12-2022 (Ley 39/2022). García-Page, 29-04-2026: «Tardamos a veces en hacer las leyes porque se escucha
+  mucho y se habla mucho con la gente».
+- **Lo que lo debilita:** «queremos» no es un compromiso firme (por eso el «antes» es el de 2019); la espera a la ley
+  estatal es una razón real; el proyecto ya está aprobado por el Gobierno y puede ser ley antes del 23-05-2027.
+- **Para el matiz:** el 27-12-2024 lo que se abrió fue la consulta pública previa (27-12-2024 a 27-03-2025), que el
+  propio portal define como anterior a la elaboración del texto; no había ley en información pública.
+- **Votación de 10-12-2020** (DS X, núm. 35, págs. 45 y 70): el PSOE votó en contra (14 a 19) de la resolución del PP, cuyo
+  punto 19 pedía consensuar «a lo largo del 2021 […] una nueva ley del deporte que actualice la Ley 5/2015». Eran 19
+  puntos votados en bloque: solo como hito y diciéndolo.
+- **Corrección (28-12-2026):** «¿Le parece mal que pongamos en marcha la Ley del Deporte…?» (15-10-2024, DS XI,
+  núm. 30) es de Francisco Núñez (PP), no de García-Page, como decía esta ficha. No usar.
+- **Notas / veredicto:** prometedor, con el criterio de gem-12 y gp-04 (promesa sin plazo de una legislatura cerrada). El
+  plazo de 2025 va en la cronología. Antes de publicar: nota oficial del 22-12, entrada del proyecto en las Cortes,
+  nota oficial del 29-04-2026 y copias en Web Archive del programa de 2019 y de la ficha del compromiso.
+- **En 01-2027, comprobar:** si el proyecto ha entrado en las Cortes y en qué fase está. Si sigue sin ser ley, proponer el
+  caso con el «antes» de 2019; si se aprueba, decidir con el usuario si se publica como cumplida una legislatura tarde
+  o se cierra.
+- **Para otros candidatos:** el Plan Anual Normativo de 2025 también incluye las leyes de accesibilidad (gp-04), calidad
+  ambiental (gp-08), cambio climático (gp-05), inversiones estratégicas (gp-10), brechas de género (gp-09) y garantías de
+  atención especializada (gp-02).
 
 ### gp-07 · La ley de reserva de contratos para centros especiales de empleo (investidura, 2019)
 - **Estado:** débil
