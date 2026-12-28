@@ -281,6 +281,9 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://www.navarra.es/documents/48192/4949442/Memoria+cooperacion+navarra_2025.pdf/dcf58ec8-43a1-0a14-0119-407f6b67acec
   - casos: chivite-cooperacion-al-menos-el-0-4-por-ciento-en-2020 (nota de la tabla)
   - sin copia; el guardado no se ha probado; los otros de navarra.es dan 520 con curl (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: 229e0d4b5d869d2b114f1a1ed7ef21e9416a640673922b455939fd8f613c70cf.
+- [ ] https://www.catastro.hacienda.gob.es/documentos/estadisticas/metodologia_SujetosPasivos.pdf
+  - casos: jose-ignacio-garcia-640000-viviendas-vacias-de-bancos-y-fondos (nota de la tabla)
+  - el guardado con curl da 520 (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: b471a92e9c1ab14fe1f0d0282220923881cccbe20c51704c427bcef5b97c07e3.
 - [ ] https://www.cortsvalencianes.es/sites/default/files/resolution/doc/43_V.pdf
   - casos: pspv-fondo-de-nivelacion-a-favor-en-2023-en-contra-en-2024 (hito «antes»: fuente y recorte); publicado el 28-12-2026
   - sin copia; el guardado con curl da 520 o no responde y desde el navegador da 429; al usuario también le falla (28-12-2026). Probar otro día desde el navegador. SHA-256 del PDF descargado el 28-12-2026: da816d4242657285aee9a792591d99105bae0a5b2e733ed44dd75710d0726169.
@@ -323,3 +326,12 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfDS?f_clave_dscv=XI%20%20001070
   - casos: pspv-fondo-de-nivelacion-a-favor-en-2023-en-contra-en-2024 (hito del 07-10-2026: fuente y recorte); publicado el 28-12-2026
   - sin copia; el guardado con curl da 520 o no responde y desde el navegador da 429; al usuario también le falla (28-12-2026). Probar otro día desde el navegador. SHA-256 del PDF descargado el 28-12-2026: 1a85de92735fb5a7ee4de7b4f2dd2ff0bb7e219ca75181c0d4b74e9347a0e8e3.
+- [ ] https://www.apba.es/uploads/files/docs/Memorias-anuales/memoria-anual-es-2024.pdf
+  - casos: jose-ignacio-garcia-puerto-de-algeciras-sin-conexion-ferroviaria («antes»: fuente y recorte; tabla); publicado el 28-12-2026
+  - las copias del 28-09-2025 y el 18-02-2026 están truncadas (93,5 MB el original) y la del 14-10-2026 es una página de error (28-12-2026). SHA-256 del PDF descargado el 28-12-2026: c7a02d7b31518eb0073ce17e87f1c9c1861d4cf6d77ccddacc0843343d0eb8d3.
+- [ ] https://www.apba.es/uploads/files/docs/Memorias-anuales/Memoria-Anual-2023.pdf
+  - casos: jose-ignacio-garcia-puerto-de-algeciras-sin-conexion-ferroviaria (nota de la tabla); publicado el 28-12-2026
+  - la copia del 13-02-2025 ocupa 1 MB frente a 42 MB del original: probablemente truncada (28-12-2026). SHA-256 del PDF descargado el 28-12-2026: 9e9f742de3f6e42d7d0b107da7f9ce98a2a2fff06417f315233ec3e354833f4a.
+- [ ] https://www.apba.es/uploads/files/docs/Memorias-anuales/Memoria-Anual-2025.pdf
+  - casos: jose-ignacio-garcia-puerto-de-algeciras-sin-conexion-ferroviaria (nota de la tabla); publicado el 28-12-2026
+  - sin copia; el guardado con curl falla (28-12-2026). SHA-256 del PDF descargado el 28-12-2026: c9cda84c7fe559ba4e3f30bfdf75b87baf0f66655cab6f0a9b5b255b06da5fc7.

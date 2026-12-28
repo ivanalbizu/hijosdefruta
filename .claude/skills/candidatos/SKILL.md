@@ -24,6 +24,8 @@ presentaron dentro de sus listas, estén en el Gobierno o en la oposición, con 
 - **Podemos** (y Unidas Podemos, en su época).
 - **ERC**, **Junts**, **EH Bildu**, **PNV** (y Geroa Bai, su coalición en Navarra), **BNG** y **Coalición Canaria**.
 - En Navarra, además, **Contigo-Zurekin** (Podemos, IU y Batzarre), socio del Gobierno de Chivite.
+- En Andalucía, además, **Adelante Andalucía** (decisión del usuario, 28-12-2026: nace de una escisión de
+  Podemos; no estuvo en la investidura de 2023).
 
 PP, Vox, UPN y el resto quedan fuera. Lo que solo les afecta a ellos se anota en una línea como
 `fuera de alcance`, sin investigar. La etiqueta de partido de un caso es la de la fecha de los hechos. El plan

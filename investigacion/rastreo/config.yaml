@@ -30,12 +30,14 @@ youtube:
 # Filtro de alcance. Además de estos, cuentan los nombres de src/content/perfil/*.yaml.
 # Se buscan como palabra entera, sin tener en cuenta las tildes y respetando mayúsculas
 # («Podemos» sí, «podemos» no).
-# Alcance (07-12-2026): partidos de la investidura de 2023 y los que fueron en sus listas; ver la skill /candidatos.
-# «Més» o «Contigo» solos no: son palabras corrientes (en catalán, «més» es «más»).
+# Alcance (07-12-2026): partidos de la investidura de 2023 y los que fueron en sus listas; desde el 28-12-2026,
+# también Adelante Andalucía. Ver la skill /candidatos.
+# «Més», «Contigo» o «Adelante» solos no: son palabras corrientes (en catalán, «més» es «más»).
 partidos:
   [PSOE, PSC, PSE-EE, PSN, PSPV, PSIB, PSdeG, Sumar, Frente Amplio, Izquierda Unida, Más Madrid, Compromís,
    Comuns, En Comú Podem, Chunta, Més per Mallorca, Més per Menorca, Proyecto Drago, Podemos, ERC, Esquerra,
-   Junts, EH Bildu, Bildu, PNV, EAJ, Geroa Bai, Contigo-Zurekin, BNG, Coalición Canaria]
+   Junts, EH Bildu, Bildu, PNV, EAJ, Geroa Bai, Contigo-Zurekin, BNG, Coalición Canaria,
+   Adelante Andalucía]
 
 # Nombres completos de cargos actuales o anteriores de esos partidos.
 nombres:
