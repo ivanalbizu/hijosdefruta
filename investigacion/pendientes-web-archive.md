@@ -335,3 +335,11 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://www.apba.es/uploads/files/docs/Memorias-anuales/Memoria-Anual-2025.pdf
   - casos: jose-ignacio-garcia-puerto-de-algeciras-sin-conexion-ferroviaria (nota de la tabla); publicado el 28-12-2026
   - sin copia; el guardado con curl falla (28-12-2026). SHA-256 del PDF descargado el 28-12-2026: c9cda84c7fe559ba4e3f30bfdf75b87baf0f66655cab6f0a9b5b255b06da5fc7.
+- [ ] https://x.com/oscar_puente_/status/2137527665112371483
+  - casos: puente-crecimiento-4-veces-superior-a-la-media-europea («después»); publicado el 28-12-2026
+  - sin copia; el guardado con curl da 523 (28-12-2026). Capturado el 28-12-2026.
+  - guardar: https://web.archive.org/save/https://x.com/oscar_puente_/status/2137527665112371483
+- [ ] https://x.com/oscar_puente_/status/1772537385219129560
+  - casos: puente-crecimiento-4-veces-superior-a-la-media-europea (hito del 26-03-2024); publicado el 28-12-2026
+  - sin copia; el guardado con curl da 523 (28-12-2026). Capturado el 28-12-2026.
+  - guardar: https://web.archive.org/save/https://x.com/oscar_puente_/status/1772537385219129560
