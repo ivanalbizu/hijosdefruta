@@ -27,7 +27,5 @@ tramos:
       - { t: 7.3, texto: 'pero, segundo, las económicas que pueda tener,' }
       - { t: 10.4, texto: 'pues resulta que ayer, para quien no lo sepa,', destacado: true }
       - { t: 12.9, texto: 'España produjo el 60% de su energía de forma solar.', destacado: true }
-portada:
-  despues: 'ayer, para quien no lo sepa, España produjo el 60% de su energía de forma solar'
 publicaciones:
   - { fecha: 2026-12-28, cuenta: hijoputismo_com, url: 'https://x.com/hijoputismo_com/status/2137446346231861630' }

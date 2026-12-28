@@ -39,5 +39,3 @@ tramos:
       - { t: 13.2, texto: 'y que yo pueda ser candidato?' }
       - { t: 14.6, texto: 'Si es usted.', destacado: true }
       - { t: 15.3, texto: 'Si se lo agradezco, señor Núñez.', destacado: true }
-portada:
-  despues: '¿Quiere usted decir quién es el que tiene más responsabilidad en eliminar la limitación de mandatos, y que yo pueda ser candidato? Si es usted. Si se lo agradezco, señor Núñez.'

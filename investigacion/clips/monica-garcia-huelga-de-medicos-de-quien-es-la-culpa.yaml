@@ -51,5 +51,3 @@ tramos:
       - { t: 6.5, texto: 'reclamadas por los facultativos', destacado: true }
       - { t: 8.3, texto: 'son competencia directa', destacado: true }
       - { t: 10.4, texto: 'de la Consejería de Sanidad.', destacado: true }
-portada:
-  antes: 'que le han convocado una huelga […] y ¿de quién es la culpa? Vaya, de la líder de la oposición'

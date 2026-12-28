@@ -41,9 +41,6 @@ tramos:
       - { t: 3.0, texto: 'al ex fiscal general del Estado Álvaro García Ortiz:', destacado: true }
       - { t: 6.0, texto: 'la pena de inhabilitación para el cargo, de dos años,' }
       - { t: 9.0, texto: 'queda reducida a un mes.' }
-portada:
-  antes: 'Los indultos se tienen que dar, si se dan, -no digo en este caso, en cualquiera de los casos- después de una condena. […] Y tiene que haber un informe favorable, en este caso, del Tribunal que condena'
-  despues: 'El Consejo de Ministros indulta parcialmente al ex fiscal general del Estado Álvaro García Ortiz'
 publicaciones:
   - { fecha: 2026-12-23, cuenta: hijoputismo_com, url: https://x.com/hijoputismo_com/status/2135688380067279112 }
   - { fecha: 2026-12-23, cuenta: hijoputismo_com, url: https://www.instagram.com/p/DhSdORRsUt2/ }

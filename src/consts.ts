@@ -11,7 +11,6 @@ export const X_USUARIO = 'hijoputismo_com';
  */
 export const REDES = [
 	{ nombre: 'X', usuario: `@${X_USUARIO}`, url: `https://x.com/${X_USUARIO}` },
-	{ nombre: 'Instagram', usuario: '@hijoputismo_com', url: 'https://www.instagram.com/hijoputismo_com/' },
 ];
 
 /**
