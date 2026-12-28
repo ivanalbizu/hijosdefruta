@@ -489,3 +489,46 @@ Candidatos cerrados de [simancas.md](../simancas.md), en el orden original. Se c
   PSOE se sumó a pedir prórrogas de enmiendas; *elDiario.es*, 16-10-2018, que el Gobierno espera al TC (fuentes sin nombre).
 - **Notas / veredicto:** contradicción limpia y con fuente primaria en todos los pasos. Precedentes: «el cambio que alega no cumple su
   propia condición» (mor-08) y el caso de la ley mordaza.
+
+### sim-09 · RTVE por mayoría absoluta: «sometida al poder político» (2018), precedente que «impulsó» el PP (2020) y su «Sí» al decreto de 2024
+- **Estado:** publicado `simancas-rtve-sometida-al-poder-politico-mayoria-absoluta` (28-12-2026), enlazado con los casos del PSOE y de Óscar López
+- **Origen:** sus columnas y votaciones (26-12-2026); analizado el 28-12-2026
+- **Persona / tipo propuesto:** Rafael Simancas / doble-rasero
+- **Antes:** 06-07-2018 · «RTVE: una explicación» (https://fundacionsistema.com/rtve-una-explicacion/, copia `20200918095145`):
+  «El gobierno del PP recuperó la RTVE sometida al poder político con el cambio legal de 2012. La dirección volvía a
+  elegirse con una mayoría a absoluta [sic], a la medida del número de diputados del PP por aquel entonces.» Y de la ley de 2017:
+  «los tres principales partidos de la oposición -PSOE, Podemos y Ciudadanos- impulsan una ley que vuelve a reclamar la
+  elección consensuada». Refuerzo, 11-05-2018 (https://fundacionsistema.com/rtve-publica-servicio-privado/, copia
+  `20210125093116`): «la simple mayoría», «la etapa negra de la manipulación», ley de 2017 «aprobada en las Cortes a pesar
+  del Gobierno».
+- **Después:** 30-10-2024 · vota «Sí» al RDL 5/2024, 175-1-0 (`Leg15/Sesion073/20241030/Votacion001/VOT_20241030123350.json`):
+  dos tercios y, a las 48 horas, mayoría absoluta, sin más requisito y de forma permanente (BOE-A-2024-21699).
+- **Hito central, 16-10-2020** · «Razones para la reforma judicial» (https://fundacionsistema.com/razones-para-la-reforma-judicial/,
+  copia `20201022183814`), en defensa de elegir el CGPJ por mayoría absoluta en segunda votación (BOCG-14-B-120-1): «fue el
+  propio PP el que impulsó en el año 2017 la reforma del procedimiento de elección de los consejeros de RTVE en sentido
+  idéntico. ¿La mayoría absoluta sí garantiza legitimidad e independencia en RTVE pero no en el CGPJ?»
+- **Quién impulsó la reforma de 2017 (comprobado):**
+  - Proposición del Grupo Socialista (122/000004, BOCG-12-B-14-1). La segunda votación por mayoría absoluta es la **enmienda 16,
+    del Grupo Socialista** (BOCG-12-B-14-5, 22-05-2017, pág. 10); pasa a la ley con las mismas condiciones (disp. transitoria 1.ª:
+    solo la primera elección, 15 días y candidatura de la mitad de los grupos).
+  - 22-06-2017, Pleno (DSCD-12-PL-64, pág. 42): el PP la llama «decepcionante». El bloque socialista donde va («Resto de
+    enmiendas») sale a la tercera, 168-167-9: PP, no; Simancas, sí. Conjunto de la ley: 345-0-1, con el PP a favor.
+  - 13-09-2017, Senado (DS_P_12_40; BOCG-12-B-14-7): el PP suprime la mayoría absoluta (su enmienda 12) y pone tres quintos.
+    Óscar López: «era mejor la fórmula de desbloqueo que habíamos aprobado entre todos en el Congreso».
+  - 21-09-2017, Congreso (`Leg12/Sesion072/20170921/Votacion012`): suprimir la mayoría absoluta, 1-198-134. **Simancas, no** (la
+    conserva); PP, abstención.
+- **Lo que lo debilita (va en el matiz):**
+  - El PP también propuso en 2017 una salida por mayoría absoluta a los tres meses (enmienda 29, mismo BOCG, pág. 16); rechazada
+    con el resto de las suyas, 166-178 (Simancas, no). Y votó a favor del conjunto.
+  - Si «2017» es un error por 2012 (RDL 15/2012), la frase es cierta: precedente chv-07 (solo falla el año, no hay caso). En
+    contra: sitúa 2013 «años antes» y en 2018 había contado bien la historia. Por eso no se propone como `falsedad`.
+  - En 2018 ya defendía una segunda votación por mayoría absoluta, la del RDL 4/2018 (vota sí, 04-07-2018, 179-165-0), pero «con
+    apoyo de al menos la mitad de los grupos parlamentarios». El decreto de 2024 no exige ese apoyo: es lo que sostiene el caso.
+  - Lo que reprocha al PP es que la mayoría era solo suya; en 2024 la forman varios grupos. El TC avaló la de 2012 (STC 150/2017).
+- **Justificación del político:** el bloqueo del PP a «renovaciones imprescindibles, como la del CGPJ, la de RTVE» (14-06-2024,
+  https://fundacionsistema.com/gobierno-y-congreso-en-marcha-a-pesar-del-pp/); 20-12-2024, «Se ha renovado el Consejo de Administración».
+- **Búsquedas:** sus 1370 textos (RTVE; mayorías; CGPJ 2020-2021): no corrige ni repite lo de 2017. X: «RTVE, TVE, radiotelevisión»
+  2012-2026 (7 tuits, solo de 29-10-2025 a 15-12-2026: incompleta) y «RTVE, CGPJ, mayoría, Judicial» 20-09 a 31-12-2020 (13; el 17-10
+  enlaza la columna, 1317389724726722560). No interviene en los plenos de RTVE de 2017 y 2018. Votaciones: 116 leídas, sin errores.
+- **Notas / veredicto:** no se queda en repetir lop-01: lo nuevo es el texto de 2020 y sus propios votos de 2017. Enlazar con
+  `psoe-rtve-mayoria-absoluta-por-decreto` y `oscar-lopez-rtve-excusa-de-un-bloqueo-que-no-existe`.

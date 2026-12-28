@@ -23,21 +23,11 @@ después, en el blog: la fecha buena es la de Fundación Sistema.
 tuits tienen una automática del minuto en que se publicaron: CDX con `twitter.com/SimancasRafael/status/<id>` (en HTML hasta 2022;
 después, en JSON, con el texto íntegro y los enlaces a las imágenes). Las localizadas, en la tabla «Copias de los tuits».
 
-**Orden propuesto:** sim-01, sim-03, sim-02, sim-04, sim-05, sim-06. Como hitos de casos que ya existen: sim-09 y sim-10.
+**Orden propuesto:** sim-01, sim-03, sim-02, sim-04, sim-05, sim-06. Como hito de un caso que ya existe: sim-10
+(sim-09 pasa a caso propio, 28-12-2026).
 Como caso de Pedro Sánchez: sim-08.
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/simancas.md](cerrados/simancas.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
-
-### sim-09 · RTVE: contra la «simple mayoría» de Rajoy (2018); a favor del decreto de 2024
-- **Estado:** prometedor (hito de `psoe-rtve-mayoria-absoluta-por-decreto` o caso propio)
-- **Origen:** sus columnas y votaciones (26-12-2026)
-- **Persona / tipo propuesto:** Rafael Simancas / doble-rasero
-- **Antes:** 11-05-2018 · «RTVE pública, servicio privado» (https://fundacionsistema.com/rtve-publica-servicio-privado/): el PP
-  cambió la ley «para sustituir la mayoría parlamentaria de dos tercios por la simple mayoría […] se daba paso, una vez
-  más, a la etapa negra de la manipulación». También 06-07-2018, «RTVE: una explicación».
-- **Después:** votó «Sí» al RDL 5/2024 el 30-10-2024, 175-1-0
-  (`Leg15/Sesion073/20241030/Votacion001/VOT_20241030123350.json`); el 20-12-2024 presume de la renovación del Consejo.
-- **Notas / veredicto:** en la misma línea que lop-01 (Óscar López). Aporta poco como caso aparte.
 
 ### sim-10 · Bildu: «No hemos pactado ni vamos a pactar con Bildu» (02-06-2019)
 - **Estado:** prometedor (hito de `psoe-no-pactara-con-bildu`)
