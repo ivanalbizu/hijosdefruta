@@ -33,6 +33,20 @@ const NAV = [
 	</div>
 </header>
 
+<script>
+	/* En móvil, si un enlace del menú asoma solo en parte, el navegador no siempre lo desplaza al
+	   enfocarlo con el teclado. Solo con :focus-visible: con el ratón o el dedo, mover el menú a mitad
+	   de la pulsación haría fallar el clic. */
+	const nav = document.querySelector<HTMLElement>('.site-header nav');
+	nav?.addEventListener('focusin', ({ target }) => {
+		if (!(target instanceof HTMLElement) || !target.matches(':focus-visible')) return;
+		const caja = nav.getBoundingClientRect();
+		const enlace = target.getBoundingClientRect();
+		if (enlace.right > caja.right) nav.scrollLeft += Math.ceil(enlace.right - caja.right);
+		else if (enlace.left < caja.left) nav.scrollLeft -= Math.ceil(caja.left - enlace.left);
+	});
+</script>
+
 <style lang="scss">
 	@use '../styles/breakpoints' as *;
 
@@ -105,6 +119,13 @@ const NAV = [
 		&:hover {
 			color: var(--color-text);
 			background: var(--color-surface-sunken);
+		}
+		/* El overflow-x del nav también recorta en vertical: en móvil el foco va por dentro del enlace. */
+		&:focus-visible {
+			outline-offset: -3px;
+			@include breakpoint(md) {
+				outline-offset: 2px;
+			}
 		}
 		&.active {
 			color: var(--color-text);
