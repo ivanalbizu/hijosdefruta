@@ -200,3 +200,32 @@ publicados (`Plen11001`-`Plen11116`) se bajaron y pasaron a texto de nuevo para 
 - **Notas / veredicto:** **débil.** «Han intervenido» habla del pasado y las compras son posteriores: no es falso. Respetar una opa y comprar
   acciones no se excluyen, Irujo dice «en este momento» y había anunciado medidas para mantener «los órganos de decisión»: tampoco es un cambio
   de postura. Lo que dijo de la sede el Gobierno Vasco sí da para un candidato propio: jau-01 ([jauregi.md](jauregi.md)).
+
+### chv-13 · Cooperación en 2026: «el 0,45% del presupuesto de este año» (Maeztu, Chueca)
+- **Estado:** por investigar; no se puede cerrar hasta la memoria de cooperación de 2026 (las anteriores, entre febrero y abril del año
+  siguiente; la de 2025, en 06-2026)
+- **Origen:** investigación de chv-06 (28-12-2026)
+- **Persona / tipo propuesto:** Carmen Maeztu, consejera de Derechos Sociales, o el Gobierno de Navarra / falsedad (con cifra)
+- **Antes (la afirmación):**
+  - 29-01-2026 · nota del Gobierno sobre el Consejo Navarro de Cooperación, titular: «El Gobierno de Navarra consolida la financiación a las
+    políticas de cooperación internacional destinando el 0,45% del presupuesto de este año, con 20,5 millones de euros»; en el texto, Maeztu
+    «ha destacado el 0,4% destinado en 2025 y el 0,45% previsto para este año 2026, hasta lograr en 2030 el 0,70%»
+    ([nota](https://www.navarra.es/es/-/nota-prensa/el-gobierno-de-navarra-consolida-la-financiacion-a-las-politicas-de-cooperacion-internacional-destinando-el-0-45-del-pib-este-ano-con-20-5-millones-de-euros),
+    [copia](https://web.archive.org/web/20260130100524/https://www.navarra.es/es/-/nota-prensa/el-gobierno-de-navarra-consolida-la-financiacion-a-las-politicas-de-cooperacion-internacional-destinando-el-0-45-del-pib-este-ano-con-20-5-millones-de-euros)).
+    Es paráfrasis: no hay frase literal de Maeztu con la cifra.
+  - 05-02-2026 · Chueca (PSN), pleno, DS XI, núm. 92, pág. 60: «En este año 2026 se va a alcanzar el 0,45 %».
+- **Después (los datos):** presupuesto de 2026, 20 770 067 € para cooperación (servicio 901001, datosabiertos.navarra.es, `g_gastos2026.csv`).
+  Con el método de las memorias (total menos aportación al Estado y transferencias a entidades locales: 5241 M€) es el **0,40 %** (0,396; cálculo
+  propio). Para el 0,45 % harían falta unos 23,6 M€; y 20,5 M€ solo son el 0,45 % de unos 4556 M€.
+  - En el mismo pleno: Contigo-Zurekin, socio del Gobierno, «Estos días en prensa leíamos que el 0,45, ¡ojalá!, ni tan siquiera es, repetimos, el
+    0,3976» (pág. 57; Guzmán, pág. 67: «es el cálculo que tenemos nosotros y nosotras»); Arza (EH Bildu), con el informe de la Coordinadora
+    de ONGD, 20 839 000 €, «el 0,4 %» (pág. 62).
+  - Maeztu, 16-06-2026 (Comisión de Derechos Sociales, DS XI, núm. 50, pág. 23), sobre lo ejecutado: «hemos rebajado […] el 0,43 al 0,41 %».
+    Memorias oficiales: 0,43 % en 2024, 0,41 % en 2025.
+- **Justificación del político:** no encontrada; no se sabe sobre qué total calcula el 0,45 %.
+- **Búsquedas:** solo lo que salió con chv-06. Falta: de dónde sale el 0,45 % (acta o documentación del Consejo Navarro de Cooperación del
+  29-01-2026, comisiones de febrero y marzo de 2026), si Maeztu lo dijo en el Parlamento con sus palabras y si lo corrigió después.
+- **Notas / veredicto:** la nota habla del porcentaje «previsto» y las memorias miden lo ejecutado, que desde 2023 da algo más que lo
+  presupuestado (2024: 0,40 % y 0,43 %; 2025: 0,40 % y 0,41 %) y de 2020 a 2022 dio menos, así que puede acercarse. Con la memoria de 2026: si da en torno al 0,45 %, descartar; si queda en
+  el 0,40-0,41 %, buscar una cita literal antes de proponerlo. Maeztu no tiene perfil en la web. Criterio aplicable: falsedad con cifra, frente
+  al último dato oficial anterior a la declaración ([criterios](../../.claude/skills/candidatos/criterios.md)).

@@ -377,5 +377,4 @@ Candidatos cerrados de [chivite.md](../chivite.md), en el orden original. Se con
   de la frase de investidura: va en la cronología. Precedente: zap-11. El
   0,7 % «antes del 2030» aún no se puede medir. El acuerdo de 2023 (pág. 17) vuelve a recoger «0,7 % financiación en materia de
   cooperación» y el balance de 2025 (pág. 60) lo da «En proceso (>25%-50%)».
-- **Pista aparte, sin investigar:** la nota del Gobierno del 29-01-2026 da para 2026 «el 0,45% del presupuesto […] con 20,5
-  millones»; con el presupuesto de 2026 (20,77 M€) y el mismo método sale 0,40 %. Faltaría saber sobre qué total lo calculan.
+- **Pista aparte:** el «0,45% del presupuesto» anunciado para 2026, registrado como chv-13.
