@@ -155,3 +155,81 @@ Candidatos cerrados de [morant.md](../morant.md), en el orden original. Se consu
   Contexto para la cronología: Bravo se lo recordó en el Congreso el 15-04-2026 (DS, pág. 58) y no contestó; la versión
   de Pérez Llorca del 15-06-2026. La frase «estará en vigor el año que viene» es condicional («si vuelve a haber un
   gobierno progresista»): no sirve como promesa (igual que la de Alicante Plaza, arriba).
+
+## Repaso de lo valenciano (plan de mayo de 2027, 13-12-2026)
+
+### mor-09 · El PSPV y el fondo de nivelación: vota a favor (2021 y 11-2023) y en contra (05 y 09-2024)
+- **Estado:** publicado (28-12-2026), `pspv-fondo-de-nivelacion-a-favor-en-2023-en-contra-en-2024`. Decisión del usuario: «quien», el grupo
+  (PSOE, Grupo Socialista en Les Corts); 21-11-2023 frente a 20-09-2024; caso propio, con enlace de vuelta en
+  `arcadi-espana-fondo-transitorio-objetivo-irrenunciable`. Copias de Web Archive, en `pendientes-web-archive.md`
+- **Origen:** repaso de Morant (13-12-2026)
+- **Persona / tipo propuesto:** Grupo Socialista en Les Corts (PSPV-PSOE), con José Muñoz como voz (portavoz de Hacienda
+  con Puig; síndic en la XI) / cambio de postura. Morant no: que la orden fue suya solo lo dice la prensa
+  (Valencia Plaza, 15 y 16-05-2024, con fuentes sin nombre). Lo que hay suyo es la defensa del voto: preguntada por él el
+  18-05-2024, a la entrada del Comité Nacional del PSPV, «No vamos a caer en las trampas del PP y de Mazón» (Última Hora y
+  esdiario; falta vídeo o fuente primaria)
+- **Antes** (Diarios de Sesiones y BOCV):
+  - 23-09-2020 · Muñoz, pleno, DSCV 41/X, pág. 2055: «Nosotros estamos por el fondo de nivelación transitoria, ya lo dijimos
+    el otro día.»
+  - 25-09-2020 · Resolución 178/X (BOCV 109, págs. 12915-12916), presentada por PSPV, Compromís y Unides Podem: «hasta su
+    puesta en marcha, la creación inmediata de un mecanismo transitorio […] que elimine la infrafinanciación». 70 a favor, 10
+    en contra, 19 abstenciones (DSCV 42/X, pág. 2134). No usa la palabra «fondo».
+  - 29-09-2021 · Resolución 402/X (BOCV 193, págs. 26931-26932), propuesta del PP, punto 5: si no hay modelo en 2021, «el
+    gobierno de la nación transferirá a la Comunitat Valenciana un fondo de nivelación de, como mínimo, 1.336 millones de
+    euros no retornable, hasta que se produzca su aprobación». 86 a favor, 9 en contra (DSCV 83/X, pág. 4430). Por la mañana
+    Muñoz anunció el voto en contra (pág. 4323) por otros dos puntos (la fecha de 2022 y el CPFF), no por el fondo.
+  - **21-11-2023** · Comisión de Economía, presidida por Toni Gaspar (PSPV), cinco días después de la investidura de Sánchez.
+    Resolución 43/XI (BOCV 30, 05-12-2023, págs. 4-5), PNL del PP con enmienda de Compromís: punto 2, «un fons d’anivellament
+    d’almenys 1.336 milions d’euros» para 2024; punto 5, «Acordar i implementar un fons d’anivellament transitori […] fins que
+    el nou model estiga implantat». 11 a favor, 0 en contra, 2 abstenciones. Muñoz (DSCCV, reunión 5/III, págs. 187-188):
+    «nosotros vamos a votar a favor»; «vamos a apoyar todo lo que dicen ustedes y lo que dice Compromís».
+- **Después:**
+  - 16-05-2024 · Resolución 123/XI (BOCV 65, pág. 4), PP y Compromís: fondo transitorio de 1782 millones de media anual,
+    2024-2027. 52 a favor, 41 en contra (DSCV 32/XI, pág. 1432). Gaspar en el debate (15-05, DSCV 31/XI, págs. 1370-1372):
+    «PNL trampa»; «No ha canviat absolutament res; estem igual. Pues, entonces, per a què volem un altre acord si estem igual?».
+  - **20-09-2024** · Resolución 166/XI (BOCV 92, pág. 6), propuesta de **Compromís**, con los mismos cuatro puntos: 54 a favor,
+    42 en contra, 0 abstenciones (DSCV 46/XI, pág. 2247).
+  - 23-10-2024 · Muñoz, DSCV 49/XI, pág. 2385: «el Partido Socialista ha pasado la pantalla, el Partido Socialista quiere una
+    reforma del sistema de financiación».
+- **2025 y 2026** (encontrado al publicar, 28-12-2026):
+  - 14-02-2025 · Comisión de Economía, reunión 16 (`f_clave_dsccv=XI%20%20000160%20%20%20%20CE`), la ley de Compromís: el PP la
+    deja en un artículo con sus enmiendas (nuevo modelo y fondo, sin la deuda); disposición final, 5 a favor, 2 en contra y 6
+    abstenciones, que por escaños son PSPV y Compromís (Baldoví dice que se abstienen). Díaz: «no es momento de parches» (pág.
+    542). Sin votación en el Pleno en los Diarios hasta el 10-12-2026. No está en el caso.
+  - 25-09-2025 · DSCV 73/XI, propuesta 58.861 del PP, once puntos, uno el fondo (Contelles, pág. 3847; turno en contra de
+    Gaspar): 38 a favor, 41 en contra (pág. 3945).
+  - **19-02-2026** · DSCV 84/XI, proposición socialista (65.094) en apoyo del nuevo modelo; Chulvi acepta la enmienda de
+    Compromís (66.280) con el fondo mientras llega el modelo y la condonación total: «anem a acceptar l’esmena que planteja
+    Compromís, que va en línia també de lo que ha defensat el PSPV» (pág. 4417). 42 a favor, 51 en contra (pág. 4438).
+  - 30-09-2026 · DSCV 106/XI (pág. 5615): la 81.333 de Compromís, que incluye el fondo según Contelles (pág. 5504), 16 a favor,
+    53 en contra y 28 abstenciones (PSPV); la 81.357 del PP, que pide el fondo y retirar el nuevo modelo, 39 a favor y 58 en
+    contra (turno en contra de Díaz, págs. 5509-5510).
+  - Otras: 26-11-2026, Díaz llama «la pedrea» a los 1.800 millones del fondo (DSCV 114/XI); 10-12-2026, Gaspar: «Fons
+    d’anivellament, quan?» (DSCV 116/XI).
+- **Cómo se sabe el voto del PSPV:** el Diario da totales, no votos por grupo. Sale de la aritmética: en 2021 (99 escaños, 10 de
+  Vox) no se llega a 86 sin al menos 14 de sus 27; en 2024, PP y Compromís suman 55 y Vox 13, así que 41 y 42 en contra exigen al menos 28 y 29
+  de sus 31. Los escaños de la XI están en
+  <https://www.cortsvalencianes.es/ca-va/composicio/grups-parlamentaris>; los de la X, en la misma página con
+  `?legislature=X`. Lo confirma la prensa (EFE y Valencia Plaza).
+- **Lo que lo debilita (va en el matiz):** el **27-06-2024**, entre los dos votos en contra, el PSPV votó a favor de tramitar la
+  proposición de ley de Compromís que incluye «la creación de un fondo de nivelación» (84 a 13, DSCV 40/XI, pág. 1872;
+  Resolución 143/XI); Muñoz: «votaremos a favor, sin complejos» (DSCV 39/XI, 26-06). Era la toma en consideración, no el texto
+  final. No aparece ninguna votación final de esa ley. El 02-10-2024 Muñoz preguntó a Mazón si defendía el fondo de los expertos
+  o el del PP: no hay un «no» rotundo suyo en el Diario.
+  Además, el 25-09-2020 se rechazó por 60 a 38 una propuesta del PP (22.936) que pedía el fondo y también bajar impuestos; la
+  frase de Muñoz del 23-09-2020 es del turno en contra de esa propuesta (DSCV 41/X, págs. 2053-2056, y 42/X, pág. 2135).
+- **Justificación:** el mismo 20-09-2024, Gaspar: «Un fons que jo li dic «parche» […] ens quedem igual d’infrafinançats» (DSCV
+  46/XI, pág. 2173); ya había un acuerdo y el PP quería «ficar el dit al Govern d’Espanya» (Gaspar, 15-05-2024); la «oportunidad
+  histórica de la reforma» (Muñoz, 27-09-2024, solo Vozpópuli); en 2026, «Ese fondo es un puente transitorio […] la reforma
+  estructural supone 3.669 millones cada año» (José Antonio Díaz, PSPV, 07-10-2026, DSCV 107/XI, pág. 5651).
+- **Otras pistas:** nota del PSPV en Valencia News, 06-10-2020 («La reivindicación del Consell y del PSPV-PSOE es la misma: un
+  fondo de nivelación…»); Pilar Bernabé, «un parche» (EFE, 30-09-2024): caso aparte solo si hay una frase suya a favor. Morant,
+  «un parche para este año» (Europa Press, 22-08-2026, <https://www.youtube.com/watch?v=aCG7LpyPZgQ>, whisper, 1:46–2:00, sin
+  confirmar): posible hito; tampoco se ha visto `c2P4l-5tf8E`.
+- **Búsquedas:** las de mor-08; 28-12-2026: buscador de resoluciones de Les Corts («finançament», «anivellament», «deute», «fons»),
+  texto completo de los plenos de la IX, la X y la XI («fondo de nivelación», «fons d’anivellament», «fondo transitorio», «fons
+  transitori»), comisiones del 21-11-2023 y del 14-02-2025 y prensa.
+- **Notas / veredicto:** contradicción limpia: mismo texto en lo esencial, con Sánchez en el Gobierno en las dos fechas y con el
+  propio PSPV diciendo que «no ha canviat absolutament res» (criterio de mor-08). Mejor «después», el 20-09-2024: la propuesta es
+  de Compromís y no vale el argumento de la «PNL trampa» del PP. La
+  enmienda de febrero de 2026 va en la cronología y en el cuerpo: vuelve a pedir el fondo, pero no cambia el voto de 2024.

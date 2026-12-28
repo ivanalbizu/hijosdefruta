@@ -281,3 +281,45 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://www.navarra.es/documents/48192/4949442/Memoria+cooperacion+navarra_2025.pdf/dcf58ec8-43a1-0a14-0119-407f6b67acec
   - casos: chivite-cooperacion-al-menos-el-0-4-por-ciento-en-2020 (nota de la tabla)
   - sin copia; el guardado no se ha probado; los otros de navarra.es dan 520 con curl (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: 229e0d4b5d869d2b114f1a1ed7ef21e9416a640673922b455939fd8f613c70cf.
+- [ ] https://www.cortsvalencianes.es/sites/default/files/resolution/doc/43_V.pdf
+  - casos: pspv-fondo-de-nivelacion-a-favor-en-2023-en-contra-en-2024 (hito «antes»: fuente y recorte); publicado el 28-12-2026
+  - sin copia; el guardado con curl da 520 o no responde (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: da816d4242657285aee9a792591d99105bae0a5b2e733ed44dd75710d0726169.
+- [ ] https://www.cortsvalencianes.es/sites/default/files/resolution/doc/11_0166_v_0.pdf
+  - casos: pspv-fondo-de-nivelacion-a-favor-en-2023-en-contra-en-2024 (hito «después»: fuente y recorte); publicado el 28-12-2026
+  - sin copia; el guardado con curl da 520 o no responde (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: cde93375f2dbd23104a3d9aae747de169ad0854f215db8ef5c0b2567030df683.
+- [ ] https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfDS?f_clave_dscv=X%20%20%20000410
+  - casos: pspv-fondo-de-nivelacion-a-favor-en-2023-en-contra-en-2024 (hito del 23-09-2020: fuente y recorte); publicado el 28-12-2026
+  - sin copia; el guardado con curl da 520 o no responde (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: 1dfed29de624c4d716cf35a98d55d363e62d6054c37d1361e3f8a4495cb2e2cb.
+- [ ] https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfDSC?f_clave_dsccv=XI%20%200000503%20%20%20CE
+  - casos: pspv-fondo-de-nivelacion-a-favor-en-2023-en-contra-en-2024 (hito de Muñoz del 21-11-2023: fuente y recorte; tabla); publicado el 28-12-2026
+  - sin copia; el guardado con curl da 520 o no responde (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: 17586d42469ead3bf756fa0d01f0d9f6e34eff2cd747df8bde4855aceaaaeaac.
+- [ ] https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfDS?f_clave_dscv=XI%20%20000310
+  - casos: pspv-fondo-de-nivelacion-a-favor-en-2023-en-contra-en-2024 (hito del 15-05-2024: fuente y recorte); publicado el 28-12-2026
+  - sin copia; el guardado con curl da 520 o no responde (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: e65c104915a2e0e2d4cf898d10a08a489113f373174330a6ddf622e7ea14ba5f.
+- [ ] https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfDS?f_clave_dscv=XI%20%20000320
+  - casos: pspv-fondo-de-nivelacion-a-favor-en-2023-en-contra-en-2024 (nota de la tabla); publicado el 28-12-2026
+  - sin copia; el guardado con curl da 520 o no responde (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: db08ab9e2f182935812d905e90e5d4874ff436b81760d4c9a0dc2ed4ff5b8098.
+- [ ] https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfDS?f_clave_dscv=XI%20%20000390
+  - casos: pspv-fondo-de-nivelacion-a-favor-en-2023-en-contra-en-2024 (hito del 26-06-2024: fuente y recorte); publicado el 28-12-2026
+  - sin copia; el guardado con curl da 520 o no responde (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: ba3bd61cf0f41e8b6f19e1373f31eaf5d2e8c95db39d75cafdd17991190c8dd8.
+- [ ] https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfDS?f_clave_dscv=XI%20%20000400
+  - casos: pspv-fondo-de-nivelacion-a-favor-en-2023-en-contra-en-2024 (nota de la tabla); publicado el 28-12-2026
+  - sin copia; el guardado con curl da 520 o no responde (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: a18fb6cbc5d408a5d12c41f82f5d007d0be5c07a1aa11944786c950c7fa8daee.
+- [ ] https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfDS?f_clave_dscv=XI%20%20000460
+  - casos: pspv-fondo-de-nivelacion-a-favor-en-2023-en-contra-en-2024 (hito de Gaspar del 20-09-2024: fuente y recorte; tabla); publicado el 28-12-2026
+  - sin copia; el guardado con curl da 520 o no responde (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: 3a75247eff8b3928d64ebe7dfceda54c63bde563cb8f199fa7532c8f5e7e5e6a.
+- [ ] https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfDS?f_clave_dscv=XI%20%20000490
+  - casos: pspv-fondo-de-nivelacion-a-favor-en-2023-en-contra-en-2024 (hito del 23-10-2024: fuente y recorte); publicado el 28-12-2026
+  - sin copia; el guardado con curl da 520 o no responde (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: ed83ca0d4d8d87b4ca2c213f4ff12ff19f1ea5cc8d1d5d2eee2a283e7198d49c.
+- [ ] https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfDS?f_clave_dscv=XI%20%20000730
+  - casos: pspv-fondo-de-nivelacion-a-favor-en-2023-en-contra-en-2024 (nota de la tabla); publicado el 28-12-2026
+  - sin copia; el guardado con curl da 520 o no responde (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: db33df2e2325d5f1dd0dc5effc306725083ae3fdee3d5683994b285902f2c63b.
+- [ ] https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfDS?f_clave_dscv=XI%20%20000840
+  - casos: pspv-fondo-de-nivelacion-a-favor-en-2023-en-contra-en-2024 (hito del 19-02-2026: fuente y recorte; tabla); publicado el 28-12-2026
+  - sin copia; el guardado con curl da 520 o no responde (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: ce2fb5206de8e2bef2b777ae75473af2207999161a1835176070a48d08d2795c.
+- [ ] https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfDS?f_clave_dscv=XI%20%20001060
+  - casos: pspv-fondo-de-nivelacion-a-favor-en-2023-en-contra-en-2024 (nota de la tabla); publicado el 28-12-2026
+  - sin copia; el guardado con curl da 520 o no responde (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: fbf57415e0f491983e30ec787b7116b055d5763aa6df0653056191d03f02c4f6.
+- [ ] https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfDS?f_clave_dscv=XI%20%20001070
+  - casos: pspv-fondo-de-nivelacion-a-favor-en-2023-en-contra-en-2024 (hito del 07-10-2026: fuente y recorte); publicado el 28-12-2026
+  - sin copia; el guardado con curl da 520 o no responde (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: 1a85de92735fb5a7ee4de7b4f2dd2ff0bb7e219ca75181c0d4b74e9347a0e8e3.
