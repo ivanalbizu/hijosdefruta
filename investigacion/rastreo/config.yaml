@@ -144,3 +144,17 @@ vigilar:
       # PDF subidos después del 28-12-2026 con un nombre que lo sugiera.
       - url: https://adelanteandalucia.org/wp-json/wp/v2/media?mime_type=application/pdf&after=2026-12-28T00:00:00&per_page=100&_fields=source_url
         aparece: '[^/"]*(cuenta|balance|transparen|estatuto|financi|auditor)[^/"]*\.pdf'
+  - nombre: ¿Se han publicado las cuentas que faltan de la fundación de Izquierda Unida?
+    caso: izquierda-unida-cuentas-de-su-fundacion-pueden-consultarse-en-su-web
+    # Las cuentas se presentan al Tribunal hasta el 30 de junio y se publican en el mes siguiente.
+    revisar: 2027-08-02
+    hacer: >-
+      Mirar el portal de transparencia de IU y el de la fundación (lafec.org), y si hay informe nuevo del Tribunal en
+      tcu.es/es/partidos-politicos/Informes/. Si están las cuentas, guardar la página en Web Archive, añadir un hito con
+      la fecha y actualizar la descripción y `revisado`. Si no, poner la fecha siguiente en `revisar`.
+    paginas:
+      # El 28-12-2026, IU enlazaba las de 2014 y 2015 y la fundación, las de 2016 a 2019.
+      - url: https://izquierdaunida.org/transparencia/
+        aparece: '(201[6-9]|202\d) \(FEC\)|uploads/(?!2020/05/FEC_)[^"]*(\bFEC[_-]|fundaci[oó]n|estudios-criticos)[^"]*\.pdf'
+      - url: https://lafec.org/index.php/lafec-home/transparencia/
+        aparece: '(balance de situaci[oó]n|cuentas de resultados|auditor[ií]a de cuentas) 202\d|uploads/(?!2017/01/|2021/|2022/07/|2026/02/TCu)[^"]*\.pdf'
