@@ -32,13 +32,6 @@ Cómo se consigue un Diario de Sesiones: POST a
 - **García:** dice que «el resto» lo dona, sin decir a quién (jig-05).
 - **Notas / veredicto:** el partido puede donarlo después o haber cambiado la norma. Falta el vídeo de la rueda de prensa y las cuentas del partido.
 
-### jig-14 · El peso de Andalucía en el paro: «el 24%» al llegar Moreno y «hoy el 25»
-- **Estado:** débil
-- **Persona / tipo propuesto:** José Ignacio García / falsedad
-- **Lo que dijo:** 04-05-2026, debate de RTVE (`C5uRNsFKCPk`), hacia 17:15: «cuando usted llegó el 24% de los desempleados del Estado eran andaluces, hoy el 25» (subtítulos automáticos).
-- **El hecho:** EPA, INE, tabla 65332 (porcentajes, cálculo propio). Moreno llegó en enero de 2019: 25,2 % en el cuarto trimestre de 2018 y 24,7 % en el primero de 2019. Último dato antes del debate (publicado el 28-04-2026): 23,0 % en el primero de 2026 (621 700 de 2 708 600). En el cuarto de 2025, 25,1 %. Paro registrado de abril de 2026: 23,6 % (UGT Andalucía; publicado después del debate).
-- **Notas / veredicto:** con el último dato el peso baja en vez de subir, pero oscila varios puntos de un trimestre a otro y con el anterior la cifra le cuadra (criterio de la diferencia mínima, gem-32). Falta el paro registrado de enero de 2019.
-
 ### jig-07 · Pactos, Rey y grupo con el BNG
 - **Estado:** débil
 - **Notas / veredicto:** «No seremos la muleta de Sánchez» (17-05-2026), «no vamos a permitir un gobierno del Partido Popular y Vox, ni por activa ni por pasiva» (20-11-2026), ir solos a las generales y compartir grupo con el BNG no se contradicen. Mirar qué votan en la investidura.
