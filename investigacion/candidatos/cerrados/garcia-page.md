@@ -172,3 +172,57 @@ Candidatos cerrados de [garcia-page.md](../garcia-page.md), en el orden original
   el Gobierno. Falta: leer la nota oficial de 10-2026 (cita del consejero y fecha), comprobar en el buscador de
   iniciativas de las Cortes que no hay proyecto y archivar el DS 30. Si se aprueba en el primer trimestre de 2027, el caso
   sigue en pie (plazo 2025) y se añade el hito. Cuarto caso de Page del mismo patrón (gp-02, gp-04): valorar con el usuario.
+
+### gp-12 · El director de la televisión de Castilla-La Mancha, elegido «por una mayoría cualificada y con el consenso de todos»
+- **Estado:** publicado · `garcia-page-director-de-la-television-por-mayoria-cualificada` (28-12-2026; decisiones del usuario: promesa incumplida, con el decreto de 2023 como
+  «después» y un hito con la ley de 2015 en `psoe-rtve-mayoria-absoluta-por-decreto`)
+- **Origen:** al analizar sim-09 (28-12-2026), como posible doble rasero sobre RTVE; al leer los Diarios de Sesiones aparece una
+  promesa de investidura de García-Page, que es más limpia (28-12-2026)
+- **Persona / tipo propuesto:** Emiliano García-Page / promesa-incumplida
+- **Antes:** 30-06-2015 · discurso de investidura: «Y por eso comprometo a una normativa que garantice que al director general de la
+  televisión, se le tiene que elegir por una mayoría cualificada y con el consenso de todos.» (sic, sin «me») · DS IX, núm. 2, pág. 22
+  (`…/pleno/pleno9/pdf/002.pdf`, SHA-256 d9e53ad1…, el mismo PDF y la misma copia de Web Archive que gp-01, que usa la pág. 23)
+- **Después:** 31-10-2023 · Decreto 268/2023: «A propuesta del Vicepresidente Segundo y previa deliberación del Consejo de Gobierno […]
+  Vengo en disponer el nombramiento de doña Carmen Amores García como Directora General», firmado por García-Page (DOCM 210, de
+  02-11-2023, pág. 34328, `docm.jccm.es/docm/descargarArchivo.do?ruta=2023/11/02/pdf/2023_9030.pdf&tipo=rutaDocm`, SHA-256 124eacdb…;
+  copias en Web Archive 20240807155753 y 20261120150405). Es el tercero igual: Decretos 186/2015, de 7 de agosto (DOCM 155, pág. 23723),
+  y 262/2019, de 5 de noviembre (DOCM 220, pág. 45378). El art. 7.1 de la Ley 3/2000 sigue como en 2000: «será nombrado por el
+  Consejo de Gobierno, oído el Consejo de Administración» (BOE-A-2000-12607, consolidado). Esa ley se ha reformado tres veces con
+  García-Page y ninguna toca el art. 7: Ley 6/2015 (arts. 4.1 y 5.4), Ley 10/2019 (art. 20) y Ley 2/2021 (art. 11.4).
+- **Cronología posible:**
+  - 22-12-2011 · el PSOE en la oposición exige que, «en caso de modificación de la Ley 3/2000», haya «el compromiso de buscar el máximo
+    acuerdo social, político y parlamentario» (propuesta de resolución que firma Martínez Guijarro; DS VIII, núm. 12, pág. 20).
+  - 03-09-2014 · Martínez Guijarro propone a Cospedal que el director «sea nombrado por estas Cortes por mayoría cualificada» (DS VIII,
+    núm. 76, pág. 24).
+  - 30-07-2015 · Ley 6/2015, en lectura única, 17 votos a 15 (pág. 40): el Consejo de Administración, por mayoría absoluta en segunda votación.
+    Blanca Fernández: «exactamente, lo mismo que ustedes hicieron en el Congreso de los Diputados» (DS IX, núm. 4, pág. 10). El
+    vicepresidente, ese día: «como es el compromiso que vamos a cumplir, de que el director del Ente Público se elija por mayoría de dos
+    tercios de estas Cortes» (pág. 39).
+  - 18-09-2015 · el vicepresidente, en comisión: «propondremos cambios normativos […] que incluyan […] la elección de la Dirección
+    General por parte de las Cortes de Castilla-La Mancha por una mayoría cualificada» (Asuntos Generales, IX, núm. 9, pág. 8).
+  - 01-03-2018 · le preguntan cuándo cumplirá García-Page ese compromiso: «Esté usted tranquilo, señor Velázquez. El señor Page va a
+    cumplir todos sus compromisos.» (DS IX, núm. 74, pág. 93).
+  - 10-05-2018 · las Cortes piden por unanimidad (32 a 0) un proyecto de ley del ente público (DS IX, núm. 79, pág. 52).
+  - 14-06-2018 · el vicepresidente anuncia un borrador «en un plazo razonable de tiempo» (DS IX, núm. 82, pág. 45).
+- **Justificación del político:** en 2015, el bloqueo que atribuye al PP («no podemos esperar a llegar a eso, para devolver la normalidad»,
+  pág. 39); en 2018, «la ley puede mejorar cuestiones, pero no es ninguna garantía de nada, y me remito a las pruebas con el señor Nacho
+  Villa» (DS IX, núm. 82, pág. 45); en 2023, la portavoz defiende la continuidad por la audiencia (nota de la Junta, 31-10-2023). No se ha
+  encontrado ninguna explicación de por qué no se cambió el nombramiento.
+- **Matiz obligado:** la mayoría que rebaja la Ley 6/2015 es la del Consejo de Administración, que solo emite un parecer, no la del
+  director: no decir que hizo «lo contrario» con esa ley (es el argumento del PP). La segunda votación nunca ha hecho falta: el Consejo
+  salió con 33 votos de 33 en 2015, 2019 y 2023. Hasta 2019 el PSOE no tenía mayoría absoluta; desde entonces, sí.
+- **Búsquedas (28-12-2026):** Diarios de Sesiones de los plenos de las legislaturas VIII, IX, X y XI enteras (hasta el núm. 76 de la XI,
+  03-12-2026) y comisiones de Presupuestos, Asuntos Generales y Control de RTVCM de la IX a la XI: después de 2018 no se encuentra a nadie que vuelva a
+  hablar de la elección del director ni hay proyecto de ley del ente. La Ley 1/2026, de medidas, no toca la Ley 3/2000. Investiduras de
+  2019 y 2023: no repiten la promesa. Programa del PSOE-CLM de 2023: nada. DOCM de 28-06 a 31-12-2019, día a día, para el decreto de
+  2019. FormulaTV (16-06-2015) recoge la misma promesa en Al rojo vivo (pista, no fuente). infoLibre (18-08-2025), de pago, sin leer:
+  podría traer una explicación de la Junta.
+- **Buscador de iniciativas de las Cortes (28-12-2026):** con «3/2000» en las legislaturas IX, X y XI solo sale la proposición de ley de
+  2015 (09/PPL-00003); con «Radio-Televisión» y «Radiotelevisión», ningún proyecto de ley del ente. No hay proyecto que decayera.
+- **Falta:** el programa del PSOE-CLM de 2015 y el de 2019 (no encontrados) y varias copias en Web Archive
+  (`investigacion/pendientes-web-archive.md`). Enlaces de vuelta en los casos de RTVE del PSOE y de la limitación de mandatos.
+- **Vía inicial (doble rasero sobre RTVE):** añadida como hito de `psoe-rtve-mayoria-absoluta-por-decreto`: el preámbulo de la Ley
+  6/2015 dice que establece «un régimen idéntico al previsto en el citado Real Decreto-Ley» de 2012, el que recurrió el PSOE. En los
+  plenos de la VIII legislatura nadie menciona ese decreto: no hay frase de García-Page ni del PSOE regional para un caso propio.
+- **Material:** textos de los Diarios de Sesiones en `investigacion/material/cortesclm-{plenos-viii,plenos-ix,plenos-x,
+  plenos-xi,comisiones}/`.

@@ -209,3 +209,18 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XII&_iniciativas_id=122%2F000020
   - casos: sanchez-derogar-la-prision-permanente-revisable (hito del 05-03-2019); publicado el 27-12-2026
   - sin copia; `save` da 520 (27-12-2026).
+- [ ] https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno9/pdf/004.pdf
+  - casos: garcia-page-director-de-la-television-por-mayoria-cualificada (hito del 30-07-2015, con recorte); publicado el 28-12-2026
+  - sin copia (CDX, 28-12-2026); `save` da 520. Copia local en `investigacion/material/gp-12/`, como las cuatro siguientes.
+- [ ] https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno9/pdf/074.pdf
+  - casos: garcia-page-director-de-la-television-por-mayoria-cualificada (hito del 01-03-2018, con recorte); publicado el 28-12-2026
+  - sin copia (CDX, 28-12-2026); `save` da 520.
+- [ ] https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno9/pdf/082.pdf
+  - casos: garcia-page-director-de-la-television-por-mayoria-cualificada (hito del 14-06-2018); publicado el 28-12-2026
+  - sin copia (CDX, 28-12-2026); `save`, sin probar (los otros dos de la misma web dan 520).
+- [ ] https://docm.jccm.es/docm/descargarArchivo.do?ruta=2015/08/10/pdf/2015_9797.pdf&tipo=rutaDocm
+  - casos: garcia-page-director-de-la-television-por-mayoria-cualificada (hito del 07-08-2015); publicado el 28-12-2026
+  - sin copia (CDX, 28-12-2026); `save` no responde en 55 s; el decreto de 2019, de la misma web, sí se guardó.
+- [ ] https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno9/pdf/002.pdf
+  - casos: garcia-page-director-de-la-television-por-mayoria-cualificada y garcia-page-limitacion-de-mandatos-por-principio-propio
+  - la copia 20240712061044 sale en el CDX, pero el 28-12-2026 da 404 (cinco intentos). El PDF original sigue en línea, con la misma SHA-256 que guarda el segundo caso. Volver a comprobarla.

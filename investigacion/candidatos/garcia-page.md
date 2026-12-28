@@ -152,16 +152,3 @@ se ha debatido en el Pleno. No hubo debate del estado de la región en 2026 hast
   las propuestas de investidura de 2023.
 - **Notas / veredicto:** el Plan contra el Cáncer (2025 → «a principios del 2026») es el más claro si no se ha aprobado;
   la Ley de Industria lleva la excusa del Estado en la misma frase. Ninguna se ha debatido en el Pleno hasta el 12-11-2026.
-
-### gp-12 · La televisión de Castilla-La Mancha: la ley de 2015 copia el decreto de RTVE que el PSOE recurrió
-- **Estado:** por investigar
-- **Origen:** al analizar sim-09 (28-12-2026); lo recordó el PP en el Pleno del Congreso del 22-06-2017 (DSCD-12-PL-64, págs. 40-41)
-- **Persona / tipo propuesto:** PSOE o Emiliano García-Page / doble-rasero
-- **Antes:** 2012 · más de cincuenta diputados socialistas recurren el RDL 15/2012 ante el TC (recurso 3418-2012); 28-03-2017, el
-  PSOE lo llama «claramente inconstitucional» (Camacho, diputado por Castilla-La Mancha, por confirmar). Falta lo que dijeran García-Page
-  o el PSOE regional sobre RTVE o sobre la televisión autonómica con Cospedal.
-- **Después:** Ley 6/2015, de 30 de julio (BOE-A-2015-12597), firmada por García-Page, preámbulo: «adecuar la legislación regional a
-  la estatal estableciendo un régimen idéntico al previsto en el citado Real Decreto-Ley, de modo que de no obtenerse la mayoría
-  cualificada de dos tercios en una primera votación puedan elegirse los miembros por mayoría absoluta en una segunda votación».
-- **Notas / veredicto:** con lo que hay ya sirve como hito de `psoe-rtve-mayoria-absoluta-por-decreto`. Para un caso de García-Page
-  hace falta una frase suya. Siguiente paso: Diarios de Sesiones de las Cortes de CLM (julio de 2015 y la VIII legislatura).
