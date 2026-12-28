@@ -24,19 +24,6 @@ que Maldita da por falsa (no es suya: la atribuyeron Casado y Almeida, 2019).
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/maestre.md](cerrados/maestre.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
-### rma-04 · Lo que prometió el Gobierno de Carmena siendo ella portavoz (2015-2019)
-- **Estado:** por investigar, solo como contraste (decisión del usuario, 15-12-2026)
-- **Origen:** búsqueda web (14-12-2026)
-- **Persona / tipo propuesto:** Rita Maestre / promesa incumplida
-- **Notas / veredicto:** pistas sin frase suya: la remunicipalización de la basura (programa de Ahora Madrid; la marcha
-  atrás la explicó Inés Sabanés, 2016), el Plan Especial de Hospedaje de 2019, el plan de vivienda de la EMVS (3374
-  viviendas «en distintas fases» según la nota municipal de 2019). Las ruedas de prensa de la Junta de Gobierno de los
-  jueves (portavoz: Maestre) están en `diario.madrid.es`.
-  **Decisión del usuario (15-12-2026):** la etapa de Ahora Madrid entra, pero no se rastrea a fondo; se mira cuando sirva
-  de contraste con lo que Maestre reprocha hoy a Almeida (vivienda pública, pisos turísticos…). Solo con frase suya y,
-  si es promesa, con plazo dentro de su mandato (antes de 06-2019: lo de después lo heredó Almeida). Etiqueta de
-  partido: Podemos (el suyo entonces); Ahora Madrid, en el contexto.
-
 ## Segunda pasada (15-12-2026): lo que reprocha a Almeida en el Pleno
 
 Idea del usuario: «Rita critica mucho a Almeida, aquí hay posible material». Diarios de Sesiones descargados de
@@ -44,4 +31,3 @@ Idea del usuario: «Rita critica mucho a Almeida, aquí hay posible material». 
 (DS 2239), 29-01-2024 (2320), 24-09-2024 (2373), 28-01-2025 (2417), 21-05-2025 (2448, extraordinario sobre vivienda),
 27-05-2025 (2449), 27-01-2026 (2518) y 24-02-2026 (2525). El del 22-03-2024 (su pregunta sobre los pisos turísticos
 ilegales) no aparece con los nombres probados. `madrid.es` y `diario.madrid.es` dan 403 a curl: Chrome.
-

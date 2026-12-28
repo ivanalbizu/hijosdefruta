@@ -93,6 +93,10 @@ mismo criterio y cita el precedente en el veredicto. Si una decisión nueva fija
   frente a «un camino que se parece […] a esos gobiernos criminales como el de Hitler»). Sí lo es cuando
   niega lo que dijo casi literalmente (wild-01).
 - **Una resolución le da la razón** (borrador de Montero y la revelación de secretos, eliminado).
+- **El «hecho» es una imputación que acabó en absolución:** aunque la frase sea falsa al pie de la letra, el caso se
+  apoyaría en una acusación fallida y pondría en primer plano a personas absueltas (rma-11, decisión del usuario,
+  28-12-2026: Maestre, «cero personas imputadas»; dos concejales de Carmena, investigados en 2017 y absueltos en 2022,
+  con costas al PP por «temeridad y mala fe»).
 
 ## Datos y matices
 

@@ -210,3 +210,55 @@ Candidatos cerrados de [maestre.md](../maestre.md), en el orden original. Se con
   Veredicto: la cifra exagera unos cinco puntos, pero lo esencial que denuncia (casi todas sin licencia) lo confirma el
   propio Ayuntamiento. Por los criterios («datos oficiales que respaldan la frase»; no basta una diferencia pequeña) y
   porque el caso acabaría dando la razón a su crítica, propuesta: descartar.
+
+### rma-04 · Lo que prometió el Gobierno de Carmena siendo ella portavoz (2015-2019)
+- **Estado:** descartado (cerrado por decisión del usuario, 28-12-2026): sin promesa suya con plazo antes de 06-2019; se reabre solo si aparece una frase suya concreta de esa etapa
+- **Origen:** búsqueda web (14-12-2026)
+- **Persona / tipo propuesto:** Rita Maestre / promesa incumplida
+- **Notas / veredicto:** pistas sin frase suya: la remunicipalización de la basura (programa de Ahora Madrid; la marcha
+  atrás la explicó Inés Sabanés, 2016), el Plan Especial de Hospedaje de 2019, el plan de vivienda de la EMVS (3374
+  viviendas «en distintas fases» según la nota municipal de 2019). Las ruedas de prensa de la Junta de Gobierno de los
+  jueves (portavoz: Maestre) están en `diario.madrid.es`.
+  **Decisión del usuario (15-12-2026):** la etapa de Ahora Madrid entra, pero no se rastrea a fondo; se mira cuando sirva
+  de contraste con lo que Maestre reprocha hoy a Almeida (vivienda pública, pisos turísticos…). Solo con frase suya y,
+  si es promesa, con plazo dentro de su mandato (antes de 06-2019: lo de después lo heredó Almeida). Etiqueta de
+  partido: Podemos (el suyo entonces); Ahora Madrid, en el contexto.
+  **Pasada del 28-12-2026:** 27 Diarios de Sesiones del Pleno de 01-2016 a 03-2019 (los que da el buscador, no todos) y
+  22 de 2021 a 2026, en `transparencia.madrid.es`; sus turnos, extraídos con un script. De 2016-2019 se han
+  filtrado por palabras clave (vivienda, limpieza, deuda, contratos, imputados, preguntas…), no se han leído enteros.
+  Ninguna promesa suya con plazo antes de 06-2019 que sirva. Dos contrastes mirados:
+  - **Quién responde en el Pleno, descartado:** 22-12-2016 (DS 1383, p. 25), a una pregunta dirigida a Carmena que
+    contesta ella: «es perfectamente legítimo que nosotros elijamos quién responde a las preguntas». A Almeida le reprocha
+    otra cosa, que conteste con evasivas (DS 2052, 30-11-2021, «no me va a contestar ¿no?»; 27-09-2022, «No ha habido
+    respuesta por parte del alcalde de Madrid, que se esconde en su segunda intervención»; DS 2417, 28-01-2025, p. 12). En
+    esas preguntas responde él mismo: no hay contradicción.
+  - **Los imputados:** pasa a rma-11.
+
+### rma-11 · «Cero personas imputadas» en diez años de gobiernos de «la izquierda transformadora» (24-06-2025)
+- **Estado:** descartado (decisión del usuario, 28-12-2026): la frase admite otra lectura y el caso se apoyaría en una acusación que el tribunal llama temeraria, contra dos personas absueltas
+- **Origen:** contraste de rma-04 (Diarios de Sesiones del Pleno de Madrid, 28-12-2026)
+- **Persona / tipo propuesto:** Rita Maestre / falsedad (tags: Más Madrid y Rita Maestre)
+- **Antes:** 28-06-2017 · siendo ella portavoz del Gobierno de Carmena, el Pleno debate la reprobación y el cese de los
+  concejales Carlos Sánchez Mato y Celia Mayer, investigados por prevaricación, malversación y delito societario por los
+  informes jurídicos del Open de Tenis. Maestre vota «En contra» (DS 1465, puntos 37 y 44, pp. 92-101; aprobada, 37 a 19).
+  `…/Pleno/2017/2017-06-28/DS_1465_PO_28_06_17.pdf`. El 26-09-2017 Almeida proyecta en el Pleno sus actas de «lectura de
+  derechos al investigado no detenido», del 18-09-2017 (DS 1487, p. 6).
+- **Después:** 24-06-2025 · DS 2457, p. 71 (`…/Pleno/2025/2025-06-24/DS_2457_PO_24_06_25.pdf`): «Y el resultado de diez
+  años de la izquierda transformadora española en ayuntamientos, ministerios y comunidades autónomas son cero casos de
+  corrupción, cero personas imputadas, ni un solo dirigente, ni un solo militante condenado ni investigado por meter la
+  mano en la caja». Empieza con «desde el año 2015, en España, en Madrid, en Barcelona…». No lo precisa en el mismo turno.
+- **Resolución:** absueltos en 05-2022 por la Sección Séptima de la Audiencia Provincial de Madrid, que condena en costas al
+  Grupo Municipal del PP por acusar «con temeridad y mala fe»: «no se ha probado que los acusados […] tuvieran otra
+  intención que proteger y salvaguardar los intereses y las arcas municipales» (nota del CGPJ, 18-05-2022, en
+  poderjudicial.es). Costas confirmadas y firmes, según la prensa (eldiario.es, 11-2022): falta la fuente oficial.
+- **Búsquedas:** Europa Press en bolsamania.com (2017), «apoya "sin fisuras" la actuación de Mato y Mayer»: no se ha podido
+  leer (503). Sin frase suya sobre los imputados en sus turnos de Pleno de 2017 que se han revisado. En el debate del
+  28-06-2017 otros le atribuyen haber dicho que el código ético no se aplicaba (p. 93) y que deben irse los imputados
+  que hacen mal uso de los fondos públicos (p. 98): son palabras de la oposición, no se citan.
+- **Notas / veredicto:** «cero personas imputadas», tal como se dijo, es falso, y ella lo vivió y lo votó (criterio de la media
+  verdad dicha como absoluto, ras-08). En contra: (1) «por meter la mano en la caja» puede limitar toda la frase; (2) la
+  sentencia respalda lo esencial de lo que defiende (rma-09) y apoyaría el caso en una acusación que el tribunal llama
+  temeraria; (3) pone en primer plano a dos personas absueltas. Causa cerrada: no choca con la regla de procesos abiertos.
+  Propuesta: no publicarlo. Si el usuario lo quiere, la absolución y las costas, en la descripción y no solo en el matiz;
+  falta la copia en Web Archive (caída el 28-12-2026) y comprobar si es firme.
+  PDF en `investigacion/material/maestre/`.
