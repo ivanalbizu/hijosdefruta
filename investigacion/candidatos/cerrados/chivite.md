@@ -254,3 +254,61 @@ Candidatos cerrados de [chivite.md](../chivite.md), en el orden original. Se con
   Propuesta: antes, la investidura; después, el Plan Normativo 2027 con la frase de la consejera; en la cronología, el programa, el acuerdo, el
   plan de 2025, el balance «No iniciado», Maeztu, Chivite («plena vigencia») y la resolución del PSN. En 04-2027, comprobar que no entró nada.
   La ley de dependencia (planes de 2025 y 2026, no en el de 2027; sin proyecto) sigue más débil: «para llegar a una nueva ley».
+
+### chv-12 · La reforma de la renta garantizada: «en el actual período de sesiones llegará a esta Cámara»
+- **Estado:** publicado (28-12-2026) `chivite-reforma-de-la-renta-garantizada-en-el-actual-periodo-de-sesiones`, caso propio por decisión del usuario, con enlaces de vuelta
+  en los casos de Servicios Sociales (Chivite) y de la renta básica (Barkos)
+- **Origen:** búsquedas de chv-09; estaba en chv-08 entre los compromisos con plazo de 2026
+- **Persona / tipo propuesto:** María Chivite / promesa incumplida (tema `servicios-sociales`; etiquetas PSOE y María Chivite)
+- **Material:** PDF en `investigacion/material/chivite-renta/` (el Parlamento no deja guardarlos en Web Archive; sin copia el 28-12-2026)
+- **Antes:** 12-02-2026 · DS XI, núm. 93, **pág. 20** (`Plen11093.pdf`, SHA-256 dfd0649cc71867efacd44d6996bfb4a3f31208518a47a9541c451e9c9bd0793c),
+  primera respuesta a Javier García (PP), pregunta «sobre la reforma de la renta garantizada»: «Señoría, **en el actual período de sesiones
+  llegará a esta Cámara la propuesta en la que llevamos tiempo trabajando** y que ya le anticipo que no se va a sustentar ni en los principios
+  ni en el discurso que su partido está haciendo respecto a esta prestación». Sin condición. El segundo período ordinario va «de enero a junio»
+  (Reglamento del Parlamento de 2023, art. 82; BOPN 49/2023, pág. 23): el plazo venció el 30-06-2026.
+- **Después:** 24-09-2026 · DS XI, núm. 112, **pág. 58** (`Plen11112.pdf`, SHA-256 09569c3525fb83ede8d722a33c990a01f602b5c61bbbac0beaee7aa9207a38dd):
+  «Renta garantizada. Efectivamente, no hay acuerdo entre los socios de gobierno para traer aquí una reforma de la renta garantizada. No he
+  dicho en mi intervención que fuese a traer una ley. Efectivamente, fue un compromiso del Gobierno […] pero no hay acuerdo, no desvelo nada
+  que no se conozca».
+- **Ojo, corrección (28-12-2026):** en la pág. 21 del DS 93, «Escuche muy bien las palabras, porque se las voy a recordar dentro de un tiempo» va con lo que
+  sigue («Navarra va a ser la resistencia de esa ola ultra»), **no** con «el modelo de renta garantizada que vamos a presentar en esta Cámara». Esta
+  ficha las unía: no citarlas juntas.
+- **Cronología propuesta:**
+  - 24-10-2024 · DS 46, pág. 14 · Carlos Guzmán (Contigo-Zurekin): «no vamos a aceptar ninguna revisión ni ninguna reforma de carácter
+    restrictivo de esta normativa». Los socios fijaron su postura tres días después del anuncio de Chivite (21-10-2024, según la moción del PP, BOPN 83/2026,
+    págs. 8-9; el anuncio, en una jornada fuera del Parlamento, sin fuente primaria: no citarlo).
+  - 14-11-2024 · DS 49, págs. 11-12 · Chivite: «Es objetivo del Gobierno mejorar la renta garantizada, queremos hacerla más eficaz».
+  - 16-01-2025 · DS 54, **pág. 8** (`Plen11054.pdf`, SHA-256 f91895a55b18dd8c0710bd9500a022006471d5596eb42c142aaae0caf764268a) · Maeztu, consejera: «Anuncio hoy
+    ante el Parlamento que es intención de este Gobierno presentar a lo largo de este periodo de sesiones un proyecto de ley para modificar la
+    renta garantizada y que para ello necesitamos contar con los consensos suficientes». Primer plazo, un año antes; tampoco llegó.
+  - 13-11-2025 · DS 84, pág. 6 · Chivite: «venimos trabajando en una reforma […] que esperamos que venga a este Parlamento para su correspondiente debate en
+    el año 2026». 30-12-2025: está en el Plan Normativo 2026.
+  - 29-01-2026 · DS 91, pág. 15 (Chivite, entre los «avances legislativos importantes» que «tenemos que culminar») y págs. 72-73 (Maeztu: «será presentada en los próximos
+    meses. Se trata de uno de los hitos que nos hemos marcado de aquí al final de la legislatura»; «aspiramos a hacerlo de una manera consensuada en el
+    seno del Gobierno»).
+  - 10-03-2026 · Comisión DERE 45, pág. 7 · la directora general: concretarla «a lo largo del siguiente trimestre».
+  - 10-09-2026 · DS 110, pág. 47 · Maeztu: «El Gobierno sigue trabajando para consensuar entre las formaciones que sustentan este Ejecutivo un texto».
+  - 24-09-2026, por la mañana · DS 112, pág. 14 · Chivite: «estamos reformando la renta garantizada para adaptarla a la realidad actual»; Guzmán, pág. 50,
+    habla de «un preacuerdo con la señora consejera para no avanzar en esa reforma» y le pide que lo aclare; por la tarde llega el «después».
+  - 30-09-2026 · Comisión DERE 54, pág. 22 (`DERE11054.pdf`, SHA-256 d16aeb7a116247e8c429f7c20f7b69ae365a22e485ce19202681f231fdf8bce1) · Guzmán, socio de Gobierno: «fue un error de
+    bulto que la Presidenta Chivite anunciase, y de manera unilateral, una reforma que no tenía para nada acordada con sus socios de coalición».
+  - 08-10-2026 · DS 115, pág. 11 · Maeztu: «no hemos podido alcanzarlo en el seno del Gobierno».
+  - 23-12-2026 · Plan Normativo 2027: Derechos Sociales solo lleva tres decretos forales; la reforma ya no está.
+- **Justificación del político:** la falta de acuerdo entre los socios; mejoras «dentro del marco legal» actual (DS 112, pág. 59); Maeztu, «una ley sobre la que
+  tiene que existir un importante consenso» y «vamos a seguir trabajando, desde luego, en esa línea la línea de la mejora de la ley» (DERE 54, pág. 25). Contigo-Zurekin no avala una reforma «restrictiva»;
+  Geroa Bai solo la acepta para «aumentar su nivel de protección» (DS 101, pág. 35).
+- **Para el matiz (lo que debilita):**
+  - La legislatura acaba en mayo de 2027 y aún podría llegar; si entra, se añade como hito (precedente chv-09).
+  - Chivite dice que el acuerdo programático «dice que hay que hacer una reforma»; el punto 8 (pág. 10) dice «Consolidar el modelo […] estableciendo en su
+    caso, las modificaciones legislativas que sean necesarias». Guzmán se lo leyó (DS 112, págs. 69-70). El programa del PSN de 2023 (pág. 98) sí las promete.
+  - La ley ya se modificó con su Gobierno anterior, a finales de 2022, en cambios menores: ingresos no computables (Ley Foral 31/2022, disp. final 7) y compatibilidad con
+    pensiones no contributivas (Ley Foral 35/2022, de Presupuestos, disp. final 9; evaluación del Plan Normativo 2022, pág. 47).
+    No decir que «nunca» se ha reformado ni contar los planes de 2021 y 2022 como incumplidos.
+  - El Pleno rechazó las proposiciones de ley de UPN (30-04-2026, 20 a favor y 30 en contra) y del PP (04-06-2026, 5 y 45), con el PSN en contra, y otra vez las de los dos el
+    29-10-2026 (BOPN 102; reparto del voto, sin ver): eran otros modelos, no la reforma prometida.
+- **Comprobado que no entró:** ningún proyecto del Gobierno que la modifique en los boletines de 2026 (1 a 120, 23-12-2026), tampoco dentro de los Presupuestos de 2027 (dictamen, BOPN
+  119); la última modificación consolidada en el BOE es de 30-12-2022. En los índices no aparece ningún LEY-00007 de 2026 (salto de numeración sin explicar).
+- **Falta (no bloquea):** el DS del 29-10-2026 y siguientes (núm. 118 en adelante, sin publicar el 28-12-2026), por si Chivite añade algo; la evaluación del Plan Normativo 2026 (abril
+  de 2027), que dará el motivo oficial y puede ser un hito.
+- **Veredicto:** caso propio, enlazado con `chivite-actualizar-la-ley-foral-de-servicios-sociales` y con `barkos-renta-basica-en-los-seis-primeros-meses` (la misma ley).
+  Más limpio que chv-09: plazo concreto, vencido, y ella misma reconoce que «fue un compromiso del Gobierno».

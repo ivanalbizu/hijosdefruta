@@ -76,7 +76,7 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
   - casos: chivite-proyecto-de-ley-foral-de-salud-antes-de-2025 (hito del 12-09-2024, fuente y recorte); publicado el 09-12-2026
   - el guardado con curl da 520 y desde el navegador 429 (límite de peticiones, 09-12-2026): reintentar otro día. SHA-256 del PDF descargado el 09-12-2026: e6013260857f7b8efbf0a50ac092968660bfd4d642be308556b252b860dae36f.
 - [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11091.pdf
-  - casos: chivite-proyecto-de-ley-foral-de-salud-antes-de-2025 (hito del 29-01-2026, fuente y recorte); publicado el 09-12-2026
+  - casos: chivite-proyecto-de-ley-foral-de-salud-antes-de-2025 (hito del 29-01-2026, fuente y recorte); publicado el 09-12-2026; chivite-reforma-de-la-renta-garantizada-en-el-actual-periodo-de-sesiones (hito del 29-01-2026, fuente y recorte), publicado el 28-12-2026
     chivite-actualizar-la-ley-foral-de-servicios-sociales (enlace del cuerpo: Chivite, 29-01-2026); publicado el 23-12-2026
   - el guardado con curl da 520 y desde el navegador 429 (límite de peticiones, 09-12-2026): reintentar otro día. SHA-256 del PDF descargado el 09-12-2026: a65bfffc300ec4ed53680b92bd57b8bcf72ebb27c90927714479a81f524935a9.
 - [ ] https://parlamentodenavarra.es/sites/default/files/boletines/B2023053.pdf
@@ -119,7 +119,7 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
   - casos: jauregi-sede-social-hay-que-desmitificar (después); publicado el 23-12-2026
   - igual que el anterior. Audio: https://cdn.primeran.eus/media/audios/18lufs_Radio%20Euskadi_4002822_13015947_La%20entrevi_-2026-12-23-08-31-51.mp3. SHA-256 del mp3: c4d9b60b1a42445518e783ab55f0ec75de019d948f93aa1d63ebbf633e04d06b (copia local en investigacion/material/jauregi-azkoyen/20261223-radio-euskadi-entrevista.mp3).
 - [ ] https://parlamentodenavarra.es/sites/default/files/contenido-estatico-archivos/PSN.pdf
-  - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (hito de 05-2023, fuente y recorte: el programa del PSN); publicado el 23-12-2026
+  - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (hito de 05-2023, fuente y recorte: el programa del PSN); publicado el 23-12-2026; chivite-reforma-de-la-renta-garantizada-en-el-actual-periodo-de-sesiones (enlace del cuerpo), publicado el 28-12-2026
   - sin copias (23-12-2026). El guardado con curl no responde con el Parlamento y da 520 con gobiernoabierto, participa y euskadi.eus. Probar desde el navegador. SHA-256 del PDF descargado el 23-12-2026: 6060723ccd1018daa3725f9a674272f001d47fa093c988ccf6731df000aa2cb0 (copia local en investigacion/material/chivite-servicios-sociales/PSN-parlamento.pdf).
 - [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11098.pdf
   - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (hito del 26-03-2026, fuente y recorte); publicado el 23-12-2026
@@ -128,7 +128,7 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
   - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (hito del 21-05-2026, fuente y recorte); publicado el 23-12-2026
   - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: 360ee681b8334de183ba9812b48613d6f8a91cf3e276fa75e9f68a1e465587d3 (copia local en investigacion/material/chivite-servicios-sociales/Plen11104.pdf).
 - [ ] https://parlamentodenavarra.es/sites/default/files/boletines/B2026089.pdf
-  - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (hito del 25-09-2026, fuente y recorte); publicado el 23-12-2026
+  - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (hito del 25-09-2026, fuente y recorte); publicado el 23-12-2026; chivite-reforma-de-la-renta-garantizada-en-el-actual-periodo-de-sesiones (enlace del cuerpo), publicado el 28-12-2026
   - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: 262d431a685f413b51df915fab24a2a501a83ef3d227595b732399df0518f197 (copia local en investigacion/material/chivite-servicios-sociales/boletines/B2026089.pdf).
 - [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11113.pdf
   - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (enlace del cuerpo: debate y votación del 25-09-2026); publicado el 23-12-2026
@@ -137,7 +137,7 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
   - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (enlace del cuerpo: preacuerdo de 2019); publicado el 23-12-2026
   - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: 80a2d5162d06b86d204a2311391203aff60b7ef041231f917ee969bfa80dfe2b (copia local en investigacion/material/chivite-servicios-sociales/Preacuerdo-2019-parlamento.pdf).
 - [ ] https://gobiernoabierto.navarra.es/sites/default/files/assets/files/planes-programas/Plan_Anual_Normativo_2027.pdf
-  - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (después, fuente y recorte); publicado el 23-12-2026
+  - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (después, fuente y recorte); publicado el 23-12-2026; chivite-reforma-de-la-renta-garantizada-en-el-actual-periodo-de-sesiones (hito del 23-12-2026, fuente y recorte), publicado el 28-12-2026
   - igual que el anterior. SHA-256 del PDF descargado el 23-12-2026: 62ca9018366bffda700de25e0532901b57c3a894cbdf6dfde2a2918ed66ac55f (copia local en investigacion/material/chivite-servicios-sociales/planes/plan-2027.pdf).
 - [ ] https://gobiernoabierto.navarra.es/sites/default/files/assets/files/planes-programas/Plan%20Anual%20Normativo%202025.pdf
   - casos: chivite-actualizar-la-ley-foral-de-servicios-sociales (hito del 18-12-2024, fuente y recorte); publicado el 23-12-2026
@@ -224,3 +224,39 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
 - [ ] https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno9/pdf/002.pdf
   - casos: garcia-page-director-de-la-television-por-mayoria-cualificada y garcia-page-limitacion-de-mandatos-por-principio-propio
   - la copia 20240712061044 sale en el CDX, pero el 28-12-2026 da 404 (cinco intentos). El PDF original sigue en línea, con la misma SHA-256 que guarda el segundo caso. Volver a comprobarla.
+- [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11093.pdf
+  - casos: chivite-reforma-de-la-renta-garantizada-en-el-actual-periodo-de-sesiones (antes, fuente y recorte); publicado el 28-12-2026
+  - sin copia válida: el Parlamento de Navarra responde 403 a Web Archive y el guardado con curl da 520 (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: dfd0649cc71867efacd44d6996bfb4a3f31208518a47a9541c451e9c9bd0793c (copia local en investigacion/material/chivite-renta/Plen11093.pdf).
+- [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11112.pdf
+  - casos: chivite-reforma-de-la-renta-garantizada-en-el-actual-periodo-de-sesiones (después, fuente y recorte); publicado el 28-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 28-12-2026: 09569c3525fb83ede8d722a33c990a01f602b5c61bbbac0beaee7aa9207a38dd (copia local en investigacion/material/chivite-renta/Plen11112.pdf).
+- [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11046.pdf
+  - casos: chivite-reforma-de-la-renta-garantizada-en-el-actual-periodo-de-sesiones (hito del 24-10-2024, fuente y recorte); publicado el 28-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 28-12-2026: 5c954810ee689352e4d331d31c736235a7971cdc0356cbe4b16ea52ccf6aef64 (copia local en investigacion/material/chivite-renta/Plen11046.pdf).
+- [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11054.pdf
+  - casos: chivite-reforma-de-la-renta-garantizada-en-el-actual-periodo-de-sesiones (hito del 16-01-2025, fuente y recorte); publicado el 28-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 28-12-2026: f91895a55b18dd8c0710bd9500a022006471d5596eb42c142aaae0caf764268a (copia local en investigacion/material/chivite-renta/Plen11054.pdf).
+- [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11084.pdf
+  - casos: chivite-reforma-de-la-renta-garantizada-en-el-actual-periodo-de-sesiones (hito del 13-11-2025, fuente y recorte); publicado el 28-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 28-12-2026: 60ad9c7f7a27eddb2fc7ea3c8e61b213c4b0bc9b601a395d22a170e2a8960264 (copia local en investigacion/material/chivite-renta/Plen11084.pdf).
+- [ ] https://gobiernoabierto.navarra.es/sites/default/files/assets/files/planes-programas/Plan%20Anual%20Normativo%202026.pdf
+  - casos: chivite-reforma-de-la-renta-garantizada-en-el-actual-periodo-de-sesiones (hito del 30-12-2025, fuente y recorte); publicado el 28-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 28-12-2026: 1ff5a91799778afcb3dff6978bc828269b363ee5a8b28f3298828ce7c7a50cbb (copia local en investigacion/material/chivite-renta/Plan Anual Normativo 2026.pdf).
+- [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11110.pdf
+  - casos: chivite-reforma-de-la-renta-garantizada-en-el-actual-periodo-de-sesiones (hito del 10-09-2026, fuente y recorte); publicado el 28-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 28-12-2026: 2f8a28281d9c339ededbff857246ea498448400f6f889fbcdc3ab12e98e8fbbb (copia local en investigacion/material/chivite-renta/Plen11110.pdf).
+- [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/DERE11054.pdf
+  - casos: chivite-reforma-de-la-renta-garantizada-en-el-actual-periodo-de-sesiones (hito del 30-09-2026, fuente y recorte); publicado el 28-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 28-12-2026: d16aeb7a116247e8c429f7c20f7b69ae365a22e485ce19202681f231fdf8bce1 (copia local en investigacion/material/chivite-renta/DERE11054.pdf).
+- [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11115.pdf
+  - casos: chivite-reforma-de-la-renta-garantizada-en-el-actual-periodo-de-sesiones (hito del 08-10-2026, fuente y recorte); publicado el 28-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 28-12-2026: 580fd5229d32e05a7043fa7736bb310b32882910ab60413568eb4bcb87d96863 (copia local en investigacion/material/chivite-renta/Plen11115.pdf).
+- [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11101.pdf
+  - casos: chivite-reforma-de-la-renta-garantizada-en-el-actual-periodo-de-sesiones (enlace del cuerpo); publicado el 28-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 28-12-2026: a4327a18c6083e2ac1182ee4ef7ebd6fe440af859215c0abdb834b6b81059c3c (copia local en investigacion/material/chivite-renta/Plen11101.pdf).
+- [ ] https://parlamentodenavarra.es/sites/default/files/boletines/B2023049.pdf
+  - casos: chivite-reforma-de-la-renta-garantizada-en-el-actual-periodo-de-sesiones (enlace del cuerpo: Reglamento del Parlamento); publicado el 28-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 28-12-2026: 27d04e2e92e1face26ca02eaeddb4e825091167239088cc43f8fb6a057c48f0a (copia local en investigacion/material/chivite-renta/B2023049.pdf).
+- [ ] https://parlamentodenavarra.es/sites/default/files/boletines/B2026102.pdf
+  - casos: chivite-reforma-de-la-renta-garantizada-en-el-actual-periodo-de-sesiones (enlace del cuerpo); publicado el 28-12-2026
+  - igual que el anterior. SHA-256 del PDF descargado el 28-12-2026: 7ccaf9e01fc903378f010862534c6820397bd2746f745484ac2c8c2b487ab375 (copia local en investigacion/material/chivite-renta/B2026102.pdf).

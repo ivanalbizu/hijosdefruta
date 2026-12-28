@@ -220,28 +220,3 @@ publicados (`Plen11001`-`Plen11116`) se bajaron y pasaron a texto de nuevo para 
 - **Notas / veredicto:** **débil.** «Han intervenido» habla del pasado y las compras son posteriores: no es falso. Respetar una opa y comprar
   acciones no se excluyen, Irujo dice «en este momento» y había anunciado medidas para mantener «los órganos de decisión»: tampoco es un cambio
   de postura. Lo que dijo de la sede el Gobierno Vasco sí da para un candidato propio: jau-01 ([jauregi.md](jauregi.md)).
-
-### chv-12 · La reforma de la renta garantizada «que vamos a presentar en esta Cámara»
-- **Estado:** por investigar (23-12-2026), muy madura: las dos partes son de Chivite y están en el Diario de Sesiones
-- **Origen:** búsquedas de chv-09; estaba en chv-08 entre los compromisos con plazo de 2026
-- **Persona / tipo propuesto:** María Chivite / promesa incumplida
-- **Antes** (páginas del PDF; texto en `investigacion/material/navarra-plenos-xi/`):
-  - 13-11-2025 · DS XI, núm. 84, **pág. 6** (datos en chv-08): «venimos trabajando en una reforma de la Ley Foral de la Renta Garantizada
-    encaminada a reforzar la inserción laboral, que esperamos que venga a este Parlamento para su correspondiente debate en el año 2026».
-  - 29-01-2026 · DS XI, núm. 91, **pág. 15**: «Tenemos que culminar avances legislativos importantes: la ley de industria, la ley foral de
-    comercio, la modificación de la renta garantizada para avanzar en un modelo social más integrador». Parecido el 15-01-2026 (DS 89, pág.
-    31): «tenemos que hacer realidad compromisos como […] la reforma de la renta garantizada».
-  - 12-02-2026 · DS XI, núm. 93, **pág. 21** (`Plen11093.pdf`, SHA-256 dfd0649cc71867efacd44d6996bfb4a3f31208518a47a9541c451e9c9bd0793c), a
-    Javier García (PP): «ese no va a ser el modelo de renta garantizada **que vamos a presentar en esta Cámara**. Escuche muy bien las
-    palabras, porque se las voy a recordar dentro de un tiempo».
-  - Programa del PSN de 2023, pág. 98: «llevaremos a cabo las modificaciones legislativas oportunas». Está en el Plan Normativo 2026.
-- **Después:** 24-09-2026 · DS XI, núm. 112 (`Plen11112.pdf`, SHA-256 09569c3525fb83ede8d722a33c990a01f602b5c61bbbac0beaee7aa9207a38dd). Por la
-  mañana, **pág. 14**: «estamos reformando la renta garantizada para adaptarla a la realidad actual». En la réplica, **pág. 58**:
-  «Efectivamente, no hay acuerdo entre los socios de gobierno para traer aquí una reforma de la renta garantizada. No he dicho en mi
-  intervención que fuese a traer una ley. Efectivamente, fue un compromiso del Gobierno […] pero no hay acuerdo». No está en el Plan
-  Normativo 2027 ni ha entrado ningún proyecto del Gobierno (BOPN hasta el núm. 120).
-- **Justificación del político:** la falta de acuerdo con los socios; mejoras «dentro del marco legal» actual (pág. 59). Maeztu, 08-10-2026 (DS
-  115, pág. 11): «no hemos podido alcanzarlo en el seno del Gobierno». Contigo-Zurekin se opone a «cualquier reforma restrictiva».
-- **Falta:** leer enteros esos debates y el informe de la Cámara de Comptos; los anuncios de 2024 (DS 49, págs. 11-12); la evaluación del Plan
-  Normativo 2026 (abril de 2027). Ojo: Chivite dice que el acuerdo «dice que hay que hacer una reforma», pero el punto 8 (pág. 10) dice
-  «Consolidar el modelo […] estableciendo **en su caso**, las modificaciones legislativas que sean necesarias»; Guzmán se lo leyó (págs. 69-70).
