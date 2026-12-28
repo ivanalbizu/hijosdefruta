@@ -226,7 +226,7 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
   - la copia 20240712061044 sale en el CDX, pero el 28-12-2026 da 404 (cinco intentos). El PDF original sigue en línea, con la misma SHA-256 que guarda el segundo caso. Volver a comprobarla.
 - [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11093.pdf
   - casos: chivite-reforma-de-la-renta-garantizada-en-el-actual-periodo-de-sesiones (antes, fuente y recorte); publicado el 28-12-2026
-  - sin copia válida: el Parlamento de Navarra responde 403 a Web Archive y el guardado con curl da 520 (28-12-2026). Probar desde el navegador. SHA-256 del PDF descargado el 28-12-2026: dfd0649cc71867efacd44d6996bfb4a3f31208518a47a9541c451e9c9bd0793c (copia local en investigacion/material/chivite-renta/Plen11093.pdf).
+  - sin copia válida: el Parlamento de Navarra responde 403 a Web Archive y el guardado con curl da 520 (28-12-2026). Desde el navegador tampoco funcionó ese día; reintentar más adelante. SHA-256 del PDF descargado el 28-12-2026: dfd0649cc71867efacd44d6996bfb4a3f31208518a47a9541c451e9c9bd0793c (copia local en investigacion/material/chivite-renta/Plen11093.pdf).
 - [ ] https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen11112.pdf
   - casos: chivite-reforma-de-la-renta-garantizada-en-el-actual-periodo-de-sesiones (después, fuente y recorte); publicado el 28-12-2026
   - igual que el anterior. SHA-256 del PDF descargado el 28-12-2026: 09569c3525fb83ede8d722a33c990a01f602b5c61bbbac0beaee7aa9207a38dd (copia local en investigacion/material/chivite-renta/Plen11112.pdf).
