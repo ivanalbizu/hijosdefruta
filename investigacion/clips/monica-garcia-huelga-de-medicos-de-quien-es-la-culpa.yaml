@@ -51,3 +51,5 @@ tramos:
       - { t: 6.5, texto: 'reclamadas por los facultativos', destacado: true }
       - { t: 8.3, texto: 'son competencia directa', destacado: true }
       - { t: 10.4, texto: 'de la Consejería de Sanidad.', destacado: true }
+publicaciones:
+  - { fecha: 2026-12-29, cuenta: hijoputismo_com, url: 'https://x.com/hijoputismo_com/status/2137818833276825989' }
