@@ -54,3 +54,8 @@ como marco; nada sale de un fact-check.
   «podremos tener» (EFE) no es una promesa firme (como tor-03, «procurará»), y el retraso de una obra de Adif de 2026 a
   2027 no es hacer lo contrario. Dejaría de serlo con una frase suya con el año en vídeo o en una nota oficial, o si en
   campaña presenta la conexión como hecha.
+
+### ber-08 · El plan de Cercanías (27-12-2026)
+- **Estado:** investigando; retomar en 02-2027
+- **Origen:** bandeja del 29-12-2026, vídeo del PSOE del 27-12
+- **Persona:** Pilar Bernabé
