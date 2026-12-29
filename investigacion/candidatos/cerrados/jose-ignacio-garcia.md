@@ -137,3 +137,29 @@ Candidatos cerrados de [jose-ignacio-garcia.md](../jose-ignacio-garcia.md), en e
 - **Nadie le corrigió:** el 22-05-2025 Saldaña (PP) menciona el Trambahía (pág. 196), pero dice que García no está en la sala. No usarlo como aviso.
 - **Notas / veredicto:** precedente ras-08 (media verdad dicha como absoluto): la frase es falsa tal como se dijo, la repite y la diferencia no es mínima (Las Palmas tiene más del doble de habitantes). Punto débil: muchos lectores entenderán «en la Península». No apoyar el caso en el recuento de 14.
 - **Textos de las iniciativas del Parlamento andaluz:** `…/actividadparlamentaria/todaslasiniciativas/portipo.do?numexp=13-26/PNLP-000048` da los `id` de `pdf.do?tipodoc=bopa&id=<id>`.
+
+### jig-07 · Pactos, Rey y grupo con el BNG
+- **Estado:** descartado (decisión del usuario, 29-12-2026: no se contradicen)
+- **Pactos:** 20-11-2026, Sevilla: «Adelante Andalucía no ha nacido para ser muleta del PSOE, tampoco vamos a entrar en gobierno con el PSOE para coger dos ministerios», dispuesto a negociar una investidura a cambio de medidas (El Pespunte; solo prensa). Las dos cosas caben a la vez. Además, el candidato que se espera es Feijóo, con debate hacia la semana del 11-01-2027.
+- **Grupo con el BNG:** 28-12-2026, «Fue nuestra primera opción desde el principio» (Europa Press); 4 diputados y 2 del BNG, con libertad de voto. No se ha encontrado que antes prometiera grupo en solitario.
+- **Rey:** no acuden a la ronda de consultas. Coherente con lo que dice en el Parlamento andaluz (DSPA XII núm. 93: defiende poder elegir entre monarquía y república).
+- **Para el futuro:** 26-06-2025, DSPA XII núm. 124, pág. 84: los partidos del Gobierno central «están cometiendo un error histórico porque están siendo cómplices por acción u omisión de esa corrupción». Serviría de «antes» solo si Adelante llegara a sostener un gobierno del PSOE.
+
+### jig-08 · El triple de FP privada, en boca del PSOE y de Por Andalucía
+- **Estado:** descartado (decisión del usuario, 29-12-2026: Pérez y Férriz lo precisan y lo de Durán ya está en el caso de García; lo aprovechable pasa a jig-15)
+- **Verónica Pérez (PSOE), 23-10-2025, DSPA XII núm. 136, pág. 174:** lee un titular y dice «2.588 plazas públicas frente a las 9.400 autorizadas a las empresas privadas». Lo precisa en la misma frase.
+- **Ángeles Férriz (PSOE), 25-02-2026, núm. 149, págs. 77 y 78 (id 201035):** «triplica con respecto a la pública las plazas. Este curso Moreno Bonilla ha autorizado 2.000 públicas y 9.000 privadas». También lo precisa.
+- **Alejandra Durán (Por Andalucía), 23-10-2025, núm. 136, pág. 166:** «2.588 plazas en centros públicos frente a 9.450 en centros privados», sin decir que son las nuevas. Tal como está dicho es falso (la pública tenía 136 274 alumnos), pero es la frase que ya sale en la cronología del caso de García, en una diputada poco conocida.
+- **Montero y Maíllo:** no se ha encontrado que lo dijeran (Diarios de Sesiones de la XII y la XIII y una búsqueda web).
+- **Para el caso publicado de jig-02:** añadido como hito el 29-12-2026 (decisión del usuario): el 17-12-2025 García sí lo dijo bien: «las plazas nuevas que se han aprobado en Andalucía en Formación Profesional son 2.588 para la educación pública y 9.450 para la educación privada» (DSPA XII núm. 144, pág. 80, id 199074). Sin añadir, del 29-05-2024: «La FP privada, desde que gobierna usted, se ha duplicado» (núm. 79, págs. 93 y 94, id 183474).
+
+### jig-15 · María Márquez: «usted ha triplicado la FP privada»
+- **Estado:** publicado · `maria-marquez-ha-triplicado-la-fp-privada` (29-12-2026), con enlace de ida y vuelta al caso de García sobre la FP privada
+- **Origen:** sale de jig-08 (29-12-2026)
+- **Persona / tipo propuesto:** María Márquez Romero, PSOE de Andalucía / falsedad
+- **Lo que dijo:** 12-03-2026, pregunta a Moreno, DSPA XII núm. 153, pág. 104 (id 201614): «Familias pidiendo préstamos, porque usted ha triplicado la FP privada». No habla de plazas nuevas ni lo precisa en su segundo turno; Moreno no se lo discute.
+- **Lo que decía su grupo:** 10-07-2024, Susana Rivas (PSOE), núm. 84, pág. 100 (id 184635): «se ha duplicado […] son datos de su propia consejería […] de 20.300 alumnos y alumnas matriculados en el curso 2018-2019, a más de 41.000».
+- **Dato oficial, toda la privada (concertada y no concertada, con distancia):** 44 388 alumnos en 2018/2019, el curso en que Moreno llega a la Junta (Ministerio, «Las cifras de la educación», D5, tabla D5.1, pág. 2: 3013 + 19 829 + 18 651 + 435 + 2460; `educacionfpydeportes.gob.es/dam/jcr:416f4ac4-803e-49e7-bd2e-263b63b01a47/d5-pdf.pdf`) y 74 630 en 2025/2026 (Consejería, datos estimativos, tabla 2: 27 606 + 47 024): 1,7 veces.
+- **Dato oficial, solo la no concertada:** 20 283 en 2019/2020 (Consejería, datos estimativos, pág. 3: 28 + 5917 + 14 338) y 47 024 en 2025/2026: 2,3 veces. De 2018/2019 no se ha encontrado la tabla de la Consejería, pero 44 388 menos la concertada de un año después (24 097) da 20 291, lo mismo que los 20 300 que citan el PSOE y Público. Para que fuera el triple, la concertada de 2018/2019 tendría que haber sido de 28 713, más que en ningún curso consultado.
+- **Lo que lo debilita:** puede ser una versión corta de las plazas nuevas (9450 y 2588), como la de Férriz dos semanas antes. Por el criterio de la media verdad dicha como absoluto (ras-08), eso va al matiz.
+- **Material:** retirado al publicar; los dos PDF están enlazados en el caso, con copia en Web Archive.
