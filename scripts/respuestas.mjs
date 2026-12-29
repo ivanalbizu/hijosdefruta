@@ -1,16 +1,15 @@
 #!/usr/bin/env node
 /**
- * Respuestas en X: cruza los tuits recientes de las cuentas de investigacion/respuestas/config.yaml con
- * los casos publicados y deja una bandeja, `investigacion/respuestas/AAAA-MM-DD.md`, con los posibles
- * casos para responder a cada tuit. La lectura de X la hace Claude in Chrome (skill /respuestas); este
- * script no se conecta a X ni publica nada.
+ * Respuestas en X: cruza los tuits que pega el usuario (skill /respuestas) con los casos publicados y deja
+ * una bandeja, `investigacion/respuestas/AAAA-MM-DD.md`, con los posibles casos para responder a cada tuit.
+ * No se conecta a X ni publica nada.
  *
  * Uso:
- *   npm run respuestas -- url [--horas 8]     # URL de las búsquedas de X (varias si hay muchas cuentas)
+ *   npm run respuestas -- url [--horas 8]     # URL de las búsquedas de X, para abrirlas a mano
  *   npm run respuestas -- url --cuenta Pilar_Alegria,PSOE   # solo esas cuentas (de config.yaml)
  *   npm run respuestas -- url --virales       # tuits de cualquiera, con muchos «me gusta», que nombran a alguien del alcance
  *   npm run respuestas -- url --virales --horas 1 --megusta 100   # durante un debate: ventana corta y umbral bajo
- *   npm run respuestas -- cruzar tuits.tsv    # cruza los tuits extraídos (TSV o JSON) y escribe la bandeja
+ *   npm run respuestas -- cruzar tuits.tsv    # cruza los tuits (TSV o JSON) y escribe la bandeja
  *   npm run respuestas -- cruzar tuits.json --simular   # la imprime sin escribirla
  *   npm run respuestas -- cruzar tuits.tsv --repetir    # sin saltar los tuits que ya están en la bandeja
  *   npm run respuestas -- vistos              # JS para la pestaña con los tuits ya revisados (los salta extraer.js)

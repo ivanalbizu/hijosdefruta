@@ -1,54 +1,41 @@
 ---
 name: respuestas
-description: Lee en X (con Claude in Chrome y la sesión del usuario) los tuits de las últimas horas del PSOE y de las personas con perfil (cuentas en investigacion/respuestas/config.yaml) y los virales de cualquier cuenta que los nombran, los cruza con los casos publicados y propone respuestas serias con el enlace al caso. Úsala cuando el usuario diga «mira X», «busca respuestas», «/respuestas» o similar. Nunca publica nada.
+description: Cruza con los casos publicados los tuits que pega el usuario (enlace y texto) y propone respuestas serias, pocas y con el enlace al caso. No abre X ni lee nada con scripts. Úsala cuando el usuario pegue tuits para responder o diga «busca respuestas», «/respuestas» o similar. Nunca publica nada.
 ---
 
 # Respuestas en X
 
-Lo publica el usuario a mano. **Nunca escribas, respondas ni des «me gusta» en X**: las respuestas
-automáticas van contra las normas de X y la cuenta se juega la suspensión. Solo se lee.
+Lo publica el usuario a mano. **Nunca escribas, respondas ni des «me gusta» en X, y tampoco lo leas**: ni
+Claude in Chrome, ni scripts en la página, ni capturas. Las normas de X prohíben automatizar la web sin su
+API, también para leer. Hasta el 29-12-2026 la skill leía las búsquedas con extraer.js; ese día el usuario
+decidió pegar él los tuits. No vuelvas a ese modo, ni con menos frecuencia, si el usuario no lo pide
+expresamente; si lo pide, recuérdale antes el riesgo.
 
 ## Pasos
 
-1. **Ventana:** por defecto, 8 horas (el usuario puede pedir otra; usa la que diga). Genera las URL de
-   búsqueda (X no acepta consultas largas, así que las cuentas se reparten en varias, una por línea): `npm run respuestas -- url` (8 h; `--horas N` para otra ventana, `--cuenta
-   Pilar_Alegria,PSOE` para solo esas cuentas). Añade siempre las de `npm run respuestas -- url --virales`
-   (misma ventana): tuits de cualquier cuenta que nombran a alguien del alcance y pasan de
-   `virales.min_megusta` (config.yaml; `--megusta N` para otro umbral), y todos los de las cuentas de
-   `virales.cuentas` (usuarios que suelen hacerse virales) desde `virales.min_megusta_cuentas`, nombren o no a alguien. Durante un debate, por bloques:
-   `--virales --horas 1 --megusta 100`, porque un tuit de hace 20 minutos aún no llega a 500. Es donde más se ve una respuesta: en las cuentas oficiales queda
-   enterrada entre cientos. Las pasadas se solapan, pero el cruce se salta los
-   tuits que ya están en la bandeja de hoy o de ayer (cada pasada guarda los leídos en un comentario
-   `<!-- leídos: … -->`; no lo borres). Con `--repetir`, los cruza todos.
-2. **Lectura:** abre la primera URL en una pestaña nueva (las siguientes, en la misma pestaña, repitiendo este paso) con Claude in Chrome (sesión del usuario; si pide
-   iniciar sesión, para y avisa). Ejecuta con `javascript_tool`, en una sola llamada, la línea que
-   imprime `npm run respuestas -- vistos` (los ids ya revisados) seguida del contenido de
-   [extraer.js](extraer.js): deja los tuits nuevos en `window.__tsv` (una línea por tuit, sin URL) y
-   devuelve el recuento y la longitud. En las búsquedas siguientes no hace falta reenviarlo: queda en
-   `sessionStorage` y basta con la línea que hay al final de extraer.js. Si devuelve 0 tuits con la
-   página llena, o avisa de que casi todos van sin «me gusta», X ha cambiado el HTML: mira la estructura
-   de un `article` y ajusta extraer.js. La herramienta corta cada resultado hacia los 900 caracteres y
-   bloquea los que llevan la URL de la página (no devuelvas nunca `location.href`), así que léelo por
-   trozos con `window.__tsv.slice(0, 850)`, `slice(850, 1700)`…, todos en paralelo en la misma
-   respuesta. Únelos tal cual (un trozo puede cortar una línea; los tabuladores van entre campos) y
-   guárdalos en `investigacion/material/respuestas/tuits-AAAA-MM-DD-HHMM.tsv` (las líneas de todas las
-   búsquedas, en un solo archivo). No leas la página con
-   capturas ni con get_page_text: gasta mucho más. Si en la ventana solo hay reposts, la pasada queda
-   en 0 tuits: no amplíes la ventana salvo que el usuario lo pida.
-3. **Cruce:** `npm run respuestas -- cruzar <ese tsv>` (también acepta el JSON de `window.__tuits`). Deja la pasada en
-   `investigacion/respuestas/AAAA-MM-DD.md`.
+1. **Tuits:** los pega el usuario: enlace y texto de cada uno y, si cita otro, también el texto citado. Si solo
+   da el enlace, pídele el texto. Si no ha pegado ninguno, no abras X: pídeselos y, si quiere ideas de dónde
+   mirar, dale las búsquedas para que las abra él a mano (`npm run respuestas -- url` para las cuentas de
+   config.yaml y `npm run respuestas -- url --virales` para los tuits con muchos «me gusta» que nombran a
+   alguien del alcance; 8 horas por defecto, `--horas N` para otra ventana).
+2. **Archivo:** guárdalos en `investigacion/material/respuestas/tuits-AAAA-MM-DD-HHMM.tsv`, una línea por tuit
+   con siete campos separados por tabuladores: usuario (sin @), id (el número del enlace), fecha ISO en UTC,
+   texto, texto citado, visualizaciones y «me gusta» (los tres últimos, vacíos si no se saben). La fecha sale del
+   id: `node -e 'console.log(new Date(Number((BigInt(process.argv[1]) >> 22n) + 1288834974657n)).toISOString())' <id>`.
+3. **Cruce:** `npm run respuestas -- cruzar <ese tsv>`. Deja la pasada en
+   `investigacion/respuestas/AAAA-MM-DD.md` y se salta los tuits que ya están en la bandeja de hoy o de ayer
+   (los guarda en un comentario `<!-- leídos: … -->`; no lo borres). Con `--repetir`, los cruza todos.
 4. **Criba:** lee solo la pasada nueva. Todo tuit que comparta tema con un caso lleva borrador (lo
-   decidió el usuario el 24-11-2026: él elige cuáles publica). Para cada uno, elige el caso que más se
-   acerque a lo que dice el tuit (no tiene por qué ser el primero de la lista; vale uno del mismo tema que
-   no salga en ella) y clasifícalo:
+   decidió el usuario el 24-11-2026: él elige cuáles publica), pero recomienda solo dos o tres
+   (paso 7). Para cada uno, elige el caso que más se acerque a lo que dice el tuit (no tiene por qué ser el
+   primero de la lista; vale uno del mismo tema que no salga en ella) y clasifícalo:
    - **Directo:** el caso trata de lo mismo que el tuit o es del mismo autor.
    - **Tangencial:** solo comparten tema, o el caso es de otra persona. Fíjate en quién habla (no es lo
      mismo María Jesús Montero que Irene Montero).
    - En los **virales** (de usuarios, no de políticos, también los de `virales.cuentas`), el caso tiene que tratar de lo mismo que el tuit
      (la persona y el asunto de los que habla); si no, sin borrador. Tampoco si el tuit trata de una
      causa judicial abierta (salen muchos: joyas, sumarios, imputaciones). La bandeja ordena los tuits
-     por «me gusta» (la búsqueda de X no da las visualizaciones desde el 15-12-2026): presenta los
-     virales primero.
+     por «me gusta», si se saben: presenta los virales primero.
    Sin borrador, aunque comparta tema, si responder parecería aprovechar una desgracia: necrológicas,
    ataques o pintadas contra el partido, víctimas de un accidente. Dilo en la bandeja. Abre el caso
    (`src/content/casos/<slug>.mdx`, solo el frontmatter) para cada borrador.
@@ -81,8 +68,9 @@ automáticas van contra las normas de X y la cuenta se juega la suspensión. Sol
      2026 vuelve a encabezar la lista. https://hijoputismo.com/casos/…/`
 6. Al final de la pasada: `Revisada el DD-MM: N borradores (D directos, T tangenciales); sin
    respuesta: …` (los que se dejaron sin borrador por delicados, si los hay).
-7. Muchas respuestas seguidas con el mismo dominio parecen spam para X: si salen más de diez, recuerda
-   al usuario que las publique espaciadas y empezando por las directas.
+7. **Pocas y espaciadas** (el usuario, 29-12-2026: menos ambición y menos frecuencia). Muchas respuestas con el
+   mismo dominio parecen spam para X: di cuáles publicarías, dos o tres al día como mucho, empezando por las
+   directas y sin repetir el mismo caso en días seguidos. El resto queda en la bandeja.
 
 Un caso solo sale como candidato si comparte **tema** con el tuit (`temas` en
 `investigacion/respuestas/config.yaml`); las palabras en común solo ordenan. Si se pierde un caso claro,

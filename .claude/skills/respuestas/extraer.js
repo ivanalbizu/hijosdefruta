@@ -1,3 +1,5 @@
+// SIN USO desde el 29-12-2026: X prohíbe leer la web con scripts sin su API (ver SKILL.md). Se conserva como referencia.
+//
 // Se ejecuta en la pestaña de la búsqueda de X (javascript_tool, precedido de `await` si se llama la
 // función: `await window.__extraer()`). Baja por la página hasta que no carga nada nuevo y deja los tuits
 // en `window.__tuits` (usuario, id, fecha ISO, texto, `citado`: texto del tuit citado y de la tarjeta del
