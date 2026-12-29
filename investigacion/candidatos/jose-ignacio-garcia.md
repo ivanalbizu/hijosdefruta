@@ -18,12 +18,6 @@ Cómo se consigue un Diario de Sesiones: POST a
 
 > Cerrados (descartados, publicados, duplicados…): [cerrados/jose-ignacio-garcia.md](cerrados/jose-ignacio-garcia.md). Búsqueda: `grep -r` sobre `investigacion/candidatos/`.
 
-### jig-04 · Marbella, «la ciudad del Estado más grande sin conexión ferroviaria»
-- **Estado:** débil
-- **Lo que dijo:** 26-11-2026, misma página que jig-03: «ciudades de más de 50.000 habitantes que no tienen tren en todo el Estado. Hay catorce […] doce son andaluzas». Igual el 22-05 y el 25-09-2025.
-- **El hecho:** padrón de 2025: Las Palmas de Gran Canaria 381 868, Santa Cruz de Tenerife 211 957, La Laguna 161 108, Marbella 159 786. Con Canarias, Baleares, Ceuta y Melilla salen 13 ciudades más sin ferrocarril.
-- **Notas / veredicto:** la cuenta vale para la Península, que es como la entenderá casi todo el mundo; Santa Cruz y La Laguna tienen tranvía. Las 12 andaluzas son correctas. Serviría como hito de jig-03, no como caso.
-
 ### jig-11 · «El resto lo donamos»: ¿a ONG o al partido?
 - **Estado:** débil
 - **Persona / tipo propuesto:** Mari García, portavoz adjunta de Adelante Andalucía / falsedad
