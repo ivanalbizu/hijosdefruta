@@ -1,0 +1,56 @@
+# Clip de X para /casos/clavijo-rebajar-el-igic-del-7-al-5/
+# Tiempos de los subtítulos en segundos desde el inicio de cada tramo (whisper y energía del audio, 30-12-2026).
+# El caso no lleva vídeos: `video` va en el tramo. La investidura de 2023 no está en YouTube: es el MP4 de la web del
+# Parlamento (https://www.parcan.es/video/jornada/40526/8908/) y `desde` y `hasta` son segundos de ese archivo. El
+# tramo de fuentes/ se cortó con ffmpeg (-ss 1251.2 -t 12.4) de
+# https://www.parcan.es/static/grabaciones_v2/I04299PX-bec73b1c-mp4_h264_720p_aac_stereo.mp4
+# Subtítulos con el texto de los Diarios de Sesiones.
+tramos:
+  - hito: antes
+    video: parcan-I04299PX-bec73b1c
+    desde: 1251.2
+    hasta: 1263.6
+    congelar: 0.8
+    lugar: Discurso de investidura
+    credito: Parlamento de Canarias (parcan.es)
+    nota: 'IGIC: Impuesto General Indirecto Canario, que se aplica en las islas en lugar del IVA.'
+    subtitulos:
+      - { t: 0.05, texto: 'Por eso vamos a rebajar el IGIC', destacado: true }
+      - { t: 1.6, texto: 'en el tipo general del 7 al 5 %,', destacado: true }
+      - { t: 5.4, texto: 'una vez constatemos la realidad' }
+      - { t: 6.7, texto: 'de las cuentas canarias,' }
+      - { t: 8.4, texto: 'si se ajustan o no' }
+      - { t: 9.9, texto: 'a la venta continua del Gobierno saliente' }
+  - hito: despues
+    video: V1-MpvTID54
+    desde: 1827.25
+    hasta: 1842.5
+    congelar: 0.8
+    lugar: Pleno del Parlamento de Canarias
+    credito: Canal del Parlamento de Canarias en YouTube
+    nota: 'Responde a una pregunta de Nicasio Galván (Vox). La cámara enfoca unos segundos a otro diputado mientras habla.'
+    subtitulos:
+      - { t: 0.1, texto: 'nosotros dijimos en campaña electoral' }
+      - { t: 4.3, texto: 'y llevábamos en nuestro programa electoral' }
+      - { t: 5.6, texto: 'la bajada del IGIC,' }
+      - { t: 6.6, texto: 'y ya le digo que el IGIC se ha bajado en Canarias;' }
+      - { t: 9.5, texto: 'no hemos bajado el tipo general,', destacado: true }
+      - { t: 10.7, texto: 'pero ha habido bajadas del IGIC' }
+      - { t: 12.1, texto: 'en determinados productos' }
+      - { t: 13.4, texto: 'y ha habido subida en otros.' }
+  - hito: despues
+    etiqueta: justificacion
+    video: V1-MpvTID54
+    desde: 1933.5
+    hasta: 1946.9
+    congelar: 0.8
+    lugar: Pleno del Parlamento de Canarias
+    credito: Canal del Parlamento de Canarias en YouTube
+    nota: 'En la misma respuesta.'
+    subtitulos:
+      - { t: 0.05, texto: 'no podemos tomar una decisión' }
+      - { t: 1.6, texto: 'de una bajada o un retoque de tipos del IGIC', destacado: true }
+      - { t: 4.6, texto: 'porque no sabemos el impacto' }
+      - { t: 6.6, texto: 'que van a poder tener las políticas de Donald Trump' }
+      - { t: 9.3, texto: 'o las políticas que tenga que tomar' }
+      - { t: 11.5, texto: 'la Unión Europea en Canarias.' }

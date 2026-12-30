@@ -1,0 +1,33 @@
+# Clip de X para /casos/monica-garcia-ministro-y-candidato-a-la-vez/
+# Sin vídeo (30-12-2026): la web de la Asamblea de Madrid no deja descargar el pleno del 21-01-2021 y el corte que
+# publicó Más Madrid de esa intervención (JLUGm0q1STU) no incluye la frase. Va con el recorte del Diario de Sesiones.
+tramos:
+  - hito: antes
+    documento: true
+    duracion: 11
+    franja: [195, 302]
+    lugar: Asamblea de Madrid
+    credito: Diario de Sesiones de la Asamblea de Madrid, núm. 329, pág. 110
+    nota: 'Illa era ministro de Sanidad y candidato a las elecciones catalanas. Dejó el ministerio cinco días después.'
+    subtitulos:
+      - { t: 0.4, texto: 'Estoy de acuerdo en que el señor Illa' }
+      - { t: 3.0, texto: 'no puede ser ministro y candidato a la vez,', destacado: true }
+      - { t: 7.0, texto: 'porque no asume sus responsabilidades.', destacado: true }
+  - hito: despues
+    texto: 'García será la cabeza de lista a la Asamblea de Madrid en las elecciones del 23 de mayo de 2027. Sigue siendo ministra de Sanidad.'
+    duracion: 10
+    lugar: Primarias de Más Madrid
+    credito: Más Madrid, resultados de las primarias de 2026
+    nota: 'Ministra en funciones desde las elecciones generales del 29 de noviembre.'
+    subtitulos:
+      - { t: 0.4, texto: 'Mónica García gana las primarias de Más Madrid' }
+      - { t: 4.0, texto: 'y es ministra de Sanidad y candidata a la vez.', destacado: true }
+  - hito: cronologia.1
+    etiqueta: justificacion
+    texto: '«Sí lo voy a compaginar porque me queda casi un año de ser ministra de Sanidad»'
+    duracion: 8
+    lugar: Declaraciones a la prensa
+    credito: declaraciones recogidas por El Español
+    subtitulos:
+      - { t: 0.4, texto: 'Dos días antes había anunciado' }
+      - { t: 3.2, texto: 'que se presentaría a las primarias.' }
