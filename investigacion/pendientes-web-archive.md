@@ -347,3 +347,11 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
   - casos: jose-ignacio-garcia-comision-de-la-faffe-votamos-que-si (hito del 28-03-2023); publicado el 28-12-2026
   - sin copia; el guardado con curl da 523 (28-12-2026). Capturado el 28-12-2026.
   - guardar: https://web.archive.org/save/https://x.com/joseigs_/status/1640676165315592193
+- [ ] https://www.rtve.es/play/videos/informatiu-balear/informatiu-balear-01-08-16/3679776/
+  - casos: armengol-percepciones-del-rey-como-no-he-hecho-jamas (antes); publicado el 30-12-2026
+  - sin comprobar si hay copia: Web Archive da 429 (30-12-2026), y al usuario también le falla. Audio en `investigacion/material/transcripciones/ras-13/`: no borrarlo hasta tener la copia.
+  - guardar: https://web.archive.org/save/https://www.rtve.es/play/videos/informatiu-balear/informatiu-balear-01-08-16/3679776/
+- [ ] https://www.youtube.com/watch?v=dmaqE6JKloA
+  - casos: armengol-percepciones-del-rey-como-no-he-hecho-jamas (después); publicado el 30-12-2026
+  - sin comprobar si hay copia: Web Archive da 429 (30-12-2026), y al usuario también le falla. Audio en `investigacion/material/transcripciones/ras-13/`: no borrarlo hasta tener la copia.
+  - guardar: https://web.archive.org/save/https://www.youtube.com/watch?v=dmaqE6JKloA
