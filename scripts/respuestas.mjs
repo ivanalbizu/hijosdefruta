@@ -194,21 +194,25 @@ const peso = r => Math.log(casos.length / (df.get(r) ?? casos.length));
 
 /* ---------- Cruce ---------- */
 
-// JSON (array de objetos) o TSV de extraer.js, una línea por tuit: usuario, id, fecha (UTC), texto, citado,
-// visualizaciones y «me gusta» (los TSV anteriores al 24-12-2026 no llevan esta última columna).
+// JSON (array de objetos) o TSV, una línea por tuit: usuario, id, fecha, texto, citado, visualizaciones y «me gusta»
+// (los TSV anteriores al 24-12-2026 no llevan esta última columna). La fecha del archivo no se usa y puede ir vacía:
+// sale del id, que lleva dentro el momento de publicación en milisegundos.
+const fechaDeId = id => new Date(Number((BigInt(id) >> 22n) + 1288834974657n));
 const bruto = await fs.readFile(args[1], "utf8");
 const tuits = args[1].endsWith(".tsv")
   ? bruto
       .split("\n")
       .filter(l => l.trim())
       .map(l => {
-        const [usuario, id, fecha, texto, citado, vis, mg] = l.split("\t");
-        return { usuario, id, fecha: `${fecha}Z`, texto, ...(citado?.trim() && { citado }), vis, mg };
+        const [usuario, id, , texto, citado, vis, mg] = l.split("\t");
+        return { usuario, id, texto, ...(citado?.trim() && { citado }), vis, mg };
       })
   : JSON.parse(bruto);
 for (const t of tuits) {
   t.url ??= `https://x.com/${t.usuario}/status/${t.id}`;
   t.id ??= t.url.match(/status\/(\d+)/)?.[1];
+  if (!/^\d{15,20}$/.test(t.id ?? "")) salir(`Id de tuit no válido: «${t.id ?? ""}» (@${t.usuario})`);
+  t.fecha = fechaDeId(t.id);
   // Una cifra vacía es que X no la da, no un cero.
   for (const k of ["vis", "mg"]) t[k] = `${t[k] ?? ""}`.trim() ? Number(t[k]) : undefined;
 }
@@ -270,7 +274,7 @@ const conCaso = resultados.filter(r => r.candidatos.length).sort((a, b) => porAl
 let md = `## Pasada de las ${hora(ahora)}\n\n`;
 md += `${tuits.length} tuits nuevos${repetidos ? ` (${repetidos} ya estaban en la bandeja)` : ""}; ${conCaso.length} con algún caso posible.\n\n`;
 for (const { t, candidatos } of conCaso) {
-  const cuando = t.fecha ? hora(new Date(t.fecha)) : "s. h.";
+  const cuando = hora(t.fecha);
   const alcance =
     (t.mg === undefined ? "" : `, ${t.mg.toLocaleString("es-ES")} «me gusta»`) +
     (t.vis ? `, ${t.vis.toLocaleString("es-ES")} visualizaciones` : "");

@@ -19,9 +19,9 @@ expresamente; si lo pide, recuérdale antes el riesgo.
    config.yaml y `npm run respuestas -- url --virales` para los tuits con muchos «me gusta» que nombran a
    alguien del alcance; 8 horas por defecto, `--horas N` para otra ventana).
 2. **Archivo:** guárdalos en `investigacion/material/respuestas/tuits-AAAA-MM-DD-HHMM.tsv`, una línea por tuit
-   con siete campos separados por tabuladores: usuario (sin @), id (el número del enlace), fecha ISO en UTC,
-   texto, texto citado, visualizaciones y «me gusta» (los tres últimos, vacíos si no se saben). La fecha sale del
-   id: `node -e 'console.log(new Date(Number((BigInt(process.argv[1]) >> 22n) + 1288834974657n)).toISOString())' <id>`.
+   con siete campos separados por tabuladores: usuario (sin @), id (el número del enlace), fecha (vacía: el
+   script la saca del id), texto en una sola línea, texto citado, visualizaciones y «me gusta» (los tres
+   últimos, vacíos si no se saben).
 3. **Cruce:** `npm run respuestas -- cruzar <ese tsv>`. Deja la pasada en
    `investigacion/respuestas/AAAA-MM-DD.md` y se salta los tuits que ya están en la bandeja de hoy o de ayer
    (los guarda en un comentario `<!-- leídos: … -->`; no lo borres). Con `--repetir`, los cruza todos.
