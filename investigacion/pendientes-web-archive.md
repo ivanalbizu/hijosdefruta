@@ -355,3 +355,11 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
   - casos: armengol-percepciones-del-rey-como-no-he-hecho-jamas (después); publicado el 30-12-2026
   - sin comprobar si hay copia: Web Archive da 429 (30-12-2026), y al usuario también le falla. Audio en `investigacion/material/transcripciones/ras-13/`: no borrarlo hasta tener la copia.
   - guardar: https://web.archive.org/save/https://www.youtube.com/watch?v=dmaqE6JKloA
+- [ ] https://xornal.vigo.org/noticias/33771-o-vigo-arena-sera-o-maior-recinto-multiusos-do-noroeste
+  - casos: caballero-vigo-arena-hecho-en-los-siguientes-cuatro-anos (después); publicado el 31-12-2026
+  - sin copia: el guardado dio por hecha una captura (20261231130121) que no existe y luego 429 (31-12-2026). Copia local del HTML en `investigacion/material/caballero/`: no borrarla hasta tener la copia.
+  - guardar: https://web.archive.org/save/https://xornal.vigo.org/noticias/33771-o-vigo-arena-sera-o-maior-recinto-multiusos-do-noroeste
+- [ ] https://www.youtube.com/watch?v=2_wsUzXW62g
+  - casos: caballero-vigo-arena-hecho-en-los-siguientes-cuatro-anos (hito del 28-08-2025); publicado el 31-12-2026
+  - sin copia: 429 (31-12-2026). Audio en `investigacion/material/transcripciones/cab-01/`: no borrarlo hasta tener la copia.
+  - guardar: https://web.archive.org/save/https://www.youtube.com/watch?v=2_wsUzXW62g
