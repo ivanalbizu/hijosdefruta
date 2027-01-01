@@ -62,7 +62,7 @@ Circular (7/2019), Tercer Sector (1/2020), I+D+i (4/2020), Atención Temprana (2
   estado oficial del anteproyecto.
 
 ### gp-06 · «Actualizaremos la Ley del Deporte» (2019), «queremos que entre en vigor el año que viene» (2024)
-- **Estado:** prometedor (el usuario decide esperar a 01-2027, 28-12-2026; revisar con gp-09, gp-10 y gp-11)
+- **Estado:** prometedor (01-01-2027: sin proyecto en las Cortes; el usuario decide esperar a finales de 03-2027, para ver si entra)
 - **Origen:** discursos de investidura de 2019 y 2023; ampliado el 28-12-2026
 - **Persona / tipo propuesto:** Emiliano García-Page / promesa incumplida (en plazo)
 - **Antes:** Programa de Gobierno 2019-2023, **pág. 80, compromiso 854**: «Actualizaremos la Ley del Deporte de
@@ -107,6 +107,12 @@ Circular (7/2019), Tercer Sector (1/2020), I+D+i (4/2020), Atención Temprana (2
 - **Notas / veredicto:** prometedor, con el criterio de gem-12 y gp-04 (promesa sin plazo de una legislatura cerrada). El
   plazo de 2025 va en la cronología. Antes de publicar: nota oficial del 22-12, entrada del proyecto en las Cortes,
   nota oficial del 29-04-2026 y copias en Web Archive del programa de 2019 y de la ficha del compromiso.
+- **Comprobado el 01-01-2027:** no está entre los 18 proyectos de ley de la XI (buscador de iniciativas). Nota oficial del
+  30-12-2026, el director general de Juventud y Deportes, Carlos Yuste: el Gobierno «prevé iniciar la tramitación
+  parlamentaria […] durante el primer trimestre de 2027, tras la aprobación del texto por parte del Consejo de Gobierno»
+  (`castillalamancha.es/actualidad/notasdeprensa/el-gobierno-regional-preve-iniciar-la-tramitacion-de-la-nueva-ley-de-la-actividad-fisica-y-el`).
+  En el debate de 10 y 11-12-2026 (DS XI, núm. 77), García-Page no la menciona; el PP, pág. 112: «prometió una nueva ley en
+  el año 2019, prometió la misma ley en el año 2023 y llega a este debate […] con un anteproyecto».
 - **En 01-2027, comprobar:** si el proyecto ha entrado en las Cortes y en qué fase está. Si sigue sin ser ley, proponer el
   caso con el «antes» de 2019; si se aprueba, decidir con el usuario si se publica como cumplida una legislatura tarde
   o se cierra.
@@ -140,32 +146,8 @@ Integridad Pública). Método: frases con año de los discursos de Page en los D
 (16-10-2025), y búsqueda de cada ley en los 75 plenos de la XI descargados (hasta el 12-11-2026): ninguna de las de abajo
 se ha debatido en el Pleno. No hubo debate del estado de la región en 2026 hasta el 12-11.
 
-### gp-09 · La ley contra la brecha salarial: «brecha salarial cero» (2023), «en el 2025» (2024), «a lo largo del próximo año 2026» (2025)
-- **Estado:** investigando (el plazo de 2026 vence el 31-12-2026)
-- **Origen:** lectura de los DS 30 y 51 (15-12-2026)
-- **Persona / tipo propuesto:** Emiliano García-Page / promesa incumplida
-- **Antes:** 05-07-2023 · propuestas de investidura (PDF de la Junta, arriba): «Ley de brecha salarial cero entre hombres
-  y mujeres» (sin plazo; falta la frase en el DS de la investidura). 15-10-2024 · DS XI, núm. 30, **pág. 24**: «La ley que
-  antes les anunciaba de lucha contra la brecha salarial, ya digo que somos de las primeras comunidades autónomas con
-  menos brecha, pero la vamos a plantear en el 2025 y lo queremos hacer de común acuerdo con empresarios y sindicatos.»
-  16-10-2025 · DS XI, núm. 51, **pág. 32**: «También, antes de fin de año, vamos a tener sobre la mesa el borrador de la
-  Ley contra la Brecha Económica, que queremos que sea una realidad en la legislatura a lo largo del próximo año 2026.»
-- **Después:** anteproyecto «de medidas para reducir las brechas de género en el ámbito económico»: acuerdo de inicio
-  del proceso participativo (`participacion.castillalamancha.es/sites/default/files/documentos/inicio/Acuerdo%20Inicio%20Anteproyecto%20Ley%20reducci%C3%B3n%20brechas%20%C3%A1mbito%20econ%C3%B3mico-Firmado.pdf`,
-  sin leer), informe final del proceso
-  (`participacion.castillalamancha.es/sites/default/files/documentos/retorno/Informe%20Final%20Ley%20medidas%20reducir%20brechas%20de%20g%C3%A9nero.pdf`,
-  sin leer), memoria e informes en el portal de transparencia de 05-2026; consulta pública en 07-2026 (prensa). Ningún
-  debate en el Pleno hasta el 12-11-2026.
-- **Justificación del político:** «compleja y difícil» (prensa, 06-2024); la legislación laboral es del Estado (la
-  consejera Simón).
-- **Búsquedas:** DS 2, 30 y 51; «brecha» en los plenos 031-075 (nada); web «Castilla-La Mancha anteproyecto ley brecha
-  salarial 2026 García-Page consejo de gobierno».
-- **Notas / veredicto:** «plantear en el 2025» es más flojo que «aprobar»; el de 2026 («que sea una realidad») es el
-  fuerte. Retomar en 01-2027: si no hay ley aprobada en 2026, prometedor, con la cronología 2023-2024-2025. Leer los
-  documentos del portal de participación para fechar cada paso.
-
 ### gp-10 · Ley de Inversiones Empresariales Estratégicas: «en el 2025 aprobaremos» (2024) y «Vamos a tramitar en el 2026» (2025)
-- **Estado:** investigando (comprobar en 01-2027)
+- **Estado:** débil (01-01-2027)
 - **Origen:** lectura de los DS 30 y 51 (15-12-2026)
 - **Persona / tipo propuesto:** Emiliano García-Page / promesa incumplida
 - **Antes:** 15-10-2024 · DS XI, núm. 30, **pág. 9**: «En el ámbito de la empresa, en el 2025 aprobaremos una nueva ley, la
@@ -177,10 +159,14 @@ se ha debatido en el Pleno. No hubo debate del estado de la región en 2026 hast
   12-11-2026.
 - **Búsquedas:** DS 30 y 51; plenos 031-075; web «"Inversiones Empresariales Estratégicas" Castilla-La Mancha ley anteproyecto».
 - **Notas / veredicto:** el plazo de 2025 («aprobaremos») está vencido; el de 2026 vence el 31-12. Más técnico y con
-  menos interés para el votante que gp-08 y gp-09. Retomar en 01-2027.
+  menos interés para el votante que gp-08 y gp-09.
+- **Comprobado el 01-01-2027:** el proyecto está en las Cortes, 11/PL-00013. El Consejo de Gobierno lo aprobó la semana del
+  06-10-2026 (nota del 08-10-2026). García-Page, 10-12-2026, DS núm. 77, **pág. 23**: «Que ya está aprobada, pero que se
+  desarrollará en el 27 y se tramitará, aprobada inicialmente, en enero». No cumplió «en el 2025 aprobaremos», pero sí el
+  «vamos a tramitar en el 2026»: llega tarde y va a salir, así que débil.
 
 ### gp-11 · Lo comprometido «en el 2026» en el debate de 2025 (comprobar en 01-2027)
-- **Estado:** por investigar (01-2027)
+- **Estado:** débil (01-01-2027)
 - **Antes:** DS XI, núm. 51 (16-10-2025): «También vamos a plantear la Ley de Turismo en el año 2026, y la Ley de
   Industria. Esta probablemente va a ir con algo más de retraso […] lo queremos intentar aprobar a lo largo del 2026»
   (pág. 10); «en el año 2026 vamos a contar con la Ley de la Calidad Alimentaria» (pág. 18; el debate de presupuestos del
@@ -191,3 +177,8 @@ se ha debatido en el Pleno. No hubo debate del estado de la región en 2026 hast
   las propuestas de investidura de 2023.
 - **Notas / veredicto:** el Plan contra el Cáncer (2025 → «a principios del 2026») es el más claro si no se ha aprobado;
   la Ley de Industria lleva la excusa del Estado en la misma frase. Ninguna se ha debatido en el Pleno hasta el 12-11-2026.
+- **Comprobado el 01-01-2027:** el Plan contra el Cáncer 2026-2030 existe; la Junta lo presentó el 19-10-2026 (nota oficial,
+  `castillalamancha.es/actualidad/notasdeprensa/el-gobierno-de-castilla-la-mancha-presenta-el-plan-contra-el-cancer-como-un-compromiso-por-la`;
+  según la prensa, lo aprobó ese día el Consejo de Gobierno). Llegó unos diez meses después del «estará en el 2025» (DS 30,
+  pág. 19): cumplido tarde. Turismo, Industria, Calidad Alimentaria, Cooperación y Universidad no están entre los 18
+  proyectos de ley de la XI; son «plantear» o «intentar», sin compromiso firme. Industria se puede mirar en 04-2027.

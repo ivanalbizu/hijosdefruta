@@ -419,3 +419,23 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
   - casos: rufian-ronda-de-contactos-que-veta-a-eh-bildu (cuerpo); publicado el 01-01-2027
   - sin comprobar si hay copia: 429 (01-01-2027).
   - guardar: https://web.archive.org/save/https://www.catalunyapress.es/texto-diario/mostrar/1659436/lastra-comenzara-manana-ronda-reuniones-investidura-todas-fuerzas-parlamentarias-salvo-vox
+- [ ] https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno11/pdf/077.pdf
+  - casos: garcia-page-ley-contra-la-brecha-salarial-plantear-en-el-2025 (después); garcia-page-una-ley-para-la-accesibilidad-desde-2019 (después)
+  - sin copia según la API; al guardar, 429 (01-01-2027).
+  - guardar: https://web.archive.org/save/https://www.cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno11/pdf/077.pdf
+- [ ] https://www.castillalamancha.es/actualidad/notasdeprensa/el-gobierno-regional-garantizara-por-ley-incentivos-y-ventajas-economicas-para-las-empresas-que
+  - casos: garcia-page-ley-contra-la-brecha-salarial-plantear-en-el-2025 (cronología)
+  - sin copia según la API; al guardar, 429 (01-01-2027).
+  - guardar: https://web.archive.org/save/https://www.castillalamancha.es/actualidad/notasdeprensa/el-gobierno-regional-garantizara-por-ley-incentivos-y-ventajas-economicas-para-las-empresas-que
+- [ ] https://www.castillalamancha.es/actualidad/notasdeprensa/la-aprobacion-de-la-ley-de-accesibilidad-universal-de-castilla-la-mancha-llegara-meta-en-2027-tras
+  - casos: garcia-page-una-ley-para-la-accesibilidad-desde-2019 (cronología)
+  - sin copia según la API; al guardar, 429 (01-01-2027).
+  - guardar: https://web.archive.org/save/https://www.castillalamancha.es/actualidad/notasdeprensa/la-aprobacion-de-la-ley-de-accesibilidad-universal-de-castilla-la-mancha-llegara-meta-en-2027-tras
+- [ ] https://participacion.castillalamancha.es/sites/default/files/documentos/retorno/Informe%20Final%20Ley%20medidas%20reducir%20brechas%20de%20g%C3%A9nero.pdf
+  - casos: garcia-page-ley-contra-la-brecha-salarial-plantear-en-el-2025 (cuerpo)
+  - sin copia según la API; al guardar, 429 (01-01-2027).
+  - guardar: https://web.archive.org/save/https://participacion.castillalamancha.es/sites/default/files/documentos/retorno/Informe%20Final%20Ley%20medidas%20reducir%20brechas%20de%20g%C3%A9nero.pdf
+- [ ] https://transparencia.castillalamancha.es/sites/default/files/2026-05/14_4%C2%AA%20Res%20DG%20Coordinaci%C3%B3n%20-%20Modificaci%C3%B3n%20Plan%20Anual%20Normativo%202024.pdf
+  - casos: garcia-page-ley-contra-la-brecha-salarial-plantear-en-el-2025 (cuerpo)
+  - sin copia según la API; al guardar, 429 (01-01-2027).
+  - guardar: https://web.archive.org/save/https://transparencia.castillalamancha.es/sites/default/files/2026-05/14_4%C2%AA%20Res%20DG%20Coordinaci%C3%B3n%20-%20Modificaci%C3%B3n%20Plan%20Anual%20Normativo%202024.pdf

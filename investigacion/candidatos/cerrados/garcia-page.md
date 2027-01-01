@@ -110,6 +110,10 @@ Candidatos cerrados de [garcia-page.md](../garcia-page.md), en el orden original
   Archive desde el navegador (pendientes-web-archive). Momento: ya (el plazo venció) o en 04-2027 con el cierre.
 
 ## Investidura de 2019: compromisos de una legislatura cerrada (14-12-2026)
+- **Comprobado el 01-01-2027:** vencido «la última parte del 2026» sin proyecto en las Cortes (18 proyectos de ley en la XI,
+  ninguno este). En el debate de 10 y 11-12-2026 (DS XI, núm. 77), García-Page no nombra la ley; el PP se lo reprocha (pág. 43) y
+  dice que «ha anunciado que no va a cumplir» (pág. 91), pero no aparece esa frase suya ni en el debate ni en una búsqueda web.
+  Caso actualizado (decisión del usuario): fecha de la consulta y matiz, sin hito nuevo.
 
 ### gp-04 · «Una ley para la accesibilidad» (investidura, 2019), aún sin proyecto en 12-2026
 - **Estado:** publicado `garcia-page-una-ley-para-la-accesibilidad-desde-2019` (14-12-2026; si el proyecto no llega a las Cortes en 2026, añadir el hito en 01-2027; «después», la frase de 2025; sin la intervención del consejero de Hacienda, ambigua). Proyectos de ley de la XI comprobados en el buscador de iniciativas el 14-12-2026: los mismos 18, ninguno de accesibilidad. Pendiente: copia del DS 051 (520)
@@ -150,6 +154,16 @@ Candidatos cerrados de [garcia-page.md](../garcia-page.md), en el orden original
   llevarla a las Cortes («En el 2026 también vamos a plantearles…»).
 
 ## Debates del estado de la región de 2024 y 2025: leyes con año (15-12-2026)
+- **Caso actualizado el 01-01-2027 (decisión del usuario):** la frase del 10-12-2026 pasa a ser el «después», la de 2025 va a la
+  cronología y se añade la del comisionado. 10-12-2026 · debate sobre el estado de la región, DS XI,
+  núm. 77, **pág. 8**: «Y, por supuesto, vamos a abordar, y es un planteamiento que iniciaremos y haremos la próxima
+  legislatura, una ley y estrategia de accesibilidad universal. […] De manera que sí, Ley de Accesibilidad Universal con una
+  estrategia definida que plantearemos de fondo y empezaremos ya a estudiar para la próxima legislatura.» En contra, y va
+  también: 31-12-2026, el comisionado José Luis Escudero (nota oficial,
+  `castillalamancha.es/actualidad/notasdeprensa/la-aprobacion-de-la-ley-de-accesibilidad-universal-de-castilla-la-mancha-llegara-meta-en-2027-tras`):
+  «Prometimos aprobar una ley de accesibilidad universal antes de que concluyese la legislatura […] Y vamos a cumplir con
+  nuestro compromiso con la aprobación de esta ley en 2027»; el tercer borrador pasa al Gabinete Jurídico. Sin proyecto en las
+  Cortes el 01-01-2027.
 
 ### gp-08 · «Aprobaremos la Ley de Calidad Ambiental en este 2025» (debate del estado de la región, 15-10-2024)
 - **Estado:** publicado `garcia-page-ley-de-calidad-ambiental-en-este-2025` (15-12-2026). Nota oficial leída (27-10-2026, consejera Mercedes Gómez; copia 20261102060424); buscador de iniciativas de las Cortes (Chrome, 15-12-2026, XI, texto «Calidad Ambiental»): cuatro iniciativas (11/INT-00075, 11/INT-00174, 11/PE-00213, 11/PE-00214), ningún proyecto de ley; acuerdo de inicio de la participación (26-09-2025: «finalizará, en todas sus fases, antes del 30 de diciembre de 2025») como hito con recorte. Si se aprueba en 2027, añadir el hito
@@ -226,3 +240,45 @@ Candidatos cerrados de [garcia-page.md](../garcia-page.md), en el orden original
   plenos de la VIII legislatura nadie menciona ese decreto: no hay frase de García-Page ni del PSOE regional para un caso propio.
 - **Material:** textos de los Diarios de Sesiones en `investigacion/material/cortesclm-{plenos-viii,plenos-ix,plenos-x,
   plenos-xi,comisiones}/`.
+
+### gp-09 · La ley contra la brecha salarial: «brecha salarial cero» (2023), «en el 2025» (2024), «a lo largo del próximo año 2026» (2025)
+- **Estado:** publicado `garcia-page-ley-contra-la-brecha-salarial-plantear-en-el-2025` (01-01-2027; en 04-2027, mirar si el proyecto ha llegado a las Cortes)
+- **Origen:** lectura de los DS 30 y 51 (15-12-2026)
+- **Persona / tipo propuesto:** Emiliano García-Page / promesa incumplida
+- **Antes:** 05-07-2023 · investidura, DS XI, núm. 2, **pág. 8**: «Vamos a plantearnos, entre el área de Igualdad y la de
+  Economía, un reto que queremos llevar a una ley. No sé, yo creo que va a ser la primera ley en España que establezca con
+  claridad, no solo medidas en positivo, sino listones muy claros para alcanzar un objetivo en materia de igualdad, que es
+  el de cero brecha salarial entre hombres y mujeres.» En las propuestas (PDF de la Junta, arriba): «Ley de brecha salarial
+  cero entre hombres y mujeres». Sin plazo. 15-10-2024 · DS XI, núm. 30, **pág. 24**: «La ley que
+  antes les anunciaba de lucha contra la brecha salarial, ya digo que somos de las primeras comunidades autónomas con
+  menos brecha, pero la vamos a plantear en el 2025 y lo queremos hacer de común acuerdo con empresarios y sindicatos.»
+  16-10-2025 · DS XI, núm. 51, **pág. 32**: «También, antes de fin de año, vamos a tener sobre la mesa el borrador de la
+  Ley contra la Brecha Económica, que queremos que sea una realidad en la legislatura a lo largo del próximo año 2026.»
+- **Después:** **10-12-2026 · debate sobre el estado de la región, DS XI, núm. 77, pág. 33**: «Y, por supuesto, vamos a
+  cumplir con el compromiso, que se nos hace esperar porque realmente es muy compleja la elaboración, de la Ley contra la
+  Brecha Laboral. Se ha ido reduciendo en estos años, pero tiene que avanzar más.»
+  (`cortesclm.es/web2/paginas/publicaciones/diario/pleno/pleno11/pdf/077.pdf`, SHA-256
+  f020bddcf0be3264a9a0b828d4861c3b9cfedb406e033f19b23105ee933a1b93).
+  El 01-01-2027 no está entre los 18 proyectos de ley de la XI (buscador de iniciativas) ni entre las 11 leyes de 2026 que
+  enumera el presidente de las Cortes (nota del 17-12-2026,
+  `cortesclm.es/index.php/8-noticias-general/1457-belldio-balance-ano-2026`).
+- **Pasos del texto:** 24-07-2024, la Consejería pide incluirla en el Plan Anual Normativo de 2024 (resolución en
+  transparencia, 2026-05/14); 2 y 3-09-2025, grupos focales; 06-07-2026, la consejera Simón: «en los próximos días» a
+  consulta y al Consejo de Gobierno «al inicio del otoño» (nota oficial,
+  `castillalamancha.es/actualidad/notasdeprensa/el-gobierno-regional-garantizara-por-ley-incentivos-y-ventajas-economicas-para-las-empresas-que`);
+  16-07 a 12-08-2026, aportaciones (informe final, pág. 1). SHA-256 del informe final 133c83ab…, de la resolución de
+  2024 7d39ba61…. No aparece ninguna nota
+  de su aprobación por el Consejo de Gobierno entre octubre y diciembre de 2026 (revisados los títulos, no los textos).
+- **Documentos:** anteproyecto «de medidas para reducir las brechas de género en el ámbito económico»: acuerdo de inicio
+  del proceso participativo (`participacion.castillalamancha.es/sites/default/files/documentos/inicio/Acuerdo%20Inicio%20Anteproyecto%20Ley%20reducci%C3%B3n%20brechas%20%C3%A1mbito%20econ%C3%B3mico-Firmado.pdf`,
+  leído, sin fecha visible), informe final del proceso
+  (`participacion.castillalamancha.es/sites/default/files/documentos/retorno/Informe%20Final%20Ley%20medidas%20reducir%20brechas%20de%20g%C3%A9nero.pdf`,
+  leído).
+- **Justificación del político:** la del 10-12-2026, «realmente es muy compleja la elaboración»; «compleja y difícil» (prensa, 06-2024); la legislación laboral es del Estado (la
+  consejera Simón).
+- **Búsquedas:** DS 2, 30 y 51; «brecha» en los plenos 031-075 (nada); web «Castilla-La Mancha anteproyecto ley brecha
+  salarial 2026 García-Page consejo de gobierno».
+- **Notas / veredicto:** «plantear en el 2025» es más flojo que «aprobar»; el de 2026 («que sea una realidad») es el
+  fuerte. El 01-01-2027 no hay ley ni proyecto en las Cortes: los dos plazos han vencido y él mismo reconoce el retraso. Lo
+  debilita que diga «queremos» y que la legislatura siga abierta (puede aprobarse antes del 23-05-2027). No enfrentar «es más
+  fácil de lo que puede parecer» (2023, pág. 8) con «muy compleja» (2026): la primera habla del objetivo, no de la ley.
