@@ -34,3 +34,5 @@ tramos:
       - { t: 0.4, texto: 'Gratis hasta los catorce años' }
       - { t: 2.6, texto: 'y descuento del 50 % para los jóvenes.' }
       - { t: 5.2, texto: 'Para los desempleados no hay ninguna tarifa propia.', destacado: true }
+publicaciones:
+  - { fecha: 2027-01-01, cuenta: hijoputismo_com, url: 'https://x.com/hijoputismo_com/status/2138960607579963855' }
