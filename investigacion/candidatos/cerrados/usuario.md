@@ -143,3 +143,57 @@ Candidatos cerrados de [usuario.md](../usuario.md), en el orden original. Se con
 - **Búsquedas (08-12-2026):** web «Irene Montero dejar la política institucional escaño Parlamento Europeo» y «… renuncia sustituta diciembre 2026» (El Español, Infobae/EFE, Diario Red/Europa Press, Madrid Actual, El Diario de Madrid: ninguna da plazo ni cita suya sobre el escaño; The Objective, 08-12-2026: aún no ha formalizado la renuncia y sigue aforada «en pleno caso Pulseras»); ficha y lista de salientes del Parlamento Europeo (arriba); calendario de plenos: el último, del 23 al 26-11; el siguiente, del 14 al 17-12-2026; YouTube, 10 vídeos de medios (Europa Press, El País, El Español, La Razón, SER…); canal oficial de Podemos (@ahora_podemos, UCtK7s89RJ9X9Nv9EQCMu9Lg), últimos 25 de vídeos, directos y shorts (08-12-2026): la comparecencia del 29N y el Consejo Ciudadano Estatal del 30-11, transcritos enteros; ninguna otra mención al escaño.
 - **Búsquedas (23-12-2026):** prensa: renuncia formal presentada el martes 15-12-2026 ante la Presidencia del Parlamento Europeo (El Cierre Digital, 15-12, con el día; Estrella Digital, 15-12, y Nuevaradio, 18-12, citan fuentes de Podemos); ninguna da la fecha de efecto ni enlaza una fuente oficial, y el sustituto (Pablo Fernández) no ha dicho si acepta. Actas y Diarios de Sesiones del pleno del 14 al 17-12-2026 (europarl.europa.eu/doceo/document/PV-10-2026-12-17_ES.html, y lo mismo con 14, 15 y 16 y con CRE; `curl` no pasa, Chrome sí): figura los cuatro días, interviene el 15 y el 16, y las actas no recogen su renuncia ni declaran vacante su escaño. API de datos abiertos del Parlamento: su mandato sigue sin `endDate`.
 - **Notas / veredicto:** **descartado.** Dijo que dejaba la política institucional y ha presentado la renuncia: no hay incumplimiento. Que siga figurando en el Parlamento es el trámite, no una contradicción. La renuncia consta solo por prensa; la baja oficial está pendiente de publicarse. Solo se reabriría si la retirase.
+
+## Origen: idea del usuario, Rufián y las rondas de contactos que excluyen a EH Bildu (01-01-2027)
+
+### usr-15 · Rufián: «una ronda de contactos que veta a» EH Bildu, y las rondas del PSOE sin EH Bildu a las que fue
+- **Estado:** publicado (01-01-2027) — `rufian-ronda-de-contactos-que-veta-a-eh-bildu`
+- **Origen:** usuario (01-01-2027)
+- **Persona / tipo propuesto:** Gabriel Rufián (ERC) / doble-rasero (por hechos, precedente sup-19)
+- **Antes:** tres reuniones dentro de rondas del PSOE que dejaban fuera a EH Bildu:
+  1. **02-2016, investidura de Sánchez.** Veto: tuit de @PSOE del 03-02-2016 (694960668416610304; 19:08 UTC por el id), texto según
+     Newtral, que lo inserta: «No me voy a reunir con Bildu . Con Esquerra y DyL me reuniré para decirles que no comparto su proyecto
+     @sanchezcastejon» (newtral.es/newtral-hemeroteca-pedro-sanchez-pactos-bildu/20201112/). EH Bildu critica el «veto» en rueda de
+     prensa (EITB, 05-02-2016, orain.eus). Reunión: 16-02-2016, Sánchez con Tardà y Rufián en el Congreso (ACN en VilaWeb, de ese
+     día, antes del encuentro; eldiario.es, la víspera: «vamos al encuentro con Sánchez sin ninguna expectativa»). Asistencia
+     confirmada por el propio Rufián en rueda de prensa el 07-03-2016 (Vozpópuli, 0_896310419): la reunión con Sánchez «en la ronda de
+     contactos» (paráfrasis del medio).
+  2. **13-06-2019.** Rufián se reúne con Lastra en la ronda del PSOE; «Sólo han quedado fuera Vox y Bildu» (moncloa.com, 13-06-2019;
+     igual en 3Cat). Matute, el 12-06: los socialistas no les han llamado (moncloa.com). Rufián, al salir: «positivo que la fuerza
+     política que ganó en España y la que ganó en Cataluña hablen» (que.es).
+  3. **14-11-2019.** Comunicado del Grupo Republicano (PDF en files.mediaset.es/file/10002/2019/11/14/comunicado_ERC_tras_reunion_PSOE_470b.pdf,
+     SHA-256 ac158a656194215d29d6010d4b185928be44bc18387680f0f53525477e95a239): «El encuentro entre Adriana Lastra, portavoz del PSOE,
+     y Gabriel Rufián […] ha tenido una hora de duración y se ha desarrollado en un clima de absoluta cordialidad». No menciona a
+     EH Bildu. Veto: El Independiente, 14-11-2019 (no se invita ni a Vox ni a EH Bildu); Otegi: «una discriminación absurda».
+- **Después:** 31-12-2026, 12:09 (hora de Madrid, por el id) · tuit x.com/gabrielrufian/status/2138593361603056071, texto según Libertad
+  Digital, que lo inserta: «No iremos. No podemos legitimar con nuestra presencia una ronda de contactos que veta a una formación que
+  guste más o guste menos es plenamente democrática como EH Bildu. Y ningún partido debería aceptarlo. Tenga la ideología que tenga. Mal
+  empiezan.» Motivo del PP, según sus fuentes: «no condenar los años de sufrimiento que padeció [el país] por culpa del terrorismo».
+- **Justificación del político:** no encontrada; ningún medio leído le pregunta por las rondas del PSOE.
+- **Búsquedas (01-01-2027):** web: Rufián y la ronda de Feijóo; rondas del PSOE de 02-2016, 09-2016, 06-2019, 11-2019 y 12-2019; críticas de
+  Rufián al veto del PSOE a EH Bildu (ninguna encontrada); ERC y la ronda de Feijóo de 2023. Diarios de Sesiones en local: 22-07-2019 (no
+  interviene) y 01-2020 (DSCD-14-PL-2, 3 y 4): no habla de la exclusión de EH Bildu; sobre la mesa de Cataluña pide «sin vetos: se habla
+  de todo y con todos». 3Cat de 14-11-2019: 403. Web Archive: 429 en todo. X no se ha abierto.
+- **Pleno del 23-07-2019** (DSCD-13-PL-3, leído entero en los turnos de Rufián y EH Bildu; PDF en `investigacion/material/usr-15/`, SHA-256
+  c132eeee7092b16cbe951da68729788ceb549656a48e6c6780f5bb8cb65e253b): Aizpurua (pág. 27) denuncia un «apartheid político» de «quienes tanto en
+  Navarra como en el Estado se sirven de ella para no dialogar con nuestra formación» y cita al PSOE. Rufián (págs. 3-7, 10-11 y 13-14), antes que
+  ella, no menciona la exclusión: cita a EH Bildu una vez, como «nuestros compañeros de la izquierda abertzale» (pág. 5), y lo que reprocha a Sánchez
+  es «¿Qué hace sobre todo ignorándonos a nosotros?» (pág. 3). Sus «vetos» son los de la negociación PSOE-Podemos. **En contra:** Sánchez responde a
+  Aizpurua «yo no veto a su grupo, respeto la legitimidad que tienen» (pág. 35): si se usa 2019, va en el matiz. El núm. 4 es la Diputación
+  Permanente, no el pleno del 25-07.
+- **Pleno del 25-07-2019** (DSCD-13-PL-5, mismo directorio, SHA-256 edbc473767d6ee8aaee4aa7ff8b883b6d5f09abf9c67a06d431148d37ffcf1e5): Rufián
+  (págs. 10-11) critica un veto, pero el de Iglesias («fue un error el veto al señor Iglesias»); de EH Bildu, nada.
+- **X (buscado por el usuario, 01-01-2027, `from:gabrielrufian Bildu`):** 02/03-2016, un tuit con vídeo (apostamos «por la democracia», «ni en Euskal
+  Herria, ni en Cataluña, ni en Galicia»; es Marian Beitialarrangoitia, de EH Bildu; texto: «Genial aquest fragment de la intervenció de Marian Beitialarrangoitia (EH Bildu) durant el debat d'investidura.»; no habla de la ronda); 06/07-2019, sin resultados; 11/12-2019, enlace a su entrevista
+  a Jon Iñarritu (EH Bildu), «La Fábrica», 12-12-2019 (youtube.com/watch?v=mcN3BtcUx4I): leída entera en los subtítulos automáticos,
+  ninguno de los dos menciona que el PSOE no convocara a EH Bildu en noviembre; Rufián pregunta qué tiene que pasar para que se abstenga (3:45).
+- **Tuits comprobados** en el visor de inserción de X (capturas del caso): el de Rufián (31-12-2026, 12:09) y el de @PSOE (03-02-2016, 20:08).
+- **No sirve:** 09-2016: Sánchez excluye a EH Bildu, pero Tardà niega que se reuniera con ERC en esos meses (Nació Digital). 12-2019: el PSOE ya
+  incluye a EH Bildu (primera reunión; Catalunya Press). 10-2023: excluye a Vox, no a EH Bildu; Rufián limita su frase a una formación
+  «plenamente democrática», así que la comparación con Vox no es limpia.
+- **Notas / veredicto:** el caso no es la frase de Sánchez (ya está en `psoe-no-pactara-con-bildu`), sino que Rufián fue a esas rondas.
+  Matices obligados: en 2016 era portavoz adjunto (el portavoz era Tardà); ERC fue sin apoyar a Sánchez; el PSOE de 2019 no llamó a
+  EH Bildu y el PP de 2026 da como motivo no condenar el terrorismo.
+  El ancla más limpia es 2016 (veto público y literal de Sánchez, que en la misma frase cita a ERC); 2019, a la cronología.
+  **Pendiente:** copias en Web Archive (429 el 01-01-2027; en `pendientes-web-archive.md`) y mirar si el 7 de enero cambia algo. Comprobado: en 08-2023 ERC tampoco fue a la ronda de Feijóo, que excluía a EH Bildu, pero alegó que «no habla» con el PP
+  (Público, 24-08-2023); ya está en la cronología.

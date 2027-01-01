@@ -363,3 +363,59 @@ Fuentes de casos publicados que aún no tienen copia en Web Archive. Para guarda
   - casos: caballero-vigo-arena-hecho-en-los-siguientes-cuatro-anos (hito del 28-08-2025); publicado el 31-12-2026
   - sin copia: 429 (31-12-2026). Audio en `investigacion/material/transcripciones/cab-01/`: no borrarlo hasta tener la copia.
   - guardar: https://web.archive.org/save/https://www.youtube.com/watch?v=2_wsUzXW62g
+- [ ] https://x.com/gabrielrufian/status/2138593361603056071
+  - casos: rufian-ronda-de-contactos-que-veta-a-eh-bildu (después); publicado el 01-01-2027
+  - sin comprobar si hay copia: 429 (01-01-2027).
+  - guardar: https://web.archive.org/save/https://x.com/gabrielrufian/status/2138593361603056071
+- [ ] https://x.com/PSOE/status/694960668416610304
+  - casos: rufian-ronda-de-contactos-que-veta-a-eh-bildu (hito del 03-02-2016); publicado el 01-01-2027
+  - sin comprobar si hay copia: 429 (01-01-2027).
+  - guardar: https://web.archive.org/save/https://x.com/PSOE/status/694960668416610304
+- [ ] https://www.vozpopuli.com/espana/esquerra_republicana_de_catalunya_erc-pedro_sanchez-estatuto-erc-estatut-psoe_0_896310419.html
+  - casos: rufian-ronda-de-contactos-que-veta-a-eh-bildu (antes); publicado el 01-01-2027
+  - sin comprobar si hay copia: 429 (01-01-2027).
+  - guardar: https://web.archive.org/save/https://www.vozpopuli.com/espana/esquerra_republicana_de_catalunya_erc-pedro_sanchez-estatuto-erc-estatut-psoe_0_896310419.html
+- [ ] https://files.mediaset.es/file/10002/2019/11/14/comunicado_ERC_tras_reunion_PSOE_470b.pdf
+  - casos: rufian-ronda-de-contactos-que-veta-a-eh-bildu (hito del 14-11-2019; SHA-256 ac158a656194215d29d6010d4b185928be44bc18387680f0f53525477e95a239); publicado el 01-01-2027
+  - sin comprobar si hay copia: 429 (01-01-2027).
+  - guardar: https://web.archive.org/save/https://files.mediaset.es/file/10002/2019/11/14/comunicado_ERC_tras_reunion_PSOE_470b.pdf
+- [ ] https://www.congreso.es/public_oficiales/L13/CONG/DS/PL/DSCD-13-PL-3.PDF
+  - casos: rufian-ronda-de-contactos-que-veta-a-eh-bildu (hitos del 23-07-2019, fuente y recorte; copia local en `investigacion/material/usr-15/`: no borrarla hasta tener la copia); publicado el 01-01-2027
+  - sin comprobar si hay copia: 429 (01-01-2027).
+  - guardar: https://web.archive.org/save/https://www.congreso.es/public_oficiales/L13/CONG/DS/PL/DSCD-13-PL-3.PDF
+- [ ] https://www.congreso.es/public_oficiales/L13/CONG/DS/PL/DSCD-13-PL-5.PDF
+  - casos: rufian-ronda-de-contactos-que-veta-a-eh-bildu (cuerpo; copia local en `investigacion/material/usr-15/`); publicado el 01-01-2027
+  - sin comprobar si hay copia: 429 (01-01-2027).
+  - guardar: https://web.archive.org/save/https://www.congreso.es/public_oficiales/L13/CONG/DS/PL/DSCD-13-PL-5.PDF
+- [ ] https://www.moncloa.com/2019/06/13/junts-y-erc-investidura-35206/
+  - casos: rufian-ronda-de-contactos-que-veta-a-eh-bildu (hito del 13-06-2019); publicado el 01-01-2027
+  - sin comprobar si hay copia: 429 (01-01-2027).
+  - guardar: https://web.archive.org/save/https://www.moncloa.com/2019/06/13/junts-y-erc-investidura-35206/
+- [ ] https://www.publico.es/politica/erc-anuncia-partido-no-hablara-pp-ronda-contactos-feijoo-investidura.html
+  - casos: rufian-ronda-de-contactos-que-veta-a-eh-bildu (hito del 24-08-2023); publicado el 01-01-2027
+  - sin comprobar si hay copia: 429 (01-01-2027).
+  - guardar: https://web.archive.org/save/https://www.publico.es/politica/erc-anuncia-partido-no-hablara-pp-ronda-contactos-feijoo-investidura.html
+- [ ] https://www.elindependiente.com/politica/2019/11/14/sanchez-veta-a-otegi-pese-a-salvarle-sus-decretos-en-abril-y-negociar-ahora-las-cuentas-vascas/amp/
+  - casos: rufian-ronda-de-contactos-que-veta-a-eh-bildu (cuerpo); publicado el 01-01-2027
+  - sin comprobar si hay copia: 429 (01-01-2027).
+  - guardar: https://web.archive.org/save/https://www.elindependiente.com/politica/2019/11/14/sanchez-veta-a-otegi-pese-a-salvarle-sus-decretos-en-abril-y-negociar-ahora-las-cuentas-vascas/amp/
+- [ ] https://www.vilaweb.cat/noticies/tarda-i-homs-es-plantejarien-labstencio-si-psoe-i-podem-sentenguessin/
+  - casos: rufian-ronda-de-contactos-que-veta-a-eh-bildu (cuerpo); publicado el 01-01-2027
+  - sin comprobar si hay copia: 429 (01-01-2027).
+  - guardar: https://web.archive.org/save/https://www.vilaweb.cat/noticies/tarda-i-homs-es-plantejarien-labstencio-si-psoe-i-podem-sentenguessin/
+- [ ] https://orain.eus/es/politica/2016/02/05/eh-bildu-teme-psoe-busque-pacto-unidad-espana/
+  - casos: rufian-ronda-de-contactos-que-veta-a-eh-bildu (cuerpo); publicado el 01-01-2027
+  - sin comprobar si hay copia: 429 (01-01-2027).
+  - guardar: https://web.archive.org/save/https://orain.eus/es/politica/2016/02/05/eh-bildu-teme-psoe-busque-pacto-unidad-espana/
+- [ ] https://www.moncloa.com/2019/06/12/psoe-apoyos-investidura-34629/
+  - casos: rufian-ronda-de-contactos-que-veta-a-eh-bildu (cuerpo); publicado el 01-01-2027
+  - sin comprobar si hay copia: 429 (01-01-2027).
+  - guardar: https://web.archive.org/save/https://www.moncloa.com/2019/06/12/psoe-apoyos-investidura-34629/
+- [ ] https://www.que.es/2019/06/13/erc-promete-no-bloquear-nada-y-rechaza-nuevas-elecciones-pero-no-dara-cheques-en-blanco-a-sanchez/
+  - casos: rufian-ronda-de-contactos-que-veta-a-eh-bildu (cuerpo); publicado el 01-01-2027
+  - sin comprobar si hay copia: 429 (01-01-2027).
+  - guardar: https://web.archive.org/save/https://www.que.es/2019/06/13/erc-promete-no-bloquear-nada-y-rechaza-nuevas-elecciones-pero-no-dara-cheques-en-blanco-a-sanchez/
+- [ ] https://www.catalunyapress.es/texto-diario/mostrar/1659436/lastra-comenzara-manana-ronda-reuniones-investidura-todas-fuerzas-parlamentarias-salvo-vox
+  - casos: rufian-ronda-de-contactos-que-veta-a-eh-bildu (cuerpo); publicado el 01-01-2027
+  - sin comprobar si hay copia: 429 (01-01-2027).
+  - guardar: https://web.archive.org/save/https://www.catalunyapress.es/texto-diario/mostrar/1659436/lastra-comenzara-manana-ronda-reuniones-investidura-todas-fuerzas-parlamentarias-salvo-vox

@@ -122,3 +122,7 @@ Pista: Montero dijo que dejaba la política institucional, pero sigue en su esca
 - **Justificación del político:** ninguna en el tuit; es una infografía de campaña sin fuentes.
 - **Búsquedas (15-12-2026):** imagen del tuit en X (Claude in Chrome); web: EPA 3T 2026; EAES 2024 y «29.966» salario medio (sin resultados); EAES 2018 (24 009,12); ETCL 2T y 3T 2026; pensión media noviembre 2026; becas 2026-2027; FP 187 / 1200 millones; permiso por fallecimiento y RDL 42/2026; convalidación del RDL 42/2026 (no encontrada: pendiente, plazo de 30 días hábiles).
 - **Notas / veredicto:** **débil.** Seis filas cuadran o redondean; dos ponen en «2026» un dato de otro año (SMI de 2027, FP de 2024) y una (salario medio, 29 966 €) no aparece en ninguna fuente. Todas son nominales, sin descontar la inflación. No hay contradicción limpia con algo que dijeran antes; como mucho, una falsedad menor en el salario medio si se confirma que no hay fuente, y sería un caso de infografía de partido, no de un político. Útil como material para respuestas en X. Pendiente: confirmar en eSTADISS la pensión media de 2018 y de noviembre de 2026, y si el RDL 42/2026 se convalida.
+
+## Origen: idea del usuario, Rufián y las rondas de contactos que excluyen a EH Bildu (01-01-2027)
+
+Pista: Rufián no irá a la ronda de Feijóo porque excluye a EH Bildu; Sánchez también dijo que no se reuniría con EH Bildu.
