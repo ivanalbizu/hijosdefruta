@@ -1,0 +1,43 @@
+# Clip de X para /casos/rufian-ronda-de-contactos-que-veta-a-eh-bildu/
+# Sin vídeo (01-01-2027): lo de Rufián es un tuit, y de sus reuniones con el PSOE no hay vídeo institucional (la comparecencia
+# del 13-06-2019 solo está en El País, gKKkYNs2pz8, y el canal del Congreso no la tiene). Va con los tuits y tarjetas de texto.
+# «contexto» en el tuit del PSOE: el veto de 2016 es de Sánchez, no de Rufián.
+tramos:
+  - hito: cronologia.0
+    etiqueta: contexto
+    documento: true
+    duracion: 8
+    franja: [0, 345]
+    lugar: Ronda de contactos para su investidura
+    credito: cuenta del PSOE en X
+    nota: 'DyL es Democràcia i Llibertat, la coalición de Convergència.'
+    subtitulos:
+      - { t: 0.4, texto: '«No me voy a reunir con Bildu.', destacado: true }
+      - { t: 3.6, texto: 'Con Esquerra y DyL me reuniré»' }
+  - hito: antes
+    texto: 'Se reúne con Pedro Sánchez, junto a Joan Tardà, en la ronda de contactos del candidato del PSOE a la investidura.'
+    duracion: 8
+    lugar: Congreso de los Diputados
+    credito: Vozpópuli, 7 de marzo de 2016
+    subtitulos:
+      - { t: 0.4, texto: 'Rufián se reúne con Sánchez' }
+      - { t: 3.4, texto: 'en esa ronda sin EH Bildu.', destacado: true }
+  - hito: cronologia.4
+    texto: '«El encuentro entre Adriana Lastra, portavoz del PSOE, y Gabriel Rufián, portavoz del Grupo Republicano en el Congreso, ha tenido una hora de duración y se ha desarrollado en un clima de absoluta cordialidad.»'
+    duracion: 9
+    lugar: Ronda del PSOE tras el 10-N
+    credito: comunicado del Grupo Republicano
+    nota: 'El PSOE no convocó a EH Bildu. En julio, Sánchez había negado que la vetara.'
+    subtitulos:
+      - { t: 0.4, texto: 'Rufián se reúne una hora con Lastra' }
+      - { t: 4.0, texto: 'en otra ronda del PSOE sin EH Bildu.', destacado: true }
+  - hito: despues
+    documento: true
+    duracion: 11
+    franja: [0, 600]
+    lugar: Sobre la ronda de Feijóo para su investidura
+    credito: cuenta de Gabriel Rufián en X
+    subtitulos:
+      - { t: 0.4, texto: '«No podemos legitimar con nuestra presencia' }
+      - { t: 3.6, texto: 'una ronda de contactos que veta a una formación […] como EH Bildu.', destacado: true }
+      - { t: 7.8, texto: 'Y ningún partido debería aceptarlo.»', destacado: true }
