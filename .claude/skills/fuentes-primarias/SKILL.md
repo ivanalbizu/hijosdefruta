@@ -59,6 +59,8 @@ No se fuerzan los bloqueos (agentes falsos, saltar Cloudflare o códigos de veri
 1. Copia de Web Archive con `id_`, que sirve los bytes originales con curl:
    `https://web.archive.org/web/<timestamp>id_/<url>`, con el timestamp de una copia buena del CDX
    (abajo) y comprobada.
+   Siempre con `curl --compressed`: a veces llega en gzip y sin esa opción parece un PDF cortado, más pequeño y sin
+   `%%EOF` (pasó con tres PDF del Pleno de Madrid el 27-11-2026). Antes de darla por truncada, comparar la SHA-256.
 2. Pedir al usuario que lo descargue en el navegador a `investigacion/material/<caso>/` con **el mismo
    nombre de archivo** que en la URL: `npm run capturas` usa esa copia local como último recurso.
 3. Si es texto (prensa, CENDOJ), que lo pegue el usuario. El texto pegado no se guarda en el repo.
